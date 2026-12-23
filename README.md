@@ -15,3 +15,9 @@ Static recipe site. No dependencies: `node build.mjs` writes `dist/`. `node buil
 
 ## The book
 `node tools/make-book.mjs` writes the PDFs to `~/dishbystep-products`. This repo is public: never commit the paid PDF.
+
+## The table (home page)
+`src/engine.js` is a small WebGL2 engine: kitchens on a ring, lit by each city's real local time, dissolving from step to step. `src/home.js` runs the home page; `src/recipe.js` runs recipe pages.
+- `tools/make-table.mjs`: the 38 stops (city, time zone, greeting, lettering font). Have native speakers check greetings before relying on them.
+- `tools/make-walls.mjs`: reads each photo's plaster colour, finds a clear patch for the lettering, and packs the atlas. Run it after importing new photos.
+- `?at=<recipe-slug>` opens a given kitchen; `&still` skips the opening.
