@@ -1,0 +1,75 @@
+{
+ "slug": "tacos-al-pastor",
+ "title": "Tacos al Pastor",
+ "country": "Mexico",
+ "order": 2,
+ "lede": "A Mexico City classic with achiote-chile pork, caramelized pineapple and warm corn tortillas.",
+ "servings": "4",
+ "prepTime": "30 min + marinating",
+ "cookTime": "20 min",
+ "ingredients": [
+  "2 pounds boneless pork shoulder, sliced 1/4 inch thin",
+  "4 dried guajillo chiles, stemmed and seeded",
+  "1 dried ancho chile, stemmed and seeded",
+  "3 tablespoons achiote paste",
+  "1/2 cup unsweetened pineapple juice",
+  "1/4 cup white vinegar",
+  "3 garlic cloves",
+  "1 teaspoon dried Mexican oregano",
+  "1 teaspoon ground cumin",
+  "1 1/2 teaspoons kosher salt",
+  "1/2 fresh pineapple",
+  "12 small corn tortillas",
+  "1 small white onion, finely diced",
+  "1 cup loosely packed cilantro, chopped",
+  "3 limes, cut into wedges"
+ ],
+ "steps": [
+  {
+   "title": "Toast and soften the chiles",
+   "text": "Toast 4 guajillos + 1 ancho for 30 sec per side. Cover with hot water for 15 min.",
+   "img": "02"
+  },
+  {
+   "title": "Blend the marinade smooth",
+   "text": "Blend chiles, 3 tbsp achiote, 1/2 cup pineapple juice, 1/4 cup vinegar, garlic + spices.",
+   "img": "03"
+  },
+  {
+   "title": "Coat and marinate the pork",
+   "text": "Coat 2 lb thinly sliced pork completely. Cover and refrigerate 4–12 hours.",
+   "img": "04"
+  },
+  {
+   "title": "Prepare pineapple + garnishes",
+   "text": "Slice some pineapple for charring; dice the rest. Chop 1 onion, 1 cup cilantro + 3 limes.",
+   "img": "05"
+  },
+  {
+   "title": "Sear the pork and pineapple",
+   "text": "Cook pork in batches over medium-high heat, 3–4 min per side. Char the pineapple alongside.",
+   "img": "06"
+  },
+  {
+   "title": "Rest, then chop small",
+   "text": "Rest the cooked pork 5 min. Chop it and the charred pineapple into small, irregular pieces.",
+   "img": "07"
+  },
+  {
+   "title": "Warm the corn tortillas",
+   "text": "Warm all 12 tortillas on the dry comal for 20–30 sec per side. Keep covered in a towel.",
+   "img": "08"
+  },
+  {
+   "title": "Fill the tacos",
+   "text": "Double the tortillas, then divide the chopped pork and caramelized pineapple among them.",
+   "img": "09"
+  },
+  {
+   "title": "Garnish and serve",
+   "text": "Finish with diced onion, cilantro and lime. Serve immediately while the tortillas are warm.",
+   "img": "10"
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "chinese-kung-pao-chicken",
+ "title": "Chinese Kung Pao Chicken",
+ "country": "China",
+ "order": 25,
+ "lede": "Fragrant garlic and ginger, crisp peanuts, and a glossy spicy glaze make this wok dish impossible to ignore.",
+ "servings": "4",
+ "prepTime": "25 min",
+ "cookTime": "12 min",
+ "ingredients": [
+  "500 g boneless skinless chicken thighs",
+  "3 tbsp light soy sauce",
+  "1 tbsp Shaoxing wine or dry sherry",
+  "1 large egg white",
+  "1 tsp cornstarch",
+  "1 tsp sugar",
+  "1 pinch salt",
+  "1 tbsp sesame oil",
+  "1 tsp chili oil",
+  "1/4 cup neutral oil, divided",
+  "3 tbsp chicken stock",
+  "1 tbsp rice vinegar",
+  "1 tbsp dark soy sauce",
+  "1 tsp Sichuan peppercorns, lightly crushed",
+  "8 dried red chilies",
+  "3 garlic cloves, minced",
+  "1 tbsp ginger, minced",
+  "1 small red onion, sliced",
+  "1 red bell pepper, sliced",
+  "3 scallions, chopped",
+  "100 g whole peanuts, lightly toasted"
+ ],
+ "steps": [
+  {
+   "title": "Marinate the chicken cubes",
+   "text": "Toss 500 g chicken with 3 tbsp light soy, 1 tbsp Shaoxing, 1 egg white, 1 tsp cornstarch, 1 tsp sugar and a pinch of salt. Rest 15 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Toast the peanuts",
+   "text": "Dry-toast 100 g peanuts in a hot dry pan for 2 minutes until fragrant, then set aside.",
+   "img": "03"
+  },
+  {
+   "title": "Toast chili and peppercorns",
+   "text": "Add 8 chilies and 1 tsp crushed Sichuan peppercorns to a hot pan and stir-fry 40 seconds.",
+   "img": "04"
+  },
+  {
+   "title": "Sear the chicken deeply",
+   "text": "Heat wok with 2 tbsp of the oil and sear chicken 2 minutes per side, then stir-fry 4 minutes more until browned all over.",
+   "img": "05"
+  },
+  {
+   "title": "Add ginger, garlic and vegetables",
+   "text": "Add 3 minced garlic cloves, 1 tbsp ginger, onion, bell pepper, plus scallion whites. Stir-fry 2 minutes.",
+   "img": "06"
+  },
+  {
+   "title": "Pour and reduce the glaze",
+   "text": "Pour in 1 tbsp sesame oil, 3 tbsp chicken stock, 1 tbsp dark soy, 1 tbsp rice vinegar and 1 tsp sugar. Simmer 1 minute until lightly reduced.",
+   "img": "07"
+  },
+  {
+   "title": "Toss in peanuts and finish",
+   "text": "Fold in the toasted peanuts, remaining chilies, and 1 tbsp chili oil, then toss 45 seconds. Add scallion greens and 1 tbsp sesame oil.",
+   "img": "08"
+  },
+  {
+   "title": "Serve while glossy and hot",
+   "text": "Serve immediately over steamed rice and enjoy that nutty heat while it sizzles and glistens.",
+   "img": "09"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Maangchi",
+   "url": "https://www.maangchi.com/recipe/gongbao-ji-ding"
+  },
+  {
+   "name": "Taste of Home",
+   "url": "https://www.tasteofhome.com/recipes/kung-pao-chicken/"
+  }
+ ]
+}

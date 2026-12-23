@@ -1,0 +1,93 @@
+{
+ "slug": "greek-chicken-gyros",
+ "title": "Greek Chicken Gyros",
+ "country": "Greece",
+ "order": 23,
+ "lede": "Warm pita wrapped around charred lemon-herb chicken, crisp fries, cool tzatziki, tomato and red onion.",
+ "servings": "4 wraps",
+ "prepTime": "25 min",
+ "cookTime": "25 min",
+ "ingredients": [
+  "6 boneless skinless chicken thighs",
+  "250 g full-fat Greek yogurt",
+  "1 lemon, zested and juiced",
+  "3 tablespoons olive oil, plus 1 teaspoon for pitas",
+  "2 garlic cloves, finely grated",
+  "2 teaspoons each coriander, cumin and smoked paprika",
+  "1 tablespoon dried mixed herbs",
+  "1 teaspoon salt + 1/2 teaspoon black pepper",
+  "4 Greek flatbreads",
+  "300 g frozen oven fries",
+  "2 medium tomatoes, cut into wedges",
+  "2 small red onions, thinly sliced",
+  "160 g Greek yogurt + 1/2 cucumber",
+  "1 garlic clove + 2 tablespoons chopped mint",
+  "Pinch of salt and black pepper"
+ ],
+ "steps": [
+  {
+   "title": "Mix the lemon-herb marinade",
+   "text": "Mix 250 g yogurt with 1 lemon, 3 tbsp oil, 2 garlic cloves, spices, herbs, 1 tsp salt and 1/2 tsp pepper.",
+   "img": "02"
+  },
+  {
+   "title": "Marinate six thighs",
+   "text": "Coat 6 chicken thighs in the yogurt mixture. Cover and chill for at least 20 min, or overnight.",
+   "img": "03"
+  },
+  {
+   "title": "Make thick tzatziki",
+   "text": "Squeeze 1/2 grated cucumber dry; mix with 160 g yogurt, 1 garlic clove, 2 tbsp mint, salt and pepper.",
+   "img": "04"
+  },
+  {
+   "title": "Slice the fresh toppings",
+   "text": "Cut 2 tomatoes into wedges and thinly slice 2 small red onions. Keep them separate for assembly.",
+   "img": "05"
+  },
+  {
+   "title": "Crisp the fries",
+   "text": "Cook 300 g fries at 200°C/400°F for 15–20 min, turning halfway, until deeply golden and crisp.",
+   "img": "06"
+  },
+  {
+   "title": "Grill until charred",
+   "text": "Shake off excess marinade. Grill the chicken over medium-high heat for 5–7 min per side until it reaches 74°C/165°F.",
+   "img": "07"
+  },
+  {
+   "title": "Rest, then slice",
+   "text": "Rest the cooked chicken for 5 min so it stays juicy, then cut it into thick gyro-style slices.",
+   "img": "08"
+  },
+  {
+   "title": "Warm four pitas",
+   "text": "Brush 4 pitas lightly with the remaining oil and warm for 1–2 min per side until soft and flexible.",
+   "img": "09"
+  },
+  {
+   "title": "Build each gyro",
+   "text": "Spread on tzatziki, then add chicken, tomato, red onion and a small handful of crisp fries.",
+   "img": "10"
+  },
+  {
+   "title": "Wrap and eat while warm",
+   "text": "Fold the warm pitas around the filling, wrap in parchment and serve immediately with lemon.",
+   "img": "11"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/air-fryer-gyros"
+  },
+  {
+   "name": "Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/chicken-gyros"
+  },
+  {
+   "name": "Akis Petretzikis",
+   "url": "https://akispetretzikis.com/en/recipe/5910/spitikos-gyros-kotopoylo"
+  }
+ ]
+}

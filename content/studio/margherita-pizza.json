@@ -1,0 +1,79 @@
+{
+ "slug": "margherita-pizza",
+ "title": "Classic Margherita Pizza",
+ "country": "Italy",
+ "order": 16,
+ "lede": "A blistered thin-crust pizza with bright tomato, fresh mozzarella, basil and olive oil.",
+ "servings": "2 pizzas",
+ "prepTime": "25 min + rise",
+ "cookTime": "10 min",
+ "ingredients": [
+  "500 g tipo 00 or strong bread flour",
+  "325 g lukewarm water",
+  "7 g instant yeast",
+  "10 g fine salt",
+  "1 tablespoon olive oil",
+  "400 g crushed tomatoes or passata",
+  "250 g fresh mozzarella, well drained",
+  "1 handful fresh basil leaves",
+  "2 tablespoons extra-virgin olive oil",
+  "Semolina or flour, for shaping"
+ ],
+ "steps": [
+  {
+   "title": "Mix the dough",
+   "text": "Stir 500 g flour, 7 g yeast and 10 g salt. Add 325 g lukewarm water and 1 tbsp oil; mix shaggy.",
+   "img": "02"
+  },
+  {
+   "title": "Knead and let it rise",
+   "text": "Knead 8–10 min until smooth. Oil the bowl, cover and rise 1–2 hours until doubled.",
+   "img": "03"
+  },
+  {
+   "title": "Season the tomato",
+   "text": "Season 400 g crushed tomatoes with a pinch of salt; keep the sauce bright and uncooked.",
+   "img": "04"
+  },
+  {
+   "title": "Divide into two",
+   "text": "Tip out the risen dough, divide into 2 equal pieces and round each into a ball. Rest 15 min.",
+   "img": "05"
+  },
+  {
+   "title": "Stretch the rounds",
+   "text": "Dust with semolina and stretch each ball to about 25 cm, leaving a slightly thicker rim.",
+   "img": "06"
+  },
+  {
+   "title": "Spread the tomato",
+   "text": "Spread a thin layer of the 400 g tomato sauce over each round, leaving the rim clear.",
+   "img": "07"
+  },
+  {
+   "title": "Add mozzarella",
+   "text": "Tear 250 g well-drained fresh mozzarella over the two pizzas, keeping the topping light.",
+   "img": "08"
+  },
+  {
+   "title": "Bake until blistered",
+   "text": "Heat the oven and stone as hot as possible, then bake each pizza about 5–7 min until blistered.",
+   "img": "09"
+  },
+  {
+   "title": "Finish with basil + oil",
+   "text": "Top with fresh basil and drizzle 2 tbsp extra-virgin olive oil across both pizzas. Slice hot.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BBC Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/ultimate-pizza-margherita"
+  },
+  {
+   "name": "BBC Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/very-simple-margherita-pizza"
+  }
+ ]
+}

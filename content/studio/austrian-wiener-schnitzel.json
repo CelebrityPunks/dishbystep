@@ -1,0 +1,88 @@
+{
+ "slug": "austrian-wiener-schnitzel",
+ "title": "Austrian Wiener Schnitzel with Warm Potato Salad",
+ "country": "Austria",
+ "order": 47,
+ "lede": "The real Viennese version: paper-thin veal, a crisp rippled crust that lifts away from the meat, and warm tangy potato salad on the side.",
+ "servings": "4 servings",
+ "prepTime": "35 min",
+ "cookTime": "35 min",
+ "ingredients": [
+  "4 veal cutlets (5–6 ounces each)",
+  "1 teaspoon kosher salt, divided",
+  "1/2 teaspoon freshly ground black pepper, divided",
+  "3/4 cup all-purpose flour",
+  "2 large eggs, lightly stirred",
+  "1 cup very fine plain breadcrumbs",
+  "1 cup clarified butter",
+  "1/2 cup neutral oil",
+  "1 lemon, cut into wedges",
+  "2 tablespoons flat-leaf parsley, for serving",
+  "1 1/2 pounds small yellow waxy potatoes",
+  "1 small red onion, very thinly sliced",
+  "1 cup hot beef stock",
+  "4 tablespoons white wine vinegar",
+  "1 tablespoon tarragon or Dijon mustard",
+  "1 teaspoon granulated sugar",
+  "5 tablespoons neutral oil, for the potato salad",
+  "2 tablespoons finely chopped fresh chives"
+ ],
+ "steps": [
+  {
+   "title": "Cook the potatoes whole",
+   "text": "Cover 1 1/2 pounds potatoes with salted water and simmer 18–22 minutes until a knife slips in easily.",
+   "img": "02"
+  },
+  {
+   "title": "Slice them while warm",
+   "text": "Drain and peel the warm potatoes, slice them 1/4 inch thick and very thinly slice 1 small red onion.",
+   "img": "03"
+  },
+  {
+   "title": "Dress the salad warm",
+   "text": "Whisk stock, vinegar, mustard, sugar and oil; fold with the warm potatoes, onion and chives, then rest 30 minutes.",
+   "img": "04"
+  },
+  {
+   "title": "Pound the veal paper-thin",
+   "text": "Pound all 4 veal cutlets evenly to about 1/8 inch, then season with 1 teaspoon salt and 1/2 teaspoon pepper.",
+   "img": "05"
+  },
+  {
+   "title": "Set the three dishes",
+   "text": "Fill 3 shallow dishes with 3/4 cup flour, 2 lightly stirred eggs and 1 cup very fine breadcrumbs.",
+   "img": "06"
+  },
+  {
+   "title": "Keep the coating loose",
+   "text": "Coat each cutlet in flour, egg and breadcrumbs; shake off excess and never press the crumbs firmly.",
+   "img": "07"
+  },
+  {
+   "title": "Give it room to float",
+   "text": "Heat 1 cup clarified butter and 1/2 cup neutral oil in a broad pan to about 340°F.",
+   "img": "08"
+  },
+  {
+   "title": "Swirl, baste and puff",
+   "text": "Fry one cutlet at a time for 2–4 minutes total, swirling the pan and spooning hot fat over the top until golden.",
+   "img": "09"
+  },
+  {
+   "title": "Serve it while the crust sings",
+   "text": "Drain briefly, then serve immediately with the warm potato salad, lemon wedges and parsley.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.austria.info/en-gb/recipes/wiener-schnitzel/"
+  },
+  {
+   "url": "https://www.wien.info/en/dine-drink/viennese-cuisine/recipes/meat-fish/schnitzel-357484"
+  },
+  {
+   "url": "https://www.weinvierteldac.at/en/wiener-schnitzel-with-potato-salad/"
+  }
+ ]
+}

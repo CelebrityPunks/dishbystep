@@ -1,0 +1,90 @@
+{
+ "slug": "nashville-hot-chicken-sandwich",
+ "title": "Nashville Hot Chicken Sandwich",
+ "country": "United States",
+ "order": 38,
+ "lede": "The sandwich that makes people stop scrolling: shatter-crisp chicken, Nashville heat, cool slaw, pickles and a buttery toasted bun.",
+ "servings": "4 sandwiches",
+ "prepTime": "25 min + 1 hr brine",
+ "cookTime": "25 min",
+ "ingredients": [
+  "1 1/2 pounds boneless skinless chicken thighs, 4 to 5 thighs",
+  "1 cup buttermilk",
+  "1 tablespoon hot sauce",
+  "2 1/4 teaspoons kosher salt, divided",
+  "2 cups all-purpose flour",
+  "1/4 cup cornstarch",
+  "2 teaspoons paprika, divided",
+  "1 teaspoon garlic powder, divided",
+  "1/2 teaspoon black pepper",
+  "Neutral oil, for frying",
+  "2 tablespoons cayenne pepper, or 1 tablespoon for milder heat",
+  "1 tablespoon dark brown sugar",
+  "2 cups finely shredded green cabbage",
+  "1 large carrot, julienned",
+  "1/2 cup mayonnaise, divided",
+  "1 tablespoon apple cider vinegar",
+  "1 teaspoon honey",
+  "4 brioche buns",
+  "2 tablespoons unsalted butter, softened",
+  "12 dill pickle chips"
+ ],
+ "steps": [
+  {
+   "title": "Brine for juicy chicken",
+   "text": "Coat 1 1/2 lb chicken with 1 cup buttermilk, 1 tbsp hot sauce and 1 tsp salt; chill at least 1 hour.",
+   "img": "02"
+  },
+  {
+   "title": "Mix the cool slaw",
+   "text": "Toss 2 cups cabbage and 1 carrot with 1/4 cup mayo, 1 tbsp vinegar, 1 tsp honey and 1/4 tsp salt.",
+   "img": "03"
+  },
+  {
+   "title": "Build the craggy dredge",
+   "text": "Mix 2 cups flour, 1/4 cup cornstarch, 1 tsp paprika, 1/2 tsp garlic, 1 tsp salt and 1/2 tsp pepper.",
+   "img": "04"
+  },
+  {
+   "title": "Press on the crust",
+   "text": "Drizzle 3 tbsp brine into the flour for crags, press in each thigh, then rest on a rack for 10 minutes.",
+   "img": "05"
+  },
+  {
+   "title": "Fry until shatter-crisp",
+   "text": "Fry at 350°F for 6–8 minutes, turning once, until the crust is deep golden and the center reaches 165°F.",
+   "img": "06"
+  },
+  {
+   "title": "Wake up the Nashville heat",
+   "text": "Whisk 1/3 cup hot frying oil with 2 tbsp cayenne, 1 tbsp brown sugar, 1 tsp paprika and 1/2 tsp garlic.",
+   "img": "07"
+  },
+  {
+   "title": "Brush on the fire",
+   "text": "Brush every fried thigh generously with the cayenne oil while the crust is still hot and crisp.",
+   "img": "08"
+  },
+  {
+   "title": "Toast the brioche",
+   "text": "Spread 4 split brioche buns with 2 tbsp butter and toast cut-side down until deep golden.",
+   "img": "09"
+  },
+  {
+   "title": "Stack it and cancel takeout",
+   "text": "Spread each bun with 1 tbsp mayo; add hot chicken, slaw and 3 pickle chips, then serve immediately.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.foodnetwork.com/recipes/jeff-mauro/nashville-style-hot-chicken-sandwich-2788842"
+  },
+  {
+   "url": "https://www.bonappetit.com/recipes/chicken/article/sweating-the-details-of-nashville-hot-chicken"
+  },
+  {
+   "url": "https://www.bonappetit.com/recipe/classic-coleslaw"
+  }
+ ]
+}

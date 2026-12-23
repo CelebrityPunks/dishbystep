@@ -1,0 +1,70 @@
+{
+ "slug": "chocolate-chip-cookies",
+ "title": "Chocolate Chip Cookies",
+ "country": "United States",
+ "order": 69,
+ "lede": "Nutty brown butter, crisp edges and puddles of molten chocolate—the cookie you bookmark, then bake before the weekend is over.",
+ "servings": "16 large cookies",
+ "prepTime": "25 min + 1 hr chill",
+ "cookTime": "15 min + cooling",
+ "ingredients": [
+  "1 cup unsalted butter, divided",
+  "1 tablespoon water, for the browned butter",
+  "1 cup packed light brown sugar",
+  "1/2 cup granulated sugar",
+  "2 large eggs",
+  "2 teaspoons vanilla extract",
+  "2 1/4 cups all-purpose flour",
+  "1 teaspoon baking soda",
+  "1 teaspoon fine sea salt",
+  "2 1/2 cups semisweet chocolate, roughly chopped and divided",
+  "1 teaspoon flaky sea salt, for finishing"
+ ],
+ "steps": [
+  {
+   "title": "Brown half the butter",
+   "text": "Melt 1/2 cup butter over medium heat for 5–7 min until amber with toasted milk solids. Stir in 1 tbsp water and cool 10 min.",
+   "img": "02"
+  },
+  {
+   "title": "Build the glossy base",
+   "text": "Beat 1/2 cup softened butter with 1 cup brown sugar + 1/2 cup sugar for 2 min. Beat in the browned butter, 2 eggs + 2 tsp vanilla.",
+   "img": "03"
+  },
+  {
+   "title": "Make the dough",
+   "text": "Whisk 2 1/4 cups flour, 1 tsp baking soda + 1 tsp fine salt. Stir into the wet mixture just until no dry flour remains.",
+   "img": "04"
+  },
+  {
+   "title": "Fold in the chocolate",
+   "text": "Fold in 2 cups chopped semisweet chocolate. Cover and chill the dough for 1 hr; reserve the remaining 1/2 cup for the tops.",
+   "img": "05"
+  },
+  {
+   "title": "Scoop + salt",
+   "text": "Heat the oven to 350°F. Scoop 16 balls at about 70 g each, space them 3 inches apart, press on the reserved chocolate and sprinkle with 1 tsp flaky salt.",
+   "img": "06"
+  },
+  {
+   "title": "Bake the soft centers",
+   "text": "Bake one sheet at 350°F for 12–15 min, rotating halfway, until edges are deeply golden and centers still look soft. Rest on the hot sheet 10 min.",
+   "img": "07"
+  },
+  {
+   "title": "Break one while warm",
+   "text": "Cool on a rack for at least 10 more min. Serve warm for molten chocolate centers or at room temperature for chewy middles and crisp edges.",
+   "img": "08"
+  }
+ ],
+ "sources": [
+  {
+   "name": "King Arthur Baking — Supersized, Super-Soft Chocolate Chip Cookies",
+   "url": "https://www.kingarthurbaking.com/recipes/supersized-super-soft-chocolate-chip-cookies-recipe"
+  },
+  {
+   "name": "King Arthur Baking — A butter trick for better chocolate chip cookies",
+   "url": "https://www.kingarthurbaking.com/blog/2021/08/27/a-butter-trick-for-better-chocolate-chip-cookies"
+  }
+ ]
+}

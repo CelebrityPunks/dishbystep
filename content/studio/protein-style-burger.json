@@ -1,0 +1,67 @@
+{
+ "slug": "protein-style-burger",
+ "title": "Protein-Style Burger",
+ "country": "United States",
+ "order": 1,
+ "lede": "A high-protein double cheeseburger wrapped in crisp iceberg instead of a bun.",
+ "servings": "1",
+ "prepTime": "15 min",
+ "cookTime": "8 min",
+ "ingredients": [
+  "8 ounces 90/10 lean ground beef",
+  "4 large iceberg lettuce leaves",
+  "2 slices American cheese",
+  "2 thick tomato slices",
+  "3 thin red-onion rings",
+  "4 dill-pickle chips",
+  "2 tablespoons plain Greek yogurt",
+  "1 tablespoon ketchup",
+  "1 teaspoon yellow mustard",
+  "1 teaspoon pickle brine",
+  "1/2 teaspoon kosher salt",
+  "1/4 teaspoon black pepper"
+ ],
+ "steps": [
+  {
+   "title": "Mix the burger sauce",
+   "text": "Stir 2 tbsp Greek yogurt, 1 tbsp ketchup, 1 tsp mustard + 1 tsp pickle brine.",
+   "img": "02"
+  },
+  {
+   "title": "Prepare the lettuce wrap",
+   "text": "Separate 4 large iceberg leaves, wash them, then pat completely dry.",
+   "img": "03"
+  },
+  {
+   "title": "Slice the fresh toppings",
+   "text": "Cut 2 thick tomato slices and 3 thin onion rings; drain 4 pickle chips.",
+   "img": "04"
+  },
+  {
+   "title": "Shape two thin patties",
+   "text": "Divide 8 oz beef into two 4 oz portions. Press wide and thin; season with salt + pepper.",
+   "img": "05"
+  },
+  {
+   "title": "Sear, then flip",
+   "text": "Cook in a hot cast-iron skillet for 2–3 min. Flip and cook 2 min more.",
+   "img": "06"
+  },
+  {
+   "title": "Melt the cheese",
+   "text": "Top each patty with 1 cheese slice. Cover for 30 seconds, until melted.",
+   "img": "07"
+  },
+  {
+   "title": "Stack and wrap",
+   "text": "Layer lettuce, patties, tomato, onion, pickles + sauce. Close with the remaining leaves.",
+   "img": "08"
+  },
+  {
+   "title": "Serve immediately",
+   "text": "Wrap in parchment if you like, hold firmly and serve while the cheese is hot.",
+   "img": "09"
+  }
+ ],
+ "sources": []
+}

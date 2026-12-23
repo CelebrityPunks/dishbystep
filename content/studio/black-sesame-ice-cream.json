@@ -1,0 +1,73 @@
+{
+ "slug": "black-sesame-ice-cream",
+ "title": "Japanese Black Sesame Ice Cream",
+ "country": "Japan",
+ "order": 6,
+ "lede": "A deeply nutty Japanese-style ice cream with a charcoal-grey sesame swirl and a clean, creamy finish.",
+ "servings": "1.5 qt",
+ "prepTime": "30 min",
+ "cookTime": "15 min + 8 hr chill/freeze",
+ "ingredients": [
+  "3 tablespoons black sesame paste",
+  "2 tablespoons toasted black sesame seeds",
+  "1 2/3 cups whole milk",
+  "3/4 cup heavy (whipping) cream",
+  "3 large egg yolks",
+  "1/3 cup granulated sugar",
+  "2 tablespoons honey",
+  "1 teaspoon pure vanilla extract",
+  "1/8 teaspoon fine salt"
+ ],
+ "steps": [
+  {
+   "title": "Toast the black sesame",
+   "text": "Toast 2 tbsp black sesame seeds in a dry pan over medium heat until fragrant and popping, about 2–3 min.",
+   "img": "02"
+  },
+  {
+   "title": "Grind until very fine",
+   "text": "Cool the toasted seeds, then grind them to a fine, almost sandy powder. Stir in 3 tbsp sesame paste.",
+   "img": "03"
+  },
+  {
+   "title": "Warm the dairy",
+   "text": "Heat 1⅔ cups whole milk in a small saucepan until steaming, not boiling.",
+   "img": "04"
+  },
+  {
+   "title": "Whisk the yolks + sugar",
+   "text": "Whisk 3 egg yolks with ⅓ cup sugar until pale and thick, about 2 min.",
+   "img": "05"
+  },
+  {
+   "title": "Temper the custard",
+   "text": "Slowly stream in the hot milk while whisking. Return to the pan and stir over medium-low heat until it coats a spoon, 5–7 min.",
+   "img": "06"
+  },
+  {
+   "title": "Blend in sesame + cream",
+   "text": "Whisk in the sesame mixture, ¾ cup cream, 2 tbsp honey, 1 tsp vanilla and ⅛ tsp salt.",
+   "img": "07"
+  },
+  {
+   "title": "Chill the ice-cream base",
+   "text": "Strain into a clean bowl. Set over ice water and chill until completely cold, about 30 min.",
+   "img": "08"
+  },
+  {
+   "title": "Churn and freeze",
+   "text": "Churn in your ice-cream maker until softly set, then freeze in a covered container for at least 4 hr.",
+   "img": "09"
+  },
+  {
+   "title": "Scoop and finish",
+   "text": "Rest 5 min at room temperature, scoop into chilled bowls and sprinkle with toasted black sesame.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.justonecookbook.com/black-sesame-ice-cream/"
+  }
+ ]
+}

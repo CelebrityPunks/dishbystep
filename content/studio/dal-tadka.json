@@ -1,0 +1,76 @@
+{
+ "slug": "dal-tadka",
+ "title": "Dal Tadka",
+ "country": "India",
+ "order": 10,
+ "lede": "Soft yellow lentils finished with a sizzling garlic, cumin and chilli tadka—the everyday Indian comfort bowl.",
+ "servings": "4",
+ "prepTime": "10 min",
+ "cookTime": "35 min",
+ "ingredients": [
+  "1 cup yellow split lentils (toor dal or yellow lentils)",
+  "2 1/2 cups water",
+  "1 teaspoon ground turmeric",
+  "1 1/2 teaspoons ghee or neutral oil, for the dal",
+  "1 teaspoon kosher salt, plus more to taste",
+  "1 1/2 tablespoons ghee or neutral oil, for the tadka",
+  "1 teaspoon cumin seeds",
+  "4 garlic cloves, thinly sliced",
+  "1 small onion, finely diced",
+  "1 dried red chilli",
+  "1/2 teaspoon red chilli powder",
+  "1 tablespoon chopped cilantro"
+ ],
+ "steps": [
+  {
+   "title": "Rinse the lentils",
+   "text": "Rinse 1 cup yellow lentils under cool water until the water runs mostly clear. Drain well.",
+   "img": "02"
+  },
+  {
+   "title": "Start the dal",
+   "text": "Add lentils, 2 1/2 cups water, 1 tsp turmeric, 1 1/2 tsp ghee and 1 tsp salt to a pot.",
+   "img": "03"
+  },
+  {
+   "title": "Simmer until soft",
+   "text": "Bring to a boil, then cover and simmer 30–35 min until the lentils break down. Whisk smooth.",
+   "img": "04"
+  },
+  {
+   "title": "Prep the tadka",
+   "text": "Thinly slice 4 garlic cloves, dice 1 small onion and split 1 dried red chilli.",
+   "img": "05"
+  },
+  {
+   "title": "Bloom the cumin",
+   "text": "Heat 1 1/2 tbsp ghee over medium-high. Add 1 tsp cumin seeds; sizzle 20–30 seconds.",
+   "img": "06"
+  },
+  {
+   "title": "Fry garlic + onion",
+   "text": "Add garlic, onion and dried chilli. Cook 4–5 min until the garlic is pale golden and onion is soft.",
+   "img": "07"
+  },
+  {
+   "title": "Finish the tadka",
+   "text": "Turn off the heat. Stir in 1/2 tsp chilli powder for 5 seconds so it blooms without burning.",
+   "img": "08"
+  },
+  {
+   "title": "Pour over the dal",
+   "text": "Spoon the sizzling tadka over the warm dal. Let it crackle, then gently swirl once.",
+   "img": "09"
+  },
+  {
+   "title": "Garnish and serve",
+   "text": "Scatter with 1 tbsp cilantro. Serve hot with rice, roti or naan.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://seriouseats.web.id/daal-tadka-indian-recipe"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "classic-chicken-alfredo",
+ "title": "Classic Chicken Alfredo",
+ "country": "United States",
+ "order": 43,
+ "lede": "Golden chicken and glossy fettuccine in a silky homemade Parmesan cream sauce—restaurant comfort food in 30 minutes.",
+ "servings": "4 servings",
+ "prepTime": "10 min",
+ "cookTime": "20 min",
+ "ingredients": [
+  "8 ounces dried fettuccine",
+  "2 boneless, skinless chicken breasts (about 1 pound total)",
+  "1 teaspoon kosher salt, divided, plus more for the pasta water",
+  "1/2 teaspoon freshly ground black pepper, divided",
+  "2 tablespoons neutral oil",
+  "8 tablespoons unsalted butter, divided",
+  "2 garlic cloves, minced",
+  "1 cup heavy cream",
+  "1 cup finely grated Parmesan, plus more for serving",
+  "1/4 teaspoon ground nutmeg",
+  "2 tablespoons chopped fresh parsley"
+ ],
+ "steps": [
+  {
+   "title": "Season the chicken",
+   "text": "Pat 1 pound chicken dry and season it with 3/4 teaspoon salt and 1/4 teaspoon pepper.",
+   "img": "02"
+  },
+  {
+   "title": "Build a golden crust",
+   "text": "Sear in 2 tablespoons oil for 5–7 minutes per side, adding 1 tablespoon butter after the flip, until the center reaches 165°F.",
+   "img": "03"
+  },
+  {
+   "title": "Cook the pasta al dente",
+   "text": "Boil 8 ounces fettuccine in salted water for 8–10 minutes; reserve 1/2 cup pasta water, then drain.",
+   "img": "04"
+  },
+  {
+   "title": "Keep the chicken juicy",
+   "text": "Rest the cooked chicken for 3 minutes, then cut it across the grain into 1/2-inch slices.",
+   "img": "05"
+  },
+  {
+   "title": "Start the sauce in the fond",
+   "text": "Melt the remaining 7 tablespoons butter in the chicken skillet; cook 2 minced garlic cloves for 30–60 seconds.",
+   "img": "06"
+  },
+  {
+   "title": "Make it silky",
+   "text": "Whisk in 1 cup heavy cream, 1 cup Parmesan, 1/4 teaspoon nutmeg and the remaining seasoning; simmer 3–4 minutes.",
+   "img": "07"
+  },
+  {
+   "title": "Coat every ribbon",
+   "text": "Toss the drained fettuccine through the sauce, loosening it with reserved pasta water a few tablespoons at a time.",
+   "img": "08"
+  },
+  {
+   "title": "Bring the chicken back",
+   "text": "Return the sliced chicken to the skillet and warm it briefly in the sauce without overcooking it.",
+   "img": "09"
+  },
+  {
+   "title": "Serve while it is glossy",
+   "text": "Finish immediately with 2 tablespoons parsley, extra Parmesan and black pepper, then bring it straight to the table.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.thekitchn.com/how-to-make-chicken-alfredo-pasta-249767"
+  },
+  {
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/chicken-fettuccine-alfredo-3364118"
+  },
+  {
+   "url": "https://www.lacucinaitaliana.it/news/eventi/fettuccine-alfredo-day/"
+  }
+ ]
+}

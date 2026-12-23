@@ -1,0 +1,86 @@
+{
+ "slug": "pasta-alla-vodka",
+ "title": "Pasta alla Vodka",
+ "country": "United States",
+ "order": 62,
+ "lede": "Dark tomato paste, a splash of vodka, silky cream and Parmesan clinging to every rigatoni ridge—the restaurant bowl you can make tonight.",
+ "servings": "4 servings",
+ "prepTime": "10 min",
+ "cookTime": "25 min",
+ "ingredients": [
+  "1 pound rigatoni",
+  "2 tablespoons extra-virgin olive oil",
+  "1 small yellow onion, finely diced",
+  "4 garlic cloves, thinly sliced",
+  "6 ounces double-concentrated tomato paste",
+  "1 teaspoon crushed red pepper flakes",
+  "1/2 cup vodka",
+  "1 cup heavy cream",
+  "2 tablespoons unsalted butter",
+  "1/2 cup finely grated Parmesan, plus more to serve",
+  "2 tablespoons kosher salt, for the pasta water",
+  "1 1/2 cups reserved pasta water",
+  "1/2 cup fresh basil leaves, torn"
+ ],
+ "steps": [
+  {
+   "title": "Boil the rigatoni",
+   "text": "Bring 4 quarts water to a boil, season with 2 tablespoons kosher salt and cook 1 pound rigatoni 2 minutes shy of al dente; reserve 1 1/2 cups pasta water.",
+   "img": "02"
+  },
+  {
+   "title": "Soften the aromatics",
+   "text": "Heat 2 tablespoons olive oil; cook 1 diced onion for 5–6 minutes, then add 4 sliced garlic cloves for 30–60 seconds.",
+   "img": "03"
+  },
+  {
+   "title": "Cook the paste until dark",
+   "text": "Stir in 6 ounces tomato paste and 1 teaspoon red pepper flakes; cook 5–7 minutes until brick red and glossy.",
+   "img": "04"
+  },
+  {
+   "title": "Deglaze with vodka",
+   "text": "Remove the skillet from heat; carefully add 1/2 cup vodka and scrape the fond. Return to medium and simmer 2–3 minutes.",
+   "img": "05"
+  },
+  {
+   "title": "Turn it silky + pink",
+   "text": "Lower the heat; whisk in 1 cup heavy cream and 1/2 cup pasta water. Simmer gently for 2 minutes until smooth.",
+   "img": "06"
+  },
+  {
+   "title": "Toss in the pasta",
+   "text": "Add the drained rigatoni and the remaining 1 cup pasta water; toss over medium-low for 2–3 minutes until every ridge is coated.",
+   "img": "07"
+  },
+  {
+   "title": "Emulsify with butter + Parmesan",
+   "text": "Turn off the heat; add 2 tablespoons butter and 1/2 cup Parmesan. Toss vigorously for 1–2 minutes until glossy and clingy.",
+   "img": "08"
+  },
+  {
+   "title": "Fold in fresh basil",
+   "text": "Fold in 1/2 cup torn basil leaves; loosen with 1 tablespoon reserved pasta water if needed so the sauce stays silky.",
+   "img": "09"
+  },
+  {
+   "title": "Serve it glossy",
+   "text": "Divide into 4 warm bowls and finish with extra Parmesan, basil and red pepper flakes; serve immediately.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bon Appétit — Rigatoni with Easy Vodka Sauce",
+   "url": "https://www.bonappetit.com/recipe/rigatoni-with-easy-vodka-sauce"
+  },
+  {
+   "name": "Food Network — Penne alla Vodka",
+   "url": "https://www.foodnetwork.com/recipes/ree-drummond/penne-alla-vodka-recipe-2014981"
+  },
+  {
+   "name": "Ricardo Cuisine — Rigatoni alla Vodka",
+   "url": "https://www.ricardocuisine.com/en/recipes/9425-rigatoni-alla-vodka"
+  }
+ ]
+}

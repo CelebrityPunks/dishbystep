@@ -1,0 +1,81 @@
+{
+ "slug": "classic-chicken-marsala",
+ "title": "Classic Chicken Marsala",
+ "country": "Italy",
+ "order": 48,
+ "lede": "Golden chicken, browned mushrooms and a glossy Marsala-butter pan sauce—the restaurant favorite that belongs in your weeknight rotation.",
+ "servings": "4 servings",
+ "prepTime": "20 min",
+ "cookTime": "20 min",
+ "ingredients": [
+  "2 large boneless skinless chicken breasts (about 1 1/2 pounds), halved horizontally",
+  "1 1/2 teaspoons kosher salt, divided",
+  "1/2 teaspoon freshly ground black pepper, divided",
+  "3/4 cup all-purpose flour",
+  "1/4 cup extra-virgin olive oil",
+  "12 ounces cremini mushrooms, sliced 1/4 inch thick",
+  "1 large shallot, finely chopped",
+  "1 1/2 cups dry Marsala wine",
+  "1/2 cup low-sodium chicken stock",
+  "6 tablespoons unsalted butter, cut into pieces",
+  "1/3 cup flat-leaf parsley, chopped, plus more for garnish",
+  "1 loaf warm crusty Italian bread, for serving"
+ ],
+ "steps": [
+  {
+   "title": "Make the cutlets even",
+   "text": "Halve 2 large chicken breasts into 4 cutlets, pound each to 1/4 inch and season with 1 tsp salt and 1/4 tsp pepper.",
+   "img": "02"
+  },
+  {
+   "title": "Give them a golden coat",
+   "text": "Mix 3/4 cup flour with the remaining salt and pepper; dredge each cutlet and shake off the excess.",
+   "img": "03"
+  },
+  {
+   "title": "Sear until golden",
+   "text": "Heat 3 tbsp olive oil and sear 2 cutlets about 2 min per side; add the remaining 1 tbsp oil and sear the rest, then transfer.",
+   "img": "04"
+  },
+  {
+   "title": "Brown the mushrooms hard",
+   "text": "Cook 12 oz sliced cremini mushrooms with 1/2 tsp salt for 5–7 min, scraping the fond, until golden and their moisture is gone.",
+   "img": "05"
+  },
+  {
+   "title": "Build the wine sauce",
+   "text": "Soften 1 chopped shallot for 3–4 min; add 1 1/2 cups Marsala and scrape up every browned bit in the skillet.",
+   "img": "06"
+  },
+  {
+   "title": "Make it glossy",
+   "text": "Boil the Marsala 1 min; add 1/2 cup chicken stock and simmer 5–6 min, then whisk in 6 tbsp butter until glossy.",
+   "img": "07"
+  },
+  {
+   "title": "Let the chicken finish",
+   "text": "Return the cutlets and their juices to the sauce; simmer gently for 2 min until the chicken is cooked through and the sauce clings.",
+   "img": "08"
+  },
+  {
+   "title": "Brighten the skillet",
+   "text": "Stir 1/3 cup chopped parsley into the mushroom sauce, keeping every golden cutlet coated in the glossy pan sauce.",
+   "img": "09"
+  },
+  {
+   "title": "Bring the bread",
+   "text": "Serve immediately with extra parsley and warm crusty Italian bread for catching every drop of Marsala butter sauce.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Food Network Kitchen — The Best Chicken Marsala",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-chicken-marsala-7195830"
+  },
+  {
+   "name": "Food Network — Tyler Florence Chicken Marsala",
+   "url": "https://www.foodnetwork.com/recipes/tyler-florence/chicken-marsala-recipe-1951778"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "tabbouli",
+ "title": "Tabbouli",
+ "country": "Lebanon",
+ "order": 0,
+ "lede": "A parsley-forward Lebanese classic, built as a consistent vertical photo story.",
+ "servings": "4–6",
+ "prepTime": "25 min",
+ "cookTime": "10 min rest",
+ "ingredients": [
+  "3 large bunches flat-leaf parsley",
+  "1 packed cup fresh mint leaves",
+  "3 ripe Roma tomatoes",
+  "4 slender scallions",
+  "1/4 cup fine #1 bulgur",
+  "1/3 cup fresh lemon juice",
+  "1/3 cup extra-virgin olive oil",
+  "1 teaspoon fine salt",
+  "Romaine leaves, for serving"
+ ],
+ "steps": [
+  {
+   "title": "Soften the fine bulgur",
+   "text": "Cover 1/4 cup fine #1 bulgur with cool water for 10 min. Drain and squeeze dry.",
+   "img": "02"
+  },
+  {
+   "title": "Dry every leaf",
+   "text": "Wash 3 parsley bunches + 1 packed cup mint. Pat completely dry.",
+   "img": "03"
+  },
+  {
+   "title": "Chop very fine",
+   "text": "Finely hand-chop all the dried parsley and mint. Keep it fluffy—not paste.",
+   "img": "04"
+  },
+  {
+   "title": "Dice the tomatoes small",
+   "text": "Cut 3 Roma tomatoes into tiny 4–5 mm pieces, keeping their juices.",
+   "img": "05"
+  },
+  {
+   "title": "Slice the scallions thin",
+   "text": "Thinly slice the white and pale-green parts of 4 slender scallions.",
+   "img": "06"
+  },
+  {
+   "title": "Whisk lemon, oil + salt",
+   "text": "1/3 cup lemon juice · 1/3 cup olive oil · 1 tsp fine salt",
+   "img": "07"
+  },
+  {
+   "title": "Dress and gently toss",
+   "text": "Add the drained bulgur and dressing. Toss, taste, then adjust lemon and salt.",
+   "img": "08"
+  },
+  {
+   "title": "Rest 10 minutes, then serve",
+   "text": "Serves 4–6 · Spoon into crisp romaine leaves and enjoy cold.",
+   "img": "09"
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "classic-philly-cheesesteak",
+ "title": "Classic Philly Cheesesteak",
+ "country": "United States",
+ "order": 37,
+ "lede": "Paper-thin ribeye, sweet griddled onions, melted provolone and a toasted hoagie—the takeout classic that hits even harder at home.",
+ "servings": "4 sandwiches",
+ "prepTime": "35 min",
+ "cookTime": "15 min",
+ "ingredients": [
+  "1 pound ribeye steak, trimmed",
+  "2 tablespoons unsalted butter, softened",
+  "1 medium yellow onion, thinly sliced",
+  "2 tablespoons extra-virgin olive oil",
+  "1 teaspoon kosher salt, divided",
+  "1/2 teaspoon freshly ground black pepper",
+  "4 hoagie rolls, split",
+  "8 slices provolone cheese"
+ ],
+ "steps": [
+  {
+   "title": "Firm it, then shave it thin",
+   "text": "Freeze 1 lb ribeye for 30–45 min until firm, then shave it paper-thin across the grain.",
+   "img": "02"
+  },
+  {
+   "title": "Toast the hoagies",
+   "text": "Spread 2 tbsp soft butter on 4 rolls; toast cut-side down for 60–90 sec, then set aside.",
+   "img": "03"
+  },
+  {
+   "title": "Get the onions golden",
+   "text": "Cook 1 sliced onion in 2 tbsp olive oil with 1/2 tsp salt for 5–7 min until soft and golden.",
+   "img": "04"
+  },
+  {
+   "title": "Sizzle the shaved steak",
+   "text": "Add the ribeye in 2 piles; season with 1/2 tsp salt and 1/2 tsp pepper while the edges brown.",
+   "img": "05"
+  },
+  {
+   "title": "Chop the ribeye",
+   "text": "Cook the ribeye for 2–3 min, chopping with a spatula, until no longer pink and just browned.",
+   "img": "06"
+  },
+  {
+   "title": "Fold in the onions",
+   "text": "Toss the chopped steak with the golden onions, then divide the filling into 4 roll-length piles.",
+   "img": "07"
+  },
+  {
+   "title": "Let the cheese drape",
+   "text": "Top each pile with 2 slices provolone, cover and melt for 1–2 min until glossy.",
+   "img": "08"
+  },
+  {
+   "title": "Tuck it into the rolls",
+   "text": "Open the toasted rolls over the piles and scoop in the steak, onions and melted cheese.",
+   "img": "09"
+  },
+  {
+   "title": "Cut into the good part",
+   "text": "Cut the cheesesteaks in half with a serrated knife and serve hot while the provolone is glossy and molten.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Food Network Kitchen — Philly Cheesesteaks",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/philly-cheesesteak-9343357"
+  },
+  {
+   "name": "Certified Angus Beef — Classic Philly Cheese Steak",
+   "url": "https://www.certifiedangusbeef.com/en/cooking/recipes/Classic-Philly-Cheese-Steak"
+  },
+  {
+   "name": "The Washington Post — Cheesesteaks",
+   "url": "https://www.washingtonpost.com/recipes/cheesesteaks/"
+  }
+ ]
+}

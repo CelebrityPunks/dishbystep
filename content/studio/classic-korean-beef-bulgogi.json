@@ -1,0 +1,88 @@
+{
+ "slug": "classic-korean-beef-bulgogi",
+ "title": "Classic Korean Beef Bulgogi",
+ "country": "South Korea",
+ "order": 77,
+ "lede": "",
+ "servings": "4 servings",
+ "prepTime": "25 minutes",
+ "cookTime": "25 minutes",
+ "ingredients": [
+  "1 1/2 cups Korean or Japanese short-grain white rice",
+  "1 3/4 cups water",
+  "1 1/2 pounds boneless ribeye, partially frozen and sliced 1/8 inch thick across the grain",
+  "1/2 medium Asian pear, peeled and finely grated (about 1/2 cup)",
+  "5 tablespoons regular soy sauce",
+  "3 tablespoons packed light brown sugar",
+  "2 tablespoons mirin",
+  "4 large garlic cloves, finely grated",
+  "2 teaspoons finely grated fresh ginger",
+  "2 tablespoons toasted sesame oil",
+  "1/4 teaspoon freshly ground black pepper",
+  "1 small yellow onion, thinly sliced",
+  "4 scallions, cut into 2-inch pieces, whites and greens separated",
+  "1 tablespoon neutral oil, divided",
+  "2 teaspoons toasted sesame seeds, divided"
+ ],
+ "steps": [
+  {
+   "title": "Steam the rice",
+   "text": "Cook 1 1/2 cups rice with 1 3/4 cups water for 15 minutes; rest covered for 10 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Slice paper-thin across the grain",
+   "text": "Partially freeze 1 1/2 pounds ribeye for 45–60 minutes, then slice 1/8 inch thick across the grain.",
+   "img": "03"
+  },
+  {
+   "title": "Whisk the pear-soy marinade",
+   "text": "Whisk pear, 5 tablespoons soy, 3 tablespoons sugar, 2 tablespoons mirin, garlic, ginger, sesame oil and pepper.",
+   "img": "04"
+  },
+  {
+   "title": "Marinate every ribbon",
+   "text": "Toss the sliced beef with 1 onion, scallion whites and the marinade; cover and chill for 30 minutes.",
+   "img": "05"
+  },
+  {
+   "title": "Get the skillet fiercely hot",
+   "text": "Heat a 12-inch cast-iron skillet over medium-high for 3 minutes; swirl in 1 teaspoon neutral oil.",
+   "img": "06"
+  },
+  {
+   "title": "Sear one uncrowded layer",
+   "text": "Sear one-third of the drained beef undisturbed for 60 seconds, then toss for 1–2 minutes until caramelized.",
+   "img": "07"
+  },
+  {
+   "title": "Repeat without crowding",
+   "text": "Sear the remaining beef in 2 batches, adding 1 teaspoon oil each time and reheating the skillet between batches.",
+   "img": "08"
+  },
+  {
+   "title": "Finish glossy and sizzling",
+   "text": "Return all the beef; add scallion greens and 1 teaspoon sesame seeds, then toss over high heat for 30 seconds.",
+   "img": "09"
+  },
+  {
+   "title": "Pile it high over hot rice",
+   "text": "Divide the rice among 4 bowls; add bulgogi and finish with the last 1 teaspoon sesame seeds and scallion greens.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Korean Bapsang — Bulgogi (Korean BBQ Beef)",
+   "url": "https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/"
+  },
+  {
+   "name": "My Korean Kitchen — Bulgogi (Korean BBQ Beef)",
+   "url": "https://mykoreankitchen.com/bulgogi-korean-bbq-beef/"
+  },
+  {
+   "name": "Maangchi — Bulgogi",
+   "url": "https://www.maangchi.com/recipe/bulgogi"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+export const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+export const cfg=JSON.parse(fs.readFileSync(path.join(root,'site.config.json')));
+export const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const unesc=s=>s.replace(/&middot;/g,'·').replace(/&quot;/g,'"').replace(/&#x27;|&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
+export const slugify=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+
+// "1 hr 30 min + marinating" -> {min:90, open:true}. Ranges use the upper end.
+export function time(s){
+  if(!s||/no cooking/i.test(s)) return {min:0,open:false};
+  let min=0,open=false;
+  for(const part of s.split(/\+|,? plus /)){
+    let hit=0;
+    for(const m of part.matchAll(/(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+))?\s*(day|hr|hour|min)/gi)){
+      hit=1; min+=(+(m[2]||m[1]))*({day:1440,hr:60,hour:60,min:1}[m[3].toLowerCase()]);}
+    if(!hit) open=true;
+  }
+  return {min,open};
+}
+export const iso=m=>`PT${m>=60?Math.floor(m/60)+'H':''}${m%60||m<60?m%60+'M':''}`;
+export const human=m=>m<60?`${m} min`:m<1440?`${Math.floor(m/60)} hr${m%60?` ${m%60} min`:''}`:`${Math.round(m/1440)} days`;
+
+export function doneness(ings){
+  const out=new Set();
+  for(const raw of ings){ const i=raw.toLowerCase();
+    if(/stock|broth|bouillon|fish sauce|oyster sauce|shrimp paste|gelatin|bacon|pancetta|guanciale|prosciutto|\bham\b|tallow|lard|dripping|dried shrimp|powder/.test(i)) continue;
+    if(/chicken|turkey|duck/.test(i)) out.add('Chicken and other poultry: 165°F (74°C) in the thickest part.');
+    else if(/ground|mince|sausage meat/.test(i)&&/beef|pork|lamb|veal|meat/.test(i)) out.add('Ground meat: 160°F (71°C) all the way through.');
+    else if(/\bbeef|steak|pork|lamb|veal|brisket|\bribs?\b(?! of)|ribeye|sirloin|chuck|tenderloin/.test(i)&&!/celery|tomato/.test(i)) out.add('Whole cuts of beef, pork, lamb and veal: 145°F (63°C), then rest 3 minutes.');
+    else if(/salmon|cod\b|haddock|tuna steak|white fish|fish fillet|sea bass|halibut|squid|shrimp|prawn/.test(i)) out.add('Fish: 145°F (63°C). Shrimp and squid: cook until firm and opaque.');
+  }
+  return [...out];
+}
+const RAW_EGG=new Set(['classic-tiramisu','spaghetti-carbonara','eggs-benedict','molten-chocolate-lava-cakes','japanese-omurice','miso-ramen']);
+
+function legacy(slug,html){ // reads the pages the Muse agents publish into /recipes
+  const m=html.match(/ld\+json">\s*([\s\S]*?)<\/script>/); if(!m) return null;
+  let d; try{d=JSON.parse(m[1])}catch{return null}
+  const side=(html.match(/<aside[\s\S]*?<\/aside>/)||[''])[0];
+  const groups=[]; for(const g of side.matchAll(/(?:<h3>([\s\S]*?)<\/h3>\s*)?<ul>([\s\S]*?)<\/ul>/g))
+    groups.push({title:g[1]?unesc(g[1]):'',items:[...g[2].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x=>unesc(x[1]).trim())});
+  const file=u=>u?u.split('/').pop():'';
+  const isoTxt=x=>{const m=/^PT(?:(\d+)H)?(?:(\d+)M)?$/.exec(x||'');return m?human((+m[1]||0)*60+(+m[2]||0)):undefined};
+  return {slug,prepTime:isoTxt(d.prepTime),cookTime:isoTxt(d.cookTime),title:unesc(d.name),country:d.recipeCuisine,servings:d.recipeYield||'',groups,ingredients:d.recipeIngredient||[],
+    steps:(d.recipeInstructions||[]).map(s=>({title:'',text:unesc(s.text),file:file(s.image)})),coverFile:file(d.image?.[0]),sources:[]};
+}
+export function load(){
+  const seenPath=path.join(root,'content/first-seen.json'); const seen=JSON.parse(fs.readFileSync(seenPath));
+  const today=new Date().toISOString().slice(0,10), out=new Map(), warn=[];
+  const old=path.join(root,'recipes');
+  if(fs.existsSync(old)) for(const slug of fs.readdirSync(old)){
+    const f=path.join(old,slug,'index.html'); if(!fs.existsSync(f)) continue;
+    const r=legacy(slug,fs.readFileSync(f,'utf8')); if(!r||r.steps.length<3){warn.push(`${slug}: unreadable, skipped`);continue}
+    if(!r.ingredients.length){warn.push(`${slug}: no ingredients, skipped`);continue}
+    out.set(slug,r);
+  }
+  for(const f of fs.readdirSync(path.join(root,'content/studio'))){ if(!f.endsWith('.json')) continue;
+    const r=JSON.parse(fs.readFileSync(path.join(root,'content/studio',f))); out.set(r.slug,r); }
+  const list=[...out.values()].map(r=>{
+    const local=fs.existsSync(path.join(root,'images',r.slug,'00.webp'));
+    const base=cfg.museImageBase.replace(/\/$/,'');
+    r.shots=[]; r.photo=false;
+    if(local){ r.photo='local'; r.steps.forEach(s=>s.n=s.img); }
+    else if(base&&r.coverFile){ r.photo='remote'; r.cover=`${base}/${r.slug}/${r.coverFile}`; r.steps.forEach(s=>s.url=s.file?`${base}/${r.slug}/${s.file}`:''); }
+    r.date=seen[r.slug]||(r.lede!==undefined&&r.order!==undefined?'2026-09-23':today);
+    const p=time(r.prepTime),c=time(r.cookTime);
+    r.p=p; r.c=c; r.known=!!(r.prepTime&&r.cookTime); r.total=r.known?p.min+c.min:0; r.open=p.open||c.open||(p.min+c.min<240&&/overnight|(refrigerat|chill|freeze|marinat|rest)[^.;]{0,25}?((\d+(\s*\d\/\d)?\s*[–-]?\s*)+(hr|hour)|(4[5-9]|[5-9]\d)([–-]\d+)? min)/i.test(r.steps.map(s=>s.text).join(' ')));
+    r.groups=r.groups?.length?r.groups:[{title:'',items:r.ingredients}];
+    r.done=doneness(r.ingredients); r.rawEgg=RAW_EGG.has(r.slug);
+    r.cslug=slugify(r.country); return r;});
+  list.sort((a,b)=>(!!b.photo-!!a.photo)||a.title.localeCompare(b.title));
+  return {list,warn};
+}
+export const TAGS={chicken:/chicken(?! (stock|broth|bouillon|powder))/i,beef:/\bbeef(?! (stock|broth))|steak|brisket|ribeye/i,pork:/pork|bacon|pancetta|guanciale|sausage/i,shrimp:/shrimp|prawn/i,fish:/salmon|\bcod\b|haddock|tuna|white fish|fish fillet/i,eggs:/\beggs?\b(?! noodles?)/i,rice:/\brice\b(?! (vinegar|wine|flour|noodle|paper|cake))/i,pasta:/pasta|spaghetti|fettuccine|penne|ziti|lasagna|linguine|macaroni/i,noodles:/noodles|ramen|udon|vermicelli/i,potatoes:/potato(?! starch)/i,tomatoes:/tomato/i,onions:/\bonions?\b/i,garlic:/garlic/i,mushrooms:/mushroom/i,peppers:/bell pepper|red pepper|green pepper|capsicum/i,cheese:/cheese|mozzarella|cheddar|parmesan|feta|gruy|paneer|halloumi/i,milk:/\bmilk\b(?<!coconut milk)/i,cream:/\bcream\b(?! of)/i,yogurt:/yogh?urt/i,beans:/\bbeans?\b(?! sprout)|chickpea/i,lentils:/lentil|\bdal\b/i,flour:/\bflour\b/i,butter:/butter(?!milk)/i,lemon:/lemon(?!grass)/i,lime:/\blimes?\b/i,ginger:/ginger/i,'soy sauce':/soy sauce/i,'coconut milk':/coconut (milk|cream)/i,cabbage:/cabbage/i,carrots:/carrot/i,spinach:/spinach/i,chocolate:/chocolate|cocoa/i};
+export const tagsOf=r=>Object.keys(TAGS).filter(t=>r.ingredients.some(i=>TAGS[t].test(i)));

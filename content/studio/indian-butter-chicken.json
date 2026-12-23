@@ -1,0 +1,86 @@
+{
+ "slug": "indian-butter-chicken",
+ "title": "Indian Butter Chicken",
+ "country": "India",
+ "order": 31,
+ "lede": "Charred yogurt-marinated chicken in a silky tomato-butter sauce with basmati rice and blistered naan.",
+ "servings": "4 plates",
+ "prepTime": "25 min + marinating",
+ "cookTime": "35 min",
+ "ingredients": [
+  "1 1/2 pounds boneless skinless chicken thighs, cut into large chunks",
+  "1/2 cup plain whole-milk yogurt",
+  "1 tablespoon fresh lemon juice",
+  "3 1/2 teaspoons garam masala, divided",
+  "2 teaspoons ground cumin, divided",
+  "1 teaspoon ground turmeric",
+  "1 teaspoon mild chili powder",
+  "1 1/2 teaspoons kosher salt, divided",
+  "3 tablespoons unsalted butter, divided",
+  "1 large yellow onion, finely diced",
+  "4 garlic cloves, minced",
+  "1 tablespoon grated fresh ginger",
+  "1 teaspoon ground coriander",
+  "14 ounces crushed tomatoes",
+  "1 teaspoon granulated sugar",
+  "1 cup heavy cream",
+  "1/4 cup chopped cilantro",
+  "3 cups cooked basmati rice, for serving",
+  "4 naan, warmed for serving"
+ ],
+ "steps": [
+  {
+   "title": "Marinate the chicken",
+   "text": "Coat 1 1/2 lb chicken with yogurt, lemon, spices and salt; chill at least 30 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Prep the sauce base",
+   "text": "Dice 1 onion, mince 4 garlic cloves, grate 1 tbsp ginger and measure the spices.",
+   "img": "03"
+  },
+  {
+   "title": "Char the chicken",
+   "text": "Sear in uncrowded batches for 3–4 minutes per side until charred and cooked through.",
+   "img": "04"
+  },
+  {
+   "title": "Soften the aromatics",
+   "text": "Cook onion in 1 tbsp butter for 6–8 minutes; add garlic and ginger for 1 minute.",
+   "img": "05"
+  },
+  {
+   "title": "Bloom the spices",
+   "text": "Add remaining garam masala, cumin and coriander; stir for 30 seconds.",
+   "img": "06"
+  },
+  {
+   "title": "Reduce the tomatoes",
+   "text": "Add 14 oz crushed tomatoes, sugar and salt; simmer 12 minutes until thick.",
+   "img": "07"
+  },
+  {
+   "title": "Make it silky",
+   "text": "Stir in 1 cup heavy cream and the remaining 2 tbsp butter over low heat.",
+   "img": "08"
+  },
+  {
+   "title": "Finish the chicken",
+   "text": "Return the charred chicken and gently simmer in the sauce for 5 minutes.",
+   "img": "09"
+  },
+  {
+   "title": "Serve with rice and naan",
+   "text": "Finish with 1/4 cup cilantro and serve with basmati rice and warm naan.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.indianhealthyrecipes.com/butter-chicken/"
+  },
+  {
+   "url": "https://www.bbcgoodfood.com/recipes/easy-butter-chicken"
+  }
+ ]
+}

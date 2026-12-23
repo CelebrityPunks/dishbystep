@@ -1,0 +1,89 @@
+{
+ "slug": "classic-beef-stroganoff",
+ "title": "Classic Beef Stroganoff",
+ "country": "Russia",
+ "order": 74,
+ "lede": "Tender seared steak, golden mushrooms and wide egg noodles wrapped in a glossy, savory sour-cream sauce—the famous comfort dinner worth making properly.",
+ "servings": "4 servings",
+ "prepTime": "20 min",
+ "cookTime": "30 min",
+ "ingredients": [
+  "1 pound boneless ribeye steak, trimmed and cut into 2-by-1/2-inch strips",
+  "1 tablespoon plus 1 1/2 teaspoons kosher salt, divided",
+  "1/2 teaspoon freshly ground black pepper",
+  "2 tablespoons neutral oil",
+  "4 tablespoons unsalted butter, divided",
+  "1 medium yellow onion, thinly sliced",
+  "12 ounces cremini mushrooms, sliced 1/4 inch thick",
+  "2 garlic cloves, minced",
+  "1/2 cup dry white wine",
+  "2 tablespoons all-purpose flour",
+  "1 1/2 cups low-sodium beef stock",
+  "1 tablespoon Worcestershire sauce",
+  "1 tablespoon Dijon mustard",
+  "3/4 cup full-fat sour cream, at room temperature",
+  "10 ounces wide egg noodles",
+  "1/3 cup chopped flat-leaf parsley"
+ ],
+ "steps": [
+  {
+   "title": "Slice across the grain",
+   "text": "Cut 1 pound ribeye across the grain into 2-by-1/2-inch strips; season with 1 teaspoon salt and 1/2 teaspoon pepper.",
+   "img": "02"
+  },
+  {
+   "title": "Sear fast in two batches",
+   "text": "Heat 2 tablespoons oil over medium-high; sear the beef in 2 uncrowded batches for about 1 minute per side, then remove.",
+   "img": "03"
+  },
+  {
+   "title": "Brown the mushrooms",
+   "text": "Cook 1 sliced onion in 2 tablespoons butter with 1/2 teaspoon salt for 4–5 minutes; add 12 ounces mushrooms for 5–6 minutes.",
+   "img": "04"
+  },
+  {
+   "title": "Deglaze and build the sauce",
+   "text": "Cook 2 garlic cloves 30 seconds; reduce 1/2 cup wine 3–4 minutes, then add 2 tablespoons flour, 1 1/2 cups stock and both sauces.",
+   "img": "05"
+  },
+  {
+   "title": "Temper the sour cream",
+   "text": "Off heat, whisk 1/2 cup hot sauce into 3/4 cup room-temperature sour cream; stir it back into the skillet and do not boil.",
+   "img": "06"
+  },
+  {
+   "title": "Warm the beef gently",
+   "text": "Return the beef and its juices over low heat for about 1 minute, just until warm and still tender; remove from the heat.",
+   "img": "07"
+  },
+  {
+   "title": "Butter the noodles",
+   "text": "Boil water with 1 tablespoon salt; cook 10 ounces wide egg noodles al dente, then toss with 2 tablespoons butter and 1/3 cup parsley.",
+   "img": "08"
+  },
+  {
+   "title": "Spoon the sauce over noodles",
+   "text": "Divide the buttered noodles among 4 warm bowls and spoon over the beef, mushrooms and plenty of tangy sauce.",
+   "img": "09"
+  },
+  {
+   "title": "Keep the steak tender",
+   "text": "Serve immediately while the noodles are glossy, the sauce is silky and the briefly cooked ribeye remains tender.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Good Food — Beef stroganoff",
+   "url": "https://www.bbcgoodfood.com/recipes/beef-stroganoff"
+  },
+  {
+   "name": "Food Network Kitchen — The Best Beef Stroganoff",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-beef-stroganoff-8051437"
+  },
+  {
+   "name": "Betty Crocker — Beef Stroganoff",
+   "url": "https://www.bettycrocker.com/recipes/traditional-beef-stroganoff-recipe/c17a904f-a8f6-48ae-bedb-5b301a8ea317"
+  }
+ ]
+}

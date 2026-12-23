@@ -1,0 +1,88 @@
+{
+ "slug": "lemongrass-chicken-banh-mi",
+ "title": "Vietnamese Lemongrass Chicken Bánh Mì",
+ "country": "Vietnam",
+ "order": 24,
+ "lede": "Crisp airy baguettes packed with caramelized lemongrass chicken, tangy carrot-daikon pickles, chili-lime mayo, jalapeño and cilantro.",
+ "servings": "4 sandwiches",
+ "prepTime": "20 min + 1 hr rest",
+ "cookTime": "15 min",
+ "ingredients": [
+  "680 g boneless skinless chicken thighs",
+  "4 tablespoons vegetable oil, divided",
+  "2 tablespoons fish sauce + 1 tablespoon oyster sauce",
+  "1/2 teaspoon red pepper flakes + 2 teaspoons sugar",
+  "2 shallots + 3 garlic cloves",
+  "2 lemongrass stalks + 2 teaspoons lime zest",
+  "2 medium carrots + 150 g daikon",
+  "2 tablespoons sugar + 1/2 teaspoon salt",
+  "3 tablespoons rice vinegar + 2 teaspoons sesame oil",
+  "60 g mayonnaise + 2 teaspoons sriracha",
+  "1 tablespoon lime juice",
+  "4 Vietnamese-style baguettes",
+  "1 jalapeño, thinly sliced",
+  "1 cup fresh cilantro"
+ ],
+ "steps": [
+  {
+   "title": "Quick-pickle the vegetables",
+   "text": "Toss 2 julienned carrots and 150 g daikon with 2 tbsp sugar, 1/2 tsp salt, 3 tbsp rice vinegar and 2 tsp sesame oil. Rest 1 hr.",
+   "img": "02"
+  },
+  {
+   "title": "Finely chop the aromatics",
+   "text": "Finely slice 2 lemongrass stalks and chop 2 shallots and 3 garlic cloves. Finely zest enough lime for 2 tsp.",
+   "img": "03"
+  },
+  {
+   "title": "Mix the lemongrass marinade",
+   "text": "Combine the aromatics with 2 tbsp oil, 2 tbsp fish sauce, 1 tbsp oyster sauce, 1/2 tsp pepper flakes, 2 tsp sugar and the lime zest.",
+   "img": "04"
+  },
+  {
+   "title": "Marinate the chicken",
+   "text": "Coat 680 g chicken thighs thoroughly in the marinade. Cover and refrigerate for at least 1 hr and up to 4 hrs.",
+   "img": "05"
+  },
+  {
+   "title": "Sear until caramelized",
+   "text": "Heat the remaining 2 tbsp oil over medium-high. Sear the thighs for about 5 min per side until browned and 74°C/165°F inside.",
+   "img": "06"
+  },
+  {
+   "title": "Rest, then slice",
+   "text": "Transfer the chicken to the board, rest for 5 min, then slice it across the grain so the juices stay in the meat.",
+   "img": "07"
+  },
+  {
+   "title": "Stir together the chili mayo",
+   "text": "Mix 60 g mayonnaise with 2 tsp sriracha and 1 tbsp fresh lime juice until creamy and lightly streaked.",
+   "img": "08"
+  },
+  {
+   "title": "Warm four baguettes",
+   "text": "Split 4 Vietnamese-style baguettes without cutting through the hinge. Warm briefly until the crust is crisp and the crumb soft.",
+   "img": "09"
+  },
+  {
+   "title": "Layer every sandwich",
+   "text": "Spread on chili mayo, then add drained pickles, sliced chicken, thin jalapeño and fresh cilantro. Divide everything among all 4 rolls.",
+   "img": "10"
+  },
+  {
+   "title": "Close, cut and eat",
+   "text": "Close each bánh mì gently, cut it on the diagonal and serve immediately while the bread is still crackly and warm.",
+   "img": "11"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Woks of Life",
+   "url": "https://thewoksoflife.com/chicken-banh-mi/"
+  },
+  {
+   "name": "Canadian Living Test Kitchen",
+   "url": "https://www.canadianliving.com/food/recipe/lemongrass-chicken-banh-mi"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "eggs-benedict",
+ "title": "Eggs Benedict",
+ "country": "United States",
+ "order": 63,
+ "lede": "Crisp-edged muffins, warm Canadian bacon, soft-poached eggs and a glossy lemon hollandaise—the brunch order that makes you want to stay home.",
+ "servings": "4 servings",
+ "prepTime": "15 min",
+ "cookTime": "20 min",
+ "ingredients": [
+  "4 English muffins, split",
+  "8 slices Canadian bacon",
+  "8 large eggs, for poaching",
+  "4 large egg yolks",
+  "1 tablespoon fresh lemon juice",
+  "1 tablespoon warm water",
+  "1 cup unsalted butter, melted and warm",
+  "1/2 teaspoon cayenne pepper, divided",
+  "1/2 teaspoon kosher salt, divided",
+  "3 quarts water, for poaching",
+  "2 teaspoons white vinegar",
+  "2 tablespoons unsalted butter, for the muffins",
+  "2 tablespoons fresh chives, finely chopped"
+ ],
+ "steps": [
+  {
+   "title": "Whisk the hollandaise",
+   "text": "Melt 1 cup butter. Whisk 4 yolks, 1 tbsp lemon juice, 1 tbsp warm water, 1/4 tsp cayenne and 1/4 tsp salt over barely simmering water; stream in the butter until glossy.",
+   "img": "02"
+  },
+  {
+   "title": "Set the poaching water",
+   "text": "Heat 3 quarts water with 2 tsp white vinegar until steaming with only small bubbles; crack 8 eggs into cups.",
+   "img": "03"
+  },
+  {
+   "title": "Toast the muffins",
+   "text": "Toast 4 split English muffins until golden at the edges, then spread the cut sides with 2 tbsp unsalted butter.",
+   "img": "04"
+  },
+  {
+   "title": "Brown the bacon",
+   "text": "Warm 8 slices Canadian bacon in a skillet over medium-high heat for 1–2 minutes per side until lightly browned.",
+   "img": "05"
+  },
+  {
+   "title": "Poach until the yolks wobble",
+   "text": "Poach the 8 eggs in two batches of 4 for 3–3 1/2 minutes until the whites are set and the yolks still wobble.",
+   "img": "06"
+  },
+  {
+   "title": "Drain gently",
+   "text": "Lift each egg with a slotted spoon, blot on a clean towel and trim wispy whites; keep the eggs warm.",
+   "img": "07"
+  },
+  {
+   "title": "Build the base",
+   "text": "Build 4 plates with 2 toasted muffin halves and 2 warm Canadian bacon slices per plate.",
+   "img": "08"
+  },
+  {
+   "title": "Drape on the hollandaise",
+   "text": "Set 1 poached egg on each muffin half and spoon the warm hollandaise over all 8 eggs; loosen with 1 tsp warm water if needed.",
+   "img": "09"
+  },
+  {
+   "title": "Serve the slow morning",
+   "text": "Finish with 2 tbsp chopped chives, the remaining cayenne and salt; serve immediately while the yolks are soft.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Food Network Kitchen — Classic Eggs Benedict",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/classic-eggs-benedict-8552233"
+  },
+  {
+   "name": "Eggs.ca — Perfect Eggs Benedict",
+   "url": "https://eggs.ca/recipes/eggs-benedict/"
+  },
+  {
+   "name": "Food Network — Bobby Flay's Classic Eggs Benedict",
+   "url": "https://www.foodnetwork.com/fnk/recipes/classic-eggs-benedict-7592002"
+  }
+ ]
+}

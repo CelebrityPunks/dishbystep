@@ -1,0 +1,97 @@
+{
+ "slug": "beef-birria-tacos",
+ "title": "Beef Birria Tacos with Consomé",
+ "country": "Mexico",
+ "order": 32,
+ "lede": "Chile-red braised beef, crisp cheese-edged tortillas and a cup of rich consomé for dipping—the dinner everyone will ask you to make again.",
+ "servings": "4 plates",
+ "prepTime": "40 min",
+ "cookTime": "3 hr 30 min",
+ "ingredients": [
+  "2 1/2 pounds beef chuck roast, cut into 2–3-inch chunks",
+  "2 teaspoons kosher salt",
+  "1 teaspoon black peppercorns or ground black pepper",
+  "2 tablespoons olive oil, divided",
+  "5 dried guajillo chiles, stemmed and seeded",
+  "4 dried chile de árbol peppers, stemmed and seeded",
+  "1 medium white onion, quartered",
+  "6 garlic cloves",
+  "3 cups beef broth",
+  "3 tablespoons apple cider vinegar",
+  "1 tablespoon ground cumin",
+  "2 teaspoons dried Mexican oregano",
+  "1/2 teaspoon ground clove",
+  "2 bay leaves",
+  "1 cinnamon stick",
+  "12 6-inch corn tortillas",
+  "6 ounces Oaxaca cheese, shredded",
+  "1/2 cup white onion, finely diced",
+  "1/2 cup cilantro, chopped",
+  "2 limes, cut into wedges"
+ ],
+ "steps": [
+  {
+   "title": "Toast and soak the chiles",
+   "text": "Toast 5 guajillo chiles and 4 chile de árbol peppers for 1–2 minutes, then soak them in just-boiled water for 10–15 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Brown the aromatics",
+   "text": "Sauté 1 quartered white onion and 6 garlic cloves in 1 tablespoon olive oil for 4–5 minutes until lightly browned.",
+   "img": "03"
+  },
+  {
+   "title": "Blend the red adobo",
+   "text": "Blend the softened chiles, onion, garlic, 1 1/2 cups broth, 3 tablespoons vinegar, cumin, oregano, clove, pepper and 1 teaspoon salt until smooth.",
+   "img": "04"
+  },
+  {
+   "title": "Sear the beef",
+   "text": "Season 2 1/2 pounds beef chuck with the remaining 1 teaspoon salt, then sear in the remaining 1 tablespoon olive oil for 2–3 minutes per side.",
+   "img": "05"
+  },
+  {
+   "title": "Braise until it falls apart",
+   "text": "Add the adobo, remaining 1 1/2 cups broth, 2 bay leaves and 1 cinnamon stick; cover and simmer 3–3 1/2 hours until fork-tender.",
+   "img": "06"
+  },
+  {
+   "title": "Shred and skim",
+   "text": "Shred the beef, return it to the broth, skim the red chile fat and reserve 2 cups consomé for dipping.",
+   "img": "07"
+  },
+  {
+   "title": "Dip the tortillas",
+   "text": "Dip 12 corn tortillas in the reserved chile fat, then lay them in a hot skillet over medium heat.",
+   "img": "08"
+  },
+  {
+   "title": "Fill and crisp",
+   "text": "Add 2 tablespoons Oaxaca cheese and 1/3 cup shredded beef to each tortilla; fold and crisp for 2–3 minutes per side.",
+   "img": "09"
+  },
+  {
+   "title": "Dip every bite",
+   "text": "Serve 3 tacos per plate with 1/2 cup diced onion, 1/2 cup cilantro, 2 limes and hot consomé for dipping.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Tao of Spice — Beef Birria Tacos with Consomé",
+   "url": "https://taoofspice.com/beef-birria-tacos-w-consume/"
+  },
+  {
+   "name": "Campbell's — Slow Cooker Beef Birria Tacos",
+   "url": "https://www.campbells.com/recipes/beef-birria-tacos/"
+  },
+  {
+   "name": "Larousse Cocina — Receta de birria de res, borrego o carnero",
+   "url": "https://laroussecocina.mx/receta/birria"
+  },
+  {
+   "name": "Axios San Diego — Birria's boom fuels Mike's Red Tacos national expansion",
+   "url": "https://www.axios.com/local/san-diego/2026/03/11/san-diego-mikes-red-tacos-national-expansion"
+  }
+ ]
+}

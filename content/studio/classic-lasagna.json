@@ -1,0 +1,85 @@
+{
+ "slug": "classic-lasagna",
+ "title": "Classic Beef Lasagna",
+ "country": "Italy",
+ "order": 17,
+ "lede": "Rich beef ragù, silky béchamel and tender pasta layered under a bubbling golden cheese crust.",
+ "servings": "6",
+ "prepTime": "35 min",
+ "cookTime": "40 min",
+ "ingredients": [
+  "2 tablespoons olive oil",
+  "750 g lean beef mince",
+  "90 g prosciutto, finely chopped",
+  "1 large onion, finely diced",
+  "1 carrot, finely diced",
+  "1 celery stalk, finely diced",
+  "2 garlic cloves, finely chopped",
+  "800 g passata",
+  "200 ml hot beef stock",
+  "50 g butter",
+  "50 g plain flour",
+  "600 ml whole milk",
+  "300 g lasagna sheets",
+  "100 g parmesan, grated",
+  "125 g mozzarella, torn",
+  "Pinch of grated nutmeg, salt and black pepper"
+ ],
+ "steps": [
+  {
+   "title": "Chop the aromatics",
+   "text": "Finely dice 1 onion, 1 carrot and 1 celery stalk; chop 2 garlic cloves.",
+   "img": "02"
+  },
+  {
+   "title": "Brown the beef",
+   "text": "Heat 2 tbsp olive oil. Brown 750 g beef in batches, then stir in 90 g chopped prosciutto.",
+   "img": "03"
+  },
+  {
+   "title": "Simmer the ragù",
+   "text": "Add the aromatics, 800 g passata and 200 ml hot stock. Simmer 30 min until rich.",
+   "img": "04"
+  },
+  {
+   "title": "Make the béchamel",
+   "text": "Melt 50 g butter, whisk in 50 g flour, then gradually whisk in 600 ml milk. Season with nutmeg.",
+   "img": "05"
+  },
+  {
+   "title": "Prepare the pasta",
+   "text": "Soften 300 g lasagna sheets according to the pack, then drain and lay flat.",
+   "img": "06"
+  },
+  {
+   "title": "Start the layers",
+   "text": "In a 30 × 20 cm dish, spread a little ragù, then cover with pasta sheets.",
+   "img": "07"
+  },
+  {
+   "title": "Layer sauce + cheese",
+   "text": "Repeat ragù, béchamel and sheets. Finish with béchamel, 100 g parmesan and 125 g mozzarella.",
+   "img": "08"
+  },
+  {
+   "title": "Bake until bubbling",
+   "text": "Bake at 180°C for 35–40 min until the top is golden and bubbling.",
+   "img": "09"
+  },
+  {
+   "title": "Rest, then slice",
+   "text": "Rest 10–15 min so the layers set, then slice and serve hot.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BBC Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/classic-lasagne-0/"
+  },
+  {
+   "name": "BBC Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/classic-italian-lasagne"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "classic-canadian-poutine",
+ "title": "Classic Canadian Poutine",
+ "country": "Canada",
+ "order": 39,
+ "lede": "Crisp fries, squeaky curds and hot glossy gravy—the Canadian classic that is far better when every component is made properly at home.",
+ "servings": "4 servings",
+ "prepTime": "20 min + 30 min soak",
+ "cookTime": "30 min",
+ "ingredients": [
+  "2 pounds russet potatoes, cut into 1/2-inch fries",
+  "2 quarts neutral oil, for frying",
+  "8 ounces fresh white cheddar cheese curds, room temperature",
+  "3 tablespoons unsalted butter",
+  "3 tablespoons all-purpose flour",
+  "1 1/2 cups low-sodium beef stock",
+  "1 1/2 cups low-sodium chicken stock",
+  "2 teaspoons Worcestershire sauce",
+  "1 teaspoon soy sauce",
+  "1/2 teaspoon garlic powder",
+  "1/4 teaspoon freshly ground black pepper",
+  "Kosher salt, to taste"
+ ],
+ "steps": [
+  {
+   "title": "Cut thick and soak",
+   "text": "Cut 2 lb russets into 1/2-inch fries; soak in cold water for at least 30 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Dry them completely",
+   "text": "Drain the soaked potatoes and spread them over clean towels; pat away every drop of water.",
+   "img": "03"
+  },
+  {
+   "title": "First fry: cook the centers",
+   "text": "Fry in batches at 325°F for 5 minutes; drain on a rack and rest for 15 minutes.",
+   "img": "04"
+  },
+  {
+   "title": "Start the gravy roux",
+   "text": "Melt 3 tbsp butter, whisk in 3 tbsp flour and cook for 2 minutes until pale gold.",
+   "img": "05"
+  },
+  {
+   "title": "Make it glossy and pourable",
+   "text": "Whisk in 1 1/2 cups each beef and chicken stock, then the sauces and spices; simmer 5–7 minutes.",
+   "img": "06"
+  },
+  {
+   "title": "Second fry: make them crisp",
+   "text": "Raise the oil to 375°F; fry again for 3–4 minutes until deep golden and crisp.",
+   "img": "07"
+  },
+  {
+   "title": "Salt while they are hot",
+   "text": "Drain the fries on a rack and season immediately with kosher salt while the surface is hot.",
+   "img": "08"
+  },
+  {
+   "title": "Add the squeaky curds",
+   "text": "Pile the hot fries into bowls and scatter 8 oz room-temperature fresh cheese curds throughout.",
+   "img": "09"
+  },
+  {
+   "title": "Gravy on—eat immediately",
+   "text": "Pour the hot gravy over the fries and curds; serve now while the fries stay crisp and the curds stay distinct.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.foodnetwork.com/recipes/poutine-recipe-1973715"
+  },
+  {
+   "url": "https://poutine.ca/recipes/classic-poutine"
+  },
+  {
+   "url": "https://dairyfarmersofcanada.ca/sites/default/files/2021-03/DAI05-306_Poutine_Webinar_Recipes_%28v0.02%29_EN.pdf"
+  }
+ ]
+}

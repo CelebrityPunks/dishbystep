@@ -1,0 +1,80 @@
+{
+ "slug": "classic-french-onion-soup",
+ "title": "Classic French Onion Soup",
+ "country": "France",
+ "order": 44,
+ "lede": "Slow-caramelized onions, rich broth and a bubbling Gruyère toast—the bistro classic that makes staying in feel like a reservation.",
+ "servings": "4 generous bowls",
+ "prepTime": "20 min",
+ "cookTime": "2 hr 10 min",
+ "ingredients": [
+  "2 1/2 pounds yellow onions, halved and thinly sliced",
+  "4 tablespoons unsalted butter",
+  "1 tablespoon olive oil",
+  "1/2 teaspoon kosher salt",
+  "1/2 teaspoon granulated sugar",
+  "1 tablespoon all-purpose flour",
+  "8 cups beef stock",
+  "1/4 cup Cognac or brandy",
+  "1 cup dry white wine",
+  "8 slices French bread or baguette, 1/2 inch thick",
+  "3/4 pound Gruyère cheese, coarsely grated"
+ ],
+ "steps": [
+  {
+   "title": "Start them gently",
+   "text": "Cook 2 1/2 pounds onions with 4 tablespoons butter, 1 tablespoon oil, salt and sugar, covered for 10 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Take them to walnut brown",
+   "text": "Uncover and cook 25–30 minutes, stirring often, until the onions are deeply brown, glossy and sweet.",
+   "img": "03"
+  },
+  {
+   "title": "Add a little body",
+   "text": "Sprinkle in 1 tablespoon flour and cook, stirring, for 3–4 minutes.",
+   "img": "04"
+  },
+  {
+   "title": "Build the rich broth",
+   "text": "Add 8 cups beef stock, 1/4 cup Cognac and 1 cup white wine; simmer gently for 1 1/2 hours.",
+   "img": "05"
+  },
+  {
+   "title": "Make the crisp lid",
+   "text": "Toast 8 half-inch baguette slices at 400°F for about 7 minutes until crisp and golden.",
+   "img": "06"
+  },
+  {
+   "title": "Fill the crocks generously",
+   "text": "Season the soup, then ladle it into 4 ovenproof crocks, making sure every bowl gets plenty of onions.",
+   "img": "07"
+  },
+  {
+   "title": "Cover with Gruyère",
+   "text": "Float 2 toast slices on each bowl and cover generously with 3/4 pound grated Gruyère.",
+   "img": "08"
+  },
+  {
+   "title": "Broil until bubbling",
+   "text": "Broil on a baking sheet for 2–4 minutes until the cheese is melted, bubbling and golden in spots.",
+   "img": "09"
+  },
+  {
+   "title": "Serve it molten",
+   "text": "Let the crocks stand for a minute, then serve immediately while the broth is hot and the cheese is still molten.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Food Network — Classic French Onion Soup by Jeff Mauro",
+   "url": "https://www.foodnetwork.com/recipes/jeff-mauro/classic-french-onion-soup-17813678"
+  },
+  {
+   "name": "Food Network — French Onion Soup adapted from Julia Child",
+   "url": "https://www.foodnetwork.com/recipes/french-onion-soup-recipe-1950864"
+  }
+ ]
+}

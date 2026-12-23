@@ -1,0 +1,90 @@
+{
+ "slug": "greek-moussaka",
+ "title": "Classic Greek Moussaka",
+ "country": "Greece",
+ "order": 64,
+ "lede": "The Greek comfort-food centerpiece: silky eggplant, hearty lamb-tomato sauce and a thick golden béchamel that cuts into a beautiful layered slice.",
+ "servings": "8 servings",
+ "prepTime": "35 min",
+ "cookTime": "1 hr 55 min + resting",
+ "ingredients": [
+  "3 medium eggplants, about 2 1/2 pounds total, sliced into 1/2-inch rounds",
+  "1 1/2 pounds Yukon Gold potatoes, sliced into 1/4-inch rounds",
+  "6 tablespoons extra-virgin olive oil, divided",
+  "2 1/2 teaspoons kosher salt, divided",
+  "1 teaspoon freshly ground black pepper, divided",
+  "1 1/2 pounds ground lamb",
+  "1 large yellow onion, finely diced",
+  "4 garlic cloves, minced",
+  "2 tablespoons tomato paste",
+  "1/2 cup dry red wine",
+  "1 can crushed tomatoes, 28 ounces",
+  "1 teaspoon dried oregano",
+  "1 teaspoon ground cinnamon",
+  "1/4 teaspoon ground allspice",
+  "2 dried bay leaves",
+  "5 tablespoons unsalted butter",
+  "1/2 cup all-purpose flour",
+  "4 cups whole milk, warmed",
+  "1/4 teaspoon freshly grated nutmeg",
+  "2 large eggs",
+  "1 1/2 cups finely grated kefalotyri or Parmesan, divided"
+ ],
+ "steps": [
+  {
+   "title": "Slice the vegetables",
+   "text": "Heat the oven to 425°F. Slice 3 eggplants into 1/2-inch rounds and 1 1/2 pounds potatoes into 1/4-inch rounds; season with 1 teaspoon salt and 1/2 teaspoon pepper.",
+   "img": "02"
+  },
+  {
+   "title": "Roast until golden",
+   "text": "Brush with 4 tablespoons olive oil; roast the potatoes for 25 minutes and eggplant for 20–25 minutes, turning once, until tender and golden.",
+   "img": "03"
+  },
+  {
+   "title": "Brown the lamb deeply",
+   "text": "Heat 1 tablespoon oil; brown 1 1/2 pounds ground lamb for 8–10 minutes, breaking it into small crumbles, then transfer it to a bowl.",
+   "img": "04"
+  },
+  {
+   "title": "Simmer the lamb sauce",
+   "text": "Cook the onion in 1 tablespoon oil for 7 minutes; add garlic and tomato paste, then wine, tomatoes, spices, bay and lamb. Simmer uncovered for 25 minutes until thick.",
+   "img": "05"
+  },
+  {
+   "title": "Whisk a smooth béchamel",
+   "text": "Melt 5 tablespoons butter; whisk in 1/2 cup flour for 2 minutes, then gradually add 4 cups warm milk and simmer 5–7 minutes until thick.",
+   "img": "06"
+  },
+  {
+   "title": "Finish off the heat",
+   "text": "Whisk in nutmeg, remaining salt and pepper and 1 cup cheese; temper in 2 beaten eggs until the béchamel is glossy and smooth.",
+   "img": "07"
+  },
+  {
+   "title": "Build the layers",
+   "text": "Lower the oven to 375°F. Layer all the potatoes, half the eggplant, all the thick lamb sauce and the remaining eggplant in a 9-by-13-inch dish.",
+   "img": "08"
+  },
+  {
+   "title": "Bake until deeply golden",
+   "text": "Spread over all the béchamel, add the remaining 1/2 cup cheese and bake for 45–50 minutes. Rest for a full 30 minutes before cutting.",
+   "img": "09"
+  },
+  {
+   "title": "Cut into eight tall squares",
+   "text": "Cut the rested moussaka into 8 equal squares and serve warm, showing every distinct potato, eggplant, lamb and golden béchamel layer.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Akis Petretzikis — Traditional Greek Moussaka",
+   "url": "https://akispetretzikis.com/en/recipe/8296/paradosiakos-mousakas"
+  },
+  {
+   "name": "Good Food — Moussaka",
+   "url": "https://www.bbcgoodfood.com/recipes/moussaka"
+  }
+ ]
+}

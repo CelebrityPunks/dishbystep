@@ -1,0 +1,84 @@
+{
+ "slug": "thai-pad-kra-pao",
+ "title": "Thai Pad Kra Pao with Crispy Egg",
+ "country": "Thailand",
+ "order": 28,
+ "lede": "Garlicky chili pork, fragrant holy basil, hot jasmine rice and a crispy-edged egg with a runny yolk.",
+ "servings": "4 plates",
+ "prepTime": "15 min",
+ "cookTime": "15 min",
+ "ingredients": [
+  "500 g ground pork",
+  "3 tablespoons neutral oil, divided",
+  "6 garlic cloves",
+  "8 Thai red chilies, stems removed",
+  "1 small shallot, thinly sliced",
+  "150 g green beans, cut into 2 cm pieces",
+  "2 tablespoons oyster sauce",
+  "1 tablespoon fish sauce",
+  "1 tablespoon light soy sauce",
+  "1 teaspoon dark soy sauce",
+  "1 teaspoon palm sugar or brown sugar",
+  "2 tablespoons water",
+  "1 1/2 cups Thai holy basil leaves",
+  "4 large eggs",
+  "4 cups hot cooked jasmine rice"
+ ],
+ "steps": [
+  {
+   "title": "Mix the savory sauce",
+   "text": "Whisk 2 tbsp oyster sauce, 1 tbsp fish sauce, 1 tbsp light soy, 1 tsp dark soy, 1 tsp sugar and 2 tbsp water.",
+   "img": "02"
+  },
+  {
+   "title": "Pound the chili-garlic paste",
+   "text": "Pound 6 garlic cloves and 8 Thai chilies coarse. Slice 1 shallot, 150 g beans and pick 1 1/2 cups basil.",
+   "img": "03"
+  },
+  {
+   "title": "Bloom the aromatics",
+   "text": "Heat 1 tbsp oil in a hot wok. Stir-fry the chili-garlic paste and shallot for 30–45 seconds.",
+   "img": "04"
+  },
+  {
+   "title": "Brown the pork",
+   "text": "Add 500 g ground pork and stir-fry 5–7 minutes, breaking it into crumbles until browned and cooked to 71°C/160°F.",
+   "img": "05"
+  },
+  {
+   "title": "Keep the beans bright",
+   "text": "Add 150 g green beans and stir-fry 2 minutes so they stay vivid and just crisp-tender.",
+   "img": "06"
+  },
+  {
+   "title": "Gloss the pork",
+   "text": "Pour in the sauce and toss 60–90 seconds until the pork is glossy and the sauce clings to every crumble.",
+   "img": "07"
+  },
+  {
+   "title": "Fold in the basil",
+   "text": "Turn off the heat and fold in 1 1/2 cups Thai holy basil just until wilted and intensely fragrant.",
+   "img": "08"
+  },
+  {
+   "title": "Fry the eggs lacy",
+   "text": "Heat the remaining 2 tbsp oil. Fry 4 eggs one at a time until the whites are lacy and crisp while the yolks stay runny.",
+   "img": "09"
+  },
+  {
+   "title": "Crown the rice",
+   "text": "Spoon basil pork over hot jasmine rice and crown each plate with the crispy egg. Serve immediately.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hot Thai Kitchen",
+   "url": "https://hot-thai-kitchen.com/pad-kra-pao/"
+  },
+  {
+   "name": "Serious Eats",
+   "url": "https://www.seriouseats.com/thai-basil-pork-pad-krapow-recipe"
+  }
+ ]
+}

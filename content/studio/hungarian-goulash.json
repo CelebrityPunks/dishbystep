@@ -1,0 +1,92 @@
+{
+ "slug": "hungarian-goulash",
+ "title": "Authentic Hungarian Goulash",
+ "country": "Hungary",
+ "order": 65,
+ "lede": "Real Hungarian gulyás is a hearty soup—not a thick gravy stew—with tender beef, sweet paprika, root vegetables and little hand-pinched noodles.",
+ "servings": "6 servings",
+ "prepTime": "30 min",
+ "cookTime": "2 hr 10 min",
+ "ingredients": [
+  "2 tablespoons pork lard or neutral oil",
+  "3 medium yellow onions, finely diced",
+  "2 1/2 pounds boneless beef chuck, cut into 1 1/4-inch cubes",
+  "2 1/2 tablespoons sweet Hungarian paprika",
+  "1 teaspoon caraway seeds, lightly crushed",
+  "4 garlic cloves, minced",
+  "2 teaspoons kosher salt, divided",
+  "1/2 teaspoon freshly ground black pepper",
+  "8 cups water, plus more if needed",
+  "1 medium tomato, diced",
+  "1 Hungarian wax pepper or small green bell pepper, diced",
+  "4 medium carrots, cut into thick coins",
+  "2 medium parsnips, cut into thick coins",
+  "1 1/2 pounds Yukon Gold potatoes, cut into 1-inch cubes",
+  "1 large egg",
+  "3/4 cup all-purpose flour",
+  "1/4 teaspoon fine salt, for the csipetke",
+  "Thick-crusted white bread, for serving",
+  "Hot Hungarian pepper paste, optional for serving"
+ ],
+ "steps": [
+  {
+   "title": "Prep everything first",
+   "text": "Dice 3 onions, cube 2 1/2 pounds beef, mince 4 garlic cloves and cut the carrots, parsnips, potatoes, tomato and pepper; keep each group separate.",
+   "img": "02"
+  },
+  {
+   "title": "Cook the onions low + slow",
+   "text": "Melt 2 tablespoons lard; add the onions and a splash of water, then cook on very low for 15–20 minutes until glassy, never browned.",
+   "img": "03"
+  },
+  {
+   "title": "Protect the paprika",
+   "text": "Take the pot completely off the heat; stir in 2 1/2 tablespoons sweet paprika, 1 teaspoon crushed caraway and a splash of water for 30 seconds.",
+   "img": "04"
+  },
+  {
+   "title": "Brown the beef in paprika",
+   "text": "Return to high heat; add the beef, garlic, 1 1/2 teaspoons salt and pepper and cook for 8–10 minutes until lightly browned.",
+   "img": "05"
+  },
+  {
+   "title": "Let the beef turn tender",
+   "text": "Add 8 cups water; bring to a gentle simmer, partially cover and cook on low for 75–90 minutes until the beef is nearly tender.",
+   "img": "06"
+  },
+  {
+   "title": "Pinch the csipetke",
+   "text": "Mix 1 egg, 3/4 cup flour and 1/4 teaspoon fine salt into a firm dough; rest 10 minutes, then pinch into tiny pea-size pieces.",
+   "img": "07"
+  },
+  {
+   "title": "Add the vegetables late",
+   "text": "Add the tomato, pepper, 4 carrots, 2 parsnips and 1 1/2 pounds potatoes; simmer uncovered for 18–22 minutes until just tender.",
+   "img": "08"
+  },
+  {
+   "title": "Finish with csipetke",
+   "text": "Drop in the csipetke and simmer for 5–7 minutes until they float and cook through; adjust with the remaining salt and water if needed.",
+   "img": "09"
+  },
+  {
+   "title": "Ladle six generous bowls",
+   "text": "Fill 6 deep bowls with beef, vegetables, potatoes and csipetke; offer thick-crusted bread and hot pepper paste at the table.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Taste Hungary — Gulyás: The Ultimate Hungarian Soup",
+   "url": "https://tastehungary.com/journal/hungarian-gulyas-goulash-recipe/"
+  },
+  {
+   "name": "Culinary Hungary — Hungarian Goulash Soup",
+   "url": "https://budapestcookingclass.com/hungarian-goulash-soup-recipe-3/"
+  },
+  {
+   "name": "Hungarikum Association — Magyar gulyásleves",
+   "url": "https://www.mnhsz.com/magyar-gulyasleves"
+  }
+ ]
+}

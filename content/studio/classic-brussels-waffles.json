@@ -1,0 +1,85 @@
+{
+ "slug": "classic-brussels-waffles",
+ "title": "Classic Brussels Waffles",
+ "country": "Belgium",
+ "order": 75,
+ "lede": "Deep golden pockets, a shatter-crisp shell and an airy center, piled with strawberries and clouds of cream—the iconic Belgian waffle worth making from scratch.",
+ "servings": "4 servings",
+ "prepTime": "25 min",
+ "cookTime": "25 min",
+ "ingredients": [
+  "1 1/2 cups whole milk, warmed to 105–110°F",
+  "2 tablespoons granulated sugar, divided",
+  "1 1/2 teaspoons instant yeast",
+  "2 cups all-purpose flour",
+  "3/4 teaspoon fine salt",
+  "2 large eggs, separated",
+  "6 tablespoons unsalted butter, melted and cooled slightly",
+  "2 teaspoons vanilla extract, divided",
+  "Neutral oil, for the waffle iron",
+  "1 cup cold heavy cream",
+  "3 tablespoons powdered sugar, divided",
+  "2 cups strawberries, hulled and sliced"
+ ],
+ "steps": [
+  {
+   "title": "Wake up the yeast",
+   "text": "Whisk 1 1/2 cups warm milk with 1 tablespoon sugar and 1 1/2 teaspoons yeast; wait 5–10 minutes for a foamy cap.",
+   "img": "02"
+  },
+  {
+   "title": "Mix the rich batter",
+   "text": "Whisk in 2 cups flour, 1 tablespoon sugar, 3/4 teaspoon salt, 2 yolks, 6 tablespoons butter and 1 teaspoon vanilla.",
+   "img": "03"
+  },
+  {
+   "title": "Let bubbles build",
+   "text": "Cover and rest 45–60 minutes at room temperature, until the batter is visibly puffy with bubbles across the surface.",
+   "img": "04"
+  },
+  {
+   "title": "Fold in whipped whites",
+   "text": "Beat 2 egg whites to glossy stiff peaks, then fold them into the risen batter in 3 gentle additions.",
+   "img": "05"
+  },
+  {
+   "title": "Heat and lightly oil",
+   "text": "Preheat a deep-pocket waffle iron to medium-high, brush lightly with oil and ready a rack in a 200°F oven.",
+   "img": "06"
+  },
+  {
+   "title": "Cook deep golden",
+   "text": "Add 2/3 to 3/4 cup batter and cook 5–6 minutes, until the waffle is evenly honey-gold with crisp ridges.",
+   "img": "07"
+  },
+  {
+   "title": "Never stack hot waffles",
+   "text": "Hold each waffle in a single layer on the warm rack; stacking traps steam and softens the crisp shell.",
+   "img": "08"
+  },
+  {
+   "title": "Whip soft vanilla cream",
+   "text": "Beat 1 cup cold cream with 1 tablespoon powdered sugar and 1 teaspoon vanilla to soft, billowy peaks.",
+   "img": "09"
+  },
+  {
+   "title": "Finish with berries and cream",
+   "text": "Serve hot with 2 cups sliced strawberries, the vanilla cream and the remaining 2 tablespoons powdered sugar.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "VISITFLANDERS — Sweet delicacies from Flanders",
+   "url": "https://www.visitflanders.com/en/discover-flanders/culinary-treats-and-belgian-beer/sweet-delicacies-flanders"
+  },
+  {
+   "name": "visit.brussels — Brussels' culinary specialities",
+   "url": "https://www.visit.brussels/en/visitors/where-to-eat/bruxelles-et-ses-specialites-culinaires"
+  },
+  {
+   "name": "King Arthur Baking — Belgian-Style Yeast Waffles",
+   "url": "https://www.kingarthurbaking.com/recipes/belgian-style-yeast-waffles-recipe"
+  }
+ ]
+}

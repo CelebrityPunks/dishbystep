@@ -1,0 +1,86 @@
+{
+ "slug": "shepherds-pie",
+ "title": "Classic Shepherd's Pie",
+ "country": "United Kingdom",
+ "order": 20,
+ "lede": "Rich lamb, onion and carrot gravy under a fluffy mashed-potato top with crisp golden ridges.",
+ "servings": "4",
+ "prepTime": "20 min",
+ "cookTime": "1 hr",
+ "ingredients": [
+  "1 tablespoon sunflower oil",
+  "1 large onion, finely chopped",
+  "3 medium carrots, diced",
+  "500 g lamb mince",
+  "2 tablespoons tomato purée",
+  "1 tablespoon Worcestershire sauce",
+  "500 ml beef stock",
+  "1/2 teaspoon black pepper",
+  "900 g floury potatoes, chunked",
+  "85 g unsalted butter",
+  "3 tablespoons whole milk",
+  "1 teaspoon fine salt, divided"
+ ],
+ "steps": [
+  {
+   "title": "Soften the vegetables",
+   "text": "Cook 1 chopped onion and 3 diced carrots in 1 tbsp oil for 5–7 min until softened.",
+   "img": "02"
+  },
+  {
+   "title": "Brown the lamb",
+   "text": "Turn up the heat, add 500 g lamb mince and cook until deeply browned, breaking it into crumbles.",
+   "img": "03"
+  },
+  {
+   "title": "Build deeper flavor",
+   "text": "Stir in 2 tbsp tomato purée and 1 tbsp Worcestershire sauce. Cook for 2 min.",
+   "img": "04"
+  },
+  {
+   "title": "Simmer the filling",
+   "text": "Add 500 ml beef stock and 1/2 tsp pepper. Simmer 40 min, uncovering halfway, until thick.",
+   "img": "05"
+  },
+  {
+   "title": "Boil the potatoes",
+   "text": "Boil 900 g chunked potatoes with 1/2 tsp salt for 10–15 min until completely tender.",
+   "img": "06"
+  },
+  {
+   "title": "Make the buttery mash",
+   "text": "Drain and steam-dry, then mash with 85 g butter, 3 tbsp milk and the remaining salt.",
+   "img": "07"
+  },
+  {
+   "title": "Fill the baking dish",
+   "text": "Spread the thick lamb mixture evenly in a medium ovenproof baking dish.",
+   "img": "08"
+  },
+  {
+   "title": "Add the potato top",
+   "text": "Spoon the mash edge-to-edge over the lamb, then ruffle the surface with a fork.",
+   "img": "09"
+  },
+  {
+   "title": "Bake until golden",
+   "text": "Bake at 180°C/160°C fan for 20–25 min until golden and bubbling at the edges.",
+   "img": "10"
+  },
+  {
+   "title": "Rest, then serve",
+   "text": "Rest the Shepherd's Pie for 5–10 min so the layers settle, then spoon onto warm plates.",
+   "img": "11"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BBC Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie"
+  },
+  {
+   "name": "Great British Chefs",
+   "url": "https://www.greatbritishchefs.com/recipes/shepherds-pie-recipe"
+  }
+ ]
+}

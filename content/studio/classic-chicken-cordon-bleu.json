@@ -1,0 +1,92 @@
+{
+ "slug": "classic-chicken-cordon-bleu",
+ "title": "Classic Chicken Cordon Bleu",
+ "country": "Switzerland",
+ "order": 76,
+ "lede": "Crisp golden chicken, smoky ham and molten Gruyère spiraled inside, with a silky Dijon cream sauce—the restaurant classic made properly at home.",
+ "servings": "4 servings",
+ "prepTime": "30 min",
+ "cookTime": "35 min",
+ "ingredients": [
+  "4 small boneless, skinless chicken breasts, about 6 ounces each",
+  "1 1/2 teaspoons kosher salt, divided",
+  "1/2 teaspoon freshly ground black pepper",
+  "4 thin slices smoked deli ham",
+  "4 ounces Gruyère cheese, cut into 4 narrow bars",
+  "1/2 cup all-purpose flour",
+  "2 large eggs",
+  "1 teaspoon water",
+  "1 1/2 cups panko breadcrumbs",
+  "1 teaspoon garlic powder",
+  "2 teaspoons fresh thyme leaves",
+  "2 tablespoons olive oil",
+  "2 tablespoons unsalted butter, divided",
+  "1 small shallot, finely minced",
+  "1/3 cup dry white wine",
+  "3/4 cup heavy cream",
+  "2 tablespoons Dijon mustard",
+  "1 teaspoon fresh lemon juice",
+  "1 tablespoon finely chopped fresh chives"
+ ],
+ "steps": [
+  {
+   "title": "Pound to an even thickness",
+   "text": "Butterfly 4 chicken breasts and pound to 1/4 inch; season with 1 teaspoon salt and 1/2 teaspoon pepper.",
+   "img": "02"
+  },
+  {
+   "title": "Roll the ham and Gruyère inside",
+   "text": "Add 1 ham slice and 1 Gruyère bar to each breast; roll tightly, secure with 2 toothpicks and chill 20 minutes.",
+   "img": "03"
+  },
+  {
+   "title": "Build the breading station",
+   "text": "Set out seasoned flour, 2 eggs beaten with 1 teaspoon water, and panko mixed with garlic, thyme and salt.",
+   "img": "04"
+  },
+  {
+   "title": "Press on every crisp crumb",
+   "text": "Coat each chilled roll in flour, egg and panko, pressing the crumbs onto every side and keeping the seams closed.",
+   "img": "05"
+  },
+  {
+   "title": "Brown every side",
+   "text": "Heat 2 tablespoons oil and 1 tablespoon butter; brown the rolls over medium-high for 6–8 minutes total.",
+   "img": "06"
+  },
+  {
+   "title": "Bake to 165°F and rest",
+   "text": "Bake 15–18 minutes, until the chicken reaches 165°F; transfer to a rack and rest for 5 minutes.",
+   "img": "07"
+  },
+  {
+   "title": "Build the Dijon cream sauce",
+   "text": "Cook shallot in 1 tablespoon butter; reduce 1/3 cup wine, then simmer with 3/4 cup cream and 2 tablespoons Dijon.",
+   "img": "08"
+  },
+  {
+   "title": "Reveal the molten spiral",
+   "text": "Remove every toothpick, then slice the rested rolls into thick rounds so the ham-and-Gruyère spiral stays clean.",
+   "img": "09"
+  },
+  {
+   "title": "Sauce beneath, never over",
+   "text": "Serve the crisp rounds over warm Dijon cream sauce and finish with the remaining chives, keeping the crust crunchy.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Kitchn — Chicken Cordon Bleu",
+   "url": "https://www.thekitchn.com/chicken-cordon-bleu-recipe-23621753"
+  },
+  {
+   "name": "Food Network — Chicken Cordon Bleu by Geoffrey Zakarian",
+   "url": "https://www.foodnetwork.com/recipes/geoffrey-zakarian/chicken-cordon-bleu-13498014"
+  },
+  {
+   "name": "Martha Stewart — Chicken Cordon Bleu",
+   "url": "https://www.marthastewart.com/1535404/chicken-cordon-bleu"
+  }
+ ]
+}

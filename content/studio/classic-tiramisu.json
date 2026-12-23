@@ -1,0 +1,76 @@
+{
+ "slug": "classic-tiramisu",
+ "title": "Classic Tiramisu",
+ "country": "Italy",
+ "order": 42,
+ "lede": "Coffee-soaked layers, cloud-soft mascarpone cream and a dark cocoa finish—the Italian classic that makes an ordinary night feel like dessert at a restaurant.",
+ "servings": "6 generous portions",
+ "prepTime": "30 min",
+ "cookTime": "5 min",
+ "ingredients": [
+  "300 g mascarpone cheese (about 1 1/3 cups)",
+  "4 large eggs, separated",
+  "180 g granulated sugar (about 0.9 cup)",
+  "30 g water (2 tablespoons)",
+  "200 g ladyfingers (about 7 ounces)",
+  "200 g strong coffee, cooled to room temperature (about 7 ounces)",
+  "Unsweetened cocoa powder, for dusting"
+ ],
+ "steps": [
+  {
+   "title": "Start with strong coffee",
+   "text": "Brew 200 g strong coffee and cool it completely to room temperature in a shallow bowl.",
+   "img": "02"
+  },
+  {
+   "title": "Make the sugar syrup",
+   "text": "Simmer 80 g sugar with 30 g water until the syrup reaches 244°F.",
+   "img": "03"
+  },
+  {
+   "title": "Whisk until pale",
+   "text": "Slowly whisk the hot syrup into 4 egg yolks; continue until pale, creamy and slightly cooled.",
+   "img": "04"
+  },
+  {
+   "title": "Keep the cream dense",
+   "text": "Beat in 300 g mascarpone a little at a time until the cream is smooth and thick.",
+   "img": "05"
+  },
+  {
+   "title": "Fold in the lift",
+   "text": "Whip 4 egg whites with the remaining 100 g sugar to stiff peaks, then fold them gently into the cream.",
+   "img": "06"
+  },
+  {
+   "title": "Dip—don’t soak",
+   "text": "Quickly dip 200 g ladyfingers in the cooled coffee and arrange the first layer in a 25 × 19 cm dish.",
+   "img": "07"
+  },
+  {
+   "title": "Build the soft layers",
+   "text": "Spread half the mascarpone cream over the biscuits, add a second coffee-dipped layer and smooth the rest on top.",
+   "img": "08"
+  },
+  {
+   "title": "Let it set overnight",
+   "text": "Cover and refrigerate for at least 4 hours, preferably overnight, so the layers settle and set.",
+   "img": "09"
+  },
+  {
+   "title": "Finish with cocoa",
+   "text": "Dust generously with unsweetened cocoa just before serving, cut into squares and serve cold.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "GialloZafferano — Traditional Tiramisu",
+   "url": "https://www.giallozafferano.com/recipes/traditional-tiramisu.html"
+  },
+  {
+   "name": "Food Network Kitchen — The Best Tiramisu",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-tiramisu-8613900"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "siteUrl": "https://celebritypunks.github.io/dishbystep",
+  "customDomain": "",
+  "museImageBase": "",
+  "indexRecipesWithoutPhotos": false,
+  "emailFormAction": "",
+  "emailFieldName": "email",
+  "book": {
+    "title": "30 Dinners, 30 Countries",
+    "price": "9.99",
+    "checkoutUrl": ""
+  },
+  "social": { "tiktok": "", "instagram": "", "facebook": "", "pinterest": "" },
+  "headHtml": ""
+}

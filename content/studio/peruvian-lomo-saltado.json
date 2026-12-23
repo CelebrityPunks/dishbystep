@@ -1,0 +1,79 @@
+{
+ "slug": "peruvian-lomo-saltado",
+ "title": "Peruvian Lomo Saltado",
+ "country": "Peru",
+ "order": 26,
+ "lede": "Seared cumin-rubbed beef, onion, tomatoes and ají amarillo finished in a glossy soy-vinegar wok with rice and fries.",
+ "servings": "4",
+ "prepTime": "15 min",
+ "cookTime": "15 min",
+ "ingredients": [
+  "680 g flank steak",
+  "1 1/2 teaspoons ground cumin",
+  "1 teaspoon kosher salt",
+  "1 teaspoon black pepper",
+  "1 large red onion",
+  "1 ají amarillo",
+  "2 garlic cloves",
+  "2 medium plum tomatoes",
+  "1/4 bunch cilantro",
+  "3 tablespoons neutral oil, divided",
+  "1/4 cup red wine vinegar",
+  "3 tablespoons soy sauce",
+  "2 cups cooked long-grain white rice",
+  "2 cups French fries"
+ ],
+ "steps": [
+  {
+   "title": "Season the beef",
+   "text": "Season 680 g flank steak with cumin, salt and black pepper. Rest 10 min.",
+   "img": "02"
+  },
+  {
+   "title": "Prep onion, tomatoes and ají",
+   "text": "Cut one onion, one ají and two tomatoes. Mince 2 cloves of garlic.",
+   "img": "03"
+  },
+  {
+   "title": "Make the lomo glaze",
+   "text": "Mix 1/4 cup red wine vinegar with 3 tablespoons soy sauce.",
+   "img": "04"
+  },
+  {
+   "title": "Prepare the rice",
+   "text": "Keep 2 cups cooked long-grain rice warm and ready.",
+   "img": "05"
+  },
+  {
+   "title": "Cook the fries",
+   "text": "Cook 2 cups fries until golden and place to drain.",
+   "img": "06"
+  },
+  {
+   "title": "Sear the beef",
+   "text": "Sear in hot oil for 30 seconds per side, then set aside.",
+   "img": "07"
+  },
+  {
+   "title": "Sear the onion",
+   "text": "Cook onion in remaining oil for about 1 minute until char edges appear.",
+   "img": "08"
+  },
+  {
+   "title": "Add tomatoes, garlic and ají",
+   "text": "Add tomatoes, 2 minced garlic and sliced ají for a bright 30-second flash.",
+   "img": "09"
+  },
+  {
+   "title": "Finish the stir-fry",
+   "text": "Pour sauce into wok, return beef, onion and finish with one fast toss.",
+   "img": "10"
+  },
+  {
+   "title": "Serve and eat",
+   "text": "Plate with rice and fries, then scatter with cilantro.",
+   "img": "11"
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,89 @@
+{
+ "slug": "korean-fried-chicken",
+ "title": "Korean Fried Chicken (Yangnyeom)",
+ "country": "South Korea",
+ "order": 29,
+ "lede": "Twice-fried chicken wings lacquered in a sweet-spicy gochujang glaze with sesame and crunchy pickled radish.",
+ "servings": "3–4 servings",
+ "prepTime": "20 min",
+ "cookTime": "25 min",
+ "ingredients": [
+  "2 lb chicken wings",
+  "1/2 teaspoon kosher salt",
+  "1/2 teaspoon ground black pepper",
+  "1/2 cup potato starch",
+  "1/4 cup all-purpose flour",
+  "1/2 teaspoon baking soda",
+  "2 large eggs",
+  "Corn oil for frying",
+  "2 teaspoons vegetable oil",
+  "3 garlic cloves, minced",
+  "1/3 cup ketchup",
+  "1/3 cup rice syrup",
+  "1/4 cup gochujang",
+  "2 teaspoons white vinegar",
+  "1 tablespoon toasted sesame seeds",
+  "1 cup pickled radish, optional for serving"
+ ],
+ "steps": [
+  {
+   "title": "Coat every wing",
+   "text": "Toss 2 lb wings with 1/2 tsp salt, 1/2 tsp pepper, 1/2 cup potato starch, 1/4 cup flour, 1/2 tsp baking soda and 2 eggs.",
+   "img": "02"
+  },
+  {
+   "title": "Heat the frying oil",
+   "text": "Heat 2 inches of corn oil in a heavy pot to 330–350°F/165–175°C. Set a wire rack over a tray.",
+   "img": "03"
+  },
+  {
+   "title": "Fry until golden",
+   "text": "Fry the wings in batches for about 12 minutes, turning occasionally, until golden and cooked through. Drain on the rack.",
+   "img": "04"
+  },
+  {
+   "title": "Build the sticky glaze",
+   "text": "Sizzle 3 minced garlic cloves in 2 tsp oil for 30 seconds. Stir in 1/3 cup ketchup, 1/3 cup rice syrup, 1/4 cup gochujang and 2 tsp vinegar.",
+   "img": "05"
+  },
+  {
+   "title": "Keep the radish cold",
+   "text": "Set 1 cup pickled radish in a chilled bowl so the cold, crisp side is ready when the chicken is hot.",
+   "img": "06"
+  },
+  {
+   "title": "Fry it twice",
+   "text": "Bring the oil back to 330–350°F/165–175°C and fry the wings a second time for about 12 minutes until deeply crisp.",
+   "img": "07"
+  },
+  {
+   "title": "Toss until lacquered",
+   "text": "Reheat the sauce until bubbling, add the hot wings and toss until every piece is glossy and lacquered.",
+   "img": "08"
+  },
+  {
+   "title": "Finish with sesame",
+   "text": "Sprinkle 1 tablespoon toasted sesame seeds over the glazed chicken and add thin green onion curls if you like.",
+   "img": "09"
+  },
+  {
+   "title": "Serve while it crackles",
+   "text": "Serve the lacquered wings immediately with 1 cup cold pickled radish for the sweet-spicy, crunchy finish.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Maangchi — Sweet, sour, & spicy Korean fried chicken",
+   "url": "https://www.maangchi.com/recipe/yangnyeom-tongdak/comment-page-1"
+  },
+  {
+   "name": "Great British Chefs — Korean Fried Chicken With Gochujang Glaze",
+   "url": "https://www.greatbritishchefs.com/recipes/korean-fried-chicken-gochujang-glaze-recipe"
+  },
+  {
+   "name": "The Guardian — How KFC, AKA Korean fried chicken, took over the world",
+   "url": "https://www.theguardian.com/world/2026/apr/09/korean-fried-chicken"
+  }
+ ]
+}

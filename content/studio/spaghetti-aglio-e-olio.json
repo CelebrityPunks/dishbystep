@@ -1,0 +1,71 @@
+{
+ "slug": "spaghetti-aglio-e-olio",
+ "title": "Spaghetti Aglio e Olio",
+ "country": "Italy",
+ "order": 9,
+ "lede": "Naples’ pantry staple: spaghetti coated in golden garlic oil, chilli, parsley and silky pasta water.",
+ "servings": "4",
+ "prepTime": "10 min",
+ "cookTime": "12 min",
+ "ingredients": [
+  "350 g spaghetti",
+  "5 tablespoons extra-virgin olive oil",
+  "4 garlic cloves, thinly sliced",
+  "1 fresh red chilli, thinly sliced, or 1/2 teaspoon chilli flakes",
+  "1/4 cup chopped flat-leaf parsley",
+  "1 teaspoon kosher salt for the sauce, plus salt for pasta water",
+  "4–5 tablespoons reserved pasta water"
+ ],
+ "steps": [
+  {
+   "title": "Boil the spaghetti",
+   "text": "Boil 350 g spaghetti in well-salted water until just shy of al dente. Reserve 1 cup pasta water.",
+   "img": "02"
+  },
+  {
+   "title": "Slice garlic + chilli",
+   "text": "Thinly slice 4 garlic cloves and 1 fresh red chilli. Keep the slices even so they cook gently.",
+   "img": "03"
+  },
+  {
+   "title": "Bloom the garlic",
+   "text": "Warm 5 tbsp olive oil over low-medium heat. Add garlic and chilli; cook 2–3 min until pale golden.",
+   "img": "04"
+  },
+  {
+   "title": "Make the silky sauce",
+   "text": "Add 4–5 tbsp pasta water and 1 tsp salt to the garlic oil. Simmer 30 seconds.",
+   "img": "05"
+  },
+  {
+   "title": "Move pasta to the pan",
+   "text": "Lift the spaghetti straight into the skillet while it is still slightly firm. Keep the heat low.",
+   "img": "06"
+  },
+  {
+   "title": "Toss until glossy",
+   "text": "Toss vigorously for 1–2 min, adding splashes of pasta water until the oil clings to every strand.",
+   "img": "07"
+  },
+  {
+   "title": "Add the parsley",
+   "text": "Turn off the heat. Fold in 1/4 cup chopped flat-leaf parsley and taste for salt.",
+   "img": "08"
+  },
+  {
+   "title": "Twirl and plate",
+   "text": "Use tongs to twirl the pasta into warm bowls. Spoon the garlic and chilli over the top.",
+   "img": "09"
+  },
+  {
+   "title": "Serve immediately",
+   "text": "Finish with parsley, a drizzle of olive oil and extra chilli if you like. Eat hot.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.lacucinaitaliana.it/galleries/gait81483/"
+  }
+ ]
+}

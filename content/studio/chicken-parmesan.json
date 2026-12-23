@@ -1,0 +1,80 @@
+{
+ "slug": "chicken-parmesan",
+ "title": "Classic Chicken Parmesan",
+ "country": "United States",
+ "order": 18,
+ "lede": "Crisp breaded chicken, garlicky tomato sauce and bubbling mozzarella served with spaghetti.",
+ "servings": "4",
+ "prepTime": "40 min",
+ "cookTime": "30 min",
+ "ingredients": [
+  "2 large chicken breasts",
+  "50 g plain flour",
+  "1 large egg, beaten",
+  "75 g fresh breadcrumbs",
+  "15 g parmesan, finely grated, plus extra to serve",
+  "4 tablespoons sunflower oil",
+  "125 g mozzarella, sliced",
+  "300 g spaghetti",
+  "2 tablespoons olive oil",
+  "4 garlic cloves, thinly sliced",
+  "Pinch of caster sugar",
+  "Splash of red wine vinegar",
+  "2 × 400 g cans chopped tomatoes or passata",
+  "1 teaspoon dried oregano",
+  "Salt and black pepper",
+  "Fresh basil, to serve"
+ ],
+ "steps": [
+  {
+   "title": "Cut and flatten",
+   "text": "Slice 2 chicken breasts lengthways into 4 fillets, then flatten to an even thickness.",
+   "img": "02"
+  },
+  {
+   "title": "Set up the coating",
+   "text": "Prepare 50 g flour, 1 beaten egg, and 75 g breadcrumbs mixed with 15 g parmesan.",
+   "img": "03"
+  },
+  {
+   "title": "Bread every fillet",
+   "text": "Coat each fillet in flour, then egg, then the parmesan breadcrumbs. Press gently to adhere.",
+   "img": "04"
+  },
+  {
+   "title": "Make the tomato sauce",
+   "text": "Cook 4 garlic cloves in 2 tbsp olive oil for 2 min; add tomatoes, sugar, vinegar and 1 tsp oregano. Simmer 10–15 min.",
+   "img": "05"
+  },
+  {
+   "title": "Fry until crisp",
+   "text": "Heat 4 tbsp sunflower oil and cook the chicken for 3 min per side until golden and crisp.",
+   "img": "06"
+  },
+  {
+   "title": "Cook the spaghetti",
+   "text": "Boil 300 g spaghetti according to the pack, drain, then toss with the remaining tomato sauce.",
+   "img": "07"
+  },
+  {
+   "title": "Add sauce + mozzarella",
+   "text": "Spoon sauce over the center of each crisp fillet and top with the 125 g sliced mozzarella.",
+   "img": "08"
+  },
+  {
+   "title": "Melt until bubbling",
+   "text": "Grill on high for 3–4 min until the mozzarella melts and bubbles.",
+   "img": "09"
+  },
+  {
+   "title": "Bring it to the table",
+   "text": "Serve with the sauced spaghetti, fresh basil and extra parmesan while hot and crisp.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.seriouseats.com/chicken-parmesan-recipe"
+  }
+ ]
+}

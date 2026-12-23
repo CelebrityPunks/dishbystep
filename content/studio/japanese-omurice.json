@@ -1,0 +1,90 @@
+{
+ "slug": "japanese-omurice",
+ "title": "Japanese Omurice (Chicken Omelette Rice)",
+ "country": "Japan",
+ "order": 33,
+ "lede": "Savory ketchup chicken rice tucked inside a soft-set omelette—the dramatic cut-open dinner that is much easier than it looks.",
+ "servings": "4 plates",
+ "prepTime": "15 min",
+ "cookTime": "20 min",
+ "ingredients": [
+  "3 1/2 cups cooked Japanese short-grain rice, warm",
+  "6 ounces boneless, skinless chicken thigh, cut into 1/2-inch pieces",
+  "1/2 medium yellow onion, finely diced",
+  "2 tablespoons cooked green peas",
+  "10 tablespoons ketchup, for the chicken rice",
+  "2 teaspoons Worcestershire sauce",
+  "1/2 teaspoon kosher salt, for the chicken rice",
+  "1/4 teaspoon ground black pepper",
+  "2 tablespoons unsalted butter, for the chicken rice",
+  "8 large eggs",
+  "1/2 teaspoon kosher salt, for the omelettes",
+  "4 tablespoons unsalted butter, for the omelettes",
+  "4 tablespoons ketchup, for garnish"
+ ],
+ "steps": [
+  {
+   "title": "Prep the chicken rice",
+   "text": "Warm 3 1/2 cups cooked rice; dice 6 ounces chicken thigh and 1/2 medium yellow onion.",
+   "img": "02"
+  },
+  {
+   "title": "Sauté the filling",
+   "text": "Sauté 6 ounces chicken in 2 tablespoons butter until opaque, then soften the diced onion for 2–3 minutes.",
+   "img": "03"
+  },
+  {
+   "title": "Cook the ketchup sauce",
+   "text": "Stir in 10 tablespoons ketchup and 2 teaspoons Worcestershire sauce; cook for 1 minute until thick.",
+   "img": "04"
+  },
+  {
+   "title": "Fold in the rice",
+   "text": "Fold in the warm rice, 2 tablespoons peas, 1/2 teaspoon salt and 1/4 teaspoon pepper; cook for 2 minutes, then shape 4 oval mounds.",
+   "img": "05"
+  },
+  {
+   "title": "Strain the eggs",
+   "text": "Whisk 8 large eggs with 1/2 teaspoon salt and strain through a fine-mesh sieve for a silky omelette.",
+   "img": "06"
+  },
+  {
+   "title": "Keep the center soft",
+   "text": "Cook 2 eggs in 1 tablespoon omelette butter until the base is set and the top is still soft and custardy.",
+   "img": "07"
+  },
+  {
+   "title": "Fold around the rice",
+   "text": "Add 1 rice oval to the half-cooked egg, fold both sides over the rice and slide it seam-side down onto a plate.",
+   "img": "08"
+  },
+  {
+   "title": "Shape and finish",
+   "text": "Repeat for 4 plates, shape each omelette into a neat oval and finish with 4 tablespoons ketchup divided over the tops.",
+   "img": "09"
+  },
+  {
+   "title": "Make the reveal",
+   "text": "Cut one omurice open at the table so the soft egg drapes over the ketchup rice, then serve immediately.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Just One Cookbook — Omurice (Japanese Omelette Rice)",
+   "url": "https://www.justonecookbook.com/omurice-japanese-omelette-rice/"
+  },
+  {
+   "name": "JETRO Taste of Japan — Omurice",
+   "url": "https://japan-food.jetro.go.jp/en/recipe/125.html"
+  },
+  {
+   "name": "Kikkoman — Japanese Omelette Rice with Chicken",
+   "url": "https://www.kikkoman.com/en/cookbook/recipe/00007328.html"
+  },
+  {
+   "name": "The Guardian — I panic. It turns to rubber: could I learn to make omurice?",
+   "url": "https://www.theguardian.com/food/2026/jul/26/i-panic-it-turns-to-rubber-could-i-learn-to-make-omurice-the-worlds-hardest-omelette"
+  }
+ ]
+}

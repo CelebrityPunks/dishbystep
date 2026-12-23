@@ -1,0 +1,83 @@
+{
+ "slug": "turkish-menemen",
+ "title": "Turkish Menemen",
+ "country": "Turkey",
+ "order": 11,
+ "lede": "Soft eggs folded through a rich tomato-pepper base, served straight from the skillet with warm bread.",
+ "servings": "4",
+ "prepTime": "10 min",
+ "cookTime": "25 min",
+ "ingredients": [
+  "2 tablespoons olive oil",
+  "2 small yellow onions, sliced",
+  "1 red bell pepper, deseeded and sliced",
+  "1 green pepper, sliced",
+  "1 red chilli, deseeded and sliced",
+  "400 g chopped tomatoes",
+  "1 teaspoon caster sugar (optional)",
+  "4 large eggs",
+  "2 garlic cloves, crushed",
+  "6 tablespoons thick Greek-style yogurt",
+  "1 small bunch flat-leaf parsley, chopped",
+  "1/2 teaspoon Aleppo pepper or paprika",
+  "Salt and black pepper",
+  "Warm bread, to serve"
+ ],
+ "steps": [
+  {
+   "title": "Slice the aromatics",
+   "text": "Slice 2 onions, 1 red pepper, 1 green pepper and 1 red chilli.",
+   "img": "02"
+  },
+  {
+   "title": "Soften the peppers",
+   "text": "Cook the onions and peppers in 2 tbsp olive oil for 5–7 min until soft.",
+   "img": "03"
+  },
+  {
+   "title": "Add the tomato base",
+   "text": "Stir in 400 g chopped tomatoes, the chilli and 1 tsp sugar.",
+   "img": "04"
+  },
+  {
+   "title": "Reduce until thick",
+   "text": "Simmer gently for 12–15 min until the tomato-pepper base is thick and glossy.",
+   "img": "05"
+  },
+  {
+   "title": "Mix the garlic yogurt",
+   "text": "Stir 2 crushed garlic cloves into 6 tbsp thick yogurt with a pinch of salt.",
+   "img": "06"
+  },
+  {
+   "title": "Add the eggs",
+   "text": "Make 4 pockets in the sauce and crack in 4 large eggs.",
+   "img": "07"
+  },
+  {
+   "title": "Cover and cook gently",
+   "text": "Cover and cook on low for 3–5 min, until the whites set and yolks stay soft.",
+   "img": "08"
+  },
+  {
+   "title": "Garnish the menemen",
+   "text": "Fold once, then finish with parsley, 1/2 tsp Aleppo pepper and garlic yogurt.",
+   "img": "09"
+  },
+  {
+   "title": "Serve with warm bread",
+   "text": "Bring the skillet to the table and serve the menemen hot with warm bread.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BBC Good Food Middle East",
+   "url": "https://www.bbcgoodfoodme.com/recipes/turkish-onepan-eggs-and-peppers-menemen/"
+  },
+  {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/food/2023/may/24/how-to-cook-the-perfect-menemen-recipe-turkish-eggs-breakfast-peppers-felicity-cloake"
+  }
+ ]
+}

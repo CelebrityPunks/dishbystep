@@ -1,0 +1,87 @@
+{
+ "slug": "georgian-adjaruli-khachapuri",
+ "title": "Adjaruli Khachapuri",
+ "country": "Georgia",
+ "order": 60,
+ "lede": "Golden bread boats loaded with molten cheese, a soft egg and butter—the Georgian classic that turns tearing and dipping into dinner.",
+ "servings": "4 bread boats",
+ "prepTime": "30 min + rising",
+ "cookTime": "18 min",
+ "ingredients": [
+  "2 3/4 cups bread flour, 330 grams, plus more for dusting",
+  "1 cup whole milk",
+  "3 tablespoons unsalted butter, for the dough",
+  "1 1/2 teaspoons granulated sugar",
+  "2 teaspoons instant yeast",
+  "2 teaspoons fine salt, divided",
+  "8 ounces low-moisture mozzarella or sulguni, shredded",
+  "4 ounces whole-milk ricotta",
+  "2 ounces feta, crumbled",
+  "2 tablespoons bread flour, for the filling",
+  "1/2 teaspoon freshly ground black pepper",
+  "6 large eggs, divided",
+  "1 teaspoon water, for egg wash",
+  "4 teaspoons unsalted butter, for finishing"
+ ],
+ "steps": [
+  {
+   "title": "Wake up the yeast",
+   "text": "Warm 1 cup milk with 3 tablespoons butter to 100–110°F; stir in 1 1/2 teaspoons sugar and 2 teaspoons yeast, then stand 5 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Knead until smooth",
+   "text": "Mix in 2 3/4 cups bread flour and 1 1/2 teaspoons salt; knead for 8 minutes until smooth, elastic and slightly tacky.",
+   "img": "03"
+  },
+  {
+   "title": "Let the dough rise",
+   "text": "Cover the dough and let it rise in a warm place for 60–75 minutes, until nearly doubled and airy.",
+   "img": "04"
+  },
+  {
+   "title": "Mix the cheese filling",
+   "text": "Combine 8 ounces mozzarella, 4 ounces ricotta, 2 ounces feta, 1 egg, 2 tablespoons flour, 1/2 teaspoon salt and 1/2 teaspoon pepper.",
+   "img": "05"
+  },
+  {
+   "title": "Make four equal ovals",
+   "text": "Divide the risen dough into 4 equal pieces; roll each into a thin oval about 10 by 6 inches.",
+   "img": "06"
+  },
+  {
+   "title": "Shape the boats",
+   "text": "Divide the filling among the ovals; roll up both long edges, twist the pointed ends, then proof 20 minutes. Brush with 1 egg beaten with 1 teaspoon water.",
+   "img": "07"
+  },
+  {
+   "title": "Bake until deeply golden",
+   "text": "Bake at 450°F for 12–15 minutes, until the rims are deep golden and the cheese is bubbling.",
+   "img": "08"
+  },
+  {
+   "title": "Add the sun",
+   "text": "Make a well in each center and crack in 1 egg; bake 2–3 minutes until the white edges turn opaque, then add 1 teaspoon butter to each.",
+   "img": "09"
+  },
+  {
+   "title": "Stir, tear + dip",
+   "text": "Serve all 4 immediately; stir the egg and butter into the hot cheese, tear off the crusty ends and dip as you eat.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Georgia Travel — Adjaruli Khachapuri",
+   "url": "https://georgia.travel/ka/%E1%83%90%E1%83%AD%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%AE%E1%83%90%E1%83%AD%E1%83%90%E1%83%9E%E1%83%A3%E1%83%A0%E1%83%98"
+  },
+  {
+   "name": "Georgia Travel — Rediscovering Khachapuri",
+   "url": "https://georgia.travel/rediscovering-khachapuri-georgias-must-try-classic"
+  },
+  {
+   "name": "King Arthur Baking — Khachapuri",
+   "url": "https://www.kingarthurbaking.com/recipes/khachapuri-georgian-cheese-bread-recipe"
+  }
+ ]
+}

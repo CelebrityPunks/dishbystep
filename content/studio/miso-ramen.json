@@ -1,0 +1,92 @@
+{
+ "slug": "miso-ramen",
+ "title": "Miso Ramen",
+ "country": "Japan",
+ "order": 55,
+ "lede": "Rich miso broth, spicy pork, springy noodles and jammy eggs—the ramen-shop bowl that is absolutely worth making at home.",
+ "servings": "4 servings",
+ "prepTime": "20 min",
+ "cookTime": "25 min",
+ "ingredients": [
+  "4 large eggs",
+  "2 tablespoons toasted sesame oil, divided",
+  "1/2 pound ground pork",
+  "2 shallots, finely chopped",
+  "4 garlic cloves, finely chopped",
+  "1 2-inch piece fresh ginger, grated",
+  "2 tablespoons toasted sesame seeds",
+  "2 teaspoons doubanjiang or chili bean paste",
+  "6 tablespoons white or awase miso paste",
+  "2 tablespoons sake",
+  "2 tablespoons granulated sugar",
+  "8 cups chicken stock",
+  "2 teaspoons kosher salt",
+  "1/2 teaspoon ground white pepper",
+  "4 portions fresh ramen noodles, about 20 ounces total",
+  "2 cups mung bean sprouts",
+  "1 cup corn kernels",
+  "4 scallions, thinly sliced",
+  "4 sheets nori, torn"
+ ],
+ "steps": [
+  {
+   "title": "Make the jammy eggs",
+   "text": "Boil 4 large eggs for 7 minutes; chill in ice water, peel and halve them.",
+   "img": "02"
+  },
+  {
+   "title": "Prep the flavor bomb",
+   "text": "Chop 2 shallots and 4 garlic cloves, grate 1 two-inch piece ginger and measure 2 tablespoons sesame seeds.",
+   "img": "03"
+  },
+  {
+   "title": "Brown the pork",
+   "text": "Heat 1 tablespoon sesame oil in a heavy pot; cook 1/2 pound ground pork for 4–5 minutes until browned and no longer pink.",
+   "img": "04"
+  },
+  {
+   "title": "Fry until fragrant",
+   "text": "Add 1 tablespoon sesame oil, 2 shallots, 4 garlic cloves, ginger, 2 tablespoons sesame seeds and 2 teaspoons doubanjiang; fry for 2–3 minutes.",
+   "img": "05"
+  },
+  {
+   "title": "Make the miso base",
+   "text": "Stir in 6 tablespoons miso, 2 tablespoons sake, 2 tablespoons sugar and 1/2 teaspoon white pepper; cook for 1 minute until glossy.",
+   "img": "06"
+  },
+  {
+   "title": "Turn it into broth",
+   "text": "Pour in 8 cups chicken stock and add 2 teaspoons kosher salt; simmer uncovered for 10 minutes.",
+   "img": "07"
+  },
+  {
+   "title": "Keep the noodles springy",
+   "text": "Blanch 2 cups bean sprouts for 30 seconds, then cook 4 ramen portions according to the package directions; drain both well.",
+   "img": "08"
+  },
+  {
+   "title": "Build the bowl",
+   "text": "Divide noodles among 4 bowls; ladle about 2 cups hot pork broth into each, then add sprouts, 1/4 cup corn and 1 halved egg.",
+   "img": "09"
+  },
+  {
+   "title": "Finish with the good stuff",
+   "text": "Top each bowl with scallions and torn nori; serve 4 bowls immediately while the noodles are springy and the eggs are jammy.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Just One Cookbook — Miso Ramen",
+   "url": "https://www.justonecookbook.com/homemade-chashu-miso-ramen/"
+  },
+  {
+   "name": "The Guardian — How to make miso ramen",
+   "url": "https://www.theguardian.com/food/2022/mar/09/how-to-make-miso-ramen-recipe-felicity-cloake"
+  },
+  {
+   "name": "Associated Press — Supereasy ramen",
+   "url": "https://apnews.com/article/07d1574a9e0337573077cacd0b7c7a82"
+  }
+ ]
+}

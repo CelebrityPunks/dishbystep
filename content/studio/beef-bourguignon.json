@@ -1,0 +1,76 @@
+{
+ "slug": "beef-bourguignon",
+ "title": "Beef Bourguignon",
+ "country": "France",
+ "order": 4,
+ "lede": "The French classic of beef braised in red wine with bacon, carrots, mushrooms and pearl onions.",
+ "servings": "6",
+ "prepTime": "35 min",
+ "cookTime": "3 hr",
+ "ingredients": [
+  "3 pounds beef chuck, cut into 2-inch pieces",
+  "6 ounces bacon lardons",
+  "1 tablespoon neutral oil",
+  "1 large yellow onion, diced",
+  "2 carrots, cut into thick slices",
+  "3 garlic cloves, minced",
+  "2 tablespoons tomato paste",
+  "2 tablespoons all-purpose flour",
+  "3 cups dry red wine",
+  "2 cups beef stock",
+  "2 thyme sprigs",
+  "2 bay leaves",
+  "8 ounces brown mushrooms, halved",
+  "12 ounces pearl onions, peeled",
+  "1 1/2 teaspoons kosher salt, plus more to taste",
+  "Black pepper and chopped parsley"
+ ],
+ "steps": [
+  {
+   "title": "Dry and season the beef",
+   "text": "Pat 3 lb beef dry, then season with 1 1/2 tsp salt and black pepper.",
+   "img": "02"
+  },
+  {
+   "title": "Sear in batches",
+   "text": "Sear the beef in batches until deeply browned, then transfer it to a plate.",
+   "img": "03"
+  },
+  {
+   "title": "Cook bacon and vegetables",
+   "text": "Cook 6 oz bacon with 1 diced onion and 2 sliced carrots until lightly browned.",
+   "img": "04"
+  },
+  {
+   "title": "Add garlic, paste and flour",
+   "text": "Stir in 3 garlic cloves, 2 tbsp tomato paste and 2 tbsp flour.",
+   "img": "05"
+  },
+  {
+   "title": "Deglaze with red wine",
+   "text": "Pour in 3 cups red wine and scrape the browned bits from the pot.",
+   "img": "06"
+  },
+  {
+   "title": "Braise low and slow",
+   "text": "Add beef, 2 cups stock, thyme and bay. Braise at 325°F for 2 1/2 hours.",
+   "img": "07"
+  },
+  {
+   "title": "Brown mushrooms and onions",
+   "text": "Brown 8 oz mushrooms and 12 oz pearl onions separately until caramelized.",
+   "img": "08"
+  },
+  {
+   "title": "Finish the sauce",
+   "text": "Fold in the mushrooms and onions, then simmer until the sauce coats a spoon.",
+   "img": "09"
+  },
+  {
+   "title": "Finish and serve",
+   "text": "Sprinkle with parsley and serve the beef bourguignon hot.",
+   "img": "10"
+  }
+ ],
+ "sources": []
+}

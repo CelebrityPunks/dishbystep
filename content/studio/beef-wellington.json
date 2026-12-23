@@ -1,0 +1,95 @@
+{
+ "slug": "beef-wellington",
+ "title": "Beef Wellington",
+ "country": "United Kingdom",
+ "order": 56,
+ "lede": "A crisp, buttery pastry shell hiding rosy beef and savory mushroom duxelles—the dinner-party centerpiece that makes home feel like a restaurant.",
+ "servings": "4 servings",
+ "prepTime": "45 min",
+ "cookTime": "35 min",
+ "ingredients": [
+  "1 1/2 pounds center-cut beef tenderloin, trimmed",
+  "1 tablespoon canola oil",
+  "1 1/2 teaspoons kosher salt, divided",
+  "1/2 teaspoon freshly ground black pepper",
+  "2 tablespoons Dijon mustard",
+  "1 pound cremini mushrooms, finely chopped",
+  "2 shallots, finely chopped",
+  "2 garlic cloves, finely chopped",
+  "2 tablespoons unsalted butter",
+  "2 teaspoons fresh thyme leaves",
+  "1/4 cup dry white wine",
+  "8 thin slices prosciutto",
+  "14 ounces all-butter puff pastry, thawed",
+  "1 tablespoon all-purpose flour, for rolling",
+  "1 large egg",
+  "1 teaspoon water",
+  "1/2 teaspoon flaky salt, for finishing"
+ ],
+ "steps": [
+  {
+   "title": "Season the beef",
+   "text": "Pat 1 1/2 lb beef tenderloin dry; season with 1 tsp kosher salt and 1/2 tsp black pepper, then chill 30 min.",
+   "img": "02"
+  },
+  {
+   "title": "Sear + brush with Dijon",
+   "text": "Sear in 1 tbsp oil for about 2 min per side, including the ends; brush with 2 tbsp Dijon and cool completely.",
+   "img": "03"
+  },
+  {
+   "title": "Prep the mushroom layer",
+   "text": "Finely chop 1 lb mushrooms, 2 shallots and 2 garlic cloves; strip 2 tsp thyme leaves.",
+   "img": "04"
+  },
+  {
+   "title": "Cook it completely dry",
+   "text": "Melt 2 tbsp butter; cook aromatics 2 min, then mushrooms, thyme, 1/4 cup wine and 1/2 tsp salt for 12–15 min. Cool.",
+   "img": "05"
+  },
+  {
+   "title": "Wrap the first layer",
+   "text": "Lay out 8 prosciutto slices; spread on the cooled duxelles, add the beef, roll tight and chill 20 min.",
+   "img": "06"
+  },
+  {
+   "title": "Encase in pastry",
+   "text": "Roll 14 oz puff pastry with 1 tbsp flour; place the chilled beef in the center and fold the pastry around it.",
+   "img": "07"
+  },
+  {
+   "title": "Score + chill",
+   "text": "Beat 1 egg with 1 tsp water; seal the pastry, brush all over, score lightly and chill 15 min.",
+   "img": "08"
+  },
+  {
+   "title": "Bake until golden",
+   "text": "Bake at 425°F for 15 min, then 400°F for 15–20 min until deeply golden and 120–125°F in the center.",
+   "img": "09"
+  },
+  {
+   "title": "Let it rest",
+   "text": "Rest the baked Wellington on a board for 10 min so the pastry stays crisp and the juices settle.",
+   "img": "10"
+  },
+  {
+   "title": "Make the first slice count",
+   "text": "Slice into 4 thick portions, finish with 1/2 tsp flaky salt and serve while the pastry is shattering and the beef is rosy.",
+   "img": "11"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Good Food — Beef Wellington",
+   "url": "https://www.bbcgoodfood.com/recipes/beef-wellington"
+  },
+  {
+   "name": "Le Creuset — Beef Wellington",
+   "url": "https://www.lecreuset.ca/en_CA/beef-wellington/LCRCA-0491.html"
+  },
+  {
+   "name": "The Kitchn — Beef Wellington",
+   "url": "https://www.thekitchn.com/beef-wellington-recipe-23280651"
+  }
+ ]
+}

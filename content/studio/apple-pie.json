@@ -1,0 +1,87 @@
+{
+ "slug": "apple-pie",
+ "title": "Apple Pie",
+ "country": "United States",
+ "order": 68,
+ "lede": "Buttery lattice crust, cinnamon apples and a glossy caramelized filling—the warm slice that makes you want to bake the whole pie at home.",
+ "servings": "8 servings",
+ "prepTime": "1 hr 30 min",
+ "cookTime": "1 hr 15 min + cooling",
+ "ingredients": [
+  "2 1/2 cups all-purpose flour, plus more for rolling",
+  "2 tablespoons granulated sugar, for the crust",
+  "1 teaspoon fine salt, for the crust",
+  "1 cup unsalted butter, cold and diced",
+  "1/2 cup ice water",
+  "3 pounds baking apples, peeled, cored and sliced",
+  "1/2 cup granulated sugar, for the filling",
+  "1/2 cup light brown sugar",
+  "1/4 cup all-purpose flour, for the filling",
+  "2 tablespoons fresh lemon juice",
+  "1 1/2 teaspoons ground cinnamon",
+  "1/4 teaspoon ground nutmeg",
+  "1/4 teaspoon kosher salt, for the filling",
+  "2 tablespoons unsalted butter, for the filling",
+  "1 large egg, beaten for the wash",
+  "1 tablespoon cold water, for the egg wash",
+  "2 tablespoons coarse sugar, for the crust",
+  "1 pint vanilla ice cream, for serving"
+ ],
+ "steps": [
+  {
+   "title": "Make the flaky dough",
+   "text": "Whisk 2 1/2 cups flour, 2 tbsp sugar + 1 tsp salt. Cut in 1 cup cold butter; stir in 1/2 cup ice water. Divide into 2 disks and chill at least 1 hr.",
+   "img": "02"
+  },
+  {
+   "title": "Slice the apples",
+   "text": "Peel, core and slice 3 lb baking apples. Toss with 2 tbsp lemon juice while you finish the filling.",
+   "img": "03"
+  },
+  {
+   "title": "Gloss the apple filling",
+   "text": "Melt 2 tbsp butter; cover apples with 1/2 cup sugar + 1/2 cup brown sugar and cook 7 min. Reduce the juices 10 min, then toss with 1/4 cup flour, cinnamon, nutmeg + salt. Cool completely.",
+   "img": "04"
+  },
+  {
+   "title": "Line the pie plate",
+   "text": "Roll 1 chilled dough disk into a 12-inch round. Fit it into a 9-inch pie plate with a 1/2-inch overhang; chill 10 min.",
+   "img": "05"
+  },
+  {
+   "title": "Weave the lattice",
+   "text": "Fill with the cooled apples. Roll the second disk, cut 1/2-inch strips and weave the lattice. Trim, fold and crimp the edge.",
+   "img": "06"
+  },
+  {
+   "title": "Brush, sugar, chill",
+   "text": "Brush with 1 beaten egg mixed with 1 tbsp cold water. Sprinkle with 2 tbsp coarse sugar and refrigerate the assembled pie for 30 min.",
+   "img": "07"
+  },
+  {
+   "title": "Bake until deeply golden",
+   "text": "Bake the chilled pie at 375°F for 50–60 min until the lattice is deep golden and the filling bubbles. Tent the edge with foil if needed.",
+   "img": "08"
+  },
+  {
+   "title": "Cool until it sets",
+   "text": "Cool the baked pie on a rack for at least 3 hours so the glossy apple filling sets and the first slice holds its shape.",
+   "img": "09"
+  },
+  {
+   "title": "Serve the first slice",
+   "text": "Cut into 8 wedges and serve each slice warm or room-temperature with a scoop of vanilla ice cream.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Food Network Kitchen — Lattice Crust Apple Pie",
+   "url": "https://www.foodnetwork.com/recipes/lattice-crust-apple-pie-2269305"
+  },
+  {
+   "name": "King Arthur Baking — Apple Pie",
+   "url": "https://www.kingarthurbaking.com/recipes/apple-pie-recipe"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "filipino-chicken-adobo",
+ "title": "Filipino Chicken Adobo with Steamed Rice",
+ "country": "Philippines",
+ "order": 49,
+ "lede": "The Filipino weeknight classic: deeply savory chicken, bright cane-vinegar tang and a glossy garlic-peppercorn sauce made for spooning over rice.",
+ "servings": "4 servings",
+ "prepTime": "15 min + marinating",
+ "cookTime": "50 min",
+ "ingredients": [
+  "2 pounds bone-in, skin-on chicken pieces (3 thighs and 3 drumsticks)",
+  "4 tablespoons Filipino-style soy sauce",
+  "6 tablespoons cane vinegar",
+  "5 garlic cloves, peeled and smashed",
+  "3 dried bay leaves",
+  "1 teaspoon whole black peppercorns",
+  "1 1/2 cups water",
+  "3 tablespoons neutral cooking oil",
+  "1 teaspoon brown sugar",
+  "1/4 teaspoon kosher salt",
+  "2 cups jasmine rice, rinsed until the water runs mostly clear",
+  "3 cups water, for the rice"
+ ],
+ "steps": [
+  {
+   "title": "Start with the savory base",
+   "text": "Marinate 2 pounds chicken with 4 tablespoons soy sauce, 5 garlic cloves, 3 bay leaves and 1 teaspoon peppercorns for 30 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Brown before braising",
+   "text": "Drain the chicken, reserve the marinade and brown the pieces in 3 tablespoons oil for 3–4 minutes per side.",
+   "img": "03"
+  },
+  {
+   "title": "Let the vinegar mellow",
+   "text": "Add 6 tablespoons cane vinegar and the reserved marinade; boil uncovered without stirring for 2–4 minutes.",
+   "img": "04"
+  },
+  {
+   "title": "Braise until tender",
+   "text": "Add 1 1/2 cups water, 1 teaspoon brown sugar and 1/4 teaspoon salt; cover and simmer for 25–30 minutes.",
+   "img": "05"
+  },
+  {
+   "title": "Steam the rice",
+   "text": "Combine 2 cups rinsed jasmine rice with 3 cups water; cover and cook on low for 15 minutes, then rest for 10 minutes.",
+   "img": "06"
+  },
+  {
+   "title": "Turn and check",
+   "text": "Uncover and turn all 6 pieces; the thickest part should be tender and at least 175°F.",
+   "img": "07"
+  },
+  {
+   "title": "Concentrate the sauce",
+   "text": "Move the chicken out and simmer the sauce uncovered for 8–12 minutes until glossy enough to coat a spoon.",
+   "img": "08"
+  },
+  {
+   "title": "Glaze every piece",
+   "text": "Return the chicken and turn all 6 pieces through the reduced soy-vinegar sauce for 2–3 minutes.",
+   "img": "09"
+  },
+  {
+   "title": "Spoon it over rice",
+   "text": "Serve the chicken immediately with steamed jasmine rice and enough glossy sauce to soak into every grain.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://panlasangpinoy.com/easy-chicken-adobo-recipe/"
+  },
+  {
+   "url": "https://www.kawalingpinoy.com/chicken-adobo/"
+  },
+  {
+   "url": "https://www.foodnetwork.com/recipes/filipino-chicken-adobo-recipe-1955818"
+  }
+ ]
+}

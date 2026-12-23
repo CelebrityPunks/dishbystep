@@ -1,0 +1,90 @@
+{
+ "slug": "classic-shrimp-pad-thai",
+ "title": "Classic Shrimp Pad Thai",
+ "country": "Thailand",
+ "order": 51,
+ "lede": "Tamarind-tangy noodles, plump shrimp, soft egg ribbons and crunchy peanuts—the Thai takeout favorite that is completely worth making at home.",
+ "servings": "4 servings",
+ "prepTime": "30 min",
+ "cookTime": "15 min",
+ "ingredients": [
+  "10 ounces flat rice stick noodles",
+  "3 tablespoons fish sauce",
+  "3 tablespoons tamarind concentrate or tamarind paste",
+  "3 tablespoons light brown sugar",
+  "2 tablespoons fresh lime juice, plus wedges for serving",
+  "1 tablespoon sriracha",
+  "3 tablespoons vegetable oil",
+  "6 ounces extra-firm tofu, cut into 1/2-inch cubes",
+  "12 ounces large shrimp, peeled and deveined",
+  "2 shallots, thinly sliced",
+  "3 garlic cloves, finely chopped",
+  "2 large eggs, lightly beaten",
+  "1 red bell pepper, thinly sliced",
+  "4 scallions, cut diagonally into 1-inch pieces",
+  "2 cups mung bean sprouts",
+  "1/2 cup roasted unsalted peanuts, chopped",
+  "1/2 cup fresh cilantro leaves"
+ ],
+ "steps": [
+  {
+   "title": "Soften, don’t overcook",
+   "text": "Soak 10 ounces flat rice stick noodles in room-temperature water for 30–45 minutes until pliable but not fully soft; drain well.",
+   "img": "02"
+  },
+  {
+   "title": "Balance the sauce",
+   "text": "Whisk 3 tablespoons fish sauce, 3 tablespoons tamarind, 3 tablespoons brown sugar, 2 tablespoons lime juice and 1 tablespoon sriracha until smooth.",
+   "img": "03"
+  },
+  {
+   "title": "Sear the shrimp first",
+   "text": "Heat 1 tablespoon vegetable oil in a wok over high heat; sear 12 ounces shrimp for 2–3 minutes until opaque, then transfer to a plate.",
+   "img": "04"
+  },
+  {
+   "title": "Brown the flavor base",
+   "text": "Add 1 tablespoon oil; stir-fry 6 ounces tofu, 2 shallots and 3 garlic cloves for 2–3 minutes until fragrant and lightly golden.",
+   "img": "05"
+  },
+  {
+   "title": "Toss until springy",
+   "text": "Add the drained noodles and sauce; toss over high heat for 3–5 minutes until the noodles absorb the sauce and become tender.",
+   "img": "06"
+  },
+  {
+   "title": "Let the sauce cling",
+   "text": "Keep tossing until the noodles turn warm copper-brown and the sauce clings; add 1/4 cup water if they look dry.",
+   "img": "07"
+  },
+  {
+   "title": "Make the egg ribbons",
+   "text": "Push the noodles aside; add the remaining 1 tablespoon oil and 2 beaten eggs, scramble for about 30 seconds, then fold them through.",
+   "img": "08"
+  },
+  {
+   "title": "Keep the finish bright",
+   "text": "Add 1 red pepper, 4 scallions and 2 cups sprouts; toss 1–2 minutes, then return the shrimp, add 1/4 cup peanuts and fold in 1/2 cup cilantro.",
+   "img": "09"
+  },
+  {
+   "title": "Squeeze, toss, slurp",
+   "text": "Serve immediately with the remaining 1/4 cup peanuts and lime wedges for squeezing over the glossy noodles.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Food Network Kitchen — The Best Shrimp Pad Thai",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-shrimp-pad-thai-7448607"
+  },
+  {
+   "name": "Good Food — Perfect pad Thai",
+   "url": "https://www.bbcgoodfood.com/recipes/perfect-pad-thai/"
+  },
+  {
+   "name": "Hot Thai Kitchen — Authentic Pad Thai",
+   "url": "https://hot-thai-kitchen.com/best-pad-thai/"
+  }
+ ]
+}

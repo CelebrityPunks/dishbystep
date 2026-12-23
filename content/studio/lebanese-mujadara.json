@@ -1,0 +1,76 @@
+{
+ "slug": "lebanese-mujadara",
+ "title": "Lebanese Mujadara",
+ "country": "Lebanon",
+ "order": 71,
+ "lede": "A pantry dinner built around tender lentils, fluffy rice and deeply golden onions.",
+ "servings": "6",
+ "prepTime": "15 min",
+ "cookTime": "1 hr + 5 min rest",
+ "ingredients": [
+  "1 cup white basmati rice, rinsed",
+  "2 cups dry brown lentils, rinsed and drained",
+  "2 large yellow onions, thinly sliced",
+  "1/2 cup olive oil",
+  "4 1/2 cups water, plus water for soaking and a splash if needed",
+  "1 teaspoon fine salt",
+  "2 teaspoons ground cumin"
+ ],
+ "steps": [
+  {
+   "title": "Soak the rice",
+   "text": "Cover 1 cup rinsed white basmati rice with cold water and soak for 20 minutes; drain before adding it to the pot.",
+   "img": "02"
+  },
+  {
+   "title": "Slice the onions",
+   "text": "Thinly slice 2 large yellow onions into half-moons.",
+   "img": "03"
+  },
+  {
+   "title": "Brown the onions",
+   "text": "Heat 1/2 cup olive oil in a wide skillet. Cook the 2 sliced onions over medium-high heat, stirring frequently, for 20–30 minutes until deep golden with crisp edges; lower the heat if they darken too quickly.",
+   "img": "04"
+  },
+  {
+   "title": "Keep the onion oil",
+   "text": "Lift the browned onions onto paper towels with a slotted spoon. Keep the remaining onion oil.",
+   "img": "05"
+  },
+  {
+   "title": "Part-cook the lentils",
+   "text": "Bring 2 cups rinsed brown lentils and 4 1/2 cups water to a boil in a separate pot. Cover and simmer gently for about 15 minutes, until partly tender. Older lentils may need longer before adding rice.",
+   "img": "06"
+  },
+  {
+   "title": "Add drained rice and salt",
+   "text": "Stir the drained soaked rice and 1 teaspoon fine salt into the lentils and their cooking water. Cover and simmer gently for 15 minutes, until the rice is tender and the water absorbed. If still firm and dry, add 2 tablespoons hot water and cook covered for 3–5 minutes more.",
+   "img": "07"
+  },
+  {
+   "title": "Rest and season",
+   "text": "Rest off heat, covered, for 5 minutes. Add 2 teaspoons ground cumin and fluff gently.",
+   "img": "08"
+  },
+  {
+   "title": "Finish with onion oil",
+   "text": "Transfer to a platter, spoon over the reserved onion oil and top with all the drained onions.",
+   "img": "09"
+  },
+  {
+   "title": "Serve warm",
+   "text": "Serve warm with browned onions in each portion.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Feel Good Foodie — Lebanese Mujadara",
+   "url": "https://feelgoodfoodie.net/recipe/mujadara/"
+  },
+  {
+   "name": "Maureen Abood — Lebanese Mujadara",
+   "url": "https://maureenabood.com/lebanese-mujadara/"
+  }
+ ]
+}

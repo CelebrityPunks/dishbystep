@@ -1,0 +1,75 @@
+{
+ "slug": "classic-mac-and-cheese",
+ "title": "Classic American Mac and Cheese",
+ "country": "United States",
+ "order": 13,
+ "lede": "Short pasta baked in a creamy cheddar sauce with a crisp golden breadcrumb topping.",
+ "servings": "4",
+ "prepTime": "10 min",
+ "cookTime": "40 min",
+ "ingredients": [
+  "350 g short pasta",
+  "50 g baguette, torn into small pieces",
+  "2 tablespoons butter, plus 1 tablespoon melted",
+  "1 garlic clove, finely chopped",
+  "1 teaspoon English mustard powder",
+  "3 tablespoons plain flour",
+  "500 ml whole milk",
+  "250 g mature cheddar, grated",
+  "50 g parmesan, grated",
+  "Salt and black pepper"
+ ],
+ "steps": [
+  {
+   "title": "Toast the breadcrumbs",
+   "text": "Bake 50 g baguette pieces with 1 tbsp melted butter until crisp; set aside.",
+   "img": "02"
+  },
+  {
+   "title": "Boil the pasta",
+   "text": "Boil 350 g pasta for 2 min less than the packet time, then drain.",
+   "img": "03"
+  },
+  {
+   "title": "Start the sauce",
+   "text": "Melt 2 tbsp butter; cook 1 garlic clove and 1 tsp mustard powder for 1 min.",
+   "img": "04"
+  },
+  {
+   "title": "Whisk the roux",
+   "text": "Stir in 3 tbsp flour, then gradually whisk in 500 ml whole milk.",
+   "img": "05"
+  },
+  {
+   "title": "Melt in the cheese",
+   "text": "Simmer 5 min until thick; melt in 250 g cheddar and half the parmesan.",
+   "img": "06"
+  },
+  {
+   "title": "Coat the pasta",
+   "text": "Stir the drained pasta into the cheese sauce and season with salt and pepper.",
+   "img": "07"
+  },
+  {
+   "title": "Fill the baking dish",
+   "text": "Tip the creamy pasta into the navy baking dish and smooth the top.",
+   "img": "08"
+  },
+  {
+   "title": "Top and bake",
+   "text": "Scatter breadcrumbs and remaining parmesan; bake at 200°C for 20 min.",
+   "img": "09"
+  },
+  {
+   "title": "Serve it bubbling",
+   "text": "Rest briefly, then serve the mac and cheese hot while the center is creamy.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BBC Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/best-ever-macaroni-cheese-recipe"
+  }
+ ]
+}

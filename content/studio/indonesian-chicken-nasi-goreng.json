@@ -1,0 +1,86 @@
+{
+ "slug": "indonesian-chicken-nasi-goreng",
+ "title": "Indonesian Chicken Nasi Goreng",
+ "country": "Indonesia",
+ "order": 52,
+ "lede": "Smoky day-old rice, chicken and shallot-chili bumbu glazed with kecap manis and topped with a crisp-edged egg.",
+ "servings": "4",
+ "prepTime": "20 min",
+ "cookTime": "20 min",
+ "ingredients": [
+  "4 cups cold day-old cooked jasmine rice",
+  "1 pound boneless skinless chicken thighs, cut into bite-size pieces",
+  "5 shallots, roughly chopped",
+  "4 garlic cloves",
+  "2 red bird's-eye chilies, seeded for less heat if desired",
+  "1 teaspoon toasted terasi (shrimp paste)",
+  "3 tablespoons kecap manis",
+  "1 tablespoon light soy sauce",
+  "4 tablespoons neutral oil, divided",
+  "1/2 teaspoon kosher salt",
+  "1/4 teaspoon ground black pepper",
+  "4 large eggs",
+  "1 small cucumber, sliced",
+  "2 small tomatoes, cut into wedges",
+  "4 prawn crackers (krupuk)",
+  "1/4 cup sambal, optional, for serving"
+ ],
+ "steps": [
+  {
+   "title": "Grind the bumbu",
+   "text": "Grind 5 shallots, 4 garlic cloves, 2 chilies, 1 teaspoon terasi and 1/2 teaspoon salt into a coarse paste.",
+   "img": "02"
+  },
+  {
+   "title": "Brown the chicken",
+   "text": "Heat 1 tablespoon oil over medium-high; cook 1 pound chicken for 5–6 minutes until browned and cooked through, then transfer.",
+   "img": "03"
+  },
+  {
+   "title": "Fry until fragrant",
+   "text": "Add 1 tablespoon oil and fry the coarse bumbu for 2–3 minutes until aromatic and slightly darkened.",
+   "img": "04"
+  },
+  {
+   "title": "Break up the rice",
+   "text": "Add 4 cups cold day-old rice. Break apart every clump and toss through the bumbu for 2 minutes.",
+   "img": "05"
+  },
+  {
+   "title": "Add chicken + kecap",
+   "text": "Return the chicken; add 3 tablespoons kecap manis, 1 tablespoon light soy and 1/4 teaspoon pepper. Toss 3–4 minutes.",
+   "img": "06"
+  },
+  {
+   "title": "Toast it smoky",
+   "text": "Raise the heat to high and toss for 2 minutes until the grains are dry, caramelized and lightly smoky.",
+   "img": "07"
+  },
+  {
+   "title": "Crisp the eggs",
+   "text": "Fry 4 eggs in the remaining 2 tablespoons oil for 2–3 minutes until the whites have lacy edges and the yolks stay runny.",
+   "img": "08"
+  },
+  {
+   "title": "Ready the fresh sides",
+   "text": "Slice 1 cucumber and 2 tomatoes; ready 4 krupuk and up to 1/4 cup sambal for serving.",
+   "img": "09"
+  },
+  {
+   "title": "Top, crunch, enjoy",
+   "text": "Divide among four plates. Top each with one fried egg and serve with cucumber, tomato, krupuk and sambal.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.sbs.com.au/food/article/how-to-cook-indonesian/uc2sg15v9"
+  },
+  {
+   "url": "https://www.sbs.com.au/food/recipe/brondongs-nasi-goreng-spicy-sambal/jiynpx97z"
+  },
+  {
+   "url": "https://kemlu.go.id/files/repositori/72857/1717481321665eaf6944104_PDF.pdf"
+  }
+ ]
+}

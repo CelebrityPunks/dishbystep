@@ -1,0 +1,90 @@
+{
+ "slug": "steak-fajitas",
+ "title": "Steak Fajitas",
+ "country": "United States",
+ "order": 58,
+ "lede": "Charred steak, blistered peppers, warm tortillas and a squeeze of lime—the sizzling skillet dinner that makes a Tuesday feel like a night out.",
+ "servings": "4 servings",
+ "prepTime": "25 min",
+ "cookTime": "20 min",
+ "ingredients": [
+  "2 pounds skirt steak, trimmed",
+  "1/4 cup fresh lime juice",
+  "3 tablespoons neutral oil, divided",
+  "4 garlic cloves, finely grated",
+  "1 tablespoon chili powder",
+  "2 teaspoons ground cumin",
+  "1 teaspoon dried oregano",
+  "1 1/2 teaspoons kosher salt, divided",
+  "1/2 teaspoon freshly ground black pepper",
+  "1 large yellow onion, sliced into 1/2-inch strips",
+  "3 bell peppers, sliced into 1/2-inch strips",
+  "8 flour tortillas, 8-inch",
+  "1 cup guacamole",
+  "1 cup pico de gallo",
+  "1/2 cup sour cream",
+  "1/2 cup fresh cilantro leaves",
+  "1 lime, cut into wedges"
+ ],
+ "steps": [
+  {
+   "title": "Make the lime marinade",
+   "text": "Whisk 1/4 cup lime juice, 2 tbsp oil, 4 garlic cloves, 1 tbsp chili powder, 2 tsp cumin, oregano, 1 tsp salt and pepper.",
+   "img": "02"
+  },
+  {
+   "title": "Marinate the steak",
+   "text": "Coat 2 lb skirt steak; cover and refrigerate 2–4 hr, then bring to room temperature for 30 min.",
+   "img": "03"
+  },
+  {
+   "title": "Slice the colorful veg",
+   "text": "Slice 1 onion and 3 bell peppers into 1/2-inch strips; set out 8 tortillas, guac, pico, sour cream, cilantro and lime.",
+   "img": "04"
+  },
+  {
+   "title": "Sear until charred",
+   "text": "Heat a cast-iron skillet until smoking; pat steak dry and sear in batches 3–4 min first side, 2–3 min second, to 130°F.",
+   "img": "05"
+  },
+  {
+   "title": "Rest the steak",
+   "text": "Transfer the steak to a board, tent loosely and rest for 5 min while the skillet stays hot.",
+   "img": "06"
+  },
+  {
+   "title": "Blister the peppers + onion",
+   "text": "Add the remaining 1 tbsp oil; cook onion and peppers with the remaining 1/2 tsp salt for 6–8 min until charred and tender-crisp.",
+   "img": "07"
+  },
+  {
+   "title": "Warm the tortillas",
+   "text": "Warm 8 flour tortillas in a dry skillet for about 30 sec per side; keep them wrapped so they stay soft.",
+   "img": "08"
+  },
+  {
+   "title": "Bring back the steak",
+   "text": "Slice the rested steak thinly against the grain; return it to the skillet with the vegetables and toss for 30 sec.",
+   "img": "09"
+  },
+  {
+   "title": "Build + bring it to the table",
+   "text": "Fill 8 tortillas with steak and vegetables; add guacamole, pico, sour cream, cilantro and lime wedges. Serve sizzling.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bon Appétit — Steak Fajitas",
+   "url": "https://www.bonappetit.com/recipe/steak-fajitas"
+  },
+  {
+   "name": "Epicurious — Seared Steak Fajitas",
+   "url": "https://www.epicurious.com/recipes/food/views/seared-steak-fajitas-387654"
+  },
+  {
+   "name": "MasterClass — Beef Steak Fajitas",
+   "url": "https://www.masterclass.com/articles/beef-steak-fajitas-recipe"
+  }
+ ]
+}

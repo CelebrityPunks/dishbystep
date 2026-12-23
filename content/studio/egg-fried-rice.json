@@ -1,0 +1,74 @@
+{
+ "slug": "egg-fried-rice",
+ "title": "Chinese Egg Fried Rice",
+ "country": "China",
+ "order": 15,
+ "lede": "A quick, budget-friendly wok staple built from cold rice, softly scrambled eggs, peas, scallions and soy.",
+ "servings": "4",
+ "prepTime": "10 min",
+ "cookTime": "10 min",
+ "ingredients": [
+  "300 g cooked long-grain rice, chilled",
+  "2 tablespoons neutral vegetable oil",
+  "3 large eggs, beaten",
+  "1 cup frozen peas and carrots",
+  "2 garlic cloves, finely chopped",
+  "2 spring onions, thinly sliced",
+  "1 tablespoon light soy sauce",
+  "1 teaspoon toasted sesame oil",
+  "1/4 teaspoon white pepper",
+  "1/2 teaspoon fine salt"
+ ],
+ "steps": [
+  {
+   "title": "Use cold, dry rice",
+   "text": "Spread 300 g cooked rice on a tray and chill until cold and dry. Break up any clumps.",
+   "img": "02"
+  },
+  {
+   "title": "Beat the eggs",
+   "text": "Beat 3 eggs with 1/4 tsp white pepper and a pinch of salt until smooth.",
+   "img": "03"
+  },
+  {
+   "title": "Get the wok hot",
+   "text": "Heat a wok over high heat until a drop of water evaporates instantly. Add 2 tbsp oil.",
+   "img": "04"
+  },
+  {
+   "title": "Soft-scramble the eggs",
+   "text": "Add the eggs and stir for 30–45 seconds until just set. Slide them onto a plate.",
+   "img": "05"
+  },
+  {
+   "title": "Fry garlic + vegetables",
+   "text": "Add garlic, peas and carrots. Stir-fry for 2–3 min until hot and fragrant.",
+   "img": "06"
+  },
+  {
+   "title": "Toast the rice",
+   "text": "Add the cold rice and toss for 3–4 min until every grain is hot and separate.",
+   "img": "07"
+  },
+  {
+   "title": "Season the rice",
+   "text": "Drizzle 1 tbsp soy sauce around the hot wok. Add 1 tsp sesame oil and toss.",
+   "img": "08"
+  },
+  {
+   "title": "Fold in egg + scallions",
+   "text": "Return the scrambled egg. Add 2 sliced spring onions and toss for 1 min.",
+   "img": "09"
+  },
+  {
+   "title": "Serve immediately",
+   "text": "Taste for salt, spoon into warm bowls and serve while the grains are still hot and fluffy.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.bbcgoodfood.com/recipes/egg-fried-rice"
+  }
+ ]
+}

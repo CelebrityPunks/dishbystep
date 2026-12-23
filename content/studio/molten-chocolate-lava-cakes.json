@@ -1,0 +1,85 @@
+{
+ "slug": "molten-chocolate-lava-cakes",
+ "title": "Molten Chocolate Lava Cakes",
+ "country": "France",
+ "order": 22,
+ "lede": "Warm individual chocolate cakes with delicate baked shells and a dramatic molten center.",
+ "servings": "4 cakes",
+ "prepTime": "15 min",
+ "cookTime": "10 min",
+ "ingredients": [
+  "114 g unsalted butter, plus extra for greasing",
+  "114 g semisweet chocolate (60–66%), chopped",
+  "4 large eggs, separated",
+  "62 g granulated sugar, plus extra for ramekins",
+  "4 teaspoons unsweetened cocoa powder",
+  "1/2 teaspoon vanilla extract",
+  "1/4 teaspoon fine salt",
+  "1/8 teaspoon espresso powder",
+  "1 tablespoon confectioners' sugar",
+  "4 small scoops vanilla ice cream",
+  "100 g fresh raspberries"
+ ],
+ "steps": [
+  {
+   "title": "Prepare four ramekins",
+   "text": "Heat the oven to 450°F. Generously butter four 4-ounce ramekins, then coat the interiors with a little sugar.",
+   "img": "02"
+  },
+  {
+   "title": "Melt chocolate + butter",
+   "text": "Melt 114 g butter with 114 g chopped chocolate until completely smooth; let it cool for 2 min.",
+   "img": "03"
+  },
+  {
+   "title": "Separate four eggs",
+   "text": "Put the 4 whites in one clean bowl and add the 4 yolks to the cooled chocolate mixture.",
+   "img": "04"
+  },
+  {
+   "title": "Build the chocolate base",
+   "text": "Whisk in the yolks, 4 tsp cocoa, 1/2 tsp vanilla, 1/4 tsp salt and 1/8 tsp espresso powder.",
+   "img": "05"
+  },
+  {
+   "title": "Whisk until very frothy",
+   "text": "Add 62 g sugar to the egg whites and whisk vigorously for 1 full min. They should be frothy, not stiff.",
+   "img": "06"
+  },
+  {
+   "title": "Combine the batter",
+   "text": "Add the frothy whites to the chocolate mixture and combine gently just until no white streaks remain.",
+   "img": "07"
+  },
+  {
+   "title": "Divide among four",
+   "text": "Divide the batter evenly among the ramekins—about 120 g each. They will be very full.",
+   "img": "08"
+  },
+  {
+   "title": "Bake for 8–10 minutes",
+   "text": "Bake on a tray for 8–10 min, until the cakes rise about 1/2 inch and the tops are just set.",
+   "img": "09"
+  },
+  {
+   "title": "Rest, then unmold",
+   "text": "Rest for 2 min. Loosen each rim, invert onto a plate for 10 sec, then carefully lift off the ramekin.",
+   "img": "10"
+  },
+  {
+   "title": "Cut one open immediately",
+   "text": "Dust lightly, add vanilla ice cream and raspberries, then cut one open while the center is molten.",
+   "img": "11"
+  }
+ ],
+ "sources": [
+  {
+   "name": "King Arthur Baking",
+   "url": "https://www.kingarthurbaking.com/recipes/flourless-chocolate-lava-cakes-recipe"
+  },
+  {
+   "name": "Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/chocolate-fondant/"
+  }
+ ]
+}

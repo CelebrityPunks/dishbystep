@@ -1,0 +1,86 @@
+{
+ "slug": "swedish-meatballs",
+ "title": "Classic Swedish Meatballs",
+ "country": "Sweden",
+ "order": 19,
+ "lede": "Tender beef-and-pork meatballs in silky brown cream gravy with buttery mash and lingonberries.",
+ "servings": "4–6",
+ "prepTime": "30 min",
+ "cookTime": "35 min",
+ "ingredients": [
+  "500 g beef-and-pork mince",
+  "150 ml whole milk",
+  "75 g white breadcrumbs",
+  "1 large egg",
+  "1 small onion, finely diced",
+  "2 tablespoons butter, divided",
+  "2 teaspoons fine salt, divided",
+  "1/4 teaspoon each white pepper and ground allspice",
+  "2 tablespoons butter",
+  "2 tablespoons plain flour",
+  "400 ml beef stock",
+  "50 ml double cream",
+  "2 teaspoons soy sauce",
+  "Pinch of black pepper",
+  "1 kg potatoes, 100 ml milk and 50 g butter",
+  "150 g lingonberry jam and 1/2 cucumber (optional)"
+ ],
+ "steps": [
+  {
+   "title": "Boil the potatoes",
+   "text": "Peel and chunk 1 kg potatoes. Simmer in salted water for 15–20 min until tender.",
+   "img": "02"
+  },
+  {
+   "title": "Soften the onion",
+   "text": "Cook 1 diced onion in 1 tbsp of the butter for 5–7 min until soft, not browned. Cool slightly.",
+   "img": "03"
+  },
+  {
+   "title": "Soak the breadcrumbs",
+   "text": "Combine 75 g breadcrumbs with 150 ml milk. Leave for 5 min until soft and swollen.",
+   "img": "04"
+  },
+  {
+   "title": "Mix the meatballs",
+   "text": "Mix 500 g mince with the crumbs, onion, 1 egg, 1 tsp salt, white pepper and allspice.",
+   "img": "05"
+  },
+  {
+   "title": "Shape about 20",
+   "text": "Form the mixture into about 20 small, evenly sized meatballs—roughly the size of walnuts.",
+   "img": "06"
+  },
+  {
+   "title": "Brown in batches",
+   "text": "Brown the meatballs in the remaining 1 tbsp butter, turning often. Transfer to a plate.",
+   "img": "07"
+  },
+  {
+   "title": "Start the gravy",
+   "text": "Melt 2 tbsp butter in the same pan. Stir in 2 tbsp flour and cook for 2 min.",
+   "img": "08"
+  },
+  {
+   "title": "Whisk, then simmer",
+   "text": "Whisk in 400 ml stock, 50 ml cream, 2 tsp soy and pepper. Return the meatballs; simmer 5 min.",
+   "img": "09"
+  },
+  {
+   "title": "Mash until creamy",
+   "text": "Drain the potatoes, then mash with 100 ml warm milk, 50 g butter and the remaining salt.",
+   "img": "10"
+  },
+  {
+   "title": "Serve it family-style",
+   "text": "Serve the meatballs and gravy with the mash, 150 g lingonberry jam and optional cucumber.",
+   "img": "11"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Sweden.se",
+   "url": "https://sweden.se/culture/food/swedish-meatballs"
+  }
+ ]
+}

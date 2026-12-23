@@ -1,0 +1,91 @@
+{
+ "slug": "brazilian-feijoada-completa",
+ "title": "Brazilian Feijoada Completa",
+ "country": "Brazil",
+ "order": 54,
+ "lede": "Brazil's slow-cooked black-bean feast: smoky pork, fluffy rice, garlicky greens, toasted farofa and fresh orange.",
+ "servings": "6",
+ "prepTime": "30 min + overnight soak",
+ "cookTime": "3 hr",
+ "ingredients": [
+  "1 pound dried black beans",
+  "8 ounces thick-cut bacon, diced",
+  "1 pound boneless pork shoulder, cut into 1 1/2-inch cubes",
+  "12 ounces linguiça, calabresa or other smoked sausage, thickly sliced",
+  "1 smoked ham hock, about 1 pound",
+  "2 tablespoons olive oil, divided",
+  "1 large yellow onion, finely diced",
+  "8 garlic cloves, minced and divided",
+  "3 dried bay leaves",
+  "8 cups water, plus more for soaking",
+  "1 1/2 teaspoons kosher salt, divided",
+  "1/2 teaspoon ground black pepper",
+  "2 cups long-grain white rice, rinsed",
+  "3 cups water, for the rice",
+  "1 large bunch collard greens, stemmed and sliced into fine ribbons",
+  "1 cup cassava flour or prepared unseasoned farofa",
+  "2 tablespoons unsalted butter",
+  "2 oranges, cut into half-moon slices"
+ ],
+ "steps": [
+  {
+   "title": "Soak the beans",
+   "text": "Cover 1 pound black beans with at least 3 inches cool water; soak 8–12 hours, then drain and rinse.",
+   "img": "02"
+  },
+  {
+   "title": "Build the smoky base",
+   "text": "Render 8 ounces bacon until crisp; brown 1 pound pork and 12 ounces sausage in the fat for 6–8 minutes, then transfer.",
+   "img": "03"
+  },
+  {
+   "title": "Soften onion + garlic",
+   "text": "Cook 1 diced onion in the rendered fat for 5 minutes; add 6 minced garlic cloves and cook 1 minute.",
+   "img": "04"
+  },
+  {
+   "title": "Let the pot go low + slow",
+   "text": "Add beans, meats, ham hock, 3 bay leaves, 8 cups water, 1 teaspoon salt and pepper; boil 10 minutes, then cover and simmer 2–2 1/2 hours.",
+   "img": "05"
+  },
+  {
+   "title": "Make it creamy",
+   "text": "Shred the hock and discard the bone. Mash 1 cup beans into the pot; return the meat and simmer uncovered for 15–20 minutes.",
+   "img": "06"
+  },
+  {
+   "title": "Cook the white rice",
+   "text": "Cover 2 cups rinsed rice with 3 cups water and 1/2 teaspoon salt; cook on low 15 minutes, then rest 10 minutes.",
+   "img": "07"
+  },
+  {
+   "title": "Toast the farofa",
+   "text": "Melt 2 tablespoons butter; toast 1 cup cassava flour for 5–7 minutes until sandy and light golden.",
+   "img": "08"
+  },
+  {
+   "title": "Keep the sides bright",
+   "text": "Sauté 1 bunch finely sliced collards with 1 tablespoon oil and 2 garlic cloves for 4–5 minutes; slice 2 oranges.",
+   "img": "09"
+  },
+  {
+   "title": "Bring everyone to the table",
+   "text": "Serve the creamy feijoada with white rice, garlicky collards, toasted farofa and fresh orange slices.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.bbcgoodfood.com/recipes/feijoada"
+  },
+  {
+   "url": "https://www.latimes.com/recipe/feijoada"
+  },
+  {
+   "url": "https://www.saveur.com/article/Recipes/Beans-Pork-Rice-Collards/"
+  },
+  {
+   "url": "https://www.pbs.org/food/recipes/feijoada-2"
+  }
+ ]
+}

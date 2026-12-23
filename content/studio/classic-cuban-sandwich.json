@@ -1,0 +1,87 @@
+{
+ "slug": "classic-cuban-sandwich",
+ "title": "Classic Cuban Sandwich",
+ "country": "Cuba",
+ "order": 46,
+ "lede": "Garlicky mojo pork, sweet ham, molten Swiss and sharp pickles—the iconic café sandwich made for the home skillet.",
+ "servings": "4 sandwiches",
+ "prepTime": "35 min + 3–6 hr marinating",
+ "cookTime": "2 hr 45 min",
+ "ingredients": [
+  "3 pounds boneless pork shoulder",
+  "1/3 cup fresh lime juice",
+  "1/3 cup fresh orange juice",
+  "5 garlic cloves",
+  "1 1/2 teaspoons dried oregano",
+  "1 1/2 teaspoons kosher salt, divided",
+  "1/2 teaspoon freshly ground black pepper",
+  "3 bay leaves",
+  "4 8-inch Cuban bread loaves or soft sandwich rolls",
+  "12 ounces thinly sliced glazed ham",
+  "8 ounces thinly sliced Swiss cheese",
+  "8 dill pickle spears or 16 long pickle slices",
+  "1/4 cup yellow mustard",
+  "4 tablespoons unsalted butter, softened"
+ ],
+ "steps": [
+  {
+   "title": "Wake up the mojo",
+   "text": "Stir 1/3 cup lime juice, 1/3 cup orange juice, 5 garlic cloves, 1 1/2 tsp oregano, 1 tsp salt and 1/2 tsp pepper into a bright marinade.",
+   "img": "02"
+  },
+  {
+   "title": "Let the citrus sink in",
+   "text": "Cut shallow slits in 3 lb pork shoulder, rub with the mojo, add 3 bay leaves, cover and chill for 3–6 hours.",
+   "img": "03"
+  },
+  {
+   "title": "Roast it until juicy",
+   "text": "Roast the pork fat-side up at 350°F for about 2 1/2 hours, until the center reaches 160°F; cool completely before slicing.",
+   "img": "04"
+  },
+  {
+   "title": "Slice the mojo pork",
+   "text": "Slice the cooled pork thinly against the grain, keeping the pieces tender and sandwich-ready.",
+   "img": "05"
+  },
+  {
+   "title": "Build the perfect layers",
+   "text": "Split 4 Cuban loaves and spread with 1/4 cup mustard; layer each with 3 oz ham, mojo pork, 2 oz Swiss and 2 pickle spears.",
+   "img": "06"
+  },
+  {
+   "title": "Butter the outside",
+   "text": "Brush the outside of all 4 sandwiches with 4 tbsp softened butter so the bread turns crisp and deeply golden in the press.",
+   "img": "07"
+  },
+  {
+   "title": "Put something heavy on it",
+   "text": "Heat a skillet or griddle over medium heat; cook the sandwiches in batches under a heavy skillet or foil-wrapped brick.",
+   "img": "08"
+  },
+  {
+   "title": "Press until the cheese gives",
+   "text": "Cook 3–4 minutes per side, turning once, until both sides are crisp and golden and the Swiss is fully melted.",
+   "img": "09"
+  },
+  {
+   "title": "Cut into the good part",
+   "text": "Cut each sandwich on the diagonal and serve immediately while the pork is juicy, the pickles are sharp and the cheese is molten.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Food Network Kitchen — Tampa Cuban Sandwich",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/tampa-cuban-sandwich-recipe-1973857"
+  },
+  {
+   "name": "Food Network Kitchen — Cubano",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/cubano-9343989"
+  },
+  {
+   "name": "King Arthur Baking — Cuban Sandwich",
+   "url": "https://www.kingarthurbaking.com/recipes/cuban-sandwich-recipe"
+  }
+ ]
+}

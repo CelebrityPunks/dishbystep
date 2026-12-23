@@ -1,0 +1,89 @@
+{
+ "slug": "classic-seafood-paella",
+ "title": "Seafood Paella",
+ "country": "Spain",
+ "order": 53,
+ "lede": "Saffron rice, plump shrimp, open mussels and crispy socarrat—the Spanish centerpiece that makes a regular dinner feel like a celebration.",
+ "servings": "4 servings",
+ "prepTime": "25 min",
+ "cookTime": "40 min",
+ "ingredients": [
+  "2 tablespoons extra-virgin olive oil, divided",
+  "12 ounces cleaned calamari tubes, sliced into 1/2-inch rings",
+  "1 medium yellow onion, finely chopped",
+  "1 red bell pepper, finely diced",
+  "4 garlic cloves, finely chopped",
+  "1 1/2 teaspoons smoked paprika",
+  "1/4 teaspoon saffron threads",
+  "1 cup crushed tomatoes",
+  "2 cups bomba or other short-grain paella rice",
+  "4 cups hot fish stock",
+  "1 teaspoon kosher salt",
+  "12 ounces large shrimp, peeled and deveined, tails on",
+  "1 pound mussels, scrubbed and debearded",
+  "1 cup frozen peas",
+  "1/4 cup fresh flat-leaf parsley, chopped",
+  "1 lemon, cut into wedges"
+ ],
+ "steps": [
+  {
+   "title": "Bloom the saffron",
+   "text": "Warm 4 cups fish stock over low heat with 1/4 teaspoon saffron threads; keep it hot without boiling.",
+   "img": "02"
+  },
+  {
+   "title": "Give the calamari edges",
+   "text": "Heat 1 tablespoon olive oil in a 15-inch paella pan; sear 12 ounces calamari for 1–2 minutes until opaque and lightly golden, then transfer.",
+   "img": "03"
+  },
+  {
+   "title": "Build the sofrito",
+   "text": "Add the remaining 1 tablespoon oil; cook 1 onion and 1 red pepper for 4–5 minutes, then stir in 4 garlic cloves for 30 seconds.",
+   "img": "04"
+  },
+  {
+   "title": "Make it brick-red",
+   "text": "Stir in 1 1/2 teaspoons smoked paprika and 1 cup crushed tomatoes; cook 3–4 minutes until thick, glossy and brick-red.",
+   "img": "05"
+  },
+  {
+   "title": "Lay down the rice",
+   "text": "Add 2 cups paella rice and toast for 1 minute; spread it level, pour in the hot saffron stock and season with 1 teaspoon salt, stirring once.",
+   "img": "06"
+  },
+  {
+   "title": "Hands off the rice",
+   "text": "Bring to a gentle boil, then simmer uncovered for 12 minutes without stirring until the rice is nearly level with the stock.",
+   "img": "07"
+  },
+  {
+   "title": "Nestle in the ocean",
+   "text": "Arrange 12 ounces shrimp, 1 pound mussels and the seared calamari in the rice; scatter 1 cup frozen peas across the surface.",
+   "img": "08"
+  },
+  {
+   "title": "Chase the socarrat",
+   "text": "Cook uncovered 8–10 minutes until the shrimp are opaque and mussels open; raise the heat 1–2 minutes to crisp the bottom, then rest 5 minutes.",
+   "img": "09"
+  },
+  {
+   "title": "Bring the table in",
+   "text": "Scatter 1/4 cup chopped parsley over the paella and serve with 1 lemon cut into wedges; discard any mussels that stay closed.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Good Food — Seafood paella",
+   "url": "https://www.bbcgoodfood.com/recipes/seafood-paella"
+  },
+  {
+   "name": "Epicurious — Seafood Paella",
+   "url": "https://www.epicurious.com/recipes/food/views/seafood-paella-366249"
+  },
+  {
+   "name": "Fine Cooking — Classic Seafood Paella",
+   "url": "https://m.lestubes.com/recipe/classic-seafood-paella"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "tteokbokki",
+ "title": "Tteokbokki (Korean Spicy Rice Cakes)",
+ "country": "South Korea",
+ "order": 5,
+ "lede": "Chewy Korean rice cakes simmered in a glossy gochujang sauce with fish cake, cabbage and egg.",
+ "servings": "4",
+ "prepTime": "15 min",
+ "cookTime": "25 min",
+ "ingredients": [
+  "1 pound (450 g) Korean cylinder rice cakes, fresh or thawed",
+  "4 cups anchovy-kelp stock or water",
+  "3 tablespoons gochujang",
+  "1 tablespoon gochugaru",
+  "2 tablespoons soy sauce",
+  "2 tablespoons rice syrup or sugar",
+  "2 garlic cloves, minced",
+  "4 ounces Korean fish cake sheets, sliced",
+  "1/2 small onion, sliced",
+  "2 scallions, cut into pieces",
+  "1/2 cup shredded cabbage",
+  "2 hard-boiled eggs, halved",
+  "1 teaspoon toasted sesame seeds"
+ ],
+ "steps": [
+  {
+   "title": "Soak the rice cakes",
+   "text": "Soak 1 lb rice cakes in warm water for 10 min; drain well.",
+   "img": "02"
+  },
+  {
+   "title": "Whisk the spicy sauce",
+   "text": "Whisk 3 tbsp gochujang, 1 tbsp gochugaru, 2 tbsp soy + 2 tbsp sugar.",
+   "img": "03"
+  },
+  {
+   "title": "Slice the aromatics",
+   "text": "Slice 1/2 onion, 2 scallions and 4 oz fish cake; mince 2 garlic cloves.",
+   "img": "04"
+  },
+  {
+   "title": "Start the red broth",
+   "text": "Bring 4 cups stock to a gentle simmer with the sauce and garlic.",
+   "img": "05"
+  },
+  {
+   "title": "Add the rice cakes",
+   "text": "Add the rice cakes; simmer 8–10 min until chewy and tender.",
+   "img": "06"
+  },
+  {
+   "title": "Add fish cake + vegetables",
+   "text": "Add fish cake, onion and 1/2 cup cabbage; simmer 5 min more.",
+   "img": "07"
+  },
+  {
+   "title": "Reduce until glossy",
+   "text": "Bubble gently until the red sauce coats every rice cake.",
+   "img": "08"
+  },
+  {
+   "title": "Finish with garnishes",
+   "text": "Top with scallions, sesame and 2 halved eggs.",
+   "img": "09"
+  },
+  {
+   "title": "Serve it hot",
+   "text": "Serve the tteokbokki while the sauce is silky, spicy and glossy.",
+   "img": "10"
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "thai-herby-mango-salad",
+ "title": "Thai-Style Herby Mango Salad",
+ "country": "Thailand",
+ "order": 7,
+ "lede": "A bright, zero-cook Thai som-tam-inspired salad with salty-sweet dressing, crisp vegetables, herbs, mango and prawns.",
+ "servings": "4",
+ "prepTime": "25 min",
+ "cookTime": "No cooking",
+ "ingredients": [
+  "1 tablespoon fish sauce",
+  "2 tablespoons rice wine vinegar",
+  "1 tablespoon caster sugar",
+  "1 red chilli, thinly sliced",
+  "2 medium carrots",
+  "3 baby cucumbers",
+  "50 g green beans",
+  "1 long red pepper",
+  "300 g ripe mango",
+  "10 g fresh mint",
+  "10 g Thai basil",
+  "10 g coriander",
+  "1 romaine lettuce",
+  "150 g cooked prawns or fried tofu",
+  "30 g roasted peanuts",
+  "1 lime"
+ ],
+ "steps": [
+  {
+   "title": "Whisk the dressing",
+   "text": "Whisk 1 tbsp fish sauce, 2 tbsp rice vinegar and 1 tbsp sugar until dissolved. Add 1 sliced chilli.",
+   "img": "02"
+  },
+  {
+   "title": "Start the quick pickle",
+   "text": "Julienne 2 carrots, thinly slice 3 baby cucumbers and toss them in the dressing for 1 minute.",
+   "img": "03"
+  },
+  {
+   "title": "Add the crisp vegetables",
+   "text": "Trim and chop 50 g green beans. Deseed and slice 1 long red pepper; toss both into the bowl.",
+   "img": "04"
+  },
+  {
+   "title": "Chop mango + herbs",
+   "text": "Dice 300 g mango. Finely shred 10 g mint, 10 g Thai basil and 10 g coriander.",
+   "img": "05"
+  },
+  {
+   "title": "Shred the romaine",
+   "text": "Wash 1 romaine lettuce, stack the leaves and slice the bundle into thin ribbons.",
+   "img": "06"
+  },
+  {
+   "title": "Fold in the fresh ingredients",
+   "text": "Add mango, herbs, romaine and 150 g cooked prawns or fried tofu to the pickled vegetables.",
+   "img": "07"
+  },
+  {
+   "title": "Finish with lime + peanuts",
+   "text": "Roughly chop 30 g roasted peanuts. Quarter 1 lime and keep it ready for serving.",
+   "img": "08"
+  },
+  {
+   "title": "Plate the salad",
+   "text": "Divide the salad between 4 bowls. Drizzle with lime or sriracha if you like.",
+   "img": "09"
+  },
+  {
+   "title": "Serve while crisp",
+   "text": "Scatter with peanuts and serve immediately, or chill the components separately for make-ahead lunches.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://theweek.com/culture-life/food-drink/herby-mango-salad-recipe"
+  }
+ ]
+}

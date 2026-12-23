@@ -1,0 +1,86 @@
+{
+ "slug": "harissa-shakshuka",
+ "title": "Harissa Shakshuka",
+ "country": "Tunisia",
+ "order": 72,
+ "lede": "A warm skillet of eggs in harissa-spiced tomato sauce, ready for bread and a shared brunch.",
+ "servings": "3",
+ "prepTime": "15 min",
+ "cookTime": "40 min",
+ "ingredients": [
+  "6 large eggs",
+  "2 tablespoons olive oil",
+  "1 medium yellow onion, diced",
+  "1 red bell pepper, seeded and diced",
+  "3 garlic cloves, minced",
+  "1 tablespoon tomato paste",
+  "1 tablespoon harissa paste",
+  "1 teaspoon ground cumin",
+  "1 teaspoon sweet paprika",
+  "800 g canned chopped tomatoes, with juices",
+  "1/2 teaspoon fine salt",
+  "2 tablespoons chopped flat-leaf parsley",
+  "6 baguette slices, for serving"
+ ],
+ "steps": [
+  {
+   "title": "Chop the vegetables",
+   "text": "Dice 1 yellow onion and 1 seeded red bell pepper; mince 3 garlic cloves. Chop 2 tablespoons parsley and reserve it for the finish.",
+   "img": "02"
+  },
+  {
+   "title": "Soften the onion and pepper",
+   "text": "Heat 2 tablespoons olive oil in the 30 cm braiser over medium heat. Cook the diced onion and pepper for 8–10 minutes, stirring, until soft.",
+   "img": "03"
+  },
+  {
+   "title": "Bloom the harissa and spices",
+   "text": "Add the 3 minced garlic cloves, 1 tablespoon tomato paste, 1 tablespoon harissa, 1 teaspoon cumin and 1 teaspoon sweet paprika. Stir over medium-low heat for 1 minute.",
+   "img": "04"
+  },
+  {
+   "title": "Reduce the tomato sauce",
+   "text": "Add 800 g canned chopped tomatoes with their juices and 1/2 teaspoon fine salt. Simmer uncovered over medium-low heat for 18–22 minutes, stirring, until thick enough to hold a shallow well.",
+   "img": "05"
+  },
+  {
+   "title": "Make six wells",
+   "text": "Turn the heat to low. Use the back of a spoon to make 6 evenly spaced shallow wells in the thick sauce.",
+   "img": "06"
+  },
+  {
+   "title": "Add six eggs",
+   "text": "Crack 6 large eggs individually into a small bowl, then gently slide one into each well, keeping the yolks intact.",
+   "img": "07"
+  },
+  {
+   "title": "Cover and poach gently",
+   "text": "Cover and cook over low heat for 6–9 minutes, checking until the whites are completely opaque and set. Cook longer for firmer yolks.",
+   "img": "08"
+  },
+  {
+   "title": "Finish with parsley",
+   "text": "Remove from the heat and scatter 2 tablespoons chopped flat-leaf parsley over the six eggs and sauce.",
+   "img": "09"
+  },
+  {
+   "title": "Serve straight away",
+   "text": "Divide the eggs and sauce between 3 plates, allowing 2 eggs and 2 baguette slices per person. Serve immediately.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Our Tunisian Table — Ojja",
+   "url": "https://www.ourtunisiantable.com/home/2017/1/8/ojja-shakshuka-recipe"
+  },
+  {
+   "name": "Food Network UK — Shakshuka",
+   "url": "https://foodnetwork.co.uk/recipes/shakshuka"
+  },
+  {
+   "name": "Good Food — Shakshuka",
+   "url": "https://www.bbcgoodfood.com/recipes/shakshuka"
+  }
+ ]
+}

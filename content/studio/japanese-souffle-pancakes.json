@@ -1,0 +1,88 @@
+{
+ "slug": "japanese-souffle-pancakes",
+ "title": "Japanese Soufflé Pancakes",
+ "country": "Japan",
+ "order": 21,
+ "lede": "Tall, jiggly Japanese café-style pancakes with golden tops and a cloud-soft center.",
+ "servings": "6 pancakes",
+ "prepTime": "20 min",
+ "cookTime": "25 min",
+ "ingredients": [
+  "4 large eggs, separated",
+  "43 g warm water",
+  "28 g unsalted butter, melted",
+  "2 teaspoons vanilla extract",
+  "60 g cake flour",
+  "1 1/4 teaspoons baking powder",
+  "3/8 teaspoon fine salt",
+  "1/4 teaspoon cream of tartar",
+  "37 g granulated sugar",
+  "1 teaspoon neutral oil",
+  "120 ml heavy cream",
+  "2 tablespoons confectioners' sugar, divided",
+  "150 g mixed berries",
+  "4 tablespoons maple syrup"
+ ],
+ "steps": [
+  {
+   "title": "Separate the eggs",
+   "text": "Separate 4 eggs into two clean bowls. Keep every trace of yolk out of the whites.",
+   "img": "02"
+  },
+  {
+   "title": "Whisk the yolk base",
+   "text": "Whisk the yolks with 43 g warm water, 28 g melted butter and 2 tsp vanilla.",
+   "img": "03"
+  },
+  {
+   "title": "Sift in flour + baking powder",
+   "text": "Sift in 60 g cake flour and 1 1/4 tsp baking powder. Whisk just until mostly smooth.",
+   "img": "04"
+  },
+  {
+   "title": "Whip to stiff peaks",
+   "text": "Beat the whites foamy. Add salt and cream of tartar, then slowly beat in 37 g sugar to stiff peaks.",
+   "img": "05"
+  },
+  {
+   "title": "Fold without deflating",
+   "text": "Whisk 1/2 cup meringue into the yolk base, then gently fold in the rest in 3 additions.",
+   "img": "06"
+  },
+  {
+   "title": "Prepare the ring molds",
+   "text": "Heat a lidded nonstick skillet on very low. Line and lightly grease three 3 1/2-inch rings.",
+   "img": "07"
+  },
+  {
+   "title": "Fill the rings",
+   "text": "Spoon about 1/2 cup airy batter into each ring, filling them roughly three-quarters full.",
+   "img": "08"
+  },
+  {
+   "title": "Cook low and covered",
+   "text": "Cover and cook over very low heat for 5–8 min, until tall and jiggly but not wavy.",
+   "img": "09"
+  },
+  {
+   "title": "Flip, then finish",
+   "text": "Carefully flip each pancake with its ring. Cover and cook 2–3 min until springy and set.",
+   "img": "10"
+  },
+  {
+   "title": "Serve immediately",
+   "text": "Top with whipped cream, berries, confectioners' sugar and maple syrup. Cut one open while warm.",
+   "img": "11"
+  }
+ ],
+ "sources": [
+  {
+   "name": "King Arthur Baking",
+   "url": "https://www.kingarthurbaking.com/recipes/japanese-souffle-pancakes-recipe"
+  },
+  {
+   "name": "Just One Cookbook",
+   "url": "https://www.justonecookbook.com/souffle-pancake/"
+  }
+ ]
+}

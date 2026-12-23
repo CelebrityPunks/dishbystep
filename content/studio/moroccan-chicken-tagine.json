@@ -1,0 +1,86 @@
+{
+ "slug": "moroccan-chicken-tagine",
+ "title": "Moroccan Chicken Tagine",
+ "country": "Morocco",
+ "order": 61,
+ "lede": "Tender golden chicken, jammy saffron onions, briny olives and preserved lemon—the Moroccan family-table tagine built for tearing and dipping.",
+ "servings": "4–6 servings",
+ "prepTime": "25 min + 30 min rest",
+ "cookTime": "1 hr 25 min",
+ "ingredients": [
+  "6 bone-in, skin-on chicken thighs, about 3 pounds total",
+  "3 medium yellow onions, thinly sliced",
+  "4 garlic cloves, finely minced",
+  "3 tablespoons extra-virgin olive oil, divided",
+  "1 1/2 cups low-sodium chicken stock, divided",
+  "1 teaspoon ground turmeric",
+  "1 teaspoon ground ginger",
+  "1 teaspoon ground coriander",
+  "1/4 teaspoon saffron threads",
+  "1 teaspoon kosher salt",
+  "1/2 teaspoon freshly ground black pepper",
+  "1/4 cup chopped flat-leaf parsley, divided",
+  "1/4 cup chopped cilantro, divided",
+  "2 preserved lemons",
+  "1 cup pitted green olives, about 6 ounces",
+  "2 tablespoons unsalted butter",
+  "1 small round Moroccan khobz or crusty bread, for serving"
+ ],
+ "steps": [
+  {
+   "title": "Prep the flavor base",
+   "text": "Slice 3 onions, mince 4 garlic cloves and chop the herbs; bloom 1/4 teaspoon saffron in 2 tablespoons warm stock for 5 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Season every thigh",
+   "text": "Coat 6 chicken thighs with 1 tablespoon oil, garlic, saffron stock, turmeric, ginger, coriander, salt, pepper and half the herbs; rest 30 minutes.",
+   "img": "03"
+  },
+  {
+   "title": "Brown in two batches",
+   "text": "Heat the remaining 2 tablespoons oil; brown the 6 thighs in two batches for 10–12 minutes total, then transfer to a plate.",
+   "img": "04"
+  },
+  {
+   "title": "Let the onions go soft",
+   "text": "Add all 3 sliced onions to the chicken fond; cover and cook for 10 minutes until translucent and lightly golden.",
+   "img": "05"
+  },
+  {
+   "title": "Simmer low + slow",
+   "text": "Return the 6 thighs and add the remaining stock; cover and simmer on low for 35–40 minutes, until the thighs reach at least 175°F.",
+   "img": "06"
+  },
+  {
+   "title": "Concentrate the sauce",
+   "text": "Transfer the chicken to a clean plate; simmer the onion sauce uncovered for 10–15 minutes until thick enough to leave a brief spoon trail.",
+   "img": "07"
+  },
+  {
+   "title": "Add the salty-bright finish",
+   "text": "Discard the lemon flesh and slice the rinds; simmer both preserved-lemon rinds, 1 cup olives, 2 tablespoons butter and remaining herbs for 6 minutes.",
+   "img": "08"
+  },
+  {
+   "title": "Glaze the chicken",
+   "text": "Return all 6 thighs and spoon over the thick sauce; warm for 5 minutes, keeping every thigh at or above 175°F.",
+   "img": "09"
+  },
+  {
+   "title": "Set it in the middle",
+   "text": "Serve the 6 thighs with every spoonful of onion sauce, olives and preserved lemon; tear the khobz and dip while hot.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "My Moroccan Food — Chicken Mkalli",
+   "url": "https://www.mymoroccanfood.com/home/chicken-preserved-lemon-and-olives-tagine-chicken-mkalli"
+  },
+  {
+   "name": "Saveur via Oui, Chef — Chicken Tagine with Olives and Lemons",
+   "url": "https://www.ouichefnetwork.com/2013/02/chicken-tagine-with-olives-and-lemons.html"
+  }
+ ]
+}

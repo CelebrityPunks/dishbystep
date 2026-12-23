@@ -1,0 +1,83 @@
+{
+ "slug": "haitian-griot-pikliz",
+ "title": "Haitian Griot with Pikliz",
+ "country": "Haiti",
+ "order": 8,
+ "lede": "Twice-cooked citrus-marinated pork with crisp edges, fiery pickled cabbage and fresh Haitian epis.",
+ "servings": "4",
+ "prepTime": "35 min + 3 day pickle",
+ "cookTime": "1 hr 30 min",
+ "ingredients": [
+  "2 pounds boneless pork shoulder, cut into 2-inch cubes",
+  "1 cup chopped parsley",
+  "1 green bell pepper, chopped",
+  "1 red bell pepper, chopped",
+  "8 garlic cloves",
+  "8 sprigs fresh thyme, leaves only",
+  "4 scallions, chopped",
+  "2 celery stalks, chopped",
+  "1/4 cup olive oil",
+  "2 tablespoons lime juice",
+  "2 tablespoons white vinegar",
+  "2 teaspoons kosher salt",
+  "2 cups thinly sliced green cabbage",
+  "1 large carrot, grated",
+  "1/2 cup thinly sliced shallots",
+  "6 Scotch bonnet or habanero peppers",
+  "1/4 cup fresh lime juice",
+  "White vinegar, to cover",
+  "Vegetable oil, for frying"
+ ],
+ "steps": [
+  {
+   "title": "Build the pikliz",
+   "text": "Combine 2 cups cabbage, 1 grated carrot, 1/2 cup shallots and 1 tsp salt in a bowl.",
+   "img": "02"
+  },
+  {
+   "title": "Add heat + vinegar",
+   "text": "Add 6 quartered Scotch bonnets, thyme, 8 cloves and 1/4 cup lime juice; cover with vinegar.",
+   "img": "03"
+  },
+  {
+   "title": "Blend the epis",
+   "text": "Pulse parsley, peppers, garlic, thyme, scallions, celery, 1/4 cup oil, lime, vinegar and 2 tsp salt.",
+   "img": "04"
+  },
+  {
+   "title": "Marinate the pork",
+   "text": "Coat 2 lb pork cubes with the epis. Cover and refrigerate overnight, up to 24 hours.",
+   "img": "05"
+  },
+  {
+   "title": "Braise until tender",
+   "text": "Transfer pork and marinade to a pot. Add water to barely cover; simmer 45–60 min until tender.",
+   "img": "06"
+  },
+  {
+   "title": "Dry the pork",
+   "text": "Lift out the tender pork and pat it dry. Reserve the cooking liquid for another use.",
+   "img": "07"
+  },
+  {
+   "title": "Fry until crisp",
+   "text": "Heat 2 inches oil to 350°F. Fry pork in batches for 3–5 min until deeply golden and crisp.",
+   "img": "08"
+  },
+  {
+   "title": "Rest the pikliz",
+   "text": "Pack the pikliz into a jar, keep it covered with vinegar and refrigerate at least 3 days.",
+   "img": "09"
+  },
+  {
+   "title": "Plate and serve",
+   "text": "Pile crisp griot on a platter and spoon fiery pikliz over the top. Serve hot.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.wineenthusiast.com/recipe/haitian-griot/"
+  }
+ ]
+}

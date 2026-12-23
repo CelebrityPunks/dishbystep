@@ -1,0 +1,80 @@
+{
+ "slug": "classic-shrimp-scampi",
+ "title": "Classic Shrimp Scampi",
+ "country": "United States",
+ "order": 36,
+ "lede": "Tender shrimp, lemon-garlic butter and warm crusty bread—the restaurant-night dinner that comes together in one skillet at home.",
+ "servings": "4 servings",
+ "prepTime": "35 min",
+ "cookTime": "15 min",
+ "ingredients": [
+  "2 garlic cloves, finely grated",
+  "2 garlic cloves, thinly sliced",
+  "1 teaspoon kosher salt",
+  "3 tablespoons extra-virgin olive oil, divided",
+  "1 pound large shrimp, peeled and deveined",
+  "1/4 teaspoon crushed red pepper flakes",
+  "1/4 cup dry white wine",
+  "1 tablespoon fresh lemon juice",
+  "1/4 cup unsalted butter",
+  "3 tablespoons chopped fresh parsley",
+  "1 loaf warm crusty bread, sliced for serving"
+ ],
+ "steps": [
+  {
+   "title": "Give the shrimp a head start",
+   "text": "Mix 2 grated garlic cloves, 1 tsp salt and 1 tbsp olive oil with 1 lb shrimp; chill 30 min.",
+   "img": "02"
+  },
+  {
+   "title": "Sear, then pull them early",
+   "text": "Heat the remaining 2 tbsp oil; sear shrimp in 2 batches for about 1 min per side, then remove.",
+   "img": "03"
+  },
+  {
+   "title": "Wake up the garlic",
+   "text": "Cook 2 sliced garlic cloves with 1/4 tsp red pepper flakes for about 1 min, until fragrant.",
+   "img": "04"
+  },
+  {
+   "title": "Build the bright base",
+   "text": "Add 1/4 cup white wine and 1 tbsp lemon juice; simmer about 2 min until reduced by half.",
+   "img": "05"
+  },
+  {
+   "title": "Whisk in the butter",
+   "text": "Whisk in 1/4 cup butter, 1 tbsp at a time, for about 5 min until the sauce is glossy.",
+   "img": "06"
+  },
+  {
+   "title": "Bring the shrimp back",
+   "text": "Return the shrimp and juices; cook about 2 min until opaque and just cooked through.",
+   "img": "07"
+  },
+  {
+   "title": "Finish with parsley",
+   "text": "Stir in 3 tbsp chopped parsley and keep every shrimp coated in the lemon-garlic butter.",
+   "img": "08"
+  },
+  {
+   "title": "Warm the bread",
+   "text": "Warm 1 loaf crusty bread and slice it thick; this is for dipping into every drop of sauce.",
+   "img": "09"
+  },
+  {
+   "title": "Bring the bread to the skillet",
+   "text": "Transfer the shrimp and sauce to a platter; serve immediately with warm bread, lemon and parsley.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Bon Appétit — Shrimp Scampi With Garlic Marinade",
+   "url": "https://www.bonappetit.com/recipe/shrimp-scampi"
+  },
+  {
+   "name": "Delish — Best Shrimp Scampi Recipe",
+   "url": "https://www.delish.com/cooking/recipe-ideas/a37612604/shrimp-scampi-recipe/"
+  }
+ ]
+}

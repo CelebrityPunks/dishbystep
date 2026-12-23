@@ -1,0 +1,73 @@
+{
+ "slug": "argentine-beef-empanadas",
+ "title": "Argentine Beef Empanadas",
+ "country": "Argentina",
+ "order": 3,
+ "lede": "Golden baked empanadas filled with paprika-spiced beef, onion, egg and green olives.",
+ "servings": "6",
+ "prepTime": "45 min",
+ "cookTime": "25 min",
+ "ingredients": [
+  "3 cups all-purpose flour",
+  "1 teaspoon kosher salt, plus more for the filling",
+  "1/2 cup chilled unsalted butter or rendered beef fat, cubed",
+  "3/4 cup warm water",
+  "1 pound ground beef",
+  "2 medium yellow onions, finely diced",
+  "1 tablespoon sweet paprika",
+  "1 teaspoon ground cumin",
+  "1/2 teaspoon crushed red pepper",
+  "1/2 teaspoon black pepper",
+  "2 hard-boiled eggs, chopped",
+  "1/2 cup pitted green olives, sliced",
+  "1 large egg beaten with 1 tablespoon water"
+ ],
+ "steps": [
+  {
+   "title": "Mix and rest the dough",
+   "text": "Mix 3 cups flour, 1 tsp salt, 1/2 cup butter and 3/4 cup warm water. Knead briefly; rest 30 min.",
+   "img": "02"
+  },
+  {
+   "title": "Cook the beef filling",
+   "text": "Brown 1 lb beef with 2 diced onions, 1 tbsp paprika, 1 tsp cumin, red pepper, salt and black pepper. Cook until the onions are soft and the beef is no longer pink, then cool completely.",
+   "img": "03"
+  },
+  {
+   "title": "Add the egg and olives",
+   "text": "Fold 2 chopped hard-boiled eggs and 1/2 cup sliced green olives into the cooled beef filling.",
+   "img": "04"
+  },
+  {
+   "title": "Roll and cut the dough",
+   "text": "Roll the rested dough 1/8 inch thick. Cut twelve 5-inch rounds, rerolling the scraps once.",
+   "img": "05"
+  },
+  {
+   "title": "Portion the filling",
+   "text": "Place 2 tablespoons of completely cooled filling in the center of each dough round.",
+   "img": "06"
+  },
+  {
+   "title": "Fold, seal and crimp",
+   "text": "Fold each round into a half-moon. Press out air, seal firmly and form the traditional rope-like crimp.",
+   "img": "07"
+  },
+  {
+   "title": "Brush with egg wash",
+   "text": "Arrange on a parchment-lined tray. Brush with 1 egg beaten with 1 tbsp water.",
+   "img": "08"
+  },
+  {
+   "title": "Bake until deeply golden",
+   "text": "Bake at 400°F for 20–25 minutes, rotating the tray once, until the crust is deeply golden.",
+   "img": "09"
+  },
+  {
+   "title": "Rest briefly and serve",
+   "text": "Rest the baked empanadas for 5 minutes, then serve warm.",
+   "img": "10"
+  }
+ ],
+ "sources": []
+}

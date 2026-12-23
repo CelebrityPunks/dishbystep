@@ -1,0 +1,84 @@
+{
+ "slug": "classic-fudgy-brownies",
+ "title": "Classic Fudgy Brownies",
+ "country": "United States",
+ "order": 73,
+ "lede": "Shiny on top, chewy at the edges and unapologetically fudgy in the middle—the homemade brownie everyone hopes is on the plate.",
+ "servings": "24 two-inch brownies",
+ "prepTime": "15 min",
+ "cookTime": "28–32 min + cooling",
+ "ingredients": [
+  "4 large eggs",
+  "1 1/4 cups (106 g) Dutch-process cocoa",
+  "1 teaspoon table salt",
+  "1 teaspoon baking powder",
+  "1 teaspoon instant espresso powder",
+  "1 tablespoon vanilla extract",
+  "1 cup (227 g) unsalted butter",
+  "2 1/4 cups (447 g) granulated sugar",
+  "1 1/2 cups (180 g) all-purpose flour",
+  "2 cups (340 g) semisweet chocolate chips",
+  "Nonstick cooking spray, for the pan"
+ ],
+ "steps": [
+  {
+   "title": "Prepare the pan",
+   "text": "Heat the oven to 350°F. Line a light 9-by-13-inch metal pan with parchment and lightly coat with nonstick spray.",
+   "img": "02"
+  },
+  {
+   "title": "Beat the cocoa mixture",
+   "text": "Beat 4 eggs, 1 1/4 cups cocoa, 1 teaspoon each salt, baking powder and espresso powder, plus 1 tablespoon vanilla, for 1 minute.",
+   "img": "03"
+  },
+  {
+   "title": "Heat the butter and sugar",
+   "text": "Heat 1 cup butter and 2 1/4 cups sugar over medium-low for 3–4 minutes, stirring, until hot and glossy but not bubbling.",
+   "img": "04"
+  },
+  {
+   "title": "Make the glossy base",
+   "text": "Pour the hot butter-sugar mixture into the cocoa-egg mixture and stir until completely smooth and uniformly dark.",
+   "img": "05"
+  },
+  {
+   "title": "Fold in flour and chips",
+   "text": "Fold in 1 1/2 cups flour and 2 cups semisweet chocolate chips just until no dry flour remains; do not overmix.",
+   "img": "06"
+  },
+  {
+   "title": "Spread the batter evenly",
+   "text": "Scrape the thick batter into the prepared pan and spread it into one even layer, pushing it fully into the corners.",
+   "img": "07"
+  },
+  {
+   "title": "Bake for moist crumbs",
+   "text": "Bake at 350°F for 28–32 minutes, until the edges are set and a center tester shows moist crumbs but no raw batter.",
+   "img": "08"
+  },
+  {
+   "title": "Cool, then cut cleanly",
+   "text": "Cool in the pan for at least 1 hour. Lift out the slab and use a hot, dry knife to cut 24 two-inch brownies.",
+   "img": "09"
+  },
+  {
+   "title": "Break into the fudgy center",
+   "text": "Serve once completely cool for the cleanest slices, shiny tops and dense fudgy centers.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "King Arthur Baking — Fudge Brownies",
+   "url": "https://www.kingarthurbaking.com/recipes/fudge-brownies-recipe"
+  },
+  {
+   "name": "King Arthur Baking — Types of brownies: fudgy, chewy, and cakey explained",
+   "url": "https://www.kingarthurbaking.com/blog/2025/05/21/types-of-brownies"
+  },
+  {
+   "name": "Bon Appétit — Fudgy Brownies",
+   "url": "https://www.bonappetit.com/recipe/fudgy-brownies"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "chicken-kyiv",
+ "title": "Classic Chicken Kyiv",
+ "country": "Ukraine",
+ "order": 67,
+ "lede": "Cut through the crisp golden crust and the garlic-herb butter pours out—Chicken Kyiv is the restaurant classic worth mastering at home.",
+ "servings": "4 servings",
+ "prepTime": "35 min + chilling",
+ "cookTime": "25 min",
+ "ingredients": [
+  "8 tablespoons unsalted butter, softened",
+  "4 garlic cloves, finely grated",
+  "1/4 cup finely chopped flat-leaf parsley",
+  "2 tablespoons finely chopped fresh dill",
+  "1 teaspoon finely grated lemon zest",
+  "1 tablespoon fresh lemon juice",
+  "1 1/2 teaspoons kosher salt, divided",
+  "3/4 teaspoon freshly ground black pepper, divided",
+  "4 boneless, skinless chicken breasts, 7 to 8 ounces each",
+  "1 cup all-purpose flour",
+  "3 large eggs",
+  "2 cups panko breadcrumbs",
+  "1/2 teaspoon sweet paprika",
+  "1 cup neutral oil, for shallow frying",
+  "1 lemon, cut into 4 wedges, for serving"
+ ],
+ "steps": [
+  {
+   "title": "Freeze four butter logs",
+   "text": "Mix 8 tablespoons butter with 4 garlic cloves, parsley, dill, lemon zest, juice, 1/2 teaspoon salt and 1/4 teaspoon pepper; shape 4 logs and freeze 20 minutes.",
+   "img": "02"
+  },
+  {
+   "title": "Butterfly + pound evenly",
+   "text": "Butterfly all 4 chicken breasts and pound between parchment to an even 1/4-inch thickness; season with the remaining salt and pepper.",
+   "img": "03"
+  },
+  {
+   "title": "Seal in the cold butter",
+   "text": "Place one frozen butter log on each breast; fold in the sides and roll tightly into 4 sealed parcels, then chill seam-side down for 15 minutes.",
+   "img": "04"
+  },
+  {
+   "title": "Double-coat the parcels",
+   "text": "Coat each parcel in 1 cup flour, 3 beaten eggs and 2 cups paprika panko; repeat the egg and panko for a second leak-resistant crust.",
+   "img": "05"
+  },
+  {
+   "title": "Chill before frying",
+   "text": "Place all 4 breaded parcels seam-side down on a rack and refrigerate uncovered for 30 minutes so the coating sets and the butter firms again.",
+   "img": "06"
+  },
+  {
+   "title": "Fry in two batches",
+   "text": "Heat the oven to 400°F and 1 cup oil to 350°F; shallow-fry the Kyivs in two batches for 2–3 minutes per side until evenly golden.",
+   "img": "07"
+  },
+  {
+   "title": "Finish gently in the oven",
+   "text": "Transfer all 4 browned Kyivs to a clean rack over a sheet pan; bake for 12–15 minutes until the chicken reaches 165°F in the center.",
+   "img": "08"
+  },
+  {
+   "title": "Keep the crust uncovered",
+   "text": "Rest the 4 Kyivs uncovered on the rack for 5 minutes so the juices settle while the crust stays crisp; do not cover them.",
+   "img": "09"
+  },
+  {
+   "title": "Make the first cut",
+   "text": "Serve all 4 Kyivs immediately with lemon wedges; cut one open at the table to release the molten garlic-herb butter.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ukraine.ua — Ukrainian Cuisine",
+   "url": "https://ukraine.ua/explore/ukrainian-cuisine/"
+  },
+  {
+   "name": "Tom Kerridge — Classic Chicken Kyiv",
+   "url": "https://tomkerridge.com/recipes/classic-chicken-kyiv/"
+  },
+  {
+   "name": "The Kitchn — Chicken Kyiv",
+   "url": "https://www.thekitchn.com/chicken-kiev-recipe-23212905"
+  }
+ ]
+}

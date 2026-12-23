@@ -1,0 +1,86 @@
+{
+ "slug": "chicken-pot-pie",
+ "title": "Chicken Pot Pie",
+ "country": "United States",
+ "order": 27,
+ "lede": "A golden, flaky comfort pie with creamy chicken and vegetables in a rich thyme-milk sauce.",
+ "servings": "4",
+ "prepTime": "25 min",
+ "cookTime": "45 min",
+ "ingredients": [
+  "1 1/2 lb boneless chicken breast or thigh",
+  "3 tbsp unsalted butter",
+  "1 medium onion, diced",
+  "2 carrots, diced",
+  "2 celery stalks, diced",
+  "2 tsp chopped fresh parsley",
+  "3 tbsp all-purpose flour",
+  "2 cups chicken broth",
+  "1 cup whole milk",
+  "2 tsp lemon juice",
+  "1 tsp dried thyme",
+  "1 tsp kosher salt",
+  "1/2 tsp black pepper",
+  "1 cup frozen peas",
+  "2 tbsp chopped parsley",
+  "2 refrigerated pie crusts",
+  "1 egg, beaten + 1 tbsp milk"
+ ],
+ "steps": [
+  {
+   "title": "Season the chicken",
+   "text": "Season diced chicken with 1 tsp salt and 1/2 tsp black pepper.",
+   "img": "02"
+  },
+  {
+   "title": "Dice onion, carrot and celery",
+   "text": "Dice 1 onion, 2 carrots, and 2 celery stalks to match the mise en place size.",
+   "img": "03"
+  },
+  {
+   "title": "Sear the chicken pieces",
+   "text": "Brown the chicken in butter for 2–3 minutes, then set aside.",
+   "img": "04"
+  },
+  {
+   "title": "Cook the vegetables",
+   "text": "Sauté the vegetables until soft, about 4 minutes, and keep them in the skillet.",
+   "img": "05"
+  },
+  {
+   "title": "Make a roux",
+   "text": "Add flour, whisk into the butter and cook 1 minute until thickened.",
+   "img": "06"
+  },
+  {
+   "title": "Add broth and milk",
+   "text": "Add 2 cups broth and 1 cup milk; stir while it simmers for 4 minutes.",
+   "img": "07"
+  },
+  {
+   "title": "Finish the filling",
+   "text": "Return chicken, add peas, thyme and parsley. Simmer until thick and glossy.",
+   "img": "08"
+  },
+  {
+   "title": "Roll and line the crust",
+   "text": "Roll one pie crust evenly and line the pie dish while keeping 1 cm edge overhang.",
+   "img": "09"
+  },
+  {
+   "title": "Top with second crust",
+   "text": "Fill the pie, top with second crust, then brush egg wash on the rim and crimp edges.",
+   "img": "10"
+  },
+  {
+   "title": "Serve and enjoy",
+   "text": "Bake 35–40 minutes, cool 8 minutes, then cut into wide portions.",
+   "img": "11"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.americastestkitchen.com/recipes/1056-chicken-and-dumplings?utm_source=chatgpt"
+  }
+ ]
+}

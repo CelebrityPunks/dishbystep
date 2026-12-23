@@ -1,0 +1,87 @@
+{
+ "slug": "baked-ziti",
+ "title": "Baked Ziti",
+ "country": "United States",
+ "order": 66,
+ "lede": "Saucy ziti, creamy ricotta pockets and a blanket of bubbling mozzarella—the kind of family dinner that makes everyone hover near the oven.",
+ "servings": "8 servings",
+ "prepTime": "25 min",
+ "cookTime": "50 min",
+ "ingredients": [
+  "1 pound ziti",
+  "4 quarts water, for the pasta",
+  "2 tablespoons kosher salt, for the pasta water",
+  "1 teaspoon olive oil, for the baking dish",
+  "2 tablespoons extra-virgin olive oil, for the sauce",
+  "1 medium yellow onion, finely diced",
+  "4 garlic cloves, minced",
+  "1 pound Italian sausage, casings removed",
+  "1 28-ounce can crushed tomatoes",
+  "1 teaspoon dried oregano",
+  "1/2 teaspoon crushed red pepper flakes",
+  "1 1/2 teaspoons kosher salt, divided",
+  "1/4 teaspoon freshly ground black pepper",
+  "15 ounces whole-milk ricotta",
+  "1 large egg",
+  "1/2 cup finely grated Parmesan",
+  "1 pound low-moisture mozzarella, divided",
+  "2 tablespoons fresh parsley, chopped"
+ ],
+ "steps": [
+  {
+   "title": "Build the sausage sauce",
+   "text": "Heat the oven to 400°F. Cook 1 diced onion in 2 tbsp olive oil for 5–6 min; add 4 garlic cloves for 30 sec. Brown 1 lb sausage for 6–8 min, then simmer with 28 oz tomatoes, oregano, red pepper, 1 tsp salt + black pepper for 20 min. Cool 1 cup sauce.",
+   "img": "02"
+  },
+  {
+   "title": "Boil the ziti just shy",
+   "text": "Boil 1 lb ziti in 4 qt water seasoned with 2 tbsp kosher salt for 2 min shy of al dente; drain and cool 5 min.",
+   "img": "03"
+  },
+  {
+   "title": "Make the ricotta pockets",
+   "text": "Stir 15 oz ricotta, 1 egg, 1/2 cup Parmesan, 2 tbsp parsley and the remaining 1/2 tsp kosher salt until just combined.",
+   "img": "04"
+  },
+  {
+   "title": "Fold everything together",
+   "text": "Fold the cooled ziti with the cooled 1 cup sauce, the ricotta mixture and 1/2 lb cubed mozzarella, leaving soft cheese pockets throughout.",
+   "img": "05"
+  },
+  {
+   "title": "Layer the first half",
+   "text": "Brush a 9-by-13-inch dish with 1 tsp olive oil. Add half the coated ziti, 1 cup sauce and 1/4 lb shredded mozzarella.",
+   "img": "06"
+  },
+  {
+   "title": "Finish the assembly",
+   "text": "Add the remaining ziti, remaining sauce and remaining 1/4 lb shredded mozzarella. Cover tightly with foil.",
+   "img": "07"
+  },
+  {
+   "title": "Bake until bubbling",
+   "text": "Bake covered at 400°F for 20 min, then uncover and bake 10–15 min more until the mozzarella is melted, blistered and bubbling.",
+   "img": "08"
+  },
+  {
+   "title": "Let the layers settle",
+   "text": "Rest the baked ziti for 10 min so the sauce settles and the cheese stays stretchy instead of sliding off.",
+   "img": "09"
+  },
+  {
+   "title": "Pull out a generous piece",
+   "text": "Finish with 2 tbsp parsley and cut into 8 portions while the mozzarella is still stretchy. Serve hot with every saucy tube and ricotta pocket showing.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Food Network Kitchen — Baked Ziti",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/baked-ziti-recipe-2040303"
+  },
+  {
+   "name": "Food Network — Ree Drummond's Baked Ziti",
+   "url": "https://www.foodnetwork.com/recipes/ree-drummond/baked-ziti-2312399"
+  }
+ ]
+}

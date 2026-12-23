@@ -1,0 +1,75 @@
+{
+ "slug": "spanish-tortilla",
+ "title": "Spanish Tortilla de Patatas",
+ "country": "Spain",
+ "order": 14,
+ "lede": "A thick, golden Spanish potato-and-onion omelette with a soft center, served warm or at room temperature.",
+ "servings": "4",
+ "prepTime": "30 min",
+ "cookTime": "50 min",
+ "ingredients": [
+  "1 large white onion, thinly sliced",
+  "4 tablespoons olive oil",
+  "25 g butter",
+  "400 g waxy potatoes, peeled and thinly sliced",
+  "2 garlic cloves, crushed",
+  "8 large eggs, beaten",
+  "1 handful flat-leaf parsley, chopped",
+  "1/2 teaspoon fine salt, plus more to taste",
+  "Black pepper",
+  "Rustic bread and grated tomato, to serve (optional)"
+ ],
+ "steps": [
+  {
+   "title": "Slice potato + onion",
+   "text": "Thinly slice 400 g waxy potatoes and 1 large white onion.",
+   "img": "02"
+  },
+  {
+   "title": "Soften the onion",
+   "text": "Cook the onion in 4 tbsp olive oil and 25 g butter for about 15 min.",
+   "img": "03"
+  },
+  {
+   "title": "Cook the potatoes",
+   "text": "Add potatoes, cover and cook 15–20 min, stirring until tender and pale golden.",
+   "img": "04"
+  },
+  {
+   "title": "Beat the eggs",
+   "text": "Beat 8 eggs with 2 crushed garlic cloves, parsley, 1/2 tsp salt and pepper.",
+   "img": "05"
+  },
+  {
+   "title": "Combine and rest",
+   "text": "Fold the warm potato-onion mixture into the eggs; rest 5 min.",
+   "img": "06"
+  },
+  {
+   "title": "Cook low and slow",
+   "text": "Return to the skillet; cover and cook gently until the edges set and center wobbles.",
+   "img": "07"
+  },
+  {
+   "title": "Flip and finish",
+   "text": "Slide onto a plate, turn over, then slide back into the skillet to finish.",
+   "img": "08"
+  },
+  {
+   "title": "Rest and slice",
+   "text": "Rest the tortilla, cut into wedges and scatter with chopped parsley.",
+   "img": "09"
+  },
+  {
+   "title": "Serve warm or cool",
+   "text": "Serve with rustic bread and grated tomato, warm or at room temperature.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BBC Good Food",
+   "url": "https://www.bbcgoodfood.com/recipes/spanish-tortilla"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "crispy-buffalo-chicken-wings",
+ "title": "Crispy Buffalo Chicken Wings",
+ "country": "United States",
+ "order": 34,
+ "lede": "Crispy, buttery, spicy wings with a cool blue-cheese dip—the game-night favorite you can make at home without a deep fryer.",
+ "servings": "6",
+ "prepTime": "20 min",
+ "cookTime": "30 min",
+ "ingredients": [
+  "2 pounds chicken wings, flats and drumettes separated",
+  "2 tablespoons neutral oil",
+  "1 teaspoon kosher salt",
+  "1/2 teaspoon freshly ground black pepper",
+  "2/3 cup Frank's RedHot Sauce",
+  "4 tablespoons unsalted butter, melted",
+  "1/2 cup sour cream",
+  "1/4 cup mayonnaise",
+  "1/2 cup crumbled blue cheese",
+  "1 tablespoon whole milk",
+  "1 tablespoon lemon juice",
+  "1/2 teaspoon Worcestershire sauce",
+  "2 scallions, finely chopped",
+  "2 carrots, cut into sticks",
+  "2 celery sticks, cut into sticks"
+ ],
+ "steps": [
+  {
+   "title": "Dry the wings",
+   "text": "Separate 2 pounds wings into flats and drumettes if needed, then pat them very dry.",
+   "img": "02"
+  },
+  {
+   "title": "Season simply",
+   "text": "Toss the wings with 2 tablespoons neutral oil, 1 teaspoon kosher salt and 1/2 teaspoon black pepper.",
+   "img": "03"
+  },
+  {
+   "title": "Give them room",
+   "text": "Arrange the wings in one layer in the air-fryer basket without stacking; cook at 400°F for 12 minutes.",
+   "img": "04"
+  },
+  {
+   "title": "Cook until crackly",
+   "text": "Turn the wings and air-fry 13–18 minutes more, until deeply golden, crisp and cooked through.",
+   "img": "05"
+  },
+  {
+   "title": "Make it buttery",
+   "text": "Whisk 2/3 cup Frank's RedHot Sauce with 4 tablespoons melted butter until smooth and glossy.",
+   "img": "06"
+  },
+  {
+   "title": "Stir the cool dip",
+   "text": "Mix 1/2 cup sour cream, 1/4 cup mayonnaise, 1/2 cup blue cheese, 1 tbsp milk, 1 tbsp lemon, 1/2 tsp Worcestershire and 2 scallions.",
+   "img": "07"
+  },
+  {
+   "title": "Toss while hot",
+   "text": "Transfer the hot wings to the Buffalo sauce and toss until every piece is glossy and coated.",
+   "img": "08"
+  },
+  {
+   "title": "Bring the crunch",
+   "text": "Cut 2 carrots and 2 celery sticks into batons and arrange them with the blue-cheese dip.",
+   "img": "09"
+  },
+  {
+   "title": "Cancel the takeout",
+   "text": "Pile the saucy wings onto the platter and serve immediately while the skin is still crackly.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Kitchn — Crispy Buffalo Chicken Wings",
+   "url": "https://www.thekitchn.com/buffalo-chicken-wings-recipe-23625835"
+  },
+  {
+   "name": "Associated Press — Super Bowl cooks, it can be done: Buffalo wings with less splatter",
+   "url": "https://apnews.com/article/super-bowl-recipe-buffalo-wings-air-fryer-119bf115b43242077944a9ce0ebed078"
+  },
+  {
+   "name": "The Guardian — How to make buffalo chicken wings",
+   "url": "https://www.theguardian.com/food/2026/jun/14/how-to-make-buffalo-chicken-wings-recipe"
+  }
+ ]
+}

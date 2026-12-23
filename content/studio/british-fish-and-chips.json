@@ -1,0 +1,79 @@
+{
+ "slug": "british-fish-and-chips",
+ "title": "British Fish and Chips",
+ "country": "United Kingdom",
+ "order": 12,
+ "lede": "Crisp beer-battered fish with twice-cooked chips, tartare sauce, peas, lemon and malt vinegar.",
+ "servings": "2",
+ "prepTime": "25 min",
+ "cookTime": "30 min",
+ "ingredients": [
+  "About 1 litre sunflower oil, for frying",
+  "2 thick skinless cod or haddock fillets, about 150 g each",
+  "2 large potatoes",
+  "1 teaspoon malt vinegar, plus extra to serve",
+  "75 g self-raising flour, plus extra for dusting",
+  "25 g cornflour",
+  "Small pinch ground turmeric",
+  "125 g cold lager or fizzy water",
+  "4 cornichons, chopped",
+  "1 teaspoon capers, chopped",
+  "1 shallot, chopped",
+  "Handful parsley leaves, chopped",
+  "5 tablespoons mayonnaise",
+  "Mushy peas, lemon and salt, to serve"
+ ],
+ "steps": [
+  {
+   "title": "Cut and soak the chips",
+   "text": "Cut 2 potatoes into thick chips and soak in cold water for 5 min.",
+   "img": "02"
+  },
+  {
+   "title": "Simmer the chips",
+   "text": "Simmer with salt and 1 tsp malt vinegar for 10–12 min; drain and chill.",
+   "img": "03"
+  },
+  {
+   "title": "Mix tartare sauce",
+   "text": "Mix cornichons, 1 tsp capers, shallot, parsley and 5 tbsp mayonnaise.",
+   "img": "04"
+  },
+  {
+   "title": "Make the cold batter",
+   "text": "Mix 75 g flour, 25 g cornflour, turmeric and 125 g cold lager or fizzy water.",
+   "img": "05"
+  },
+  {
+   "title": "First-fry the chips",
+   "text": "Fry the chips at 180°C for 8–10 min until lightly golden; drain.",
+   "img": "06"
+  },
+  {
+   "title": "Coat the fish",
+   "text": "Dust the fish in flour, then coat each fillet in the cold batter.",
+   "img": "07"
+  },
+  {
+   "title": "Fry until golden",
+   "text": "Fry battered fish at 185°C for about 4 min, turning once.",
+   "img": "08"
+  },
+  {
+   "title": "Crisp the chips",
+   "text": "Return chips to the hot oil for 2–3 min; season with salt and vinegar.",
+   "img": "09"
+  },
+  {
+   "title": "Serve the takeaway classic",
+   "text": "Serve with tartare sauce, mushy peas, lemon and extra malt vinegar.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BBC Good Food Middle East",
+   "url": "https://www.bbcgoodfoodme.com/recipes/next-level-fish-chips/"
+  }
+ ]
+}

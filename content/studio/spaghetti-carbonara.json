@@ -1,0 +1,81 @@
+{
+ "slug": "spaghetti-carbonara",
+ "title": "Spaghetti Carbonara",
+ "country": "Italy",
+ "order": 57,
+ "lede": "Glossy spaghetti, salty-crisp guanciale and a peppery Pecorino sauce—the weeknight bowl that makes four ingredients feel like a masterpiece.",
+ "servings": "4 servings",
+ "prepTime": "10 min",
+ "cookTime": "20 min",
+ "ingredients": [
+  "14 ounces spaghetti",
+  "7 ounces guanciale or pancetta, cut into 1/2-inch pieces",
+  "4 large egg yolks",
+  "1 large whole egg",
+  "1 cup finely grated Pecorino Romano, plus more to finish",
+  "2 teaspoons freshly ground black pepper",
+  "2 teaspoons kosher salt, for the pasta water",
+  "1 1/2 cups pasta water, reserved"
+ ],
+ "steps": [
+  {
+   "title": "Boil the spaghetti",
+   "text": "Boil 4 quarts water with 2 tsp kosher salt; cook 14 oz spaghetti 2 min shy of al dente. Reserve 1 1/2 cups water.",
+   "img": "02"
+  },
+  {
+   "title": "Prep the sauce ingredients",
+   "text": "Cut 7 oz guanciale into 1/2-inch pieces; grate 1 cup Pecorino and crack 2 tsp black pepper.",
+   "img": "03"
+  },
+  {
+   "title": "Render until crisp",
+   "text": "Cook 7 oz guanciale over medium-low for 8–10 min until golden and crisp; leave the fat in the skillet.",
+   "img": "04"
+  },
+  {
+   "title": "Bloom the pepper",
+   "text": "Toast 2 tsp black pepper in the warm guanciale fat for 30 sec until fragrant; turn off the heat.",
+   "img": "05"
+  },
+  {
+   "title": "Whisk the silky sauce",
+   "text": "Whisk 4 yolks, 1 whole egg and 1 cup Pecorino; add 1/4 cup warm pasta water until smooth.",
+   "img": "06"
+  },
+  {
+   "title": "Coat the pasta",
+   "text": "Toss drained spaghetti in the skillet with the guanciale fat for 1 min; add 1/2 cup pasta water.",
+   "img": "07"
+  },
+  {
+   "title": "Emulsify off heat",
+   "text": "Add the egg-cheese mixture off heat; toss 1–2 min, adding pasta water 1 tbsp at a time until glossy.",
+   "img": "08"
+  },
+  {
+   "title": "Fold in the crunch",
+   "text": "Fold in the crisp guanciale, saving some for the top; loosen with a splash more pasta water if needed.",
+   "img": "09"
+  },
+  {
+   "title": "Twirl + serve immediately",
+   "text": "Divide between 4 warm bowls; finish with Pecorino, black pepper and reserved guanciale while the sauce is glossy.",
+   "img": "10"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Barilla — Spaghetti alla Carbonara",
+   "url": "https://www.barilla.com/it-it/ricette/tutte/spaghetti-alla-carbonara"
+  },
+  {
+   "name": "Good Food — Ultimate spaghetti carbonara",
+   "url": "https://www.bbcgoodfood.com/recipes/ultimate-spaghetti-carbonara-recipe"
+  },
+  {
+   "name": "Bon Appétit — Simple Spaghetti Carbonara",
+   "url": "https://www.bonappetit.com/recipe/simple-spaghetti-carbonara"
+  }
+ ]
+}

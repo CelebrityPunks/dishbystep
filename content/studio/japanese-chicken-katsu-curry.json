@@ -1,0 +1,87 @@
+{
+ "slug": "japanese-chicken-katsu-curry",
+ "title": "Japanese Chicken Katsu Curry",
+ "country": "Japan",
+ "order": 30,
+ "lede": "Crisp panko chicken, thick Japanese vegetable curry and hot short-grain rice—the comfort plate worth making at home.",
+ "servings": "4 plates",
+ "prepTime": "25 min",
+ "cookTime": "35 min",
+ "ingredients": [
+  "2 cups uncooked Japanese short-grain rice",
+  "2 tablespoons neutral oil, for curry",
+  "2 large yellow onions, sliced into wedges",
+  "2 medium carrots, cut into chunks",
+  "2 medium Yukon Gold potatoes, cut into 1-inch chunks",
+  "4 cups low-sodium chicken stock",
+  "4 ounces Japanese curry roux blocks",
+  "4 boneless skinless chicken cutlets, about 1 1/2 pounds total",
+  "2 teaspoons kosher salt",
+  "1 teaspoon black pepper",
+  "1/2 cup all-purpose flour",
+  "2 large eggs, beaten",
+  "2 cups panko breadcrumbs",
+  "2 cups neutral oil, for shallow-frying",
+  "1/2 cup fukujinzuke pickles, for serving"
+ ],
+ "steps": [
+  {
+   "title": "Cook the rice",
+   "text": "Rinse and cook 2 cups Japanese short-grain rice according to the package; keep it warm.",
+   "img": "02"
+  },
+  {
+   "title": "Prep the curry vegetables",
+   "text": "Slice 2 onions; cut 2 carrots into chunks and 2 potatoes into 1-inch pieces.",
+   "img": "03"
+  },
+  {
+   "title": "Soften the onions",
+   "text": "Cook onions and carrots in 2 tbsp oil for 8 minutes until soft with golden edges.",
+   "img": "04"
+  },
+  {
+   "title": "Simmer until tender",
+   "text": "Add potatoes and 4 cups stock; cover and simmer for 15 minutes.",
+   "img": "05"
+  },
+  {
+   "title": "Dissolve the curry roux",
+   "text": "Turn heat low, add 4 oz curry roux and simmer 5 minutes until thick and glossy.",
+   "img": "06"
+  },
+  {
+   "title": "Flatten and season",
+   "text": "Pound 4 cutlets to 1/2 inch; season with 2 tsp salt and 1 tsp pepper.",
+   "img": "07"
+  },
+  {
+   "title": "Coat in panko",
+   "text": "Dip each cutlet in 1/2 cup flour, 2 beaten eggs, then 2 cups panko.",
+   "img": "08"
+  },
+  {
+   "title": "Fry until deeply golden",
+   "text": "Fry at 350°F for 3–4 minutes per side until the chicken reaches 165°F.",
+   "img": "09"
+  },
+  {
+   "title": "Rest, then slice",
+   "text": "Rest the katsu on a rack for 5 minutes, then slice into 3/4-inch strips.",
+   "img": "10"
+  },
+  {
+   "title": "Plate curry, rice and katsu",
+   "text": "Serve the sliced katsu with hot rice, vegetable curry and 1/2 cup pickles.",
+   "img": "11"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.justonecookbook.com/katsu-curry/"
+  },
+  {
+   "url": "https://www.japanesecooking101.com/katsu-curry-recipe/"
+  }
+ ]
+}
