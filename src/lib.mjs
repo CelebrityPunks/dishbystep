@@ -56,6 +56,12 @@ export function load(){
   }
   for(const f of fs.readdirSync(path.join(root,'content/studio'))){ if(!f.endsWith('.json')) continue;
     const r=JSON.parse(fs.readFileSync(path.join(root,'content/studio',f))); out.set(r.slug,r); }
+  const held=new Map();
+  for(const [slug,f] of Object.entries(JSON.parse(fs.readFileSync(path.join(root,'content/fixes.json'))))){ const r=out.get(slug); if(!r||!f.when||!JSON.stringify(r).includes(f.when)) continue;
+    if(f.hold){out.delete(slug); held.set(slug,f.hold); warn.push(`${slug}: held back, ${f.hold}`); continue}
+    if(f.ingredients){const fix=a=>a.map(i=>i in f.ingredients?f.ingredients[i]:i).filter(Boolean); r.ingredients=fix(r.ingredients); r.groups?.forEach(g=>g.items=fix(g.items))}
+    if(f.steps){if(f.steps.length!==r.steps.length) throw Error(`fixes.json: ${slug} needs ${r.steps.length} steps`); r.steps.forEach((s,i)=>s.text=f.steps[i])}
+    warn.push(`${slug}: repaired from content/fixes.json`);}
   const list=[...out.values()].map(r=>{
     const local=fs.existsSync(path.join(root,'images',r.slug,'00.webp'));
     const base=cfg.museImageBase.replace(/\/$/,'');
@@ -69,7 +75,7 @@ export function load(){
     r.done=doneness(r.ingredients); r.rawEgg=RAW_EGG.has(r.slug);
     r.cslug=slugify(r.country); return r;});
   list.sort((a,b)=>(!!b.photo-!!a.photo)||a.title.localeCompare(b.title));
-  return {list,warn};
+  return {list,warn,held};
 }
 export const TAGS={chicken:/chicken(?! (stock|broth|bouillon|powder))/i,beef:/\bbeef(?! (stock|broth))|steak|brisket|ribeye/i,pork:/pork|bacon|pancetta|guanciale|sausage/i,shrimp:/shrimp|prawn/i,fish:/salmon|\bcod\b|haddock|tuna|white fish|fish fillet/i,eggs:/\beggs?\b(?! noodles?)/i,rice:/\brice\b(?! (vinegar|wine|flour|noodle|paper|cake))/i,pasta:/pasta|spaghetti|fettuccine|penne|ziti|lasagna|linguine|macaroni/i,noodles:/noodles|ramen|udon|vermicelli/i,potatoes:/potato(?! starch)/i,tomatoes:/tomato/i,onions:/\bonions?\b/i,garlic:/garlic/i,mushrooms:/mushroom/i,peppers:/bell pepper|red pepper|green pepper|capsicum/i,cheese:/cheese|mozzarella|cheddar|parmesan|feta|gruy|paneer|halloumi/i,milk:/\bmilk\b(?<!coconut milk)/i,cream:/\bcream\b(?! of)/i,yogurt:/yogh?urt/i,beans:/\bbeans?\b(?! sprout)|chickpea/i,lentils:/lentil|\bdal\b/i,flour:/\bflour\b/i,butter:/butter(?!milk)/i,lemon:/lemon(?!grass)/i,lime:/\blimes?\b/i,ginger:/ginger/i,'soy sauce':/soy sauce/i,'coconut milk':/coconut (milk|cream)/i,cabbage:/cabbage/i,carrots:/carrot/i,spinach:/spinach/i,chocolate:/chocolate|cocoa/i};
 export const tagsOf=r=>Object.keys(TAGS).filter(t=>r.ingredients.some(i=>TAGS[t].test(i)));

@@ -5,7 +5,7 @@ Static recipe site. No dependencies: `node build.mjs` writes `dist/`. `node buil
 ## Settings: `site.config.json`
 - `siteUrl`, `customDomain`: change both once the domain is registered.
 - `emailFormAction`: the form URL from the email provider. Empty hides every sign-up box.
-- `book.checkoutUrl`: Gumroad (or other) product link. Empty hides the book.
+- `bookLinks`: one Gumroad (or other) product link per book, plus `library` for the bundle. Empty hides that book. The build stops if a book is linked while photos are still missing.
 - `museImageBase`: public folder holding `<slug>/01-cover.jpg` etc. Setting it switches on photos for every Muse recipe.
 - `indexRecipesWithoutPhotos`: false keeps photo-less recipes out of Google until they have pictures.
 
@@ -13,8 +13,13 @@ Static recipe site. No dependencies: `node build.mjs` writes `dist/`. `node buil
 - `recipes/<slug>/index.html`: pages the Muse agents publish. The build **reads** them as data; visitors never see them directly.
 - `content/studio/*.json` + `images/`: recipes imported from the local studio with `node tools/import-studio.mjs`.
 
-## The book
-`node tools/make-book.mjs` writes the PDFs to `~/dishbystep-products`. This repo is public: never commit the paid PDF.
+## The books
+`content/books.json` is the shelf: 16 books, and each recipe belongs to at most one. The build stops if a recipe is missing or listed twice.
+- `node tools/make-book.mjs --status`: which books are finished and which still need photos.
+- `SHARP_DIR=... node tools/make-book.mjs`: PDFs and shop covers for finished books, written to `~/dishbystep-products`. This repo is public: never commit the paid PDFs.
+- `... --proof [id]`: a reading copy of an unfinished book, with blanks where photos are missing.
+- `node tools/check-recipes.mjs [book-id]`: finds damaged ingredients and steps that don't match the recipe. Run it, then read the proof, before a book goes on sale.
+- `content/fixes.json`: repairs for damaged recipes. Each switches itself off once Muse publishes a corrected page.
 
 ## The table (home page)
 `src/engine.js` is a small WebGL2 engine: kitchens on a ring, lit by each city's real local time, dissolving from step to step. `src/home.js` runs the home page; `src/recipe.js` runs recipe pages.

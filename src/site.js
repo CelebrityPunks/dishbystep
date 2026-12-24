@@ -1,4 +1,8 @@
 (()=>{const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],B=document.body.dataset.base,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// ---------- bookshelf: touch a spine and that book comes off the shelf
+const rack=$('[data-shelf]'); if(rack){ const st=$('.stand',rack), solid=$('.solid',st); let on;
+  const take=b=>{ if(b===on) return; on?.classList.remove('gone'); on=b; b.classList.add('gone'); st.href=b.href; solid.style.setProperty('--c',b.style.getPropertyValue('--c')); solid.replaceChildren(b.querySelector('template').content.cloneNode(true)); $('b:not(.cvr b)',st).textContent=b.dataset.t; st.lastElementChild.textContent=b.dataset.d; solid.classList.remove('in'); void solid.offsetWidth; solid.classList.add('in'); };
+  $$('.bk',rack).forEach((b,i)=>{ b.addEventListener('pointerenter',()=>take(b)); if(!i){on=b;b.classList.add('gone')} }); }
 const pre=u=>{const i=new Image;i.src=u;return i};
 // drag-to-cook
 $$('.scrub[data-frames]').forEach(el=>{const F=JSON.parse(el.dataset.frames),img=$('.stage img',el),r=$('input',el),o=$('output',el);let loaded=false,ready,touched=false;
