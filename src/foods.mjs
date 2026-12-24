@@ -1,0 +1,39 @@
+// The sixteen foods every recipe is filed under. RULES: the first match on the title wins, so the order is the logic.
+export const FOODS=[{k:"Bread & pizza",slug:'bread-and-pizza',c:'#cf8f3e'},
+ {k:"Breakfast & eggs",slug:'breakfast-and-eggs',c:'#f5bd35'},
+ {k:"Cakes",slug:'cakes',c:'#d8c2e6'},
+ {k:"Cookies & sweets",slug:'cookies-and-sweets',c:'#8a5636'},
+ {k:"Curries & stews",slug:'curries-and-stews',c:'#a92f27'},
+ {k:"Dumplings & parcels",slug:'dumplings-and-parcels',c:'#a9d3c0'},
+ {k:"Fried & crispy",slug:'fried-and-crispy',c:'#ee9a66'},
+ {k:"Noodles & pasta",slug:'noodles-and-pasta',c:'#f1dfb4'},
+ {k:"Pan & wok",slug:'pan-and-wok',c:'#7a3a5c'},
+ {k:"Pies & pastries",slug:'pies-and-pastries',c:'#d8455a'},
+ {k:"Puddings & ices",slug:'puddings-and-ices',c:'#f0b3bd'},
+ {k:"Rice",slug:'rice',c:'#fbf6ea'},
+ {k:"Roasts & grills",slug:'roasts-and-grills',c:'#6b3a2a'},
+ {k:"Salads & sides",slug:'salads-and-sides',c:'#3f8f57'},
+ {k:"Soups",slug:'soups',c:'#d9542b'},
+ {k:"Tacos & sandwiches",slug:'tacos-and-sandwiches',c:'#b9c24a'}];
+const RULES=[
+["Breakfast & eggs",/(american|souffle) pancakes|waffles|french toast|eggs benedict|full english|huevos|chilaquiles|shakshuka|menemen|tortilla de patatas|quiche|acai|biscuits and gravy|scotch egg|crepes/],
+["Cookies & sweets",/cookies?\b|brownie|truffle|bark|toffee$|brigadeiro|macaron|madeleine|alfajores|stroopwafel|dubai chocolate|tanghulu|lemon bars|s'mores|daifuku|jalebi|gulab|gingerbread|cheesecake bars|chocolate fondue|dorayaki/],
+["Pies & pastries",/(apple|cherry|blueberry|peach|pecan|pumpkin|potato|lime|cream|meringue|banoffee) pie|\btart\b|tarte|egg tarts|nata$|cobbler|crumble|clafoutis|strudel|croissant|pain au chocolat|eclair|profiterole|mille-feuille|baklava|cannoli|churros|donut|beignet|loukoumades|cinnamon (rolls|buns)|babka|hotteok|chimney|knafeh|kunefe|brioche|scones|muffins|banana bread/],
+["Cakes",/cheesecake|(?<!crab )\bcake\b|lamington|sachertorte|panettone|stollen|baked alaska|pavlova|shortcake/],
+["Puddings & ices",/(banana|bread|toffee) pudding|mousse|creme|flan$|panna cotta|gelato|ice cream|kulfi|falooda|halo-halo|trifle|eton mess|souffle$|mango sticky|arroz con leche|boba|hot chocolate|eggnog|lava|tiramisu|rasmalai/],
+["Dumplings & parcels",/(chinese|soup) dumplings|gyoza|momos|khinkali|pierogi|\bbao\b|samosa|empanada|pasty|tamales|lumpia|spring rolls|crab rangoon|patties|dolmades|pupusas|takoyaki|spanakopita/],
+["Tacos & sandwiches",/taco|burrito|quesadilla|enchilada|fajitas|nachos|sandwich|sando|burger|cheesesteak|po' boy|lobster roll|banh mi|wraps|gyros|doner|grilled cheese|corn dogs|pav bhaji|musakhan|croque-monsieur/],
+["Soups",/(?<!noodle )\bsoup\b|chicken noodle soup|bisque|chowder|gumbo|gazpacho|borscht|bouillabaisse|tom yum|tom kha|pozole|hot pot|jjigae|chili$/],
+["Noodles & pasta",/noodles?\b|ramen|\budon\b|pho\b|laksa|khao soi|lo mein|pad thai|pad see|japchae|pancit|bun cha|kway teow|jajangmyeon|spaghetti(?!.*xx)|pasta\b|lasagna|penne|cacio|ravioli|gnocchi|stuffed shells|ziti|alfredo|pastitsio|mac and cheese|scampi/],
+["Bread & pizza",/pizza|calzone|focaccia|naan|roti\b|pide|lahmacun|khachapuri|pretzels|pao de queijo|arepas|cornbread|garlic bread|milk bread|dinner rolls|bruschetta|bhature|dosa|scallion pancakes|yorkshire/],
+["Curries & stews",/curry|masala|korma|vindaloo|rogan|butter chicken|karahi|rendang|tagine|goulash|paprikash|stew|bourguignon|coq au vin|cassoulet|osso buco|short ribs|pot roast|ropa vieja|oxtail|feijoada|moqueca|doro wat|adobo|dal |paneer|\bmole\b|stroganoff|cacciatore|and dumplings|couscous|sukiyaki|griot/],
+["Roasts & grills",/steak frites|chimichurri|ribs|jerk|brasa|piri|skewer|satay|yakitori|souvlaki|tawook|tandoori|(?<!dak)galbi|bulgogi|char siu/],
+["Rice",/\brice\b(?! cakes)|risotto|paella|biryani|jambalaya|jollof|nasi|bibimbap|kimbap|sushi|onigiri|gyudon|katsudon|maqluba|tahdig|poke bowl|koshari|mujadara/],
+["Fried & crispy",/fried chicken|karaage|tempura|tonkatsu|schnitzel|croquetas|coxinha|arancini|fish and chips|falafel|chicken 65|general tso|orange chicken|sesame chicken|crispy honey garlic|sweet and sour|walnut shrimp|bang bang|wings|popcorn|kyiv|cordon bleu|chicken fried steak|pani puri|crab cakes/],
+["Salads & sides",/salad|fattoush|tabbouli|som tum|ceviche|hummus|guacamole|street corn|corn cheese|patatas bravas|gratin|poutine|saganaki|mofongo|ratatouille|fondue|raclette/],
+["Pan & wok",/kung pao|mongolian|broccoli|lomo saltado|shaking|kra pao|gambas|marsala|piccata|saltimbocca|marry me|tuscan|teriyaki|honey garlic salmon|steak bites|dakgalbi|tteokbokki|chilli crab|mapo|okonomiyaki|banh xeo|meatballs|shrimp and grits|bangers/],
+["Roasts & grills",/roast|ham$|prime rib|turkey|wellington|duck|meatloaf|moussaka|shepherd|pot pie|parmigiana|parmesan$|stuffed bell|rellenos|lemon chicken/]];
+const SWEET=/chocolate|cookie|frosting|dessert|sweet|caramel|candy|fudge|marzipan/i;
+// new dishes whose title matches nothing are placed by their ingredients, and the build says so
+export function foodOf(title,tags=[],warn){ const n=title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); let k=(RULES.find(([,rx])=>rx.test(n))||[/torte|gateau|sponge/.test(n)&&'Cakes'])[0];
+  if(!k){ const h=t=>tags.includes(t); k=SWEET.test(n)?'Cookies & sweets':h('pasta')||h('noodles')?'Noodles & pasta':h('rice')?'Rice':'Pan & wok'; warn?.push(`${title}: no food rule matches, filed under ${k}`) } return FOODS.findIndex(f=>f.k===k); }

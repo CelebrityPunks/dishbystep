@@ -31,8 +31,17 @@ Muse pushes clean photos to the `photos` branch (`muse-photos/<slug>/01-cover.jp
 ## The look
 One sunny kitchen: every page is something you can touch. `src/kitchen.css` holds the room, the spice rack (countries), the fridge door (use what I have), the rail and paper (guides) and the shelf on the home page. `src/site.css` holds the rest.
 
-## The table (home page)
-`src/engine.js` is a small WebGL2 engine: kitchens on a ring, lit by each city's real local time, dissolving from step to step. `src/home.js` runs the home page; `src/recipe.js` runs recipe pages.
+## The wall (home page)
+The home page is a wall of dishes with other things hung between them: a real clock, cookbooks, a fridge with magnets, a dish cooking itself, a deck of dinners, kitchen tips and true-or-false boards.
+- `build.mjs` picks the day's wall (seeded by the date) and bakes it into the page, so it changes when the site rebuilds. `src/things.mjs` makes everything that isn't a dish, `src/tiles.mjs` makes the dish tile (shared with the browser), `src/wall.js` lays it out and runs search, magnets, saving and "Put up more", `src/wall.css` styles it.
+- Books only hang on the wall when they have a checkout link (or in `--preview`).
+- `content/tips.json`: the tips. `lesson` = photo card, `sign` = big number, `quiz` = true or false. `dish` must be a real recipe; `step` is the words that find the step photo. Give a `src` for any claim or number. They also fill `guides/kitchen-tips/`.
+- `src/foods.mjs`: the sixteen foods and the title rules that file each recipe. A new dish that matches nothing is still filed, and the build prints a warning: add a word to the rules. The pictures in `src/foods/` come from `tools/make-foods.mjs`.
+- `/recipes/` lists every recipe under its food, `/food/<name>/` is one food's wall, `/start/` is the page to link from TikTok.
+- `tools/make-walls.mjs` also works out how each photo is framed (`f` in `content/walls.json`). The deploy runs it, so new photos need nothing extra.
+
+## The table (/table/, linked from Countries)
+`src/engine.js` is a small WebGL2 engine: kitchens on a ring, lit by each city's real local time, dissolving from step to step. `src/home.js` runs the table page; `src/recipe.js` runs recipe pages.
 - `tools/make-table.mjs`: the 38 stops (city, time zone, greeting, lettering font). Have native speakers check greetings before relying on them.
 - `tools/make-walls.mjs`: reads each photo's plaster colour, finds a clear patch for the lettering, and packs the atlas. Run it after importing new photos.
 - `?at=<recipe-slug>` opens a given kitchen; `&still` skips the opening.

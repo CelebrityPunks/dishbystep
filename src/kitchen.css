@@ -6,15 +6,15 @@ footer{background:var(--wood) top/100% 22px no-repeat,#2a190e!important;padding-
 .room.head{margin-top:-5rem;padding:8rem clamp(1rem,4vw,3rem) 0}.room.head h1{font-size:clamp(3rem,7.4vw,6.6rem);line-height:.86;max-width:none}
 
 /* tile walls in daylight */
-.sun .tilesec,.home .tilesec{background:var(--sunlight),radial-gradient(90% 60% at 62% 12%,#e6dac3,var(--plaster) 70%);color:var(--clay)}.sun .tilesec:first-child{margin-top:-5rem;padding-top:7.5rem}.tilesec.tight{background:var(--plaster)!important}
-.tileshead .search input{border-color:var(--clay)}.tileshead .search input::placeholder{color:#6c6250}.tiles{background:#efe7d6;box-shadow:0 -10px 24px -12px rgba(60,40,15,.45)}.newest h2{color:#8a2f22}.tilefoot a{color:var(--clay)}
+
+
 .sun .signup,.home .signup{max-width:none;background:var(--yolk);color:var(--ink)}
 
 /* home: the table stands in the same room */
 body.home{background:var(--plaster);color:#fff7e6}.pin{background:var(--sunlight),radial-gradient(90% 80% at 62% 20%,#e9dec9,var(--plaster) 70%)}.pin:before{display:none}
 .home .top{transition:color .6s}.home .top:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(6,12,9,.72),transparent);transition:opacity .6s}.home .top{background:none}
 .intro .home .top,.home:has(.ringview) .top{color:var(--clay)}.intro .home .top:before,.home:has(.ringview) .top:before{opacity:0}
-.open,.ringlabel{color:var(--clay)}.home .tilesec:not(.tight):before,.homeshelf:before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:var(--wood);box-shadow:0 18px 24px -12px rgba(50,30,10,.5)}
+.open,.ringlabel{color:var(--clay)}.homeshelf:before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:var(--wood);box-shadow:0 18px 24px -12px rgba(50,30,10,.5)}
 .homeshelf{position:relative;z-index:2;color:var(--clay);margin:0;padding-top:clamp(4rem,8vw,7rem);background:var(--sunlight),radial-gradient(90% 80% at 62% 20%,#e6dac3,var(--plaster) 70%)}.homeshelf h2{font-size:clamp(3rem,7.4vw,6.6rem);line-height:.86}.homeshelf .link{color:inherit}
 .strip{display:none}@media(max-width:1080px){.strip{display:grid;grid-auto-flow:column;grid-auto-columns:min(56vw,240px);gap:1rem;overflow-x:auto;padding:2rem 1rem 3rem;margin:0 -1rem;scroll-snap-type:x mandatory;scrollbar-width:none}.strip .cv{scroll-snap-align:center}}
 
@@ -46,7 +46,7 @@ body.paper{background:var(--sunlight),radial-gradient(90% 700px at 62% 100px,#e6
 /* PDF or printed copy */
 .buys{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;max-width:640px;margin:1.6rem 0 1rem}.opt{border:2px solid currentColor;border-radius:8px;padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column}.opt b{font:400 1.65rem/1 Rakkas}.opt span{margin:.45rem 0 1rem;flex:1}.opt .btn{align-self:flex-start}.opt .msg:empty{display:none}
 @media(max-width:900px){.rail{grid-template-columns:repeat(2,minmax(0,1fr))}.paper .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:800px){.spices{grid-template-columns:repeat(3,1fr);margin:0 -1rem}.spices{--rh:196px}.glass{width:104px;height:118px}.lid{width:74px}.glass b{left:6px;right:6px}.rail{grid-template-columns:minmax(0,1fr);row-gap:3rem}.fridge .chips button{font-size:1.15rem}.fridge .grid{gap:1.8rem 1rem}.paper .wrap.guide{margin:2.5rem .6rem 3rem}.sun .tilesec:first-child{padding-top:6.5rem}}
+@media(max-width:800px){.spices{grid-template-columns:repeat(3,1fr);margin:0 -1rem}.spices{--rh:196px}.glass{width:104px;height:118px}.lid{width:74px}.glass b{left:6px;right:6px}.rail{grid-template-columns:minmax(0,1fr);row-gap:3rem}.fridge .chips button{font-size:1.15rem}.fridge .grid{gap:1.8rem 1rem}.paper .wrap.guide{margin:2.5rem .6rem 3rem}}
 @media(prefers-reduced-motion:reduce){.jar>span,.sheet,.magnets i,.fridge .chips button,.fridge .card{transition:none}}
 @media(min-width:901px){.note-card:last-child:nth-child(3n+2):before{right:-100%}.note-card:last-child:nth-child(3n+1):before{right:-200%}}@media(min-width:801px) and (max-width:900px){.note-card:last-child:nth-child(odd):before{right:-100%}}
 /* look inside: the book on the counter */
