@@ -8,6 +8,8 @@ const {list,warn,held}=load(), ph=list.filter(r=>r.photo), get=s=>list.find(r=>r
 const TABLE=JSON.parse(fs.readFileSync(path.join(root,'content/table.json'))), WALLS=JSON.parse(fs.readFileSync(path.join(root,'content/walls.json'))), G=guides(list), pages=[];
 const {books,library,bookOf}=loadBooks(list,held), selling=books.filter(b=>preview||b.link||b.printLink), flagship=selling.find(b=>b.id==='30-dinners-30-countries')||selling[0], bookOn=!!selling.length, mailOn=preview||!!cfg.emailFormAction;
 const countries=[...new Set(list.map(r=>r.country))].sort().map(c=>({c,slug:slugify(c),rs:list.filter(r=>r.country===c),flag:flagOf(c)})); countries.filter(c=>!c.flag).forEach(c=>warn.push(`${c.c}: no flag found, its jar goes without (src/flags.mjs)`));
+// the headline count: exact until 500, then "more than 500", "more than 550"... by itself
+const countLine=(n=>n>500?`More than ${Math.floor((n-1)/50)*50} recipes, every step in pictures.`:`${n} recipes so far, 500+ soon.`)(list.length);
 const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
 const servesTxt=r=>{const s=String(r.servings||'');return !s?'':/^[\d–\- ]+$/.test(s)?`Serves ${s}`:/serving|plate|bowl|portion/i.test(s)?`Serves ${s.match(/\d+(?:[–-]\d+)?/)?.[0]||s}`:`Makes ${s[0].toLowerCase()+s.slice(1)}`};
 const timeTxt=r=>r.total?`${human(r.total)}${r.open?' plus resting':''}`:'';
@@ -96,7 +98,7 @@ const hung=(()=>{ const rnd=dice(day), T=things({rows,get,tips,books,coverOf,G,t
   return {row,spare,d:deal.slice(n).map(r=>r.s),t:next} })();
 page('',{title:'DishByStep | See every step before you cook it',desc:`${list.length} recipes from ${countries.length} countries, with a picture of every step. A fresh wall of dishes, kitchen tips and cookbooks every day.`,image:`${S}/images/beef-wellington/pin.jpg`,cls:'sun',script:'wall.js',
  ld:[{'@context':'https://schema.org','@type':'WebSite',name:'DishByStep',url:S+'/'},{'@context':'https://schema.org',...org,sameAs:Object.values(cfg.social).filter(Boolean)}],body:b=>`
-${wallPage(b,{h:'What looks good?',sub:`A fresh wall every day, with ${list.length} recipes behind it.`,hold:hung.row.replaceAll('{{b}}',b),spare:hung.spare.replaceAll('{{b}}',b),more:true})}
+${wallPage(b,{h:'What looks good?',sub:`A fresh wall every day. ${countLine}`,hold:hung.row.replaceAll('{{b}}',b),spare:hung.spare.replaceAll('{{b}}',b),more:true})}
 ${selling.length>3?`<section class="shelfroom homeshelf"><h2>Take one off the shelf</h2><p class="lede">Cookbooks with every step in pictures. No recipe appears in two books.</p>${shelf(b)}<div class="strip">${selling.map(k=>`<a class="cv" href="${b}book/${k.id}/">${coverOf(b,k)}</a>`).join('')}</div></section>`:offer(b)}${signup(b,'h')}`});
 // ---------- the long table: the walk round the world that used to open the site
 page('table/',{title:'Somewhere, it’s dinnertime | DishByStep',desc:`One long table running around the world. Travel it, and watch each kitchen cook its dish.`,image:`${S}/images/classic-seafood-paella/pin.jpg`,cls:'home',script:'home.js',body:b=>`
@@ -160,6 +162,8 @@ fs.writeFileSync(path.join(dist,'robots.txt'),`User-agent: *\nAllow: /\n\nSitema
 fs.writeFileSync(path.join(dist,'about.html'),`<!doctype html><meta charset="utf-8"><title>About</title><link rel="canonical" href="${S}/about/"><meta http-equiv="refresh" content="0;url=about/">`);
 const root404=S.replace(/^https?:\/\/[^/]+/,'')+'/'; fs.writeFileSync(path.join(dist,'404.html'),`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Page not found | DishByStep</title><link rel="stylesheet" href="${root404}site.css"><main class="wrap"><h1>That page isn’t here</h1><p>The recipe may have moved. <a href="${root404}recipes/">Search all recipes</a>.</p></main></html>`);
 if(cfg.customDomain) fs.writeFileSync(path.join(dist,'CNAME'),cfg.customDomain+'\n');
+// a recipe or country that has a page in the repo but can't be built yet sends visitors to the full list instead of an error
+for(const d of ['recipes','cuisines']) for(const s of fs.existsSync(path.join(root,d))?fs.readdirSync(path.join(root,d)):[]) if(!s.includes('.')&&!fs.existsSync(path.join(dist,d,s,'index.html'))){fs.mkdirSync(path.join(dist,d,s),{recursive:true}); fs.writeFileSync(path.join(dist,d,s,'index.html'),`<!doctype html><meta charset="utf-8"><title>DishByStep</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=../../${d}/"><a href="../../${d}/">See all ${d==='recipes'?'recipes':'countries'}</a>`)}
 // ---------- link check
 let bad=0; for(const p of pages) for(const m of p.html.matchAll(/(?:href|src)="([^"#]*)(?:#[^"]*)?"/g)){const u=m[1]; if(!u||/^(https?:|data:|mailto:)/.test(u))continue; let t=path.join(dist,p.url,u); if(u.endsWith('/')||u.endsWith('..'))t=path.join(t,'index.html'); if(!fs.existsSync(t)){if(bad++<10)console.error('BROKEN',p.url,'->',u)}}
 warn.forEach(w=>console.warn('warning:',w)); if(!cfg.emailFormAction)console.warn('todo: emailFormAction is empty'+(preview?'':' (sign-up hidden)')); const ripe=books.filter(k=>k.ready&&!k.link); if(ripe.length)console.warn(`todo: finished but no checkout link: ${ripe.map(k=>k.title).join('; ')}`); const raw=books.filter(k=>(k.link||k.printLink)&&!k.ready); if(raw.length){console.error(`STOP: on sale but still missing photos: ${raw.map(k=>k.title).join('; ')}`);process.exit(1)}

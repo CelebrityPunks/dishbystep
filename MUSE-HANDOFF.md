@@ -1,8 +1,23 @@
 # Instructions for the Muse recipe agents
 
-Keep publishing exactly as now: one page per recipe at `recipes/<slug>/index.html`, pushed to `main`. The site rebuilds itself from those pages. Do not edit anything outside `recipes/`, and never force-push.
+The live site: https://celebritypunks.github.io/dishbystep/ . It builds itself from what you push, so nobody has to update it by hand.
 
-Please also do these for every new recipe, and backfill the existing ones:
+## Every time you post a recipe
+Do both of these at the same time as the TikTok, Instagram and Facebook post:
+1. Push the recipe page to `main`: `recipes/<slug>/index.html`. The site updates a few minutes later.
+2. Push its step photos to the `photos` branch: `muse-photos/<slug>/`. The site checks for new photos every hour.
+
+A recipe shows up on the site only when its page is there. Photos alone don't make a page.
+
+Run `git pull` before you push, because the site's own files changed on December 24, 2026. On `main`, only add or edit files inside `recipes/`. The home page, country pages and sitemap are built automatically, so don't regenerate them. Never force-push.
+
+## Waiting for you (December 24, 2026)
+- Photos arrived, recipe page missing: `classic-beef-barbacoa-tacos`, `classic-beef-chow-fun`, `classic-christmas-fudge`, `classic-italian-struffoli`, `classic-monkey-bread`, `classic-paris-brest`, `classic-snickerdoodle-cookies`, `classic-spinach-artichoke-dip`, `crispy-cheesy-potato-stacks`, `garlic-butter-lobster-tails`, `italian-bomboloni`, `japanese-yakisoba-noodles`.
+- Page has no ingredient list, so the site skips it: `classic-basil-pesto-pasta`, `irish-beef-stew`.
+- Any other recipe posted since December 21 needs its page too.
+
+## Every recipe also needs
+For new recipes, and backfill the existing ones:
 1. **Images.** Push the clean step photos to the `photos` branch (see Photos below).
 2. **Times.** Add `prepTime`, `cookTime` and `totalTime` to the recipe JSON-LD in ISO format (`PT25M`). Include marinating, chilling and rising in `totalTime`.
 3. **Temperatures.** Any step that cooks meat, poultry or fish must give the internal temperature.

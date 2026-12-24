@@ -1,27 +1,48 @@
 name: Build and publish site
 on:
   push: { branches: [main] }
-  schedule: [{ cron: "17 */6 * * *" }] # picks up photos pushed to the photos branch
+  schedule: [{ cron: "17 * * * *" }] # every hour: publishes if there are new photos, or it's a new day (new wall)
   workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
-concurrency: { group: pages, cancel-in-progress: true }
+concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   deploy:
     runs-on: ubuntu-latest
     environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
+      - id: now # what this build would be made of; if that has been published already, stop here
+        run: |
+          echo "key=built-$(git rev-parse HEAD)-$(git ls-remote origin refs/heads/photos | cut -c1-40)-$(date -u +%F)" >> "$GITHUB_OUTPUT"
+          date -u > .built
+      - id: seen
+        if: github.event_name == 'schedule'
+        uses: actions/cache/restore@v4
+        with: { path: .built, key: "${{ steps.now.outputs.key }}", lookup-only: true }
+      - id: go
+        run: echo "yes=${{ steps.seen.outputs.cache-hit != 'true' }}" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
+        if: steps.go.outputs.yes == 'true'
         with: { ref: photos, path: photos-src }
       - uses: actions/setup-node@v4
+        if: steps.go.outputs.yes == 'true'
         with: { node-version: 22 }
       - uses: actions/cache@v4
+        if: steps.go.outputs.yes == 'true'
         with: { path: muse-images, key: "muse-${{ github.run_id }}", restore-keys: muse- }
-      - run: npm install --no-save --no-package-lock sharp@0.34
-      - run: node tools/import-muse.mjs photos-src
-      - run: node tools/make-walls.mjs
-      - run: node build.mjs
+      - if: steps.go.outputs.yes == 'true'
+        run: |
+          npm install --no-save --no-package-lock sharp@0.34
+          node tools/import-muse.mjs photos-src
+          node tools/make-walls.mjs
+          node build.mjs
       - uses: actions/upload-pages-artifact@v3
+        if: steps.go.outputs.yes == 'true'
         with: { path: dist }
       - id: d
+        if: steps.go.outputs.yes == 'true'
         uses: actions/deploy-pages@v4
+      - uses: actions/cache/save@v4
+        if: steps.go.outputs.yes == 'true'
+        continue-on-error: true
+        with: { path: .built, key: "${{ steps.now.outputs.key }}" }
