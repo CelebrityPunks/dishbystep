@@ -47,7 +47,7 @@ void main(){
   float mk=exp(-pow((vUv.x-.5)/.23,2.))*smoothstep(.2,.38,vUv.y)*(1.-smoothstep(.44,.78,vUv.y)); c+=vec3(1.,.96,.9)*pow(s,2.2)*mk*uSt*mix(1.05,.8,day); }
  c=mix(c,.72+.28*(1.-exp(-(c-.72)/.28)),step(.72,c));
  if(uFlat<.5){ float ed=min(vUv.x,1.-vUv.x); c*=mix(.42,1.,smoothstep(0.,.06,ed)); }
- if(uFlat<.5&&!gl_FrontFacing){ c=c*.16*vec3(1.25,.9,.65); }
+ if(uFlat<.5&&!gl_FrontFacing){ c=mix(c,vec3(.80,.73,.61),.5); }
  if(uFlip>.5){ al*=.2*(1.-smoothstep(0.,.5,vUv.y)); }
  c+=(h21(gl_FragCoord.xy+fract(uTime)*61.)-.5)*.022;
  o=vec4(clamp(c,0.,1.)*al,al); }`;

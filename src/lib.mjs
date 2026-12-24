@@ -1,6 +1,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
 export const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const cfg=JSON.parse(fs.readFileSync(path.join(root,'site.config.json')));
+export const imgDir=slug=>['images','muse-images'].map(d=>path.join(root,d,slug)).find(d=>fs.existsSync(path.join(d,'00.webp')))||path.join(root,'images',slug);
 export const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const unesc=s=>s.replace(/&middot;/g,'·').replace(/&quot;/g,'"').replace(/&#x27;|&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
 export const slugify=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -60,13 +61,14 @@ export function load(){
   for(const [slug,f] of Object.entries(JSON.parse(fs.readFileSync(path.join(root,'content/fixes.json'))))){ const r=out.get(slug); if(!r||!f.when||!JSON.stringify(r).includes(f.when)) continue;
     if(f.hold){out.delete(slug); held.set(slug,f.hold); warn.push(`${slug}: held back, ${f.hold}`); continue}
     if(f.ingredients){const fix=a=>a.map(i=>i in f.ingredients?f.ingredients[i]:i).filter(Boolean); r.ingredients=fix(r.ingredients); r.groups?.forEach(g=>g.items=fix(g.items))}
+    if(f.replace) for(const [a,b] of Object.entries(f.replace)) r.steps.forEach(s=>s.text=s.text.replace(a,b));
     if(f.steps){if(f.steps.length!==r.steps.length) throw Error(`fixes.json: ${slug} needs ${r.steps.length} steps`); r.steps.forEach((s,i)=>s.text=f.steps[i])}
     warn.push(`${slug}: repaired from content/fixes.json`);}
   const list=[...out.values()].map(r=>{
-    const local=fs.existsSync(path.join(root,'images',r.slug,'00.webp'));
+    const local=fs.existsSync(path.join(imgDir(r.slug),'00.webp'));
     const base=cfg.museImageBase.replace(/\/$/,'');
     r.shots=[]; r.photo=false;
-    if(local){ r.photo='local'; r.steps.forEach(s=>s.n=s.img); }
+    if(local){ r.photo='local'; r.steps.forEach((s,i)=>s.n=s.img||String(i+2).padStart(2,'0')); }
     else if(base&&r.coverFile){ r.photo='remote'; r.cover=`${base}/${r.slug}/${r.coverFile}`; r.steps.forEach(s=>s.url=s.file?`${base}/${r.slug}/${s.file}`:''); }
     r.date=seen[r.slug]||(r.lede!==undefined&&r.order!==undefined?'2026-09-23':today);
     const p=time(r.prepTime),c=time(r.cookTime);

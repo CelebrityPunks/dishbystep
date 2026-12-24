@@ -15,13 +15,14 @@
    "id": "30-dinners-30-countries",
    "title": "30 Dinners, 30 Countries",
    "sub": "A month of dinners, every step pictured",
-   "from": "The world",
+   "from": "30 countries",
    "price": "9.99",
    "color": "#16352b",
    "ink": "#fff7e6",
    "cover": "classic-seafood-paella",
    "blurb": "A month of dinners without repeating a country. One dish at a time, every step in pictures.",
-   "slugs": "spaghetti-carbonara egg-fried-rice thai-pad-kra-pao peruvian-lomo-saltado turkish-menemen classic-korean-beef-bulgogi dal-tadka greek-chicken-gyros indonesian-chicken-nasi-goreng classic-beef-stroganoff lebanese-chicken-shawarma-wraps miso-ramen harissa-shakshuka steak-fajitas classic-seafood-paella swedish-meatballs austrian-wiener-schnitzel classic-chicken-cordon-bleu chicken-kyiv filipino-chicken-adobo shepherds-pie lemongrass-chicken-banh-mi jamaican-jerk-chicken-rice-peas moroccan-chicken-tagine nigerian-party-jollof-rice portuguese-piri-piri-chicken hungarian-goulash argentine-beef-empanadas beef-birria-tacos beef-bourguignon"
+   "slugs": "spaghetti-carbonara egg-fried-rice thai-pad-kra-pao peruvian-lomo-saltado turkish-menemen classic-korean-beef-bulgogi dal-tadka greek-chicken-gyros indonesian-chicken-nasi-goreng classic-beef-stroganoff lebanese-chicken-shawarma-wraps miso-ramen harissa-shakshuka steak-fajitas classic-seafood-paella swedish-meatballs austrian-wiener-schnitzel classic-chicken-cordon-bleu chicken-kyiv filipino-chicken-adobo shepherds-pie lemongrass-chicken-banh-mi jamaican-jerk-chicken-rice-peas moroccan-chicken-tagine nigerian-party-jollof-rice portuguese-piri-piri-chicken hungarian-goulash argentine-beef-empanadas beef-birria-tacos beef-bourguignon",
+   "print": "29.99"
   },
   {
    "id": "italian-night",
@@ -33,19 +34,21 @@
    "ink": "#fff7e6",
    "cover": "margherita-pizza",
    "blurb": "The pastas everyone asks for, the slow Sunday dishes, and tiramisu to finish.",
-   "slugs": "classic-lasagna classic-chicken-marsala margherita-pizza classic-tiramisu spaghetti-aglio-e-olio classic-cacio-e-pepe classic-cheese-ravioli classic-chicken-cacciatore classic-chicken-piccata classic-chicken-saltimbocca italian-calzone classic-italian-wedding-soup classic-minestrone-soup classic-mushroom-risotto classic-pasta-amatriciana classic-penne-arrabbiata classic-potato-gnocchi classic-spaghetti-bolognese classic-spaghetti-puttanesca classic-stuffed-shells classic-tomato-bruschetta creamy-tuscan-chicken italian-arancini italian-eggplant-parmigiana italian-focaccia italian-osso-buco risotto-alla-milanese classic-italian-gelato italian-panna-cotta spaghetti-and-meatballs baked-ziti classic-chicken-alfredo chicken-parmesan pasta-alla-vodka classic-shrimp-scampi"
+   "slugs": "classic-lasagna classic-chicken-marsala margherita-pizza classic-tiramisu spaghetti-aglio-e-olio classic-cacio-e-pepe classic-cheese-ravioli classic-chicken-cacciatore classic-chicken-piccata classic-chicken-saltimbocca italian-calzone classic-italian-wedding-soup classic-minestrone-soup classic-mushroom-risotto classic-pasta-amatriciana classic-penne-arrabbiata classic-potato-gnocchi classic-spaghetti-bolognese classic-spaghetti-puttanesca classic-stuffed-shells classic-tomato-bruschetta creamy-tuscan-chicken italian-arancini italian-eggplant-parmigiana italian-focaccia italian-osso-buco risotto-alla-milanese classic-italian-gelato italian-panna-cotta spaghetti-and-meatballs baked-ziti classic-chicken-alfredo chicken-parmesan pasta-alla-vodka classic-shrimp-scampi",
+   "print": "29.99"
   },
   {
    "id": "30-desserts-30-countries",
    "title": "30 Desserts, 30 Countries",
    "sub": "Something sweet from everywhere",
-   "from": "The world",
+   "from": "30 countries",
    "price": "9.99",
    "color": "#e8a0a0",
    "ink": "#3a1418",
    "cover": "classic-brussels-waffles",
    "blurb": "The sweet sequel. Thirty countries again, and this time everybody gets dessert.",
-   "slugs": "classic-new-york-cheesecake molten-chocolate-lava-cakes sicilian-cannoli japanese-souffle-pancakes mexican-churros classic-tanghulu indian-gulab-jamun korean-hotteok thai-mango-sticky-rice classic-sticky-toffee-pudding greek-loukoumades basque-burnt-cheesecake brazilian-brigadeiros turkish-baklava filipino-halo-halo black-forest-cake classic-chocolate-fondue brown-sugar-boba-milk-tea argentine-alfajores austrian-sachertorte hungarian-chimney-cake swedish-cinnamon-buns palestinian-knafeh russian-honey-cake classic-brussels-waffles classic-chocolate-babka classic-pasteis-de-nata classic-pavlova dutch-stroopwafels viral-dubai-chocolate"
+   "slugs": "classic-new-york-cheesecake molten-chocolate-lava-cakes sicilian-cannoli japanese-souffle-pancakes mexican-churros classic-tanghulu indian-gulab-jamun korean-hotteok thai-mango-sticky-rice classic-sticky-toffee-pudding greek-loukoumades basque-burnt-cheesecake brazilian-brigadeiros turkish-baklava filipino-halo-halo black-forest-cake classic-chocolate-fondue brown-sugar-boba-milk-tea argentine-alfajores austrian-sachertorte hungarian-chimney-cake swedish-cinnamon-buns palestinian-knafeh russian-honey-cake classic-brussels-waffles classic-chocolate-babka classic-pasteis-de-nata classic-pavlova dutch-stroopwafels viral-dubai-chocolate",
+   "print": "29.99"
   },
   {
    "id": "better-than-takeout",
@@ -55,9 +58,10 @@
    "price": "9.99",
    "color": "#f6b91a",
    "ink": "#5a1410",
-   "cover": "",
+   "cover": "chinese-kung-pao-chicken",
    "blurb": "Orange chicken, lo mein, dumplings and the rest of the order, cooked at home.",
-   "slugs": "chinese-kung-pao-chicken better-than-takeout-beef-broccoli better-than-takeout-mongolian-beef better-than-takeout-orange-chicken cantonese-char-siu chinese-wonton-soup classic-char-siu-bao classic-chicken-fried-rice classic-chicken-lo-mein classic-chinese-dumplings classic-chinese-hot-pot classic-honey-walnut-shrimp classic-hot-and-sour-soup classic-sesame-chicken classic-shrimp-fried-rice crispy-honey-garlic-chicken peking-duck chinese-dan-dan-noodles chinese-scallion-pancakes general-tsos-chicken chinese-soup-dumplings sichuan-mapo-tofu chinese-sweet-and-sour-pork classic-crab-rangoon classic-bang-bang-shrimp taiwanese-beef-noodle-soup taiwanese-popcorn-chicken taiwanese-pork-belly-bao classic-singapore-noodles hong-kong-egg-tarts"
+   "slugs": "chinese-kung-pao-chicken better-than-takeout-beef-broccoli better-than-takeout-mongolian-beef better-than-takeout-orange-chicken cantonese-char-siu chinese-wonton-soup classic-char-siu-bao classic-chicken-fried-rice classic-chicken-lo-mein classic-chinese-dumplings classic-chinese-hot-pot classic-honey-walnut-shrimp classic-hot-and-sour-soup classic-sesame-chicken classic-shrimp-fried-rice crispy-honey-garlic-chicken peking-duck chinese-dan-dan-noodles chinese-scallion-pancakes general-tsos-chicken chinese-soup-dumplings sichuan-mapo-tofu chinese-sweet-and-sour-pork classic-crab-rangoon classic-bang-bang-shrimp taiwanese-beef-noodle-soup taiwanese-popcorn-chicken taiwanese-pork-belly-bao classic-singapore-noodles hong-kong-egg-tarts",
+   "print": "29.99"
   },
   {
    "id": "american-comfort",
@@ -69,7 +73,8 @@
    "ink": "#fff7e6",
    "cover": "nashville-hot-chicken-sandwich",
    "blurb": "Fried chicken, pot roast, chowder and chili. The food people come home for.",
-   "slugs": "chicken-pot-pie classic-mac-and-cheese classic-new-orleans-jambalaya classic-philly-cheesesteak crispy-buffalo-chicken-wings eggs-benedict nashville-hot-chicken-sandwich protein-style-burger american-bbq-ribs classic-american-meatloaf classic-american-pancakes classic-beef-stew classic-biscuits-and-gravy classic-braised-beef-short-ribs classic-broccoli-cheddar-soup classic-buttermilk-fried-chicken classic-cheeseburger classic-cheesy-garlic-bread classic-chicken-and-dumplings classic-chicken-fried-steak classic-chicken-noodle-soup classic-cobb-salad classic-honey-butter-cornbread classic-lobster-mac-and-cheese classic-maryland-crab-cakes classic-new-orleans-gumbo classic-pepperoni-pizza classic-pot-roast classic-pulled-pork-sandwich classic-reuben-sandwich classic-shrimp-and-grits creamy-cajun-chicken-pasta creamy-garlic-chicken-rice chicken-and-waffles classic-shrimp-po-boy classic-stuffed-bell-peppers garlic-butter-steak-bites classic-beef-chili honey-garlic-salmon classic-loaded-baked-potato-soup marry-me-chicken new-england-clam-chowder new-england-lobster-roll ultimate-grilled-cheese-tomato-soup"
+   "slugs": "chicken-pot-pie classic-mac-and-cheese classic-new-orleans-jambalaya classic-philly-cheesesteak crispy-buffalo-chicken-wings eggs-benedict nashville-hot-chicken-sandwich protein-style-burger american-bbq-ribs classic-american-meatloaf classic-american-pancakes classic-beef-stew classic-biscuits-and-gravy classic-braised-beef-short-ribs classic-broccoli-cheddar-soup classic-buttermilk-fried-chicken classic-cheeseburger classic-cheesy-garlic-bread classic-chicken-and-dumplings classic-chicken-fried-steak classic-chicken-noodle-soup classic-cobb-salad classic-honey-butter-cornbread classic-lobster-mac-and-cheese classic-maryland-crab-cakes classic-new-orleans-gumbo classic-pepperoni-pizza classic-pot-roast classic-pulled-pork-sandwich classic-reuben-sandwich classic-shrimp-and-grits creamy-cajun-chicken-pasta creamy-garlic-chicken-rice chicken-and-waffles classic-shrimp-po-boy classic-stuffed-bell-peppers garlic-butter-steak-bites classic-beef-chili honey-garlic-salmon classic-loaded-baked-potato-soup marry-me-chicken new-england-clam-chowder new-england-lobster-roll ultimate-grilled-cheese-tomato-soup",
+   "print": "29.99"
   },
   {
    "id": "taco-night",
@@ -81,7 +86,8 @@
    "ink": "#fff7e6",
    "cover": "tacos-al-pastor",
    "blurb": "Start with tacos. Work up to mole.",
-   "slugs": "tacos-al-pastor baja-fish-tacos chicken-enchiladas mexican-chicken-quesadilla churro-cheesecake-bars classic-beef-burritos classic-beef-tacos classic-birria-ramen classic-caesar-salad classic-chicken-fajitas classic-chicken-tortilla-soup classic-chiles-rellenos classic-guacamole classic-huevos-rancheros classic-loaded-nachos mexican-flan classic-shrimp-tacos classic-tres-leches-cake crispy-pork-carnitas-tacos mexican-chicken-mole-poblano mexican-chicken-tinga-tacos mexican-chilaquiles-rojos mexican-pozole-rojo mexican-street-corn mexican-pork-tamales"
+   "slugs": "tacos-al-pastor baja-fish-tacos chicken-enchiladas mexican-chicken-quesadilla churro-cheesecake-bars classic-beef-burritos classic-beef-tacos classic-birria-ramen classic-caesar-salad classic-chicken-fajitas classic-chicken-tortilla-soup classic-chiles-rellenos classic-guacamole classic-huevos-rancheros classic-loaded-nachos mexican-flan classic-shrimp-tacos classic-tres-leches-cake crispy-pork-carnitas-tacos mexican-chicken-mole-poblano mexican-chicken-tinga-tacos mexican-chilaquiles-rojos mexican-pozole-rojo mexican-street-corn mexican-pork-tamales",
+   "print": "29.99"
   },
   {
    "id": "japan-at-home",
@@ -93,7 +99,8 @@
    "ink": "#14201b",
    "cover": "japanese-chicken-katsu-curry",
    "blurb": "Rice bowls and ramen on weeknights, sushi and mochi when you have an afternoon.",
-   "slugs": "black-sesame-ice-cream japanese-chicken-katsu-curry japanese-omurice classic-gyudon classic-japanese-castella-cake classic-japanese-dorayaki classic-japanese-katsu-sando hokkaido-milk-bread japanese-tonkatsu crispy-rice-salmon-bites homemade-sushi-rolls japanese-beef-sukiyaki japanese-beef-udon japanese-chicken-karaage japanese-chicken-katsudon japanese-chicken-teriyaki japanese-chicken-yakitori japanese-curry-rice japanese-matcha-basque-cheesecake japanese-mochi-ice-cream japanese-okonomiyaki japanese-pork-gyoza japanese-shrimp-tempura japanese-strawberry-daifuku japanese-takoyaki japanese-tonkotsu-ramen japanese-tuna-mayo-onigiri japanese-jiggly-cheesecake"
+   "slugs": "black-sesame-ice-cream japanese-chicken-katsu-curry japanese-omurice classic-gyudon classic-japanese-castella-cake classic-japanese-dorayaki classic-japanese-katsu-sando hokkaido-milk-bread japanese-tonkatsu crispy-rice-salmon-bites homemade-sushi-rolls japanese-beef-sukiyaki japanese-beef-udon japanese-chicken-karaage japanese-chicken-katsudon japanese-chicken-teriyaki japanese-chicken-yakitori japanese-curry-rice japanese-matcha-basque-cheesecake japanese-mochi-ice-cream japanese-okonomiyaki japanese-pork-gyoza japanese-shrimp-tempura japanese-strawberry-daifuku japanese-takoyaki japanese-tonkotsu-ramen japanese-tuna-mayo-onigiri japanese-jiggly-cheesecake",
+   "print": "29.99"
   },
   {
    "id": "korea-at-home",
@@ -105,7 +112,8 @@
    "ink": "#fff7e6",
    "cover": "korean-fried-chicken",
    "blurb": "The crunchy, spicy, cheesy things you have been watching other people eat.",
-   "slugs": "korean-fried-chicken tteokbokki classic-korean-galbi classic-korean-jajangmyeon classic-korean-corn-cheese korean-bibimbap korean-budae-jjigae korean-cheese-dakgalbi korean-corn-dogs korean-cream-cheese-garlic-bread korean-japchae korean-kimbap korean-kimchi-fried-rice korean-kimchi-jjigae"
+   "slugs": "korean-fried-chicken tteokbokki classic-korean-galbi classic-korean-jajangmyeon classic-korean-corn-cheese korean-bibimbap korean-budae-jjigae korean-cheese-dakgalbi korean-corn-dogs korean-cream-cheese-garlic-bread korean-japchae korean-kimbap korean-kimchi-fried-rice korean-kimchi-jjigae",
+   "print": "24.99"
   },
   {
    "id": "bangkok-to-manila",
@@ -117,7 +125,8 @@
    "ink": "#fff7e6",
    "cover": "classic-shrimp-pad-thai",
    "blurb": "Six countries of curries, noodles and things on sticks.",
-   "slugs": "classic-shrimp-pad-thai thai-herby-mango-salad thai-tom-kha-gai thai-khao-soi thai-chicken-satay-skewers thai-drunken-noodles thai-green-curry thai-massaman-curry thai-pad-see-ew thai-panang-curry thai-pineapple-fried-rice thai-red-curry thai-som-tum thai-tom-yum-goong vietnamese-banh-xeo vietnamese-bun-cha vietnamese-spring-rolls vietnamese-pho vietnamese-shaking-beef classic-char-kway-teow malaysian-laksa malaysian-nasi-lemak malaysian-roti-canai singaporean-hainanese-chicken-rice singaporean-chilli-crab indonesian-beef-rendang filipino-lumpia filipino-pancit-bihon classic-ube-cake"
+   "slugs": "classic-shrimp-pad-thai thai-herby-mango-salad thai-tom-kha-gai thai-khao-soi thai-chicken-satay-skewers thai-drunken-noodles thai-green-curry thai-massaman-curry thai-pad-see-ew thai-panang-curry thai-pineapple-fried-rice thai-red-curry thai-som-tum thai-tom-yum-goong vietnamese-banh-xeo vietnamese-bun-cha vietnamese-spring-rolls vietnamese-pho vietnamese-shaking-beef classic-char-kway-teow malaysian-laksa malaysian-nasi-lemak malaysian-roti-canai singaporean-hainanese-chicken-rice singaporean-chilli-crab indonesian-beef-rendang filipino-lumpia filipino-pancit-bihon classic-ube-cake",
+   "print": "29.99"
   },
   {
    "id": "curry-house",
@@ -129,7 +138,8 @@
    "ink": "#2a1206",
    "cover": "indian-butter-chicken",
    "blurb": "Butter chicken, garlic naan to go with it, and samosas while you wait.",
-   "slugs": "indian-butter-chicken chicken-biryani indian-chole-bhature classic-chicken-65 classic-chicken-curry classic-chicken-vindaloo classic-dal-makhani classic-lamb-rogan-josh classic-pav-bhaji classic-tandoori-chicken indian-samosas indian-falooda indian-chicken-korma indian-chicken-tikka-masala indian-garlic-naan indian-jalebi indian-mango-kulfi indian-pani-puri indian-rasmalai indian-masala-dosa indian-palak-paneer classic-chicken-karahi nepalese-chicken-momos"
+   "slugs": "indian-butter-chicken chicken-biryani indian-chole-bhature classic-chicken-65 classic-chicken-curry classic-chicken-vindaloo classic-dal-makhani classic-lamb-rogan-josh classic-pav-bhaji classic-tandoori-chicken indian-samosas indian-falooda indian-chicken-korma indian-chicken-tikka-masala indian-garlic-naan indian-jalebi indian-mango-kulfi indian-pani-puri indian-rasmalai indian-masala-dosa indian-palak-paneer classic-chicken-karahi nepalese-chicken-momos",
+   "print": "29.99"
   },
   {
    "id": "mediterranean-table",
@@ -141,7 +151,8 @@
    "ink": "#fff7e6",
    "cover": "greek-moussaka",
    "blurb": "Put six small dishes in the middle and let everyone reach.",
-   "slugs": "greek-moussaka classic-greek-salad greek-chicken-souvlaki greek-dolmades greek-lemon-chicken-potatoes greek-pastitsio greek-saganaki greek-spanakopita viral-baked-feta-pasta turkish-doner-kebab turkish-lahmacun turkish-pide lebanese-mujadara tabbouli lebanese-hummus classic-lebanese-fattoush falafel-wraps lebanese-shish-tawook palestinian-maqluba palestinian-musakhan egyptian-koshari moroccan-chicken-couscous spanish-tortilla spanish-gambas-al-ajillo spanish-gazpacho spanish-ham-croquetas spanish-patatas-bravas classic-arroz-con-leche"
+   "slugs": "greek-moussaka classic-greek-salad greek-chicken-souvlaki greek-dolmades greek-lemon-chicken-potatoes greek-pastitsio greek-saganaki greek-spanakopita viral-baked-feta-pasta turkish-doner-kebab turkish-lahmacun turkish-pide lebanese-mujadara tabbouli lebanese-hummus classic-lebanese-fattoush falafel-wraps lebanese-shish-tawook palestinian-maqluba palestinian-musakhan egyptian-koshari moroccan-chicken-couscous spanish-tortilla spanish-gambas-al-ajillo spanish-gazpacho spanish-ham-croquetas spanish-patatas-bravas classic-arroz-con-leche",
+   "print": "29.99"
   },
   {
    "id": "bistro-and-pub",
@@ -153,7 +164,8 @@
    "ink": "#f8dfae",
    "cover": "british-fish-and-chips",
    "blurb": "Cold-weather food from the places that know cold weather, with pudding.",
-   "slugs": "classic-french-onion-soup classic-french-cassoulet french-coq-au-vin classic-french-roast-chicken classic-lobster-bisque classic-potato-gratin-dauphinoise french-quiche-lorraine classic-salade-nicoise classic-steak-frites french-croque-monsieur french-bouillabaisse french-duck-confit french-ratatouille british-fish-and-chips classic-bangers-and-mash classic-cornish-pasty classic-full-english-breakfast classic-scotch-egg classic-yorkshire-puddings german-soft-pretzels swiss-cheese-fondue classic-swiss-raclette classic-chicken-paprikash classic-ukrainian-borscht polish-potato-cheese-pierogi georgian-adjaruli-khachapuri classic-georgian-khinkali british-banoffee-pie eton-mess classic-lemon-drizzle-cake classic-british-scones classic-victoria-sponge-cake"
+   "slugs": "classic-french-onion-soup classic-french-cassoulet french-coq-au-vin classic-french-roast-chicken classic-lobster-bisque classic-potato-gratin-dauphinoise french-quiche-lorraine classic-salade-nicoise classic-steak-frites french-croque-monsieur french-bouillabaisse french-duck-confit french-ratatouille british-fish-and-chips classic-bangers-and-mash classic-cornish-pasty classic-full-english-breakfast classic-scotch-egg classic-yorkshire-puddings german-soft-pretzels swiss-cheese-fondue classic-swiss-raclette classic-chicken-paprikash classic-ukrainian-borscht polish-potato-cheese-pierogi georgian-adjaruli-khachapuri classic-georgian-khinkali british-banoffee-pie eton-mess classic-lemon-drizzle-cake classic-british-scones classic-victoria-sponge-cake",
+   "print": "29.99"
   },
   {
    "id": "bake-sale",
@@ -165,7 +177,8 @@
    "ink": "#14201b",
    "cover": "apple-pie",
    "blurb": "The pies, brownies and birthday cakes that disappear first.",
-   "slugs": "apple-pie chocolate-chip-cookies classic-cinnamon-rolls classic-fudgy-brownies classic-apple-crumble classic-baked-alaska classic-banana-bread classic-banana-cream-pie classic-banana-pudding classic-blueberry-muffins classic-blueberry-pie classic-bread-pudding classic-carrot-cake classic-cherry-pie classic-chocolate-cake classic-coconut-cream-pie classic-funfetti-cake classic-german-chocolate-cake classic-glazed-donuts classic-lemon-bars classic-lemon-meringue-pie classic-peach-cobbler classic-peanut-butter-cookies classic-pineapple-upside-down-cake classic-red-velvet-cake classic-smores-bars classic-salted-caramel-cheesecake classic-strawberry-cheesecake classic-strawberry-shortcake classic-no-bake-oreo-cheesecake key-lime-pie chocolate-chip-cookie-skillet new-orleans-beignets air-fryer-pumpkin-spice-donuts"
+   "slugs": "apple-pie chocolate-chip-cookies classic-cinnamon-rolls classic-fudgy-brownies classic-apple-crumble classic-baked-alaska classic-banana-bread classic-banana-cream-pie classic-banana-pudding classic-blueberry-muffins classic-blueberry-pie classic-bread-pudding classic-carrot-cake classic-cherry-pie classic-chocolate-cake classic-coconut-cream-pie classic-funfetti-cake classic-german-chocolate-cake classic-glazed-donuts classic-lemon-bars classic-lemon-meringue-pie classic-peach-cobbler classic-peanut-butter-cookies classic-pineapple-upside-down-cake classic-red-velvet-cake classic-smores-bars classic-salted-caramel-cheesecake classic-strawberry-cheesecake classic-strawberry-shortcake classic-no-bake-oreo-cheesecake key-lime-pie chocolate-chip-cookie-skillet new-orleans-beignets air-fryer-pumpkin-spice-donuts",
+   "print": "29.99"
   },
   {
    "id": "french-pastry-case",
@@ -175,9 +188,10 @@
    "price": "9.99",
    "color": "#d9c4e0",
    "ink": "#33203d",
-   "cover": "",
+   "cover": "french-croissants",
    "blurb": "Weekend baking, broken into steps you can check against a picture.",
-   "slugs": "classic-cherry-clafoutis classic-chocolate-mousse classic-chocolate-truffles classic-creme-caramel classic-french-brioche-loaf classic-french-crepes classic-french-toast classic-french-fruit-tart classic-french-mille-feuille classic-opera-cake french-creme-brulee french-croissants french-tarte-tatin french-chocolate-eclairs french-chocolate-souffle french-macarons french-madeleines french-pain-au-chocolat french-profiteroles french-lemon-tart"
+   "slugs": "classic-cherry-clafoutis classic-chocolate-mousse classic-chocolate-truffles classic-creme-caramel classic-french-brioche-loaf classic-french-crepes classic-french-toast classic-french-fruit-tart classic-french-mille-feuille classic-opera-cake french-creme-brulee french-croissants french-tarte-tatin french-chocolate-eclairs french-chocolate-souffle french-macarons french-madeleines french-pain-au-chocolat french-profiteroles french-lemon-tart",
+   "print": "29.99"
   },
   {
    "id": "havana-to-rio",
@@ -189,7 +203,8 @@
    "ink": "#fff7e6",
    "cover": "brazilian-feijoada-completa",
    "blurb": "Nine places, one long lunch.",
-   "slugs": "brazilian-feijoada-completa brazilian-acai-bowl brazilian-coxinha brazilian-pao-de-queijo brazilian-moqueca argentine-chimichurri-steak peruvian-ceviche peruvian-pollo-a-la-brasa classic-cuban-sandwich cuban-ropa-vieja jamaican-beef-patties jamaican-oxtail puerto-rican-mofongo haitian-griot-pikliz colombian-cheese-arepas salvadoran-pupusas"
+   "slugs": "brazilian-feijoada-completa brazilian-acai-bowl brazilian-coxinha brazilian-pao-de-queijo brazilian-moqueca argentine-chimichurri-steak peruvian-ceviche peruvian-pollo-a-la-brasa classic-cuban-sandwich cuban-ropa-vieja jamaican-beef-patties jamaican-oxtail puerto-rican-mofongo haitian-griot-pikliz colombian-cheese-arepas salvadoran-pupusas",
+   "print": "24.99"
   },
   {
    "id": "holiday-table",
@@ -201,7 +216,8 @@
    "ink": "#f3c969",
    "cover": "beef-wellington",
    "blurb": "Everything from the turkey to the cookies, from Thanksgiving to New Year.",
-   "slugs": "beef-wellington classic-roast-turkey classic-honey-glazed-ham classic-prime-rib classic-buttery-dinner-rolls classic-butternut-squash-soup pecan-pie classic-pumpkin-pie classic-sweet-potato-pie classic-gingerbread-cookies classic-gingerbread-house classic-christmas-sugar-cookies christmas-crack-toffee classic-peppermint-bark classic-eggnog classic-french-hot-chocolate classic-yule-log-cake classic-german-christmas-stollen classic-italian-panettone classic-linzer-cookies classic-english-trifle"
+   "slugs": "beef-wellington classic-roast-turkey classic-honey-glazed-ham classic-prime-rib classic-buttery-dinner-rolls classic-butternut-squash-soup pecan-pie classic-pumpkin-pie classic-sweet-potato-pie classic-gingerbread-cookies classic-gingerbread-house classic-christmas-sugar-cookies christmas-crack-toffee classic-peppermint-bark classic-eggnog classic-french-hot-chocolate classic-yule-log-cake classic-german-christmas-stollen classic-italian-panettone classic-linzer-cookies classic-english-trifle",
+   "print": "29.99"
   }
  ]
 }

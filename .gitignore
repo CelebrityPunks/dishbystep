@@ -2,3 +2,5 @@ dist/
 node_modules/
 *.pdf
 .DS_Store
+muse-images/
+photos-src/

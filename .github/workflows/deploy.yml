@@ -1,6 +1,7 @@
 name: Build and publish site
 on:
   push: { branches: [main] }
+  schedule: [{ cron: "17 */6 * * *" }] # picks up photos pushed to the photos branch
   workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
@@ -10,8 +11,15 @@ jobs:
     environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: photos, path: photos-src }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - uses: actions/cache@v4
+        with: { path: muse-images, key: "muse-${{ github.run_id }}", restore-keys: muse- }
+      - run: npm install --no-save --no-package-lock sharp@0.34
+      - run: node tools/import-muse.mjs photos-src
+      - run: node tools/make-walls.mjs
       - run: node build.mjs
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }

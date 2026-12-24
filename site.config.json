@@ -5,6 +5,7 @@
   "indexRecipesWithoutPhotos": false,
   "emailFormAction": "",
   "emailFieldName": "email",
+  "lookInside": 4,
   "bookLinks": {
     "30-dinners-30-countries": "",
     "italian-night": "",
@@ -23,6 +24,24 @@
     "havana-to-rio": "",
     "holiday-table": "",
     "library": ""
+  },
+  "printLinks": {
+    "30-dinners-30-countries": "",
+    "italian-night": "",
+    "30-desserts-30-countries": "",
+    "better-than-takeout": "",
+    "american-comfort": "",
+    "taco-night": "",
+    "japan-at-home": "",
+    "korea-at-home": "",
+    "bangkok-to-manila": "",
+    "curry-house": "",
+    "mediterranean-table": "",
+    "bistro-and-pub": "",
+    "bake-sale": "",
+    "french-pastry-case": "",
+    "havana-to-rio": "",
+    "holiday-table": ""
   },
   "social": {
     "tiktok": "",
