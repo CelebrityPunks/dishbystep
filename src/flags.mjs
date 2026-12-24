@@ -1,0 +1,6 @@
+// Which flag goes with a country name. Every country in the world is covered, so a new one from Muse gets its flag by itself.
+import fs from 'node:fs'; import path from 'node:path'; import {root} from './lib.mjs';
+const dir=path.join(root,'src/flags'), key=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,'and').replace(/^the /,'').replace(/\bsaint\b/g,'st').replace(/[^a-z]+/g,' ').trim(), names=new Intl.DisplayNames('en',{type:'region'}), map=new Map;
+for(const f of fs.readdirSync(dir)) if(/^[a-z]{2}\.webp$/.test(f)) map.set(key(names.of(f.slice(0,2).toUpperCase())),f.slice(0,2));
+for(const [n,c] of Object.entries({hawaii:'hawaii',england:'gb-eng',scotland:'gb-sct',wales:'gb-wls','northern ireland':'gb-nir',catalonia:'es-ct',galicia:'es-ga','basque country':'es-pv',uk:'gb',britain:'gb','great britain':'gb',usa:'us',america:'us',uae:'ae',palestine:'ps','hong kong':'hk',macau:'mo',macao:'mo',turkey:'tr',turkiye:'tr','czech republic':'cz','ivory coast':'ci',myanmar:'mm',burma:'mm','democratic republic of the congo':'cd',congo:'cg','cape verde':'cv',swaziland:'sz',korea:'kr','trinidad and tobago':'tt','bosnia and herzegovina':'ba'})) map.set(n,c);
+export const flagOf=name=>map.get(key(name))||'';

@@ -40,6 +40,9 @@ The home page is a wall of dishes with other things hung between them: a real cl
 - `/recipes/` lists every recipe under its food, `/food/<name>/` is one food's wall, `/start/` is the page to link from TikTok.
 - `tools/make-walls.mjs` also works out how each photo is framed (`f` in `content/walls.json`). The deploy runs it, so new photos need nothing extra.
 
+## The spice rack (Countries)
+Each jar has its flag on a toothpick in the lid. `src/flags.mjs` matches a country name to a picture in `src/flags/` (every country, plus Hawaii, Scotland and a few more), so a new country needs nothing. If a name isn't recognised the build prints a warning: add it to the list there. The pictures come from `tools/make-flags.mjs`.
+
 ## The table (/table/, linked from Countries)
 `src/engine.js` is a small WebGL2 engine: kitchens on a ring, lit by each city's real local time, dissolving from step to step. `src/home.js` runs the table page; `src/recipe.js` runs recipe pages.
 - `tools/make-table.mjs`: the 38 stops (city, time zone, greeting, lettering font). Have native speakers check greetings before relying on them.
