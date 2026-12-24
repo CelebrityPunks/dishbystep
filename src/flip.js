@@ -16,7 +16,7 @@ const PAPER={n:null,node:null};
 const fill=(box,f,hole,dx=0)=>{ box.replaceChildren(); if(!f) return; const q=el('in',box); q.style.transform=`translateX(${-dx}px) scale(${S})`; if(f.node) q.append(f.node.cloneNode(true)); else{const x=el('blank',q);x.style.background=f.bg||'#fbf8f0'} const h=el('holes',q); h.style[hole]='7px'; };
 function size(){ const vw=root.clientWidth, was=single; single=vw<760; const z=root.classList.contains('zoomed');
   W=single?Math.min(vw-52,440):Math.min((vw-110)/2,innerHeight*.8*PW/PH,640); if(z) W=Math.min(W*(single?1.9:1.55),PW*1.1); W=Math.round(W); H=Math.round(W*PH/PW); S=W/PW;
-  if(was!==undefined&&was!==single&&D){ const p=was?Math.ceil(i/2):Math.max(0,2*i-1); build(); i=clamp(single?Math.max(0,p-(p>1?1:0)):p,0,max()); }
+  if(was!==undefined&&was!==single&&D){ const p=was?(i?Math.floor(i/2)+1:0):Math.max(0,2*i-1); build(); i=clamp(single?Math.max(0,p-(p>1?1:0)):p,0,max()); }
   scene.style.width=(single?W+30:2*W+26)+'px'; scene.style.height=H+26+'px'; book.style.cssText=`width:${single?W:2*W}px;height:${H}px;left:${single?24:13}px;top:4px`;
   const x=single?0:W; for(const [n,l] of [['l',0],['r',x]]){L[n].style.cssText=`left:${l}px;width:${W}px;height:${H}px`} L.coil.style.cssText=`left:${x-22*S*1.15}px;width:${44*S*1.15}px;height:${H}px;background-size:100% ${24*S}px`; L.leaf=null; L.leafBox.replaceChildren(); range.max=max(); rest(); }
 function build(){ const inner={n:null,bg:'#f9f5ec'}, P=D.pages.map((h,k)=>({n:k+1,node:tpl(h)})), a={n:'cover',node:tpl(D.front)}, z={n:'back',node:tpl(D.back)}; z.node.style.left='-12px'; F=single?[a,...P,z]:[a,inner,...P,inner,z]; }
