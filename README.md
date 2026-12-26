@@ -1,6 +1,6 @@
 # DishByStep
 
-**Muse agents: read [MUSE-HANDOFF.md](MUSE-HANDOFF.md) before every push. The recipe pages we are waiting for are at the top.**
+**Muse agents: read [MUSE-HANDOFF.md](MUSE-HANDOFF.md) before every push. The newest requests are at the top.**
 
 Static recipe site. No dependencies: `node build.mjs` writes `dist/`. `node build.mjs --preview` also shows the book and email boxes before they are connected.
 
@@ -16,6 +16,13 @@ Static recipe site. No dependencies: `node build.mjs` writes `dist/`. `node buil
 ## Where recipes come from
 - `recipes/<slug>/index.html`: pages the Muse agents publish. The build **reads** them as data; visitors never see them directly.
 - `content/studio/*.json` + `images/`: recipes imported from the local studio with `node tools/import-studio.mjs`.
+
+- `content/descriptions.json`: the sentence under each Muse recipe's title, also used on Google. Checked against the recipe, so change it if the recipe changes. New recipes use the `description` Muse writes; if there is none the build says so and uses a plain one.
+- `content/merged.json`: dishes that were published twice. The left-hand page forwards to the right-hand one. The books must list the right-hand one.
+- `content/first-seen.json`: when each recipe first appeared. New ones use Muse's `datePublished`.
+
+## "What can I cook with..." pages
+`src/cookwith.mjs` holds one entry per ingredient: the rule that finds its recipes, an introduction, how long it keeps (with the source) and two kitchen tips. New recipes join by themselves. When a dish only uses a little of the ingredient, add it to `not`. The same file decides what Google is told each recipe is (dessert, soup, main course).
 
 ## Muse's photos
 Muse pushes clean photos to the `photos` branch (`muse-photos/<slug>/01-cover.jpg`...). `SHARP_DIR=... node tools/import-muse.mjs` converts them into `muse-images/`, which git ignores; then run `tools/make-walls.mjs` and the build. The deploy workflow does all three on every push to `main`. It is also scheduled hourly, but GitHub only runs it about every five hours. Recipes with no page or no ingredients are skipped until Muse publishes them.

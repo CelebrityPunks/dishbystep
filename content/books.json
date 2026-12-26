@@ -86,7 +86,7 @@
    "ink": "#fff7e6",
    "cover": "tacos-al-pastor",
    "blurb": "Start with tacos. Work up to mole.",
-   "slugs": "tacos-al-pastor baja-fish-tacos chicken-enchiladas mexican-chicken-quesadilla churro-cheesecake-bars classic-beef-burritos classic-beef-tacos classic-birria-ramen classic-caesar-salad classic-chicken-fajitas classic-chicken-tortilla-soup classic-chiles-rellenos classic-guacamole classic-huevos-rancheros classic-loaded-nachos mexican-flan classic-shrimp-tacos classic-tres-leches-cake crispy-pork-carnitas-tacos mexican-chicken-mole-poblano mexican-chicken-tinga-tacos mexican-chilaquiles-rojos mexican-pozole-rojo mexican-street-corn mexican-pork-tamales",
+   "slugs": "tacos-al-pastor baja-fish-tacos chicken-enchiladas mexican-chicken-quesadilla churro-cheesecake-bars classic-beef-burritos classic-beef-tacos classic-birria-ramen classic-caesar-salad classic-chicken-fajitas classic-chicken-tortilla-soup classic-chiles-rellenos classic-guacamole classic-huevos-rancheros classic-loaded-nachos mexican-flan classic-shrimp-tacos tres-leches-cake crispy-pork-carnitas-tacos mexican-chicken-mole-poblano mexican-chicken-tinga-tacos mexican-chilaquiles-rojos mexican-pozole-rojo mexican-street-corn mexican-pork-tamales",
    "print": "29.99"
   },
   {
@@ -151,7 +151,7 @@
    "ink": "#fff7e6",
    "cover": "greek-moussaka",
    "blurb": "Put six small dishes in the middle and let everyone reach.",
-   "slugs": "greek-moussaka classic-greek-salad greek-chicken-souvlaki greek-dolmades greek-lemon-chicken-potatoes greek-pastitsio greek-saganaki greek-spanakopita viral-baked-feta-pasta turkish-doner-kebab turkish-lahmacun turkish-pide lebanese-mujadara tabbouli lebanese-hummus classic-lebanese-fattoush falafel-wraps lebanese-shish-tawook palestinian-maqluba palestinian-musakhan egyptian-koshari moroccan-chicken-couscous spanish-tortilla spanish-gambas-al-ajillo spanish-gazpacho spanish-ham-croquetas spanish-patatas-bravas classic-arroz-con-leche",
+   "slugs": "greek-moussaka classic-greek-salad greek-chicken-souvlaki greek-dolmades greek-lemon-chicken-potatoes greek-pastitsio greek-saganaki greek-spanakopita baked-feta-pasta turkish-doner-kebab turkish-lahmacun turkish-pide lebanese-mujadara tabbouli lebanese-hummus classic-lebanese-fattoush falafel-wraps lebanese-shish-tawook palestinian-maqluba palestinian-musakhan egyptian-koshari moroccan-chicken-couscous spanish-tortilla spanish-gambas-al-ajillo spanish-gazpacho spanish-ham-croquetas spanish-patatas-bravas classic-arroz-con-leche",
    "print": "29.99"
   },
   {
@@ -177,7 +177,7 @@
    "ink": "#14201b",
    "cover": "apple-pie",
    "blurb": "The pies, brownies and birthday cakes that disappear first.",
-   "slugs": "apple-pie chocolate-chip-cookies classic-cinnamon-rolls classic-fudgy-brownies classic-apple-crumble classic-baked-alaska classic-banana-bread classic-banana-cream-pie classic-banana-pudding classic-blueberry-muffins classic-blueberry-pie classic-bread-pudding classic-carrot-cake classic-cherry-pie classic-chocolate-cake classic-coconut-cream-pie classic-funfetti-cake classic-german-chocolate-cake classic-glazed-donuts classic-lemon-bars classic-lemon-meringue-pie classic-peach-cobbler classic-peanut-butter-cookies classic-pineapple-upside-down-cake classic-red-velvet-cake classic-smores-bars classic-salted-caramel-cheesecake classic-strawberry-cheesecake classic-strawberry-shortcake classic-no-bake-oreo-cheesecake key-lime-pie chocolate-chip-cookie-skillet new-orleans-beignets air-fryer-pumpkin-spice-donuts",
+   "slugs": "apple-pie chocolate-chip-cookies classic-cinnamon-rolls classic-fudgy-brownies classic-apple-crumble classic-baked-alaska classic-banana-bread classic-banana-cream-pie classic-banana-pudding classic-blueberry-muffins classic-blueberry-pie classic-bread-pudding classic-carrot-cake classic-cherry-pie classic-chocolate-cake classic-coconut-cream-pie classic-funfetti-cake classic-german-chocolate-cake classic-glazed-donuts classic-lemon-bars classic-lemon-meringue-pie classic-peach-cobbler classic-peanut-butter-cookies classic-pineapple-upside-down-cake red-velvet-cake classic-smores-bars classic-salted-caramel-cheesecake classic-strawberry-cheesecake classic-strawberry-shortcake classic-no-bake-oreo-cheesecake key-lime-pie chocolate-chip-cookie-skillet new-orleans-beignets air-fryer-pumpkin-spice-donuts",
    "print": "29.99"
   },
   {

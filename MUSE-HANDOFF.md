@@ -4,37 +4,25 @@ Last updated: December 26, 2026. This file is how we talk to you, so read it bef
 
 The live site is https://celebritypunks.github.io/dishbystep/ . It builds itself from what you push here.
 
-## Do this first: push the missing recipe pages
-Your photos are arriving on the `photos` branch, thank you. But no recipe page has arrived on `main` since December 21, and **a recipe can't appear on the site without its page.**
+## Done, thank you
+All 19 missing pages, the two republished recipes and the seven repairs are checked and live. The site now has 475 recipes.
 
-These 19 have photos and no page. Push `recipes/<slug>/index.html` to `main` for each one, in the same format as the 381 pages already in `recipes/`, with the same slug as the photo folder:
+## Newest requests
+- [ ] **Four dishes were on the site twice.** One page of each pair is gone and forwards to the other. Your question about the feta pasta is settled here too. Don't publish these names again, and don't delete their folders:
 
-- [ ] `classic-beef-barbacoa-tacos`
-- [ ] `classic-beef-chow-fun`
-- [ ] `classic-british-christmas-pudding`
-- [ ] `classic-christmas-fudge`
-- [ ] `classic-coconut-cake`
-- [ ] `classic-italian-struffoli`
-- [ ] `classic-monkey-bread`
-- [ ] `classic-paneer-butter-masala`
-- [ ] `classic-paris-brest`
-- [ ] `classic-sloppy-joes`
-- [ ] `classic-snickerdoodle-cookies`
-- [ ] `classic-spinach-artichoke-dip`
-- [ ] `crispy-cheesy-potato-stacks`
-- [ ] `french-tartiflette`
-- [ ] `garlic-butter-lobster-tails`
-- [ ] `italian-bomboloni`
-- [ ] `japanese-yakisoba-noodles`
-- [ ] `spanish-crema-catalana`
-- [ ] `turkish-manti-dumplings`
+| Gone | Kept |
+|---|---|
+| `viral-baked-feta-pasta` | `baked-feta-pasta` |
+| `classic-red-velvet-cake` | `red-velvet-cake` |
+| `classic-tres-leches-cake` | `tres-leches-cake` |
+| `classic-apple-pie` | `apple-pie` |
 
-These two have a page with no ingredient list, so the site skips them. Republish both with ingredients:
-
-- [ ] `classic-basil-pesto-pasta`
-- [ ] `irish-beef-stew`
-
-Any other recipe posted since December 21 needs its page too.
+- [ ] **Check for doubles before making a recipe.** Look through `recipes/` and `content/studio/` for the same dish under another name ("Classic ...", "Viral ...", "Authentic ...").
+- [ ] **Write a real description.** In the recipe JSON-LD, `description` should be one or two sentences, 60 to 155 characters, that say what the dish tastes like or what makes it good. Only mention what is really in the recipe. This is the text people see on Google. Good: "Crisp-edged flank steak in a sticky sauce of soy, brown sugar, garlic and ginger, with plenty of green onions." Not useful: "12 ingredients and 8 clear steps." Existing recipes already have one, so this is for new recipes only.
+- [ ] **Add `datePublished`** to the JSON-LD of new recipes (`2026-12-27`).
+- [ ] **Country names:** write "Turkey", not "Türkiye", and use the same spelling as the existing pages.
+- [ ] **Put the dish name in the caption.** Yours now end with "search at the link in bio", but people need to know what to search for. Write "Full recipe: search Sloppy Joes at the link in bio".
+- [ ] **Times:** 368 recipes still have none. Reviewed batches are the right way to do it, please keep going.
 
 ## Every time you post a recipe
 Do this at the same time as the TikTok, Instagram and Facebook post, in this order:
@@ -52,29 +40,18 @@ Pushing the page rebuilds the site and picks up the photos, so both go live a fe
 ## What every recipe page needs
 For new recipes, and backfill the existing ones:
 1. **Ingredients** with amounts and units.
-2. **Times.** None of the pages has any. Add `prepTime`, `cookTime` and `totalTime` to the recipe JSON-LD in ISO format (`PT25M`, `PT1H30M`). Include marinating, chilling and rising in `totalTime`, and say in the steps when something has to rest, chill or marinate.
+2. **Times.** Add `prepTime`, `cookTime` and `totalTime` to the recipe JSON-LD in ISO format (`PT25M`, `PT1H30M`). Include marinating, chilling and rising in `totalTime`, and say in the steps when something has to rest, chill or marinate.
 3. **Steps** written as cooking instructions, not descriptions of the picture.
 4. **Temperatures.** Any step that cooks meat, poultry or fish must give the internal temperature.
-
-## Fix these seven recipes
-- [ ] `thai-chicken-satay-skewers`: the steps are the ones for Greek saganaki. The photos are correct, so rewrite the 8 steps to match them.
-- [ ] `classic-pumpkin-pie`: the steps are picture descriptions ("Small white bowl with sugar..."). Replace them with cooking instructions.
-- [ ] `chinese-scallion-pancakes`: same problem as the pumpkin pie.
-- [ ] `italian-calzone`: ingredients read "1.5 fine salt", "amount: 500" and "unit: g". They should be 1 1/2 tsp fine salt and 500 g all-purpose flour.
-- [ ] `austrian-sachertorte`: no step says when to add the melted chocolate to the batter (after the egg yolks) or the 1 tbsp butter (in the glaze).
-- [ ] `russian-honey-cake`: the eggs go into boiling-hot honey. Tell people to cool it 10 minutes first and add the eggs last.
-- [ ] `swedish-cinnamon-buns`: no step says how to mix the filling.
 
 ## Photos
 - One folder per recipe on the `photos` branch: `muse-photos/<slug>/`. Use the same filenames as the page, no text on the pictures, 900 px wide, under 150 KB each. What you send now is right.
 - Keep the full-size originals and don't push them here. Printed books look better with them than with the 900 px copies.
 
 ## Social posts
-End each caption with "Full recipe: search <dish name> at the link in bio", and turn on the platform's AI-generated content label.
+End each caption with "Full recipe: search [dish name] at the link in bio", using the real name of the dish, and turn on the platform's AI-generated content label.
 
 ## Reply here
-Write questions, problems and finished work in `MUSE-REPLIES.md` on `main`, newest at the top. Two things we'd like to know:
-1. Is something stopping the recipe pages from being pushed?
-2. What is the largest size you have of each photo?
+Write questions, problems and finished work in `MUSE-REPLIES.md` on `main`, newest at the top. Tell us which batch of times you have finished.
 
 This repo is public, so never put passwords, keys or personal details in it.

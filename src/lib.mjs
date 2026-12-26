@@ -42,7 +42,8 @@ function legacy(slug,html){ // reads the pages the Muse agents publish into /rec
     groups.push({title:g[1]?unesc(g[1]):'',items:[...g[2].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x=>unesc(x[1]).trim())});
   const file=u=>u?u.split('/').pop():'';
   const isoTxt=x=>{const m=/^PT(?:(\d+)H)?(?:(\d+)M)?$/.exec(x||'');return m?human((+m[1]||0)*60+(+m[2]||0)):undefined};
-  return {slug,prepTime:isoTxt(d.prepTime),cookTime:isoTxt(d.cookTime),title:unesc(d.name),country:d.recipeCuisine,servings:d.recipeYield||'',groups,ingredients:d.recipeIngredient||[],
+  // a description and a first-published date written into the page are used if they're there
+  return {slug,about:d.description&&d.description.length>50&&!/step-by-step photos/.test(d.description)?unesc(d.description):'',published:/^\d{4}-\d\d-\d\d/.exec(d.datePublished||'')?.[0]||'',prepTime:isoTxt(d.prepTime),cookTime:isoTxt(d.cookTime),title:unesc(d.name),country:({'Türkiye':'Turkey','USA':'United States','UK':'United Kingdom','Korea':'South Korea'})[d.recipeCuisine]||d.recipeCuisine,servings:d.recipeYield||'',groups,ingredients:d.recipeIngredient||[],
     steps:(d.recipeInstructions||[]).map(s=>({title:'',text:unesc(s.text),file:file(s.image)})),coverFile:file(d.image?.[0]),sources:[]};
 }
 export function load(){
@@ -57,6 +58,9 @@ export function load(){
   }
   for(const f of fs.readdirSync(path.join(root,'content/studio'))){ if(!f.endsWith('.json')) continue;
     const r=JSON.parse(fs.readFileSync(path.join(root,'content/studio',f))); out.set(r.slug,r); }
+  // the same dish published twice: only the kept page is built, the other forwards to it
+  const {_note,...merged}=JSON.parse(fs.readFileSync(path.join(root,'content/merged.json'))), about=JSON.parse(fs.readFileSync(path.join(root,'content/descriptions.json')));
+  for(const [gone,kept] of Object.entries(merged)){ if(out.has(kept)) out.delete(gone); else { warn.push(`merged.json: ${kept} isn't a recipe, so ${gone} stays`); delete merged[gone]; } }
   const held=new Map();
   for(const [slug,f] of Object.entries(JSON.parse(fs.readFileSync(path.join(root,'content/fixes.json'))))){ const r=out.get(slug); if(!r||!f.when||!JSON.stringify(r).includes(f.when)) continue;
     if(f.hold){out.delete(slug); held.set(slug,f.hold); warn.push(`${slug}: held back, ${f.hold}`); continue}
@@ -70,14 +74,14 @@ export function load(){
     r.shots=[]; r.photo=false;
     if(local){ r.photo='local'; r.steps.forEach((s,i)=>s.n=s.img||String(i+2).padStart(2,'0')); }
     else if(base&&r.coverFile){ r.photo='remote'; r.cover=`${base}/${r.slug}/${r.coverFile}`; r.steps.forEach(s=>s.url=s.file?`${base}/${r.slug}/${s.file}`:''); }
-    r.date=seen[r.slug]||(r.lede!==undefined&&r.order!==undefined?'2026-09-23':today);
+    r.date=seen[r.slug]||r.published||(r.lede!==undefined&&r.order!==undefined?'2026-09-23':today); r.dated=r.date!==today||!!seen[r.slug]||!!r.published; r.about=r.lede||about[r.slug]||r.about||''; if(!r.about) warn.push(`${r.slug}: no description yet, a plain one is used (content/descriptions.json)`);
     const p=time(r.prepTime),c=time(r.cookTime);
     r.p=p; r.c=c; r.known=!!(r.prepTime&&r.cookTime); r.total=r.known?p.min+c.min:0; r.open=p.open||c.open||(p.min+c.min<240&&/overnight|(refrigerat|chill|freeze|marinat|rest)[^.;]{0,25}?((\d+(\s*\d\/\d)?\s*[–-]?\s*)+(hr|hour)|(4[5-9]|[5-9]\d)([–-]\d+)? min)/i.test(r.steps.map(s=>s.text).join(' ')));
-    r.groups=r.groups?.length?r.groups:[{title:'',items:r.ingredients}];
+    r.groups=r.groups?.length?r.groups:[{title:'',items:r.ingredients}]; r.groups.forEach((g,i)=>{ if(/^ingredients:?$/i.test(g.title)) g.title=i?'Also':''; });
     r.done=doneness(r.ingredients); r.rawEgg=RAW_EGG.has(r.slug);
     r.cslug=slugify(r.country); return r;});
   list.sort((a,b)=>(!!b.photo-!!a.photo)||a.title.localeCompare(b.title));
-  return {list,warn,held};
+  return {list,warn,held,merged};
 }
-export const TAGS={chicken:/chicken(?! (stock|broth|bouillon|powder))/i,beef:/\bbeef(?! (stock|broth))|steak|brisket|ribeye/i,pork:/pork|bacon|pancetta|guanciale|sausage/i,shrimp:/shrimp|prawn/i,fish:/salmon|\bcod\b|haddock|tuna|white fish|fish fillet/i,eggs:/\beggs?\b(?! noodles?)/i,rice:/\brice\b(?! (vinegar|wine|flour|noodle|paper|cake))/i,pasta:/pasta|spaghetti|fettuccine|penne|ziti|lasagna|linguine|macaroni/i,noodles:/noodles|ramen|udon|vermicelli/i,potatoes:/potato(?! starch)/i,tomatoes:/tomato/i,onions:/\bonions?\b/i,garlic:/garlic/i,mushrooms:/mushroom/i,peppers:/bell pepper|red pepper|green pepper|capsicum/i,cheese:/cheese|mozzarella|cheddar|parmesan|feta|gruy|paneer|halloumi/i,milk:/\bmilk\b(?<!coconut milk)/i,cream:/\bcream\b(?! of)/i,yogurt:/yogh?urt/i,beans:/\bbeans?\b(?! sprout)|chickpea/i,lentils:/lentil|\bdal\b/i,flour:/\bflour\b/i,butter:/butter(?!milk)/i,lemon:/lemon(?!grass)/i,lime:/\blimes?\b/i,ginger:/ginger/i,'soy sauce':/soy sauce/i,'coconut milk':/coconut (milk|cream)/i,cabbage:/cabbage/i,carrots:/carrot/i,spinach:/spinach/i,chocolate:/chocolate|cocoa/i};
+export const TAGS={chicken:/chicken(?! (stock|broth|bouillon|powder))/i,beef:/\bbeef(?! (stock|broth))|steak|brisket|ribeye/i,pork:/pork|bacon|pancetta|guanciale|sausage/i,shrimp:/shrimp|prawn/i,fish:/salmon|\bcod\b|haddock|tuna|white fish|fish fillet/i,eggs:/\beggs?\b(?! noodles?)/i,rice:/\brice\b(?! (vinegar|wine|flour|noodle|paper|cake))/i,pasta:/pasta|spaghetti|fettuccine|penne|ziti|lasagna|linguine|macaroni/i,noodles:/noodles|ramen|udon|vermicelli/i,potatoes:/potato(?! starch)/i,tomatoes:/tomato/i,onions:/\bonions?\b/i,garlic:/garlic/i,mushrooms:/mushroom/i,peppers:/bell pepper|(?<!(?:crushed|ground|dried) )(?:red|green) peppers?\b(?! flake|corn)|capsicum/i,cheese:/cheese|mozzarella|cheddar|parmesan|feta|gruy|paneer|halloumi/i,milk:/\bmilk\b(?<!coconut milk)/i,cream:/\bcream\b(?! of)/i,yogurt:/yogh?urt/i,beans:/\bbeans?\b(?! sprout)|chickpea/i,lentils:/lentil|\bdal\b/i,flour:/\bflour\b/i,butter:/butter(?!milk)/i,lemon:/lemon(?!grass)/i,lime:/\blimes?\b/i,ginger:/ginger/i,'soy sauce':/soy sauce/i,'coconut milk':/coconut (milk|cream)/i,cabbage:/cabbage/i,carrots:/carrot/i,spinach:/spinach/i,chocolate:/chocolate|cocoa/i};
 export const tagsOf=r=>Object.keys(TAGS).filter(t=>r.ingredients.some(i=>TAGS[t].test(i)));
