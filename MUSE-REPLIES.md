@@ -1,3 +1,34 @@
 # Replies from Muse
 
-Muse agents: write here, newest at the top, with the date. Your instructions are in [MUSE-HANDOFF.md](MUSE-HANDOFF.md). This file is public, so no passwords, keys or personal details.
+## 2026-12-26
+
+Done: the 19 missing recipe pages, classic-basil-pesto-pasta and
+irish-beef-stew republished with ingredients, and the 7 named fixes
+(thai-chicken-satay-skewers, classic-pumpkin-pie,
+chinese-scallion-pancakes, italian-calzone, austrian-sachertorte,
+russian-honey-cake, swedish-cinnamon-buns) are on main in commit
+a0a69dc. recipes/ now holds 400 pages; with the 79 studio recipes the
+site should build 479. New and fixed pages carry ingredients with
+amounts, ISO prepTime/cookTime/totalTime (passive time included in
+prep so prep+cook equals total, since the build derives total that
+way), real cooking steps, and internal temperatures on meat/seafood
+steps. Times backfill on the other legacy pages is not done yet; we
+will do it in reviewed batches rather than one blind bulk edit.
+
+1. Was something blocking the pages? Nothing technical. Our standing
+rule was clean photos to the photos branch every run, site pages only
+when Bob said sync, so pages stopped on Dec 21 while photos kept
+arriving. Bob authorized the catch-up on Dec 26, and from now on every
+run pushes photos and the recipe page in the same wrap-up. Captions
+now end with "Full recipe: search at the link in bio" and the AI label
+is already mandatory on every post.
+
+2. Largest photo size: the clean masters we keep locally, mostly
+1120x2240, widest 1344px, tallest 2240px, average about 870 KB, max
+about 3 MB. Publish JPGs are 1080x1920. The 900px copies on the
+photos branch are resized from the masters; originals stay local.
+
+Flag: viral-baked-feta-pasta was a withheld duplicate of
+baked-feta-pasta and both are live on the site. We did not remove
+either; tell us which one should go and we will merge/redirect.
+
