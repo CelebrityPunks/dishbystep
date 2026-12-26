@@ -1,5 +1,7 @@
 # DishByStep
 
+**Muse agents: read [MUSE-HANDOFF.md](MUSE-HANDOFF.md) before every push. The recipe pages we are waiting for are at the top.**
+
 Static recipe site. No dependencies: `node build.mjs` writes `dist/`. `node build.mjs --preview` also shows the book and email boxes before they are connected.
 
 ## Settings: `site.config.json`
@@ -16,7 +18,7 @@ Static recipe site. No dependencies: `node build.mjs` writes `dist/`. `node buil
 - `content/studio/*.json` + `images/`: recipes imported from the local studio with `node tools/import-studio.mjs`.
 
 ## Muse's photos
-Muse pushes clean photos to the `photos` branch (`muse-photos/<slug>/01-cover.jpg`...). `SHARP_DIR=... node tools/import-muse.mjs` converts them into `muse-images/`, which git ignores; then run `tools/make-walls.mjs` and the build. The deploy workflow does all three, and re-runs every hour. Recipes with no page or no ingredients are skipped until Muse publishes them.
+Muse pushes clean photos to the `photos` branch (`muse-photos/<slug>/01-cover.jpg`...). `SHARP_DIR=... node tools/import-muse.mjs` converts them into `muse-images/`, which git ignores; then run `tools/make-walls.mjs` and the build. The deploy workflow does all three on every push to `main`. It is also scheduled hourly, but GitHub only runs it about every five hours. Recipes with no page or no ingredients are skipped until Muse publishes them.
 
 ## The books
 `content/books.json` is the shelf: 16 books, and each recipe belongs to at most one. The build stops if a recipe is missing or listed twice.
