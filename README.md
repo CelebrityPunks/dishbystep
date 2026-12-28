@@ -39,6 +39,8 @@ Muse pushes clean photos to the `photos` branch (`muse-photos/<slug>/01-cover.jp
 - `... --print [ids]`: files for a printer, in `~/dishbystep-products/print`: US Letter, spiral-bound, with bleed, interior and cover separate. Photos are enlarged 4x by `tools/enlarge.swift` (macOS 26 only) and cached.
 - `node tools/check-recipes.mjs [book-id]`: finds damaged ingredients and steps that don't match the recipe. Run it, then read the proof, before a book goes on sale.
 - `content/fixes.json`: repairs for damaged recipes. Each switches itself off once Muse publishes a corrected page.
+- `content/times.json`: minutes of prep, cooking and waiting for recipes that came without times, worked out by reading each method. Times inside the recipe win. A new recipe without any shows a build warning.
+- `tools/indexnow.mjs`: after each deploy, tells Bing and other IndexNow search engines which pages changed. The key in `site.config.json` is public by design.
 
 ## The look
 One sunny kitchen: every page is something you can touch. `src/kitchen.css` holds the room, the spice rack (countries), the fridge door (use what I have), the rail and paper (guides) and the shelf on the home page. `src/site.css` holds the rest.

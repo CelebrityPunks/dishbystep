@@ -63,5 +63,155 @@
   "replace": {
    "Roll the dough into an 18 by 12 inch rectangle and spread the cinnamon filling evenly over it.": "Mix 1/2 cup soft butter, 3/4 cup brown sugar, 2 tbsp cinnamon and 1/2 tsp cardamom. Roll the dough into an 18 by 12 inch rectangle and spread the filling over it."
   }
+ },
+ "chicken-biryani": {
+  "when": "steam on low heat 20 minutes.",
+  "replace": {
+   "steam on low heat 20 minutes.": "steam on low heat 20 to 30 minutes, until the thickest piece of chicken reads 165°F."
+  }
+ },
+ "classic-lobster-bisque": {
+  "when": "and the lobster tails, then simmer 25 minutes.",
+  "replace": {
+   "and the lobster tails, then simmer 25 minutes.": "and the shelled lobster tails. Simmer 5 to 7 minutes until the lobster is firm and opaque, lift it out, then simmer the shells 20 minutes more.",
+   "Lift out the tails and shells, set the lobster meat aside, and blend": "Lift out the shells and bay leaf, cut the lobster meat into chunks and set it aside, then blend"
+  }
+ },
+ "classic-british-scones": {
+  "when": "Tip 350g flour,",
+  "replace": {
+   "Tip 350g flour,": "Tip 350g self-raising flour,"
+  }
+ },
+ "classic-victoria-sponge-cake": {
+  "when": "Fold in 200g flour,",
+  "replace": {
+   "Fold in 200g flour,": "Fold in 200g self-raising flour,"
+  }
+ },
+ "korean-corn-dogs": {
+  "when": "onto each of 6 wooden skewers",
+  "replace": {
+   "onto each of 6 wooden skewers": "onto each of 8 wooden skewers"
+  },
+  "ingredients": {
+   "6 wooden skewers": "8 wooden skewers"
+  },
+  "servings": "8 corn dogs"
+ },
+ "classic-chocolate-babka": {
+  "when": "Roll half the dough into",
+  "replace": {
+   "Roll half the dough into": "Divide the dough and the chocolate filling in half: you are making two loaves. Roll one piece of dough into",
+   "and spread half the chocolate filling to": "and spread one half of the filling over it, leaving",
+   "then cut the log in half lengthwise.": "then cut the log in half lengthwise. Do the same with the second piece.",
+   "Twist the two halves together, cut sides up, tuck into a lined loaf pan, and rise": "Twist each pair of halves together, cut sides up, tuck each into its own lined loaf pan, and let rise"
+  },
+  "servings": "2 loaves (8 slices each)"
+ },
+ "classic-roast-turkey": {
+  "when": "and roast until the thigh reads 165°F.",
+  "replace": {
+   "and roast until the thigh reads 165°F.": "and roast until the thickest part of the thigh and the breast both read 165°F, about 3 hours in all for a 12 lb bird."
+  }
+ },
+ "turkish-baklava": {
+  "when": "Simmer 1 1/2 cups sugar, 1 1/2 cups water, and 1 tbsp lemon juice for 10 minutes.",
+  "replace": {
+   "Simmer 1 1/2 cups sugar, 1 1/2 cups water, and 1 tbsp lemon juice for 10 minutes.": "While it bakes, simmer 1 1/2 cups sugar, 1 1/2 cups water, and 1 tbsp lemon juice for 10 minutes, then take it off the heat to cool.",
+   "Pour the warm syrup over the hot baklava, cool 4 hours": "Pour the cooled syrup over the hot baklava so the phyllo stays crisp, leave 4 hours"
+  }
+ },
+ "air-fryer-pumpkin-spice-donuts": {
+  "when": " Save this cozy fall bake.",
+  "replace": {
+   " Save this cozy fall bake.": ""
+  }
+ },
+ "brazilian-brigadeiros": {
+  "when": " Cut one open to show the glossy fudgy center.",
+  "replace": {
+   " Cut one open to show the glossy fudgy center.": " They keep about a week in the fridge."
+  }
+ },
+ "classic-cornish-pasty": {
+  "when": "Serve hot, cut open to show the steaming beef and vegetable filling.",
+  "replace": {
+   "Serve hot, cut open to show the steaming beef and vegetable filling.": "Cool 10 minutes, because the filling is very hot, then serve."
+  }
+ },
+ "indian-chole-bhature": {
+  "when": "then simmer with 1 tea bag and salt 25 to 30 min until tender; discard the bag.",
+  "replace": {
+   "then simmer with 1 tea bag and salt 25 to 30 min until tender; discard the bag.": "then drain, cover with fresh water and simmer with 1 tea bag and salt for 1 to 1 1/2 hours until completely tender (or pressure cook 25 to 30 minutes); discard the bag."
+  }
+ },
+ "thai-khao-soi": {
+  "when": "Scoop 1/2 cup thick coconut cream into a pot",
+  "replace": {
+   "Scoop 1/2 cup thick coconut cream into a pot": "Scoop 1/2 cup from the thick top of the canned coconut milk into a pot, let it bubble,"
+  }
+ },
+ "french-chocolate-souffle": {
+  "when": "Whisk 1/2 cup milk with 2 tbsp flour into a smooth thick paste.",
+  "replace": {
+   "Whisk 1/2 cup milk with 2 tbsp flour into a smooth thick paste.": "Whisk 1/2 cup milk with 2 tbsp flour in a small pan until smooth, then stir over medium heat 2 to 3 minutes until it bubbles into a thick paste."
+  }
+ },
+ "french-chocolate-eclairs": {
+  "when": "Whisk 2 cups hot milk into the yolks and cook until thick and bubbling.",
+  "replace": {
+   "Whisk 2 cups hot milk into the yolks and cook until thick and bubbling.": "Whisk 4 yolks with 1/2 cup sugar, 1/4 cup cornstarch and 1/4 tsp salt, then slowly whisk in 2 cups hot milk. Cook, whisking, until thick and bubbling, then stir in 2 tbsp butter and 2 tsp vanilla."
+  }
+ },
+ "new-orleans-beignets": {
+  "when": "Knead 5 minutes, roll",
+  "replace": {
+   "Knead 5 minutes, roll": "Knead 5 minutes, cover and let rise about 2 hours until doubled, then roll"
+  }
+ },
+ "singaporean-hainanese-chicken-rice": {
+  "when": "and rest off the heat 20 minutes.",
+  "replace": {
+   "and rest off the heat 20 minutes.": "and rest, covered, off the heat 20 minutes. The thickest part of the thigh should read 165°F. If it doesn’t, simmer 5 minutes more and check again."
+  }
+ },
+ "turkish-doner-kebab": {
+  "when": "until the edges are deeply charred.",
+  "replace": {
+   "until the edges are deeply charred.": "until the edges are deeply charred and the middle of the stack reads 165°F."
+  }
+ },
+ "classic-scotch-egg": {
+  "when": "until deep golden and crisp.",
+  "replace": {
+   "until deep golden and crisp.": "until deep golden and the sausage reads 160°F."
+  }
+ },
+ "filipino-lumpia": {
+  "when": "24 square lumpia wrappers",
+  "servings": "24 lumpia"
+ },
+ "korean-cream-cheese-garlic-bread": {
+  "when": "4 soft dinner rolls",
+  "servings": "4 rolls"
+ },
+ "spanish-gambas-al-ajillo": {
+  "when": "peeled and deveined (about 24)",
+  "servings": "4"
+ },
+ "classic-opera-cake": {
+  "when": "fold in meringue, flour and melted butter",
+  "servings": "8",
+  "steps": [
+   "Whisk 6 eggs with 200 g almond flour and 200 g powdered sugar for 5 minutes until pale. Whip 6 egg whites with 40 g sugar to firm peaks. Fold 60 g flour, then the whites, then 40 g melted butter into the eggs.",
+   "Spread thinly over 2 lined 13 by 18 inch sheet pans and bake at 425°F for 7 to 9 minutes until just springy. Cool, then cut one large square from each sheet and piece the offcuts together to make a third layer.",
+   "Simmer 120 ml coffee with 50 g sugar until dissolved, then add 1 tsp vanilla. Brush it over each layer of sponge as you stack.",
+   "Boil 200 g sugar with 60 ml water to 240°F. Pour it slowly onto 4 beaten egg yolks, whisking until cool, then beat in 250 g soft butter, 2 tbsp espresso powder dissolved in a little hot water, and 1 tsp vanilla.",
+   "Pour 200 ml hot cream over 200 g chopped dark chocolate, rest 2 minutes, then stir in 30 g butter until glossy. Let it thicken until spreadable.",
+   "Layer sponge, half the buttercream, sponge, all the ganache, then the pieced sponge on top. Finish with a thin, level coat of the remaining buttercream and chill 1 hour until firm.",
+   "Melt 100 g dark chocolate with 1 tbsp oil, cool until barely warm, and pour it over the cold cake in one smooth pass.",
+   "Chill 1 hour more, trim the edges with a hot dry knife, and cut into slim slices."
+  ]
  }
 }

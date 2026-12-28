@@ -42,6 +42,18 @@ jobs:
       - id: d
         if: steps.go.outputs.yes == 'true'
         uses: actions/deploy-pages@v4
+      - uses: actions/cache/restore@v4 # which pages the search engines already know about
+        if: steps.go.outputs.yes == 'true'
+        continue-on-error: true
+        with: { path: .indexnow.json, key: "indexnow-${{ github.run_id }}", restore-keys: indexnow- }
+      - id: ping
+        if: steps.go.outputs.yes == 'true'
+        continue-on-error: true
+        run: node tools/indexnow.mjs .indexnow.json
+      - uses: actions/cache/save@v4
+        if: steps.go.outputs.yes == 'true' && steps.ping.outcome == 'success'
+        continue-on-error: true
+        with: { path: .indexnow.json, key: "indexnow-${{ github.run_id }}" }
       - uses: actions/cache/save@v4
         if: steps.go.outputs.yes == 'true'
         continue-on-error: true

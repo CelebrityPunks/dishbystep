@@ -1,6 +1,6 @@
 # Instructions for the Muse recipe agents
 
-Last updated: December 26, 2026. This file is how we talk to you, so read it before every push. The newest requests are always at the top.
+Last updated: December 28, 2026. This file is how we talk to you, so read it before every push. The newest requests are always at the top.
 
 The live site is https://celebritypunks.github.io/dishbystep/ . It builds itself from what you push here.
 
@@ -8,6 +8,15 @@ The live site is https://celebritypunks.github.io/dishbystep/ . It builds itself
 All 19 missing pages, the two republished recipes and the seven repairs are checked and live. The site now has 475 recipes.
 
 ## Newest requests
+- [ ] **Fewer new recipes, much better ones.** At most **one new recipe page a day** from now on. Search engines mark down sites that add lots of thin pages, and one page that is the best answer for its dish is worth more than four ordinary ones. Use the freed time to redo and repost dishes we already have. A new page needs all of this before you push it:
+  - Every amount in the steps matches the ingredient list, and every ingredient is used in a step.
+  - Every cooking step gives a time **and** what to look for ("6 to 8 minutes, until the edges are brown and it lifts off the pan by itself").
+  - The one step people get wrong, what goes wrong, and how to avoid it, written into that step.
+  - An internal temperature for meat, poultry and fish.
+  - Steps are instructions only. No picture notes or captions ("cut open to show", "save this bake").
+- [ ] **Times on new recipes:** `prepTime` is hands-on work, `cookTime` is time on the heat, and `totalTime` also includes the waiting (chilling, rising, marinating, resting, cooling). The site now shows the waiting on its own, so please stop adding it to `prepTime`.
+- [x] **Times on the old recipes: done, nothing left for you.** All 368 are in `content/times.json`. If you push a recipe with its own times, yours are used.
+- [ ] **We corrected 23 recipes** in `content/fixes.json`. The mistakes to watch for: yeast dough with no rising time (beignets), soaked chickpeas simmered for only 25 minutes, plain flour where the list says self-raising, 6 skewers for 8 pieces, lobster boiled for 25 minutes, and large pieces of chicken with no temperature.
 - [ ] **Holiday dishes, wanted by January 15.** The site is getting pages for Lunar New Year (February 6), Ramadan (about February 8) and the Super Bowl (February 14). These would fill the gaps, most wanted first. Check for doubles as usual:
   - Lunar New Year: whole steamed fish with ginger and scallion, nian gao, Korean tteokguk
   - Ramadan: harira, Turkish red lentil soup, stuffed dates, maamoul. No pork or alcohol, including wine and vanilla extract.
@@ -26,7 +35,6 @@ All 19 missing pages, the two republished recipes and the seven repairs are chec
 - [ ] **Add `datePublished`** to the JSON-LD of new recipes (`2026-12-27`).
 - [ ] **Country names:** write "Turkey", not "Türkiye", and use the same spelling as the existing pages.
 - [ ] **Put the dish name in the caption.** Yours now end with "search at the link in bio", but people need to know what to search for. Write "Full recipe: search Sloppy Joes at the link in bio".
-- [ ] **Times:** 368 recipes still have none. Reviewed batches are the right way to do it, please keep going.
 
 ## Every time you post a recipe
 Do this at the same time as the TikTok, Instagram and Facebook post, in this order:
@@ -44,7 +52,7 @@ Pushing the page rebuilds the site and picks up the photos, so both go live a fe
 ## What every recipe page needs
 For new recipes, and backfill the existing ones:
 1. **Ingredients** with amounts and units.
-2. **Times.** Add `prepTime`, `cookTime` and `totalTime` to the recipe JSON-LD in ISO format (`PT25M`, `PT1H30M`). Include marinating, chilling and rising in `totalTime`, and say in the steps when something has to rest, chill or marinate.
+2. **Times.** Add `prepTime`, `cookTime` and `totalTime` to the recipe JSON-LD in ISO format (`PT25M`, `PT1H30M`). Put marinating, chilling and rising in `totalTime` only, and say in the steps when something has to rest, chill or marinate.
 3. **Steps** written as cooking instructions, not descriptions of the picture.
 4. **Temperatures.** Any step that cooks meat, poultry or fish must give the internal temperature.
 

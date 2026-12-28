@@ -7,8 +7,8 @@ export function guides(list){
   const L=(r,note)=>({r,note});
   return [
   {slug:'dinners-in-35-minutes',title:`${fast.length} dishes you can finish in 35 minutes or less`,
-   desc:'Real start-to-finish times, prep included, sorted from fastest to slowest.',cover:'egg-fried-rice',
-   body:`<p>Most “20-minute dinners” quietly leave out the chopping. These times count prep and cooking together, and nothing here has a hidden marinade or an overnight chill.</p><p>Two habits make the times realistic. Cut everything before the pan goes on, because the fast recipes never pause long enough to let you catch up. And start any rice or pasta water first, since it’s the only part you can’t speed up.</p>`,
+   desc:'Prep, cooking and any waiting all counted, sorted from fastest to slowest.',cover:'egg-fried-rice',
+   body:`<p>Most “20-minute dinners” quietly leave out the chopping. These times count prep, cooking and any resting or marinating, so nothing here hides an overnight chill. We work them out from the steps, so allow a few extra minutes the first time.</p><p>Two habits make the times realistic. Cut everything before the pan goes on, because the fast recipes never pause long enough to let you catch up. And start any rice or pasta water first, since it’s the only part you can’t speed up.</p>`,
    items:fast.map(r=>L(r,`${human(r.total)} total · ${r.ingredients.length} ingredients`)),
    after:`<h2>If you only try one</h2><p>Start with the egg fried rice. It uses day-old rice, which is better than fresh here: the grains have dried out, so they fry instead of steaming.</p>`},
   {slug:'safe-cooking-temperatures',title:'How to tell when meat is actually done',
@@ -32,6 +32,6 @@ export function guides(list){
   {slug:'make-ahead-dinners',title:'Slow dishes worth starting early',
    desc:'Braises and stews that need two hours or more, and how to fit them around a normal day.',cover:'beef-bourguignon',
    body:`<p>Long recipes look intimidating, but most of the time is the pot’s, not yours. The hands-on part of these is usually under 45 minutes. After that you’re only checking the heat.</p><p>Braises also keep well, and many taste better the next day once the sauce has settled. Cook on Sunday, cool it quickly in shallow containers, and refrigerate within two hours. Reheat until steaming, 165°F in the middle.</p><h2>Tough cuts are the point</h2><p>Chuck, shank and shoulder are full of connective tissue that slowly melts into gelatin. That is what makes the sauce glossy. An expensive lean cut would just dry out. If the meat is still chewy, it isn’t overcooked. It needs longer.</p>`,
-   items:ph.filter(r=>r.total>=140&&r.total<700&&/beef|pork|lamb|chicken/i.test(r.ingredients.join())).sort((a,b)=>a.total-b.total).map(r=>L(r,`${human(r.p.min)} hands-on prep · ${human(r.c.min)} cooking`))}
+   items:ph.filter(r=>r.active>=140&&r.active<700&&/beef|pork|lamb|chicken/i.test(r.ingredients.join())&&!/turkey|prime rib/i.test(r.title)).sort((a,b)=>a.active-b.active).map(r=>L(r,`${human(r.p.min)} hands-on prep · ${human(r.c.min)} cooking`))}
   ];
 }
