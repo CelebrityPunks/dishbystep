@@ -4,8 +4,9 @@ import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node
 const state=process.argv[2]||'.indexnow.json', S=cfg.siteUrl.replace(/\/$/,''), dist=path.join(root,'dist');
 const old=fs.existsSync(state)?JSON.parse(fs.readFileSync(state)):{}, now={};
 for(const [,url] of fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8').matchAll(/<loc>(.*?)<\/loc>/g)){
-  // the structured data changes when a recipe or a list does, but not with the daily wall
-  const html=fs.readFileSync(path.join(dist,url.slice(S.length),'index.html'),'utf8'), data=[...html.matchAll(/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>m[1]).join();
+  // structured data changes when a recipe or a list does, but not with the daily wall
+  const html=fs.readFileSync(path.join(dist,url.slice(S.length),'index.html'),'utf8'), data=[...html.matchAll(/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>m[1]).join()
+    +[...html.matchAll(/<section class="[^"]*\bfixit\b[\s\S]*?<\/section>|<article[\s\S]*?<\/article>/g)].map(m=>m[0].replace(/<[^>]*>/g,'')).join(); // the answers and guides aren't in it, so add their words
   now[url]=crypto.createHash('sha1').update(data).digest('hex').slice(0,12); }
 const urlList=Object.keys(now).filter(u=>now[u]!==old[u]);
 if(!cfg.indexNowKey||!urlList.length){ console.log('IndexNow: nothing to send'); process.exit() }
