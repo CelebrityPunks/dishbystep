@@ -6,7 +6,7 @@ const preview=process.argv.includes('--preview'), dist=path.join(root,'dist'), S
 fs.rmSync(dist,{recursive:true,force:true}); fs.mkdirSync(dist,{recursive:true});
 const {list,warn,held,merged}=load(), ph=list.filter(r=>r.photo), get=s=>list.find(r=>r.slug===s);
 const TABLE=JSON.parse(fs.readFileSync(path.join(root,'content/table.json'))), WALLS=JSON.parse(fs.readFileSync(path.join(root,'content/walls.json'))), G=guides(list), pages=[];
-const {books,library,sampler:samplerSlugs,bookOf}=loadBooks(list,held), selling=books.filter(b=>preview||b.link||b.printLink), flagship=selling.find(b=>b.id==='30-dinners-30-countries')||selling[0], bookOn=!!selling.length, shown=bookOn?selling:books.filter(b=>b.id==='30-dinners-30-countries'&&b.ready), mailOn=preview||!!cfg.emailFormAction;
+const {books,library,sampler:samplerSlugs,bookOf}=loadBooks(list,held), selling=books.filter(b=>preview||b.link||b.printLink), flagship=selling.find(b=>b.id==='30-dinners-30-countries')||selling[0], bookOn=!!selling.length, onSale=b=>!!(b.link||b.printLink), shown=preview?books:books.filter(b=>b.ready||onSale(b)), mailOn=preview||!!cfg.emailFormAction;
 const countries=[...new Set(list.map(r=>r.country))].sort().map(c=>({c,slug:slugify(c),rs:list.filter(r=>r.country===c),flag:flagOf(c)})); countries.filter(c=>!c.flag).forEach(c=>warn.push(`${c.c}: no flag found, its jar goes without (src/flags.mjs)`));
 // the headline count: exact until 500, then "more than 500", "more than 550"... by itself
 const countLine=(n=>n>500?`More than ${Math.floor((n-1)/50)*50} recipes, every step in pictures.`:`${n} recipes so far, 500+ soon.`)(list.length);
@@ -173,11 +173,11 @@ page('guides/',{title:'Cooking guides | DishByStep',desc:'Short, practical guide
 for(const g of G) page(`guides/${g.slug}/`,{title:`${g.title} | DishByStep`,desc:g.desc,type:'article',image:`${S}/images/${g.cover}/pin.jpg`,ld:[{'@context':'https://schema.org','@type':'Article',headline:g.title,description:g.desc,image:`${S}/images/${g.cover}/pin.jpg`,author:org,publisher:org,datePublished:'2026-12-22'}],cls:'sun paper',body:b=>`<article class="wrap guide"><p class="crumb"><a href="${b}guides/">Guides</a></p><h1>${esc(g.title)}</h1><div class="prose">${g.body.replaceAll('{{b}}',b)}</div>${g.items.length?`<div class="grid">${g.items.map(x=>card(b,x.r,x.note)).join('')}</div>`:''}${g.after?`<div class="prose">${g.after}</div>`:''}</article>${signup(b,'g')}`});
 fixPages();
 // ---------- book
-if(shown.length){ // before there's a checkout link the finished book can be looked through, and the page says it isn't on sale yet
+if(shown.length){ // before there's a checkout link a finished book can be looked through, and the page says it isn't on sale yet
 page('book/',{title:`Step-by-step cookbooks to print | DishByStep`,desc:`${shown.length>1?`${shown.length} printable cookbooks`:esc(shown[0].title)}, every step pictured. No recipe appears in two books.`,noindex:!books.some(k=>k.link||k.printLink),cls:'shelfpage',image:`${S}/images/classic-seafood-paella/pin.jpg`,body:b=>`
 <section class="shelfroom"><h1>${shown.length>1?'Take one off the shelf':'Take it off the shelf'}</h1><p class="lede">Printable cookbooks with every step in pictures.${shown.length>1?' No recipe appears in two books.':''}</p>
 ${shelf(b)}</section>
-<section class="covers">${shown.map(k=>`<a class="cv" href="${b}book/${k.id}/">${coverOf(b,k)}<b>${esc(k.title)}</b><small>${esc(k.from)}</small><small>${k.slugs.length} recipes, $${k.price}${k.ready?'':' <em>(preview only: waiting for photos)</em>'}</small></a>`).join('')}</section>
+<section class="covers">${shown.map(k=>`<a class="cv" href="${b}book/${k.id}/">${coverOf(b,k)}<b>${esc(k.title)}</b><small>${esc(k.from)}</small><small>${k.slugs.length} recipes, $${k.price}${k.ready?'':' <em>(preview only: waiting for photos)</em>'}</small>${preview||onSale(k)?'':'<small>Coming soon</small>'}</a>`).join('')}</section>
 ${library.link||preview?`<section class="whole"><h2>${esc(library.title)}</h2><p>All ${books.length} books, ${library.count} recipes, no repeats. Bought one at a time they come to $${books.reduce((a,k)=>a+ +k.price,0).toFixed(2)}.</p>${buyBtn(library.link,`Buy every PDF, $${library.price}`)}</section>`:''}`});
 for(const k of shown){const c=k.cover&&get(k.cover), img=c?`${S}/images/${c.slug}/pin.jpg`:undefined, others=shown.filter(x=>x!==k).slice(0,4), month=k.id==='30-dinners-30-countries'&&k.rs.every(r=>r.known);
 // the pages for "look inside": everything in the preview, the first few recipes on the public site
