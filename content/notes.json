@@ -3680,5 +3680,553 @@
    }
   ],
   "keep": "Eat it hot. Leftovers keep 2 days and melt well on toast."
+ },
+ "argentine-beef-empanadas": {
+  "wrong": [
+   {
+    "q": "Why did my empanadas leak?",
+    "a": "The filling was warm or wet. Cool it fully, use 2 tablespoons, press out the air, and crimp twice."
+   },
+   {
+    "q": "Why does my dough shrink back?",
+    "a": "It needs more rest. Cover it and wait another 15 minutes."
+   }
+  ],
+  "keep": "Freeze unbaked for 3 months and bake from frozen with 5 to 8 more minutes. Baked, they keep 3 days."
+ },
+ "mexican-chicken-quesadilla": {
+  "wrong": [
+   {
+    "q": "Why is my quesadilla soggy?",
+    "a": "The vegetables were wet, or the heat too low. Cook their water off first, and use medium heat."
+   },
+   {
+    "q": "Why does the filling fall out?",
+    "a": "Put cheese on the bottom and the top, so it glues everything together. Wait a minute before you cut."
+   }
+  ],
+  "keep": "Best right away. Keeps 3 days. Reheat in a dry pan."
+ },
+ "classic-chicken-cordon-bleu": {
+  "wrong": [
+   {
+    "q": "Why did the cheese run out?",
+    "a": "Fold in the sides before you roll, chill the rolls, and keep the seam down. A little leaking is normal."
+   },
+   {
+    "q": "How do I know the middle is done?",
+    "a": "Test the chicken, not the cheese. It should be 165°F."
+   }
+  ],
+  "keep": "Bread them a day ahead, or freeze raw for 2 months. Cooked, they keep 3 days."
+ },
+ "chicken-kyiv": {
+  "wrong": [
+   {
+    "q": "Why did my butter leak?",
+    "a": "There was a hole in the chicken or the crumbs. Freeze the butter hard, overlap the meat, and coat twice."
+   },
+   {
+    "q": "Why does it squirt when I cut it?",
+    "a": "The butter is melted and hot. Pierce the end with a knife first and let the steam out."
+   }
+  ],
+  "keep": "Freeze breaded and raw for 2 months. Thaw overnight in the fridge before cooking."
+ },
+ "classic-chicken-lo-mein": {
+  "wrong": [
+   {
+    "q": "Why are my noodles mushy?",
+    "a": "They cooked twice. Boil them 2 minutes less than the pack says, and drain well."
+   },
+   {
+    "q": "What’s the difference from chow mein?",
+    "a": "Lo mein noodles are soft and tossed in sauce. Chow mein noodles are fried until some go crisp."
+   }
+  ],
+  "keep": "Keeps 3 to 4 days. Reheat in a hot pan with a splash of water."
+ },
+ "classic-chicken-marsala": {
+  "wrong": [
+   {
+    "q": "Why is my sauce thin?",
+    "a": "Boil it hard without the lid until it coats a spoon. The flour on the chicken helps when it goes back in."
+   },
+   {
+    "q": "Sweet or dry Marsala?",
+    "a": "Dry is the usual choice for dinner. Sweet works, but the sauce turns syrupy."
+   },
+   {
+    "q": "Why won’t my mushrooms brown?",
+    "a": "They’re still losing water. Spread them out, and wait until the pan is dry."
+   }
+  ],
+  "keep": "Keeps 3 days. Warm it gently in the sauce."
+ },
+ "classic-cuban-sandwich": {
+  "wrong": [
+   {
+    "q": "How do I press it without a sandwich press?",
+    "a": "Set a heavy pan on top, with a can inside for weight. Flip after 3 to 4 minutes."
+   },
+   {
+    "q": "What if I can’t find Cuban bread?",
+    "a": "Use a soft white loaf with a thin crust, like bolillo or soft French bread. A hard baguette won’t flatten."
+   }
+  ],
+  "keep": "The pork keeps 4 days, or 3 months frozen. Press the sandwich fresh."
+ },
+ "classic-loaded-nachos": {
+  "wrong": [
+   {
+    "q": "Why are my nachos soggy?",
+    "a": "Wet toppings. Cheese goes straight onto the chips. Drain the beans, and add tomato and cream after baking."
+   },
+   {
+    "q": "Why won’t my cheese melt smoothly?",
+    "a": "Bagged cheese is coated so it doesn’t clump. Grate it from a block."
+   }
+  ],
+  "keep": "Eat right away. The beef and salsa keep 3 to 4 days."
+ },
+ "classic-pepperoni-pizza": {
+  "wrong": [
+   {
+    "q": "Why is the middle soggy?",
+    "a": "Too much sauce or wet mozzarella. Spread it thin, dry the cheese, and bake on a tray that’s already hot."
+   },
+   {
+    "q": "Why won’t my dough stretch?",
+    "a": "It’s too cold or too tight. Let it sit for 20 minutes and try again."
+   },
+   {
+    "q": "How do I get the pepperoni to curl?",
+    "a": "Use thick slices in natural casing."
+   }
+  ],
+  "keep": "Dough keeps 3 days in the fridge and gets better. Freeze it for 3 months."
+ },
+ "classic-bang-bang-shrimp": {
+  "wrong": [
+   {
+    "q": "Why is my coating soggy?",
+    "a": "Toss in the sauce at the very end, or serve it on the side."
+   },
+   {
+    "q": "Why did the coating fall off?",
+    "a": "The shrimp were dripping. Let the extra buttermilk run off, press the coating on, and rest them for 5 minutes."
+   }
+  ],
+  "keep": "The sauce keeps a week. Fry the shrimp fresh."
+ },
+ "filipino-lumpia": {
+  "wrong": [
+   {
+    "q": "Why did my lumpia burst?",
+    "a": "They were rolled too loosely or filled too full. Keep the log thin and tight."
+   },
+   {
+    "q": "Is the pork cooked through?",
+    "a": "Thick rolls brown before they’re done. Keep them as thin as a finger, and cut one open. The middle should be 160°F."
+   }
+  ],
+  "keep": "Freeze raw for 3 months. Fry from frozen with 2 more minutes."
+ },
+ "indian-gulab-jamun": {
+  "wrong": [
+   {
+    "q": "Why are my gulab jamun hard inside?",
+    "a": "The oil was too hot, so the outside browned first. Keep it near 300°F and fry slowly."
+   },
+   {
+    "q": "Why did they crack or break?",
+    "a": "The dough was dry. Add milk by the teaspoon until the balls roll smooth."
+   },
+   {
+    "q": "Why didn’t they soak up the syrup?",
+    "a": "The syrup must be warm and thin, not thick. Give them at least an hour."
+   }
+  ],
+  "keep": "Keep them in the syrup for a week in the fridge. Warm before serving."
+ },
+ "indonesian-chicken-nasi-goreng": {
+  "wrong": [
+   {
+    "q": "Why is mine pale?",
+    "a": "Kecap manis gives the color. It’s a thick sweet soy sauce. No bottle? Mix soy sauce with the same amount of brown sugar and warm it."
+   },
+   {
+    "q": "What is terasi?",
+    "a": "Fermented shrimp paste. It smells strong raw and turns savory when it’s fried. Use fish sauce if you can’t find it."
+   }
+  ],
+  "keep": "Keeps 2 to 3 days, if the rice was chilled quickly."
+ },
+ "japanese-chicken-katsu-curry": {
+  "wrong": [
+   {
+    "q": "Why is my curry lumpy?",
+    "a": "The roux went into boiling liquid. Turn the heat off, break it into cubes, and stir until it melts."
+   },
+   {
+    "q": "How do I keep the katsu crisp?",
+    "a": "Pour the curry beside it, not over it."
+   }
+  ],
+  "keep": "The curry keeps 3 days. Fry the chicken fresh."
+ },
+ "japanese-omurice": {
+  "wrong": [
+   {
+    "q": "Why does my omelette tear?",
+    "a": "The pan was dry or too hot. Use nonstick, medium-low heat and a full spoon of butter."
+   },
+   {
+    "q": "How do I flip it onto the plate?",
+    "a": "You don’t have to. Lay the open omelette over the rice and tuck the edges in with a paper towel."
+   }
+  ],
+  "keep": "Best right away. The rice keeps 2 days."
+ },
+ "nashville-hot-chicken-sandwich": {
+  "wrong": [
+   {
+    "q": "Why did my spice paste go gritty or bitter?",
+    "a": "The oil was too hot. Take it off the heat for 2 minutes before you whisk it into the cayenne."
+   },
+   {
+    "q": "How do I make it less hot?",
+    "a": "Use 1 teaspoon of cayenne and fill up with paprika."
+   }
+  ],
+  "keep": "Keeps 3 days. Re-crisp at 400°F."
+ },
+ "moroccan-chicken-tagine": {
+  "wrong": [
+   {
+    "q": "Do I need a tagine pot?",
+    "a": "No. A heavy pot with a tight lid does the same job."
+   },
+   {
+    "q": "Why is my sauce watery?",
+    "a": "The onions gave off water. Take the chicken out and boil the sauce down until it shines."
+   },
+   {
+    "q": "Why is it too salty?",
+    "a": "Olives and preserved lemon are very salty. Rinse them, and salt only at the end."
+   }
+  ],
+  "keep": "Better the next day. Keeps 3 to 4 days."
+ },
+ "portuguese-piri-piri-chicken": {
+  "wrong": [
+   {
+    "q": "Why is the skin burning before the inside is done?",
+    "a": "Move it away from the direct heat, skin side up, and finish it there to 165°F."
+   },
+   {
+    "q": "Can I use the marinade as a sauce?",
+    "a": "Only the part you set aside at the start. The rest has touched raw chicken."
+   }
+  ],
+  "keep": "Keeps 3 to 4 days. Good cold."
+ },
+ "spanish-tortilla": {
+  "wrong": [
+   {
+    "q": "Why did my tortilla break when I turned it?",
+    "a": "It wasn’t set. Wait until the edges come away, use a plate bigger than the pan, and turn it in one quick move."
+   },
+   {
+    "q": "Why does it stick?",
+    "a": "Heat the oil before the eggs go in, and use a small nonstick pan."
+   }
+  ],
+  "keep": "Keeps 3 days. It’s best at room temperature, but don’t leave it out for more than 2 hours."
+ },
+ "thai-pad-kra-pao": {
+  "wrong": [
+   {
+    "q": "Can I use normal basil?",
+    "a": "Holy basil is the real thing. Thai basil is the next best, and Italian basil with a pinch of black pepper works."
+   },
+   {
+    "q": "Why is mine watery?",
+    "a": "The pan was crowded. Let the pork sit and brown before you stir it."
+   }
+  ],
+  "keep": "Keeps 3 days. Fry the egg fresh."
+ },
+ "classic-apple-crumble": {
+  "wrong": [
+   {
+    "q": "Why is my topping soft?",
+    "a": "The butter melted before baking. Keep it cold, and chill the crumbs while you peel."
+   },
+   {
+    "q": "Which apples are best?",
+    "a": "Tart, firm ones like Granny Smith, mixed with a sweeter one. Soft apples turn to sauce."
+   }
+  ],
+  "keep": "Keeps 3 days. Reheat at 350°F to crisp the top."
+ },
+ "classic-birria-ramen": {
+  "wrong": [
+   {
+    "q": "Why is my broth bitter?",
+    "a": "The chiles were toasted too long. They should smell good, never smoky."
+   },
+   {
+    "q": "Why is my beef tough?",
+    "a": "It needs more time. Keep it at a low simmer until it pulls apart with a fork."
+   }
+  ],
+  "keep": "The beef and broth keep 3 to 4 days, or 3 months frozen. Cook the noodles fresh."
+ },
+ "british-banoffee-pie": {
+  "wrong": [
+   {
+    "q": "Why did my crust fall apart?",
+    "a": "It needs firm pressing and a cold rest. Use the base of a glass, and chill it for the full 30 minutes."
+   },
+   {
+    "q": "Why is my caramel runny?",
+    "a": "You need thick dulce de leche, not caramel sauce. Chill it before you spread it."
+   }
+  ],
+  "keep": "Best the same day. Keeps 2 days."
+ },
+ "classic-cheese-ravioli": {
+  "wrong": [
+   {
+    "q": "Why did my ravioli open in the water?",
+    "a": "There was air inside, or the edges were dry. Press from the filling outwards, and keep the water at a gentle boil."
+   },
+   {
+    "q": "Why is my pasta tough?",
+    "a": "It was rolled too thick. You should see your hand through the sheet."
+   }
+  ],
+  "keep": "Freeze raw on a tray, then bag for 2 months. Boil from frozen with 1 to 2 more minutes."
+ },
+ "classic-chicken-cacciatore": {
+  "wrong": [
+   {
+    "q": "Why is my sauce too thin?",
+    "a": "Take the lid off for the last 10 minutes."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes, but it dries out. Simmer it for 15 to 20 minutes, just to 165°F."
+   }
+  ],
+  "keep": "Better the next day. Keeps 3 to 4 days, or 3 months frozen."
+ },
+ "classic-chicken-fried-steak": {
+  "wrong": [
+   {
+    "q": "Why did my crust fall off?",
+    "a": "Press the flour in hard, rest the steaks for 10 minutes before frying, and turn them only once."
+   },
+   {
+    "q": "Why is it called chicken fried?",
+    "a": "It’s beef, cooked the way you’d fry chicken. There’s no chicken in it."
+   }
+  ],
+  "keep": "Best right away. Reheat at 400°F on a rack."
+ },
+ "classic-creme-caramel": {
+  "wrong": [
+   {
+    "q": "Why are there holes in my custard?",
+    "a": "It got too hot, or there were bubbles in the mix. Whisk gently, strain it, and don’t let the water bath boil."
+   },
+   {
+    "q": "Why did my caramel go hard and white?",
+    "a": "It crystallized. Don’t stir, and brush sugar off the sides with a wet brush."
+   },
+   {
+    "q": "Why won’t it come out?",
+    "a": "Run a knife around the edge and dip the base in hot water for 20 seconds."
+   }
+  ],
+  "keep": "Keeps 3 days in the fridge, in the ramekins."
+ },
+ "classic-dal-makhani": {
+  "wrong": [
+   {
+    "q": "Why isn’t mine creamy?",
+    "a": "It needs time, not more cream. Keep simmering on low and mash some of the lentils against the side."
+   },
+   {
+    "q": "Can I skip soaking or the pressure cooker?",
+    "a": "Soak overnight either way. Without a pressure cooker, boil the beans hard for 10 minutes, then simmer for 1 1/2 to 2 hours until soft. Undercooked kidney beans can make you sick."
+   }
+  ],
+  "keep": "Better the next day. Keeps 4 days, or 3 months frozen."
+ },
+ "classic-greek-salad": {
+  "wrong": [
+   {
+    "q": "Why is my Greek salad watery?",
+    "a": "Tomatoes and cucumber let go of water once they’re salted. Dress it just before you eat."
+   },
+   {
+    "q": "Is there lettuce in a Greek salad?",
+    "a": "Not in the traditional one. It’s tomato, cucumber, onion, pepper, olives and a slab of feta."
+   }
+  ],
+  "keep": "Best fresh. Undressed, the vegetables keep a day."
+ },
+ "italian-calzone": {
+  "wrong": [
+   {
+    "q": "Why did my calzone leak?",
+    "a": "It was too full, or there was sauce on the edge. Leave a clean border, fold and crimp, and cut the vents on top."
+   },
+   {
+    "q": "Why is it doughy inside?",
+    "a": "Drain the ricotta, and bake it on a hot tray low in the oven."
+   }
+  ],
+  "keep": "Freeze baked for 2 months. Reheat at 375°F."
+ },
+ "classic-italian-wedding-soup": {
+  "wrong": [
+   {
+    "q": "Why did my meatballs fall apart?",
+    "a": "Chill them for 15 minutes before browning, and don’t let the soup boil hard."
+   },
+   {
+    "q": "Is it served at weddings?",
+    "a": "No. The name comes from the “marriage” of meat and greens."
+   }
+  ],
+  "keep": "Keeps 3 to 4 days. The orzo swells, so add broth when you reheat."
+ },
+ "classic-salted-caramel-cheesecake": {
+  "wrong": [
+   {
+    "q": "Why did my cheesecake crack?",
+    "a": "Too much air, too much heat, or fast cooling. Mix on low once the eggs go in, and cool it in the open oven."
+   },
+   {
+    "q": "Why is my cheesecake lumpy?",
+    "a": "The cream cheese was cold. Leave it out for an hour or two first."
+   },
+   {
+    "q": "Why did my caramel seize?",
+    "a": "The cream was cold. Warm it first, and keep whisking over low heat. The lumps will melt."
+   }
+  ],
+  "keep": "Keeps 4 days, or 2 months frozen without the caramel."
+ },
+ "classic-shrimp-fried-rice": {
+  "wrong": [
+   {
+    "q": "Why is my fried rice mushy?",
+    "a": "Fresh rice holds steam. Use rice from the day before, or spread fresh rice on a tray and chill it for an hour."
+   },
+   {
+    "q": "Why are my shrimp rubbery?",
+    "a": "They stayed in too long. Take them out as soon as they turn pink, and add them back at the very end."
+   }
+  ],
+  "keep": "Keeps 2 to 3 days, if the rice was chilled quickly."
+ },
+ "classic-shrimp-tacos": {
+  "wrong": [
+   {
+    "q": "Why are my shrimp tough?",
+    "a": "They need only 2 minutes per side. A loose C is done, and a tight O is overcooked."
+   },
+   {
+    "q": "Why is my slaw soggy?",
+    "a": "Dress it no more than 15 minutes ahead."
+   }
+  ],
+  "keep": "Slaw and sauce keep 2 days apart. Cook the shrimp fresh."
+ },
+ "classic-strawberry-shortcake": {
+  "wrong": [
+   {
+    "q": "Why are my biscuits flat?",
+    "a": "The butter got warm, or the cutter was twisted. Press straight down, and chill the rounds for 10 minutes."
+   },
+   {
+    "q": "Why aren’t my berries juicy?",
+    "a": "Give them the full 30 minutes with the sugar, and crush a few with a fork."
+   }
+  ],
+  "keep": "Biscuits keep 1 day, or 2 months frozen. Build it just before serving."
+ },
+ "classic-tomato-bruschetta": {
+  "wrong": [
+   {
+    "q": "Why is my bruschetta soggy?",
+    "a": "Salt the tomatoes, drain them for 10 minutes, and spoon them on at the last second."
+   },
+   {
+    "q": "How do you say it?",
+    "a": "Broo-SKET-ta. In Italian, “ch” sounds like a K."
+   }
+  ],
+  "keep": "The topping keeps a day. Toast the bread just before serving."
+ },
+ "classic-ukrainian-borscht": {
+  "wrong": [
+   {
+    "q": "Why did my borscht turn brown or orange?",
+    "a": "The beets lost their color. Cook them with the vinegar, add them late, and don’t boil hard after that."
+   },
+   {
+    "q": "Why does it taste flat?",
+    "a": "It wants salt, sour and sweet in balance. Add vinegar and sugar a little at a time."
+   }
+  ],
+  "keep": "Better the next day. Keeps 3 to 4 days, or 3 months frozen."
+ },
+ "classic-victoria-sponge-cake": {
+  "wrong": [
+   {
+    "q": "Why did my sponge sink?",
+    "a": "The oven was opened too soon, or the raising agent was old. Don’t look before 20 minutes."
+   },
+   {
+    "q": "Why is it dense?",
+    "a": "Beat the butter and sugar for a good 5 minutes, then fold in the flour gently."
+   },
+   {
+    "q": "Why did my cake mix curdle?",
+    "a": "The eggs were cold. Add a spoonful of the flour and carry on. It’ll be fine."
+   }
+  ],
+  "keep": "Best on the day. Keeps 2 days in the fridge with cream."
+ },
+ "creamy-cajun-chicken-pasta": {
+  "wrong": [
+   {
+    "q": "Why is my sauce clumpy?",
+    "a": "The Parmesan hit boiling cream. Turn the heat off and stir it in slowly."
+   },
+   {
+    "q": "Why is it too salty?",
+    "a": "Many Cajun mixes are mostly salt. Check the label, and don’t add salt until the end."
+   }
+  ],
+  "keep": "Keeps 3 days. Loosen with milk over low heat."
+ },
+ "thai-tom-kha-gai": {
+  "wrong": [
+   {
+    "q": "What can I use instead of galangal?",
+    "a": "Ginger, but use half as much. It’s sharper and less piney."
+   },
+   {
+    "q": "Why did my soup split?",
+    "a": "It boiled hard. It’s harmless. Keep it at a simmer, and add the lime off the heat."
+   }
+  ],
+  "keep": "Keeps 3 days. Reheat gently without boiling."
  }
 }
