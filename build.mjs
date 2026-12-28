@@ -202,6 +202,7 @@ page('privacy/',{title:'Privacy | DishByStep',desc:'What this site stores and wh
 
 // ---------- assets
 fs.writeFileSync(path.join(dist,'table.json'),JSON.stringify(TABLE.map(t=>{const r=get(t.slug);return {...t,title:r.title,country:r.country,wall:WALLS[t.slug].w,box:WALLS[t.slug].b,steps:r.steps.map(s=>[s.n,s.title,s.text])}})));
+new (await import('node:vm')).Script(fs.readFileSync(path.join(root,'src/site.js'),'utf8'),{filename:'src/site.js'}); // a typo here would break every button, so stop the build
 for(const f of ['site.js','favicon.svg','engine.js','home.js','recipe.js','flip.js','wall.js','atlas.webp']) fs.copyFileSync(path.join(root,'src',f),path.join(dist,f));
 fs.writeFileSync(path.join(dist,'site.css'),fs.readFileSync(path.join(root,'src/walls.css'),'utf8')+fs.readFileSync(path.join(root,'src/site.css'),'utf8')+coverCSS+fs.readFileSync(path.join(root,'src/kitchen.css'),'utf8')+fs.readFileSync(path.join(root,'src/wall.css'),'utf8'));
 fs.copyFileSync(path.join(root,'src/tiles.mjs'),path.join(dist,'tiles.js')); fs.copyFileSync(path.join(root,'src/find.mjs'),path.join(dist,'find.js')); fs.mkdirSync(path.join(dist,'flags')); for(const c of countries) if(c.flag) fs.copyFileSync(path.join(root,'src/flags',c.flag+'.webp'),path.join(dist,'flags',c.flag+'.webp')); fs.cpSync(path.join(root,'src/foods'),path.join(dist,'foods'),{recursive:true}); fs.writeFileSync(path.join(dist,'wall.json'),JSON.stringify({d:hung.d,t:hung.t}));
