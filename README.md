@@ -24,6 +24,9 @@ Static recipe site. No dependencies: `node build.mjs` writes `dist/`. `node buil
 ## "What can I cook with..." pages
 `src/cookwith.mjs` holds one entry per ingredient: the rule that finds its recipes, an introduction, how long it keeps (with the source) and two kitchen tips. New recipes join by themselves. When a dish only uses a little of the ingredient, add it to `not`. The same file decides what Google is told each recipe is (dessert, soup, main course).
 
+## Holiday pages
+`src/holidays.mjs` holds one entry per holiday: the menu, a make-ahead plan and the date. The address stays the same every year. When `when.until` passes, the date line drops off and the build asks for next year's.
+
 ## Muse's photos
 Muse pushes clean photos to the `photos` branch (`muse-photos/<slug>/01-cover.jpg`...). `SHARP_DIR=... node tools/import-muse.mjs` converts them into `muse-images/`, which git ignores; then run `tools/make-walls.mjs` and the build. The deploy workflow does all three on every push to `main`. It is also scheduled hourly, but GitHub only runs it about every five hours. Recipes with no page or no ingredients are skipped until Muse publishes them.
 

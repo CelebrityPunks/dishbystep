@@ -1,0 +1,42 @@
+// One page per holiday, kept at the same address every year. Dishes that go missing are skipped with a warning, so a push from Muse can't break the build.
+// `when.until`: the last day the date line is shown. After that the line disappears and the build asks for next year's date.
+export const HOLIDAYS=[
+ {slug:'lunar-new-year',n:'Lunar New Year',title:'Lunar New Year Recipes',h:'What to cook for Lunar New Year',
+  when:{until:'2027-02-20',say:'In 2027 it falls on Saturday, February 6, and begins the Year of the Goat.'},
+  p:'This is a meal to make with other people. Someone rolls, someone folds, someone watches the pan, and there’s far too much food at the end. Start with dumplings, add noodles and one big centerpiece, and you have a feast.',
+  know:['Dumplings are eaten for wealth, because they’re shaped like old silver ingots.','Long noodles stand for a long life, so try not to cut them.','Fish is served because the Chinese word for it sounds like the word for surplus.'],
+  plan:['The day before: marinate the char siu.','That morning: chop fillings and mix sauces.','When everyone arrives: fold dumplings together, then cook them in batches.'],
+  sets:[
+   ['Fold these together',[['classic-chinese-dumplings','Pork and cabbage, crisp underneath'],['chinese-soup-dumplings','Hot broth inside, for a patient cook'],['classic-char-siu-bao','Soft buns with sweet barbecue pork']]],
+   ['Rolls to pass around',[['filipino-lumpia','Thin and crackly, pork and shrimp'],['vietnamese-spring-rolls','Fresh, with herbs and shrimp. No frying']]],
+   ['The centerpiece',[['peking-duck','Lacquered skin, thin pancakes'],['cantonese-char-siu','Marinate it the night before'],['classic-chinese-hot-pot','Everyone cooks their own'],['classic-honey-walnut-shrimp','Crisp shrimp, candied walnuts']]],
+   ['Noodles',[['classic-chicken-lo-mein','Long, chewy noodles'],['korean-japchae','Often on the table in Korea']]],
+   ['Something sweet',[['classic-tanghulu','Strawberries in a glassy sugar shell']]]]},
+ {slug:'ramadan',n:'Ramadan',title:'Ramadan Recipes for Iftar and Suhoor',h:'What to cook for Ramadan',
+  when:{until:'2027-03-10',say:'In 2027 it’s expected to begin around Monday, February 8, depending on the moon sighting where you live. Eid al-Fitr should follow around March 9 or 10.'},
+  p:'Iftar needs food that’s ready the moment the sun goes down, and suhoor needs something quick that keeps you going. These dishes come from Lebanon, Palestine, Morocco, Egypt, Turkey, Pakistan and India. None of them use pork or alcohol.',
+  know:['Use halal meat and stock. Check packaged stock, cheese and pastry too, because some contain animal products that aren’t halal.','For suhoor, eggs, lentils and hummus are filling and fast.','Big rice dishes like maqluba and biryani feed a crowd from one pot.'],
+  plan:['Earlier in the day: shape samosas and kibbeh, and keep them in the fridge.','An hour before sunset: get the rice or tagine going.','Last few minutes: fry, dress the salad and warm the bread.'],
+  sets:[
+   ['To break the fast',[['indian-samosas','Potato and pea, crisp pastry'],['lebanese-fried-kibbeh','Bulgur shells, spiced meat inside'],['lebanese-hummus','Ready in minutes, with warm pita'],['classic-lebanese-fattoush','Toasted pita, sumac and lemon']]],
+   ['The main dish at iftar',[['palestinian-maqluba','One pot, flipped at the table'],['chicken-biryani','Marinate the chicken ahead'],['moroccan-chicken-tagine','Olives and preserved lemon'],['palestinian-musakhan','Sumac chicken on flatbread'],['classic-chicken-karahi','Tomato, ginger and green chili'],['moroccan-chicken-couscous','Chickpeas, carrots, zucchini'],['lebanese-shish-tawook','Yogurt and lemon chicken skewers'],['moroccan-chicken-bastilla','A pie for a special evening']]],
+   ['Without meat',[['egyptian-koshari','Rice, lentils, pasta, crispy onions'],['lebanese-mujadara','Lentils and rice with dark onions'],['dal-tadka','Yellow lentils, sizzling garlic']]],
+   ['Quick at suhoor',[['turkish-menemen','Soft eggs with tomato and pepper'],['classic-shakshuka','Eggs poached in tomato sauce']]],
+   ['Sweets, now and for Eid',[['palestinian-knafeh','Hot cheese, crisp pastry, syrup'],['turkish-baklava','Pistachio. Needs 4 hours to cool'],['indian-gulab-jamun','Warm, in cardamom syrup'],['indian-falooda','Cold rose milk and ice cream']]]]},
+ {slug:'super-bowl',n:'the Super Bowl',title:'Super Bowl Party Food Recipes',h:'What to cook for the Super Bowl',
+  when:{until:'2027-02-14',say:'The next one is Sunday, February 14, 2027. Yes, that’s Valentine’s Day.'},
+  p:'Good game food can be eaten with one hand and doesn’t need you in the kitchen at kickoff. Pick one big pot or slow roast, one thing that’s crisp, and one dip. That’s enough. Let somebody else bring the drinks.',
+  know:['Don’t leave food out for more than two hours in total.','Keep hot food at 140°F or above. A slow cooker on warm is made for this.','Keep dips with dairy at 40°F or below, in a bowl set over ice.'],
+  plan:['The day before: make the chili and bake the brownies.','That morning: start the pulled pork. It takes 8 hours on low.','Just before kickoff: bake the wings, the dip and the nachos.'],
+  sets:[
+   ['Wings and other crisp things',[['crispy-buffalo-chicken-wings','No deep fryer, blue cheese dip'],['korean-fried-chicken','Fried twice, sticky and spicy'],['classic-bang-bang-shrimp','Eat them right away'],['korean-corn-dogs','With the cheese pull']]],
+   ['Dips and things to dip',[['classic-spinach-artichoke-dip','Hot and bubbly, serves 8'],['classic-guacamole','Make it the same day'],['classic-loaded-nachos','Layered, so no chip is bare'],['german-soft-pretzels','Chewy, with mustard'],['crispy-cheesy-potato-stacks','Baked in a muffin tin']]],
+   ['Big batches',[['classic-beef-chili','Even better the next day'],['classic-pulled-pork-sandwich','8 hours in the slow cooker'],['american-bbq-ribs','Low and slow, then glazed'],['classic-honey-butter-cornbread','For the chili']]],
+   ['Handheld',[['classic-sloppy-joes','One pan, 35 minutes'],['classic-philly-cheesesteak','Ribeye, onions, provolone'],['mexican-chicken-quesadilla','Cut into wedges to share'],['classic-pepperoni-pizza','Homemade dough, hot oven']]],
+   ['Something sweet',[['classic-fudgy-brownies','Makes 24'],['classic-smores-bars','Makes 16, no campfire']]]]}
+];
+export function holidays(get,day,warn){
+  return HOLIDAYS.map(h=>{ const sets=h.sets.map(([t,l])=>[t,l.map(([s,note])=>({r:get(s),note,s})).filter(x=>x.r||void warn.push(`holiday ${h.slug}: no recipe called ${x.s}, left out`))]).filter(x=>x[1].length);
+    const on=day<=h.when.until; if(!on) warn.push(`holiday ${h.slug}: the date has passed, add next year's in src/holidays.mjs`);
+    return {...h,sets,rs:sets.flatMap(x=>x[1].map(y=>y.r)),say:on?h.when.say:''}; }).filter(h=>h.rs.length);
+}

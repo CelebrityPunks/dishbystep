@@ -8,6 +8,10 @@ The live site is https://celebritypunks.github.io/dishbystep/ . It builds itself
 All 19 missing pages, the two republished recipes and the seven repairs are checked and live. The site now has 475 recipes.
 
 ## Newest requests
+- [ ] **Holiday dishes, wanted by January 15.** The site is getting pages for Lunar New Year (February 6), Ramadan (about February 8) and the Super Bowl (February 14). These would fill the gaps, most wanted first. Check for doubles as usual:
+  - Lunar New Year: whole steamed fish with ginger and scallion, nian gao, Korean tteokguk
+  - Ramadan: harira, Turkish red lentil soup, stuffed dates, maamoul. No pork or alcohol, including wine and vanilla extract.
+  - Super Bowl: seven layer dip, pigs in a blanket, cheeseburger sliders, jalapeño poppers
 - [ ] **Four dishes were on the site twice.** One page of each pair is gone and forwards to the other. Your question about the feta pasta is settled here too. Don't publish these names again, and don't delete their folders:
 
 | Gone | Kept |
