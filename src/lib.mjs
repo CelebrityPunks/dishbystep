@@ -26,6 +26,7 @@ export function doneness(ings){
   for(const raw of ings){ const i=raw.toLowerCase();
     if(/stock|broth|bouillon|fish sauce|oyster sauce|shrimp paste|gelatin|bacon|pancetta|guanciale|prosciutto|\bham\b|tallow|lard|dripping|dried shrimp|powder/.test(i)) continue;
     if(/chicken|turkey|duck/.test(i)) out.add('Chicken and other poultry: 165°F (74°C) in the thickest part.');
+    else if(/(italian|pork|breakfast|toulouse|cumberland|lamb|fresh)[\w ]* sausages?|bratwurst/.test(i)&&!/smoked|cooked/.test(i)) out.add('Fresh sausage: 160°F (71°C) all the way through.');
     else if(/ground|mince|sausage meat/.test(i)&&/beef|pork|lamb|veal|meat/.test(i)) out.add('Ground meat: 160°F (71°C) all the way through.');
     else if(/\bbeef|steak|pork|lamb|veal|brisket|\bribs?\b(?! of)|ribeye|sirloin|chuck|tenderloin/.test(i)&&!/celery|tomato/.test(i)) out.add('Whole cuts of beef, pork, lamb and veal: 145°F (63°C), then rest 3 minutes.');
     else if(/salmon|cod\b|haddock|tuna steak|white fish|fish fillet|sea bass|halibut|squid|shrimp|prawn/.test(i)) out.add('Fish: 145°F (63°C). Shrimp and squid: cook until firm and opaque.');

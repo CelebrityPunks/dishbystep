@@ -149,8 +149,10 @@
  "thai-khao-soi": {
   "when": "Scoop 1/2 cup thick coconut cream into a pot",
   "replace": {
-   "Scoop 1/2 cup thick coconut cream into a pot": "Scoop 1/2 cup from the thick top of the canned coconut milk into a pot, let it bubble,"
-  }
+   "Scoop 1/2 cup thick coconut cream into a pot": "Scoop 1/2 cup from the thick top of the canned coconut milk into a pot, let it bubble,",
+   "shallots, a lime wedge and chilli oil": "shallots, cilantro, a lime wedge and chilli oil"
+  },
+  "date": "2026-12-28"
  },
  "french-chocolate-souffle": {
   "when": "Whisk 1/2 cup milk with 2 tbsp flour into a smooth thick paste.",
@@ -173,8 +175,12 @@
  "singaporean-hainanese-chicken-rice": {
   "when": "and rest off the heat 20 minutes.",
   "replace": {
-   "and rest off the heat 20 minutes.": "and rest, covered, off the heat 20 minutes. The thickest part of the thigh should read 165°F. If it doesn’t, simmer 5 minutes more and check again."
-  }
+   "and rest off the heat 20 minutes.": "and rest, covered, off the heat 20 minutes. The thickest part of the thigh should read 165°F. If it doesn’t, simmer 5 minutes more and check again.",
+   "1 tbsp sea salt, rinse, and stuff": "1 tbsp sea salt, wipe it off with paper towels, and stuff",
+   "a pinch of salt into the ginger sauce.": "a pinch of salt into the ginger sauce. For the soy dressing, stir 2 tbsp light soy sauce with 1 tbsp broth and a few drops of sesame oil.",
+   "over the fragrant rice with cucumber, the sauces,": "over the fragrant rice, spoon over the soy dressing, and serve with cucumber, coriander, the sauces"
+  },
+  "date": "2026-12-28"
  },
  "turkish-doner-kebab": {
   "when": "until the edges are deeply charred.",
@@ -372,6 +378,175 @@
   "when": "Simmer the bones with 1 onion",
   "replace": {
    "Simmer the bones with 1 onion, 1 head garlic, ginger and 12 cups water for 4 hours, skimming often.": "Put the bones back with 1 onion, 1 head garlic, ginger and 12 cups water. Boil at a steady roll for 4 hours, topping up with hot water, until the broth turns milky white. A quiet simmer stays clear."
+  },
+  "date": "2026-12-28"
+ },
+ "classic-cherry-pie": {
+  "when": "Toss 5 cups pitted cherries",
+  "replace": {
+   "Toss 5 cups pitted cherries": "Make the crust first: rub 1 cup cold butter into 2 1/2 cups flour, 1 tsp salt and 1 Tbsp sugar until crumbly, add 6 to 8 Tbsp ice water until it just holds together, shape 2 discs and chill 1 hour. Then toss 5 cups pitted cherries",
+   "brush with egg wash and": "brush with 1 egg beaten with 1 Tbsp milk and"
+  },
+  "date": "2026-12-28"
+ },
+ "salvadoran-pupusas": {
+  "when": "1 tsp oregano and 1/2 tsp salt. Chill 2 hours.",
+  "replace": {
+   "1 tsp oregano and 1/2 tsp salt. Chill 2 hours.": "1 tsp oregano, 1/2 tsp red pepper flakes and 1/2 tsp salt. Chill 2 hours. While it chills, make the salsa roja: blend 4 tomatoes, 1/2 chopped onion, 1 garlic clove, 1 tsp cumin and 1/2 tsp salt, then simmer in 1 tbsp hot oil for 10 minutes until it thickens."
+  },
+  "date": "2026-12-28"
+ },
+ "peking-duck": {
+  "when": "Rinse the duck, pat very dry",
+  "replace": {
+   "Rinse the duck, pat very dry": "Pat the duck very dry with paper towels",
+   "brush it all over with the maltose glaze.": "stir 2 tbsp maltose or honey with 2 tbsp Shaoxing wine, 1 tbsp rice vinegar, 1 tbsp light soy sauce and 1 tsp five-spice, and brush this glaze all over."
+  },
+  "date": "2026-12-28"
+ },
+ "chinese-soup-dumplings": {
+  "when": "scallions, soy sauce, wine and the aspic cubes.",
+  "replace": {
+   "scallions, soy sauce, wine and the aspic cubes.": "green onions, 2 tbsp soy sauce, 1 tbsp wine, 1 tsp each sesame oil and sugar, 1/2 tsp salt, 1/4 tsp white pepper and the jellied stock cubes.",
+   "Set the dumplings on cabbage leaves in": "Set the dumplings on parchment or cabbage leaves in"
+  },
+  "date": "2026-12-28"
+ },
+ "american-bbq-ribs": {
+  "when": "coat both sides generously with the dry rub, then rest",
+  "replace": {
+   "coat both sides generously with the dry rub, then rest": "coat both sides with the dry rub: 1/4 cup brown sugar, 2 tbsp each smoked paprika and coarse pepper, 1 tbsp salt, 2 tsp each garlic and onion powder, and 1 tsp each dry mustard and chili flakes. Rest",
+   "simmer all the sauce ingredients for 10 minutes": "simmer the sauce (ketchup, 1/4 cup brown sugar, vinegar, molasses, Worcestershire and the last, smaller amounts of spices) for 10 minutes"
+  },
+  "date": "2026-12-28"
+ },
+ "swedish-princess-cake": {
+  "when": "3/4 cup sugar for 8 minutes until pale and tripled, then fold in the flour mixture.",
+  "replace": {
+   "3/4 cup sugar for 8 minutes until pale and tripled, then fold in the flour mixture.": "3/4 cup sugar and 1 tsp vanilla for 8 minutes until pale and tripled, then sift over and fold in 1 cup flour, 2 tbsp cornstarch, 1 tsp baking powder and 1/4 tsp salt.",
+   "temper with 2 cups hot milk and cook until thick.": "slowly whisk in 2 cups hot milk and cook until thick. Stir in 2 tbsp butter and 2 tsp vanilla, press plastic wrap on top and chill until cold."
+  },
+  "date": "2026-12-28"
+ },
+ "classic-chicken-65": {
+  "when": "1 1/2 tsp chili powder, 1 tsp garam masala, ginger-garlic paste and lemon, then",
+  "replace": {
+   "1 1/2 tsp chili powder, 1 tsp garam masala, ginger-garlic paste and lemon, then": "1 1/2 tsp chili powder, 1/4 tsp turmeric, 1 tsp garam masala, 1 tsp salt, 1 tsp lemon juice, the ginger-garlic paste and the chopped curry leaves, then"
+  },
+  "date": "2026-12-28"
+ },
+ "brazilian-coxinha": {
+  "when": "1/2 cup cream cheese and parsley.",
+  "replace": {
+   "1/2 cup cream cheese and parsley.": "1/2 cup cream cheese, parsley and 1 tsp paprika. Season with salt and pepper.",
+   "then stir in 2 cups flour.": "then stir in 2 cups flour and 1/2 tsp salt."
+  },
+  "date": "2026-12-28"
+ },
+ "classic-chocolate-fondue": {
+  "when": "then add butter, vanilla, honey and salt.",
+  "replace": {
+   "then add butter, vanilla, honey and salt.": "then add butter, vanilla, honey, salt and a pinch of cinnamon."
+  },
+  "date": "2026-12-28"
+ },
+ "french-tarte-tatin": {
+  "when": "Roll one puff pastry sheet into",
+  "replace": {
+   "Roll one puff pastry sheet into": "On a lightly floured counter, roll one puff pastry sheet into"
+  },
+  "date": "2026-12-28"
+ },
+ "classic-gingerbread-house": {
+  "when": "Decorate with candies and sprinkles,",
+  "replace": {
+   "Decorate with candies and sprinkles,": "Decorate with candies, marshmallows and sprinkles,"
+  },
+  "date": "2026-12-28"
+ },
+ "classic-paris-brest": {
+  "when": "add hot milk, boil 1 minute, then chill",
+  "replace": {
+   "add hot milk, boil 1 minute, then chill": "add 2 cups hot milk, boil 1 minute, stir in 1 tsp vanilla and a pinch of salt, then chill"
+  },
+  "date": "2026-12-28"
+ },
+ "classic-spaghetti-bolognese": {
+  "when": "1 1/2 tsp salt, and 1/2 tsp pepper.",
+  "replace": {
+   "1 1/2 tsp salt, and 1/2 tsp pepper.": "1 1/2 tsp salt, 1/2 tsp pepper, and 1 tsp oregano."
+  },
+  "date": "2026-12-28"
+ },
+ "italian-bomboloni": {
+  "when": "then add warm milk and eggs.",
+  "replace": {
+   "then add warm milk and eggs.": "then add 3/4 cup warm milk, 2 eggs, 1 tsp vanilla and 1 tsp lemon zest.",
+   "cook until thick, then chill the custard": "cook until thick, stir in 1 tsp vanilla and 1 tbsp butter, then chill the custard"
+  },
+  "date": "2026-12-28"
+ },
+ "indian-masala-dosa": {
+  "when": "1/4 tsp turmeric and fold in the potatoes.",
+  "replace": {
+   "1/4 tsp turmeric and fold in the potatoes.": "1/4 tsp turmeric, then fold in the potatoes, 1/2 cup water and the coriander leaves.",
+   "1/2 cup toor dal with the vegetables,": "1/2 cup toor dal in 2 cups water with the onion, tomato, mixed vegetables,"
+  },
+  "date": "2026-12-28"
+ },
+ "japanese-souffle-pancakes": {
+  "when": "Heat a lidded nonstick skillet on very low. Line",
+  "replace": {
+   "Heat a lidded nonstick skillet on very low. Line": "Whip 120 ml cream with 1 tbsp of the confectioners' sugar and chill it. Heat a lidded nonstick skillet on very low with the oil. Line"
+  },
+  "date": "2026-12-28"
+ },
+ "classic-broccoli-cheddar-soup": {
+  "when": "for 5 minutes until soft and golden.",
+  "replace": {
+   "for 5 minutes until soft and golden.": "for 5 minutes until soft and golden, adding 2 minced garlic cloves for the last 30 seconds."
+  },
+  "date": "2026-12-28"
+ },
+ "japanese-chicken-teriyaki": {
+  "when": "2 tbsp sake, and 2 tbsp sugar until",
+  "replace": {
+   "2 tbsp sake, and 2 tbsp sugar until": "2 tbsp sake, 1 minced garlic clove, and 2 tbsp sugar until"
+  },
+  "date": "2026-12-28"
+ },
+ "japanese-curry-rice": {
+  "when": "and 1 1/2 tsp ketchup, then add",
+  "replace": {
+   "and 1 1/2 tsp ketchup, then add": "and 1 1/2 tsp ketchup and the grated apple, then add"
+  },
+  "date": "2026-12-28"
+ },
+ "turkish-pide": {
+  "when": "and fold the edges up into boat shapes.",
+  "replace": {
+   "and fold the edges up into boat shapes.": "top with 150g shredded cheese and fold the edges up into boat shapes."
+  },
+  "date": "2026-12-28"
+ },
+ "classic-chinese-hot-pot": {
+  "when": "with ginger, garlic, scallions and spices for 20 minutes.",
+  "replace": {
+   "with ginger, garlic, scallions and spices for 20 minutes.": "with the ginger, smashed garlic, scallions, 2 tbsp soy sauce, 1 tbsp Shaoxing wine, star anise, peppercorns and dried chiles for 20 minutes, then strain."
+  },
+  "date": "2026-12-28"
+ },
+ "classic-french-cassoulet": {
+  "when": "garlic and bouquet garni in 2 litres",
+  "replace": {
+   "garlic and bouquet garni in 2 litres": "garlic, bay leaves and bouquet garni in 2 litres"
+  },
+  "date": "2026-12-28"
+ },
+ "vietnamese-pho": {
+  "when": "Top with basil, sprouts, lime, scallions, and chilies.",
+  "replace": {
+   "Top with basil, sprouts, lime, scallions, and chilies.": "Top with basil, cilantro, sprouts, lime, scallions, and chilies."
   },
   "date": "2026-12-28"
  }
