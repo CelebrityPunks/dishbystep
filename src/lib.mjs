@@ -74,7 +74,10 @@ export function load(){
     if(f.replace) for(const [a,b] of Object.entries(f.replace)){ if(!r.steps.some(s=>s.text.includes(a))) warn.push(`fixes.json: ${slug} has no "${a.slice(0,50)}" to replace`); r.steps.forEach(s=>s.text=s.text.replace(a,()=>b)); }
     if(f.steps){if(f.steps.length!==r.steps.length) throw Error(`fixes.json: ${slug} needs ${r.steps.length} steps`); r.steps.forEach((s,i)=>s.text=f.steps[i])}
     warn.push(`${slug}: repaired from content/fixes.json`);}
+  const {_note:_m,_date:notesDate,...notes}=JSON.parse(fs.readFileSync(path.join(root,'content/notes.json')));
+  for(const s of Object.keys(notes)) if(!out.has(s)) warn.push(`notes.json: no recipe called ${s}`);
   const list=[...out.values()].map(r=>{
+    r.notes=notes[r.slug];
     const local=fs.existsSync(path.join(imgDir(r.slug),'00.webp'));
     const base=cfg.museImageBase.replace(/\/$/,'');
     r.shots=[]; r.photo=false;
@@ -86,7 +89,7 @@ export function load(){
     const p=time(r.prepTime),c=time(r.cookTime);
     r.p=p; r.c=c; r.known=!!(r.prepTime&&r.cookTime); if(!r.known) warn.push(`${r.slug}: no times yet (content/times.json)`);
     r.active=r.known?p.min+c.min:0; if(r.known&&!r.wait&&r.allTime) r.wait=Math.max(0,time(r.allTime).min-r.active); // totalTime beyond prep and cooking is waiting
-    r.total=r.active+(r.wait||0); r.revised=[r.revised,t?timesDate:'',r.date].filter(Boolean).sort().pop(); r.open=r.wait?false:t?false:p.open||c.open||(p.min+c.min<240&&/overnight|(refrigerat|chill|freeze|marinat|rest)[^.;]{0,25}?((\d+(\s*\d\/\d)?\s*[–-]?\s*)+(hr|hour)|(4[5-9]|[5-9]\d)([–-]\d+)? min)/i.test(r.steps.map(s=>s.text).join(' ')));
+    r.total=r.active+(r.wait||0); r.revised=[r.revised,t?timesDate:'',r.notes?notesDate:'',r.date].filter(Boolean).sort().pop(); r.open=r.wait?false:t?false:p.open||c.open||(p.min+c.min<240&&/overnight|(refrigerat|chill|freeze|marinat|rest)[^.;]{0,25}?((\d+(\s*\d\/\d)?\s*[–-]?\s*)+(hr|hour)|(4[5-9]|[5-9]\d)([–-]\d+)? min)/i.test(r.steps.map(s=>s.text).join(' ')));
     r.groups=r.groups?.length?r.groups:[{title:'',items:r.ingredients}]; r.groups.forEach(g=>{ if(/^ingredients:?$/i.test(g.title)) g.title=''; });
     const words=r.slug+' '+r.ingredients.join(' ')+' '+r.steps.map(s=>s.text).join(' ');
     r.rawFish=RAW_FISH.test(words); r.done=doneness(r.ingredients).filter(d=>!(r.rawFish&&/^Fish/.test(d))); r.rawEgg=RAW_EGG.has(r.slug)||SOFT.test(words);

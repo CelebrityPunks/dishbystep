@@ -1,0 +1,190 @@
+{
+ "_note": "What goes wrong with a dish and how to store it. Shown under the method and collected on what-went-wrong/. `q` is the question the way a person would ask it, `a` answers it for this recipe's own method. `keep` is make-ahead and storage. Only write what fits the recipe as published.",
+ "_date": "2026-12-28",
+ "classic-tanghulu": {"wrong":[
+  {"q":"Why is my tanghulu sticky instead of crunchy?","a":"The syrup never got hot enough. It has to reach 300°F, the hard crack stage, or it stays chewy and sticks to your teeth. No thermometer? Drip a little into ice water: it should snap when you bend it, not flex."},
+  {"q":"Why did my sugar syrup turn white and grainy?","a":"Stirring made it crystallize. Stir only until the sugar is wet, then leave the pan alone. If it has already gone grainy, add a splash of water, melt it again and start over."},
+  {"q":"Why won’t the candy stick to the fruit?","a":"The fruit was wet. Wash it early and dry every piece completely, including around the stem, because water makes the shell slide off and go soft."}],
+  "keep":"Eat it within an hour or two. Juice from the fruit softens the shell, and the damp air in a fridge does it even faster."},
+ "french-macarons": {"wrong":[
+  {"q":"Why did my macarons crack on top?","a":"The shells went into the oven before a skin formed, or air was trapped inside. Rest them until a fingertip comes away clean, which can take an hour on a humid day, and tap the tray hard to bring bubbles up."},
+  {"q":"Why do my macarons have no feet?","a":"Usually the batter was overmixed or the shells didn’t rest long enough. Stop folding as soon as the batter falls in a ribbon that sinks back in about 10 to 20 seconds."},
+  {"q":"Why are my macarons hollow?","a":"The meringue was whipped too long or the oven was too hot, so the inside rose and then fell. Check the oven with a cheap oven thermometer, since many run hot. A day in the fridge with the filling also softens and closes small gaps."}],
+  "keep":"They need the 24 hours in the fridge. After that they keep about 5 days cold in a closed box, or about 2 months frozen. Let them come to room temperature before you eat them."},
+ "japanese-jiggly-cheesecake": {"wrong":[
+  {"q":"Why did my Japanese cheesecake crack?","a":"Too much heat from above, or whites whipped until dry. Bake it on a low rack and stop whipping when the peaks are firm but the tips still curl."},
+  {"q":"Why did my Japanese cheesecake collapse?","a":"All soufflé cakes sink a little. A big collapse means it was underbaked or cooled too fast, so leave it in the oven with the door ajar before you take it out."},
+  {"q":"Why is there a dense, wet layer at the bottom?","a":"The whites weren’t folded in fully and the heavy batter sank, or water got into the pan. Scrape right along the bottom of the bowl as you fold, and wrap the pan in foil without any tears."}],
+  "keep":"Jiggly while it’s warm, denser and creamier once it’s cold. Keeps 3 to 4 days covered in the fridge."},
+ "basque-burnt-cheesecake": {"wrong":[
+  {"q":"How do I know when a Basque cheesecake is done?","a":"The top should be deep brown, and when you nudge the pan the edge should hold while the middle wobbles like jelly. It sets as it cools, so don’t wait for a firm center."},
+  {"q":"Why is my Basque cheesecake lumpy?","a":"The cream cheese was cold. Leave it out for about an hour and beat it completely smooth with the sugar before any egg goes in, because lumps won’t come out later."},
+  {"q":"The top isn’t dark. Should I bake it longer?","a":"Not much longer, or the middle turns dry. Move the pan to a higher rack, or use the broiler for the last minute or two and don’t walk away."}],
+  "keep":"Make it the day before. It keeps 4 days in the fridge and tastes best after 30 minutes out of it."},
+ "classic-strawberry-cheesecake": {"wrong":[
+  {"q":"Why did my cheesecake crack?","a":"It was overbaked or cooled too quickly. Take it out while the center still wobbles, run a thin knife around the edge so it can shrink freely, and let it cool slowly. The strawberry topping hides any crack that’s left."},
+  {"q":"Why is my cheesecake still runny in the middle?","a":"It needs the full chill. Four hours is the minimum for a 9-inch cheesecake, and overnight gives the cleanest slices."}],
+  "keep":"The plain cheesecake keeps 4 to 5 days in the fridge, or about 2 months frozen without the topping. Spoon the strawberries on when you serve it."},
+ "french-croissants": {"wrong":[
+  {"q":"Why did the butter leak out of my croissants?","a":"The butter melted before it baked, usually because the dough proofed somewhere too warm. Proof below about 75°F, and if the dough feels soft or greasy while you roll, put it back in the fridge for 20 minutes."},
+  {"q":"Why are my croissants bready with no layers?","a":"The butter was too warm and soaked into the dough. Dough and butter should be equally cold and equally bendy when you start rolling."},
+  {"q":"How do I know when croissants are proofed enough?","a":"They look puffy, you can see the layers from the side, and they wobble when you shake the tray. If they’re still tight, give them more time. Underproofed ones leak butter and stay dense."}],
+  "keep":"Best the day they’re baked. Freeze shaped, unproofed croissants for up to a month, then thaw overnight in the fridge and proof as usual. Refresh day-old ones for 5 minutes at 350°F."},
+ "hokkaido-milk-bread": {"wrong":[
+  {"q":"Why isn’t my milk bread soft and fluffy?","a":"Most often it wasn’t kneaded enough. Stretch a small piece: it should pull into a thin sheet you can almost see through before it tears. By hand that can take 15 minutes or more."},
+  {"q":"Why is my milk bread dough so sticky?","a":"It should be tacky at first. Keep kneading before you add flour, because it smooths out, and extra flour makes a drier loaf."},
+  {"q":"Why did my loaf sink after baking?","a":"It rose too long in the pan. Bake it when the dough is just below or level with the rim and a gentle poke springs back slowly."}],
+  "keep":"The cooked flour paste keeps it soft for 3 to 4 days in a closed bag at room temperature. Slice and freeze the rest for up to 2 months. Don’t refrigerate it, which makes bread go stale faster."},
+ "italian-focaccia": {"wrong":[
+  {"q":"Why is my focaccia dense?","a":"The dough didn’t rise long enough. Go by how it looks and not the clock: it should be doubled, jiggly and full of bubbles before it goes in the pan."},
+  {"q":"Why does my focaccia dough shrink back in the pan?","a":"The gluten is tight. Leave it for 10 to 15 minutes and stretch again. It will relax and reach the corners."},
+  {"q":"Why is the bottom pale and soft?","a":"Use a metal pan, plenty of oil underneath and a low rack. Glass and ceramic heat slowly."}],
+  "keep":"Overnight dough in the fridge has more flavor: let it warm up and puff in the pan before baking. Baked focaccia keeps 2 days wrapped, or a month frozen. Reheat it at 350°F for 5 to 10 minutes."},
+ "classic-pavlova": {"wrong":[
+  {"q":"Why is my pavlova weeping syrup?","a":"The sugar didn’t dissolve, or the meringue was underbaked. Add the sugar a spoonful at a time and rub a little between your fingers: if it feels gritty, keep whisking."},
+  {"q":"Why did my pavlova crack?","a":"Some cracks are normal, and the cream covers them. For fewer, turn the oven off and leave the pavlova inside with the door shut until it’s completely cool."},
+  {"q":"Why won’t my egg whites whip up?","a":"There’s fat in the bowl. One drop of yolk or a greasy bowl is enough. Wipe the bowl and whisk with a little vinegar first, and don’t use a plastic bowl."}],
+  "keep":"Bake the shell up to 2 days ahead and keep it airtight and dry, not in the fridge. Add the cream and fruit within an hour of serving."},
+ "french-creme-brulee": {"wrong":[
+  {"q":"Why is my crème brûlée runny?","a":"It was underbaked or not chilled long enough. The edges should be set with a small wobble in the center, about 170 to 175°F, and it needs at least 4 cold hours to firm up."},
+  {"q":"Why did my crème brûlée turn out like scrambled eggs?","a":"It got too hot. Pour the warm cream into the yolks slowly, bake in the water bath, and strain the custard before you fill the ramekins."},
+  {"q":"Can I make crème brûlée without a torch?","a":"Yes. Put well-chilled custards right under a hot broiler for 1 to 3 minutes and watch them the whole time. The custard warms up a little, so chill them for 10 minutes afterwards."}],
+  "keep":"Bake the custards up to 2 days ahead and keep them covered in the fridge. Burn the sugar just before serving, because it goes soft within an hour."},
+ "mexican-flan": {"wrong":[
+  {"q":"Why does my flan have holes in it?","a":"The custard boiled or was full of air. Blend it on low, let the bubbles settle, and keep the water bath gently steaming."},
+  {"q":"Why is the caramel stuck to the pan?","a":"It hardens as it cools, then dissolves into sauce during a long chill. Give it the full night, and stand the mold in hot water for a minute before you flip it."},
+  {"q":"Why is my caramel bitter?","a":"It went too dark. Take it off the heat at deep amber, because it keeps cooking in the hot pan."}],
+  "keep":"Better the next day. Keeps 4 days in the fridge, still in the mold until you serve it."},
+ "classic-lemon-meringue-pie": {"wrong":[
+  {"q":"Why is my lemon meringue pie watery?","a":"Either the filling didn’t boil long enough to set the cornstarch, or the meringue went onto a cool filling. Let the filling bubble for the full time, then top it while it’s still hot."},
+  {"q":"Why did the meringue shrink away from the crust?","a":"It wasn’t sealed. Spread it until it touches the crust all the way round before you swirl the middle."},
+  {"q":"What are the brown beads on my meringue?","a":"Drops of sugar syrup from an overbaked meringue. They’re harmless. Next time pull it when just the tips are golden."}],
+  "keep":"Best the day it’s made. Leftovers keep about 2 days in the fridge, though the meringue softens and weeps a little."},
+ "key-lime-pie": {"wrong":[
+  {"q":"Why didn’t my key lime pie set?","a":"It needs the short bake and then a full, cold chill of at least 4 hours. Measure the juice too, since extra makes it loose."},
+  {"q":"Can I use regular limes instead of key limes?","a":"Yes. Ordinary limes give a slightly less floral, sharper pie, and nobody will complain. Squeeze them fresh, because bottled juice tastes flat."}],
+  "keep":"Keeps 3 to 4 days in the fridge. Add the whipped cream on the day."},
+ "pecan-pie": {"wrong":[
+  {"q":"Why is my pecan pie runny?","a":"It was underbaked or cut while warm. The middle should jiggle like set jelly and not slosh, around 200°F inside, and it needs 2 hours or more to cool."},
+  {"q":"Why is the crust burning before the middle is done?","a":"Cover the edge with strips of foil as soon as it’s golden, usually about halfway through."}],
+  "keep":"Bake it the day before if you like. It keeps 3 to 4 days in the fridge, or 2 months frozen. Eggs in the filling mean it shouldn’t sit out for more than 2 hours after cooling."},
+ "classic-banana-bread": {"wrong":[
+  {"q":"Why is my banana bread raw in the middle?","a":"Too much banana or not enough time. Measure the mash, and test the center with a skewer. If the top is already dark, lay foil over it and keep baking."},
+  {"q":"Why is my banana bread dense and rubbery?","a":"It was overmixed. Once the flour goes in, fold only until you can’t see dry streaks. Lumps are fine."},
+  {"q":"How ripe should the bananas be?","a":"Heavily spotted to black, soft and smelling sweet. To hurry yellow ones, bake them in their skins at 300°F for 15 to 20 minutes, which softens them but adds a bit less flavor."}],
+  "keep":"Keeps 3 days wrapped at room temperature and is moister on day two. Freeze slices for up to 3 months and toast them from frozen."},
+ "classic-american-pancakes": {"wrong":[
+  {"q":"Why are my pancakes flat?","a":"Old baking powder or overmixed batter. Leave the batter lumpy, rest it 5 minutes and don’t stir it again. Baking powder that doesn’t fizz in hot water needs replacing."},
+  {"q":"Why are they burnt outside and raw inside?","a":"The pan is too hot. Turn it down to medium-low and wait for bubbles that pop and stay open before you flip."},
+  {"q":"Why is the first pancake always bad?","a":"The pan isn’t evenly hot yet and has too much butter in it. Wipe off the extra and treat the first one as the cook’s snack."}],
+  "keep":"Freeze cooked pancakes in one layer, then bag them for up to 2 months. Reheat in the toaster. Mixed batter loses its lift after an hour or so."},
+ "classic-british-scones": {"wrong":[
+  {"q":"Why didn’t my scones rise?","a":"Three usual causes: a twisted cutter, dough patted too thin, or plain flour used in place of self-raising. Pat it 4 cm thick, press the cutter straight down and lift."},
+  {"q":"Why are my scones tough?","a":"The dough was handled too much. Stop mixing while it still looks rough and pat it together only two or three times."},
+  {"q":"I only have all-purpose flour. What do I do?","a":"For 350 g, add 4 level teaspoons of baking powder on top of the teaspoon already in the recipe, and whisk it in well."}],
+  "keep":"Best within a few hours. Freeze them baked for up to a month and warm them at 325°F for 5 to 10 minutes."},
+ "classic-yorkshire-puddings": {"wrong":[
+  {"q":"Why didn’t my Yorkshire puddings rise?","a":"The oil wasn’t hot enough. It should be smoking when the batter goes in, and the batter should sizzle. Pour fast, shut the door, and don’t open it for 20 minutes."},
+  {"q":"Why did they collapse when I took them out?","a":"They weren’t baked through. Wait until they’re deep golden and feel crisp and light, then give them 2 or 3 minutes more."}],
+  "keep":"The batter can wait overnight in the fridge. Freeze baked puddings for up to a month and crisp them from frozen at 400°F for about 5 minutes."},
+ "chinese-soup-dumplings": {"wrong":[
+  {"q":"Why is there no soup in my soup dumplings?","a":"They leaked. A thin spot, a loose pleat or a wrapper stuck to the steamer lets the broth out. Roll the edges thinner than the middle, pinch hard at the top, and always steam on cabbage or parchment."},
+  {"q":"Why is my jelly melting before I can wrap?","a":"The filling is too warm. Work with half at a time and keep the rest in the fridge."}],
+  "keep":"Freeze them raw on a tray, then bag them for up to 2 months. Steam from frozen, 2 to 3 minutes longer. Don’t thaw them first, or they leak."},
+ "japanese-pork-gyoza": {"wrong":[
+  {"q":"Why are my gyoza sticking to the pan?","a":"The pan wasn’t hot or oiled enough, or you moved them too early. Leave them until the water has gone and the bottoms are crisp, and they’ll let go by themselves."},
+  {"q":"Why is my gyoza filling watery?","a":"The cabbage still held water. Salt it, wait 10 minutes and squeeze it hard in your hands or a towel."}],
+  "keep":"Freeze them raw in one layer, then bag for up to 2 months. Cook from frozen with a little more water and 2 extra minutes of steaming."},
+ "korean-corn-dogs": {"wrong":[
+  {"q":"Why does the cheese leak out of my Korean corn dogs?","a":"There’s a gap in the batter, or the oil was too cool and they fried too long. Cover the end around the stick completely and hold the oil at 350°F. Use low-moisture mozzarella, straight from the fridge."},
+  {"q":"Why does the batter slide off?","a":"It’s too thin, or the hot dog is wet. Pat everything dry, dust it with a little flour, and keep the batter cold so it stays thick."}],
+  "keep":"Freeze fried corn dogs for up to a month. Reheat from frozen at 375°F for 12 to 15 minutes, until hot in the middle."},
+ "korean-kimchi-jjigae": {"wrong":[
+  {"q":"Why does my kimchi jjigae taste flat?","a":"The kimchi was too fresh. You want it old and properly sour. If yours is young, add a spoonful of its brine and a teaspoon of rice vinegar."},
+  {"q":"My kimchi jjigae is too sour. How do I fix it?","a":"Add a little sugar, half a teaspoon at a time, and simmer it longer. Pork fat and tofu mellow it too."}],
+  "keep":"Better the next day. Keeps 3 to 4 days in the fridge. The tofu turns spongy if you freeze it, so freeze the stew without it."},
+ "thai-green-curry": {"wrong":[
+  {"q":"Why did my coconut milk split?","a":"It boiled hard. Splitting is harmless, and Thai cooks often want a little oil on top. For a smooth sauce, keep it at a gentle simmer and don’t use light coconut milk."},
+  {"q":"Why does my green curry taste bland?","a":"Fry the paste until it smells strong before the liquid goes in, then balance it at the end: fish sauce for salt, sugar for sweetness. Brands vary a lot, so taste before adding more paste."}],
+  "keep":"Keeps 3 to 4 days in the fridge or 2 months frozen. Add the basil fresh when you reheat it."},
+ "indian-garlic-naan": {"wrong":[
+  {"q":"Why doesn’t my naan puff up?","a":"The pan isn’t hot enough, or the dough is too thick or dry. Heat the cast iron for several minutes, roll to about a quarter inch, and brush a little water on the side that goes down first."},
+  {"q":"Why is my naan hard?","a":"It cooked too long at too low a heat. It needs only a minute or two per side. Stack the hot breads in a towel so the steam keeps them soft."}],
+  "keep":"The dough can rise overnight in the fridge. Freeze cooked naan for up to 2 months, before the garlic butter goes on, and reheat in a hot pan."},
+ "classic-potato-gnocchi": {"wrong":[
+  {"q":"Why are my gnocchi gummy?","a":"Too much flour or too much kneading, usually because the potatoes were wet. Boil them whole in their skins, rice them while they’re hot, and let the steam escape before the flour goes in."},
+  {"q":"Why did my gnocchi fall apart in the water?","a":"The dough needed a bit more flour. Always boil one test piece first. If it breaks, knead in another spoonful or two and test again."}],
+  "keep":"Freeze them raw on a floured tray, then bag for up to 2 months. Boil from frozen. Don’t keep the raw dough in the fridge, where it turns wet and grey."},
+ "classic-cacio-e-pepe": {"wrong":[
+  {"q":"Why is my cacio e pepe clumpy?","a":"The pan was too hot when the cheese went in, so the cheese seized. Take it off the heat, wait half a minute, and add finely grated pecorino a little at a time while you toss."},
+  {"q":"Can I fix clumped cheese?","a":"Often. Add a splash of warm pasta water and toss hard off the heat. If it stays in strings it won’t come back, but it still tastes good."},
+  {"q":"Can I use pre-grated cheese?","a":"No. It’s coated with starch or cellulose so it won’t melt smoothly. Grate a block as finely as you can."}],
+  "keep":"Eat it right away. It doesn’t reheat well, because the sauce splits."},
+ "classic-mushroom-risotto": {"wrong":[
+  {"q":"Why is my risotto gluey?","a":"It overcooked or sat too long. Stop when the grains still have a slight bite and the risotto spreads slowly on the plate, then serve it at once."},
+  {"q":"Why is the rice still hard?","a":"Not enough liquid or too high a heat. Keep it at a gentle bubble and keep adding hot broth, even if you go past the amount in the recipe."},
+  {"q":"Do I have to stir the whole time?","a":"No. Stir often, every 30 seconds or so. That’s enough to bring out the starch and stop it sticking."}],
+  "keep":"Restaurant trick: stop about 5 minutes early, spread it on a tray and chill it. Finish it with hot broth later the same day or the next. Leftovers keep 3 days and make good arancini."},
+ "classic-buttermilk-fried-chicken": {"wrong":[
+  {"q":"Why does the breading fall off my fried chicken?","a":"It went into the oil too soon, or got turned too early. Let the coated pieces sit for 10 to 15 minutes before frying, and leave them alone for the first few minutes."},
+  {"q":"Why is my fried chicken dark outside but raw at the bone?","a":"The oil is too hot. Hold it between 320 and 340°F, and trust a thermometer at the bone over the color. Finish thick pieces in a 350°F oven if they need it."},
+  {"q":"Why is it greasy?","a":"The oil was too cool or the pot too crowded. Fry three or four pieces at a time and let the oil heat up again between batches."}],
+  "keep":"Keeps 3 to 4 days in the fridge. Reheat on a rack at 375°F for 15 to 20 minutes. The microwave makes the crust soft."},
+ "japanese-chicken-karaage": {"wrong":[
+  {"q":"Why isn’t my karaage crispy?","a":"Drain the marinade well before coating, use potato starch, and don’t skip the second fry. The first one cooks the chicken and the second drives off the moisture that came to the surface while it rested."},
+  {"q":"Can I use cornstarch instead of potato starch?","a":"Yes. The crust is a little finer and harder, less craggy, and still crisp."}],
+  "keep":"Leftovers keep 3 to 4 days in the fridge. Reheat at 400°F for 6 to 8 minutes, until hot in the middle."},
+ "classic-prime-rib": {"wrong":[
+  {"q":"How do I keep prime rib from overcooking?","a":"Go by the thermometer and not the clock. Pull it at 120°F for medium-rare. It climbs several degrees as it rests, and a little more in the final blast of heat. Start checking after 2 1/2 hours."},
+  {"q":"My guests are late. What do I do?","a":"This method is made for that. After the slow roast it can rest under foil for an hour or more. Give it the 500°F blast just before you carve."},
+  {"q":"Is 120°F safe?","a":"It’s below the official 145°F minimum for beef roasts. Many people choose it for whole cuts, but cook it to 145°F for anyone pregnant, very young, older or immunocompromised."}],
+  "keep":"Leftovers keep 3 to 4 days in the fridge. Warm slices gently in a little au jus so they don’t go grey."},
+ "classic-roast-turkey": {"wrong":[
+  {"q":"How long does a 12 lb turkey take at 325°F?","a":"About 3 hours unstuffed. Start checking at 2 1/2. It’s done when the thickest part of the breast and the innermost part of the thigh both read 165°F, whatever the clock says."},
+  {"q":"How long does a turkey take to thaw?","a":"In the fridge, about 24 hours for every 4 to 5 lb, so 3 days for this one. In cold water it takes 30 minutes per pound, with the water changed every half hour, and then it must be cooked right away."},
+  {"q":"Why is the breast dry when the legs are done?","a":"Breast cooks faster than thigh. Lay foil over the breast as soon as it’s golden, and rest the bird for the full 30 minutes before carving."}],
+  "keep":"Take the meat off the bone and refrigerate it within 2 hours. It keeps 3 to 4 days, or frozen for best quality 2 to 6 months."},
+ "classic-pot-roast": {"wrong":[
+  {"q":"Why is my pot roast tough?","a":"It hasn’t cooked long enough. Chuck passes through a tough stage before the connective tissue melts. Put the lid back on and check every 30 minutes until a fork twists easily."},
+  {"q":"Why are my vegetables mushy?","a":"They went in too early. Add them for the last hour to hour and a half, cut into big pieces."}],
+  "keep":"Better the next day, and the fat lifts off once it’s cold. Keeps 3 to 4 days in the fridge or 3 months frozen."},
+ "classic-beef-stew": {"wrong":[
+  {"q":"Why is the meat in my beef stew chewy?","a":"It needs more time, at a lower heat. Keep it at a bare simmer, because a hard boil tightens the meat, and give it another 30 minutes before you judge it."},
+  {"q":"How do I thicken beef stew?","a":"Take the lid off for the last 20 minutes, or mash a few of the potatoes into the broth. Or stir in 1 tablespoon of cornstarch mixed with 2 of cold water and simmer for 2 minutes."}],
+  "keep":"Keeps 3 to 4 days in the fridge. It freezes for 3 months, though the potatoes go a little grainy."},
+ "classic-cheeseburger": {"wrong":[
+  {"q":"Why do my burgers puff up into balls?","a":"The edges tighten as they cook. Press a thumbprint in the middle of each patty and make them a bit wider than the bun."},
+  {"q":"Why are my burgers dry or tough?","a":"The meat was too lean or worked too much. Use 80/20 beef, mix it as little as you can, and don’t press down on the patty while it cooks."},
+  {"q":"Can I serve a burger pink?","a":"The safe temperature for ground beef is 160°F in the middle. Grinding spreads bacteria from the surface all through the meat, so color isn’t a reliable sign either way."}],
+  "keep":"Shape the patties a day ahead with paper between them, or freeze them for up to 3 months. Salt them just before cooking."},
+ "classic-steak-frites": {"wrong":[
+  {"q":"Why are my fries soggy?","a":"They were wet or fried only once. Soak them, dry them completely, and do both fries: a cooler one to cook the inside and a hotter one to crisp the outside."},
+  {"q":"Which should I finish first, the steak or the fries?","a":"Do the first fry, cook the steak, then do the second fry while the steak rests. Both land on the plate hot."}],
+  "keep":"The first fry can be done a few hours ahead. Fries don’t keep once they’re crisp."},
+ "classic-chocolate-mousse": {"wrong":[
+  {"q":"Why is my chocolate mousse grainy?","a":"The chocolate seized or cooled too much before the cream went in. Keep water and steam away from it, and fold while it still feels just warm on your lip."},
+  {"q":"Why is my chocolate mousse runny?","a":"The whites were knocked flat or it hasn’t chilled for the full 2 hours. Fold with a wide spatula and stop as soon as the white streaks go."}],
+  "keep":"Make it up to a day ahead. The eggs aren’t cooked, so keep it cold and finish it within 2 days."},
+ "classic-greek-baklava": {"wrong":[
+  {"q":"Why is my baklava soggy?","a":"The syrup and the baklava were both hot. One should be hot and the other cool. Pour cool syrup over it straight from the oven, and don’t cover it until it’s completely cold."},
+  {"q":"Why does my phyllo keep tearing?","a":"It dried out or wasn’t thawed slowly. Thaw it overnight in the fridge and keep it under a damp towel. Torn sheets are fine in the middle, so save the best ones for the top."}],
+  "keep":"Keeps a week or more, loosely covered at room temperature. It’s best on day two. Freeze it for up to 3 months."},
+ "turkish-baklava": {"wrong":[
+  {"q":"Should baklava syrup be hot or cold?","a":"Opposite to the baklava. Here the syrup is cooled and the baklava is straight from the oven, so it sizzles as it soaks in and the top stays crisp."},
+  {"q":"Why do the layers fall apart when I cut it?","a":"Cut it all the way through before baking, with a thin sharp knife, then go over the same lines once it has soaked."}],
+  "keep":"Keeps about a week, loosely covered at room temperature. A sealed box makes the phyllo go soft."},
+ "homemade-sushi-rolls": {"wrong":[
+  {"q":"Why does my sushi roll fall apart?","a":"Too much filling or too little pressure. Keep the filling to a strip about an inch wide, tuck it tight on the first turn, and rest the roll seam-side down for a minute before you cut."},
+  {"q":"Why is my sushi rice mushy?","a":"It wasn’t rinsed, or had too much water. Rinse until the water is nearly clear, and fold the vinegar in with cutting strokes so you don’t crush the grains."},
+  {"q":"Why does the rice stick to my hands?","a":"Dip your fingers in water with a splash of vinegar before each handful. Wipe the knife with a damp cloth between cuts too."}],
+  "keep":"Eat it the same day. Raw fish shouldn’t be kept, and rice goes hard in the fridge."},
+ "vietnamese-spring-rolls": {"wrong":[
+  {"q":"Why does my rice paper tear?","a":"It soaked too long. Dip it for only about 5 seconds, while it still feels stiff. It keeps softening on the board as you fill it."},
+  {"q":"Why are my spring rolls sticking together?","a":"Wet rice paper sticks to itself. Leave space between them, or put lettuce leaves or damp paper towel in between."}],
+  "keep":"Best within a few hours, under a damp towel. The fridge makes the wrappers tough. Prepare the fillings a day ahead and roll at the table."},
+ "viral-dubai-chocolate": {"wrong":[
+  {"q":"Why isn’t my Dubai chocolate crunchy?","a":"The kataifi wasn’t toasted enough, or it was still warm. Fry it until it’s deep golden and hear it crackle, then cool it completely before it meets the pistachio cream."},
+  {"q":"Why is my chocolate dull, streaky or soft?","a":"It got too hot while melting, so it lost its temper. Use short bursts and stop while a few lumps are left, then stir until they melt by themselves. It should feel barely warm on your lip when you pour it."},
+  {"q":"Why won’t the bar come out of the mold?","a":"The shell is too thin or not fully set. Give it the full hour, then flex the mold gently. Tempered chocolate shrinks slightly and drops out by itself."}],
+  "keep":"Keeps about 2 weeks somewhere cool and dry, or in the fridge in a sealed box. The kataifi slowly loses its crunch."}
+}

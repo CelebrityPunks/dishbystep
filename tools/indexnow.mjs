@@ -9,6 +9,10 @@ for(const [,url] of fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8').matchA
   now[url]=crypto.createHash('sha1').update(data).digest('hex').slice(0,12); }
 const urlList=Object.keys(now).filter(u=>now[u]!==old[u]);
 if(!cfg.indexNowKey||!urlList.length){ console.log('IndexNow: nothing to send'); process.exit() }
+// the key file has to be reachable before they will accept anything, and a fresh deploy takes a moment to show up
+const keyUrl=`${S}/${cfg.indexNowKey}.txt`; let there=false;
+for(let i=0;i<12&&!there;i++){ there=await fetch(keyUrl,{cache:'no-store'}).then(async r=>r.ok&&(await r.text()).trim()===cfg.indexNowKey).catch(()=>false); if(!there) await new Promise(r=>setTimeout(r,10000)); }
+console.log(`IndexNow: key file ${there?'is there':'not found'}`);
 const res=await fetch('https://api.indexnow.org/indexnow',{method:'POST',headers:{'content-type':'application/json; charset=utf-8'},body:JSON.stringify({host:new URL(S).host,key:cfg.indexNowKey,keyLocation:`${S}/${cfg.indexNowKey}.txt`,urlList:urlList.slice(0,10000)})});
 console.log(`IndexNow: ${urlList.length} pages, answer ${res.status}`);
 if(!res.ok){ console.log(await res.text()); process.exit(1) }

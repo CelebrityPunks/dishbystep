@@ -40,6 +40,7 @@ Muse pushes clean photos to the `photos` branch (`muse-photos/<slug>/01-cover.jp
 - `node tools/check-recipes.mjs [book-id]`: finds damaged ingredients and steps that don't match the recipe. Run it, then read the proof, before a book goes on sale.
 - `content/fixes.json`: repairs for damaged recipes. Each switches itself off once Muse publishes a corrected page.
 - `content/times.json`: minutes of prep, cooking and waiting for recipes that came without times, worked out by reading each method. Times inside the recipe win. A new recipe without any shows a build warning.
+- `content/notes.json`: what goes wrong with a dish, and how to store it. Shown under the method and collected on `guides/what-went-wrong/`. Write for the recipe as published.
 - `tools/indexnow.mjs`: after each deploy, tells Bing and other IndexNow search engines which pages changed. The key in `site.config.json` is public by design.
 
 ## The look
