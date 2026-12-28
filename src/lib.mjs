@@ -66,7 +66,7 @@ export function load(){
   // the same dish published twice: only the kept page is built, the other forwards to it
   const {_note,...merged}=JSON.parse(fs.readFileSync(path.join(root,'content/merged.json'))), about=JSON.parse(fs.readFileSync(path.join(root,'content/descriptions.json')));
   for(const [gone,kept] of Object.entries(merged)){ if(out.has(kept)) out.delete(gone); else { warn.push(`merged.json: ${kept} isn't a recipe, so ${gone} stays`); delete merged[gone]; } }
-  const held=new Map(), {_note:_n,_date:timesDate,...times}=JSON.parse(fs.readFileSync(path.join(root,'content/times.json')));
+  const held=new Map(), {_note:_n,_date:timesDate,_waits:waits,...times}=JSON.parse(fs.readFileSync(path.join(root,'content/times.json')));
   for(const [slug,f] of Object.entries(JSON.parse(fs.readFileSync(path.join(root,'content/fixes.json'))))){ const r=out.get(slug); if(!r||!f.when||!JSON.stringify(r).includes(f.when)) continue;
     if(f.hold){out.delete(slug); held.set(slug,f.hold); warn.push(`${slug}: held back, ${f.hold}`); continue}
     if(f.ingredients){const fix=a=>a.map(i=>i in f.ingredients?f.ingredients[i]:i).filter(Boolean); r.ingredients=fix(r.ingredients); r.groups?.forEach(g=>g.items=fix(g.items))}
@@ -85,7 +85,10 @@ export function load(){
     else if(base&&r.coverFile){ r.photo='remote'; r.cover=`${base}/${r.slug}/${r.coverFile}`; r.steps.forEach(s=>s.url=s.file?`${base}/${r.slug}/${s.file}`:''); }
     r.date=seen[r.slug]||r.published||(r.lede!==undefined&&r.order!==undefined?'2026-09-23':today); r.dated=r.date!==today||!!seen[r.slug]||!!r.published; r.about=r.lede||about[r.slug]||r.about||''; if(!r.about) warn.push(`${r.slug}: no description yet, a plain one is used (content/descriptions.json)`);
     // no times in the recipe: use the ones worked out from its method, waiting included
-    const t=!(r.prepTime&&r.cookTime)&&times[r.slug]; if(t){ r.prepTime=human(t[0]); r.cookTime=t[1]?human(t[1]):'No cooking'; r.wait=t[2]; }
+    const w=waits[r.slug], t=Array.isArray(w)?w:!(r.prepTime&&r.cookTime)&&times[r.slug]; // _waits: their own times stand, but the marinating, rising or chilling was never counted
+    if(typeof w==='number'){ r.wait=w; r.revised=[r.revised||'',timesDate].sort().pop(); for(const k of ['prepTime','cookTime']) r[k]=r[k].replace(/\s*\+.*$/,''); }
+    if(typeof w==='object') r.wait=0;
+    if(t){ r.prepTime=human(t[0]); r.cookTime=t[1]?human(t[1]):'No cooking'; r.wait=t[2]; }
     const p=time(r.prepTime),c=time(r.cookTime);
     r.p=p; r.c=c; r.known=!!(r.prepTime&&r.cookTime); if(!r.known) warn.push(`${r.slug}: no times yet (content/times.json)`);
     r.active=r.known?p.min+c.min:0; if(r.known&&!r.wait&&r.allTime) r.wait=Math.max(0,time(r.allTime).min-r.active); // totalTime beyond prep and cooking is waiting
