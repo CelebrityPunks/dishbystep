@@ -8,7 +8,7 @@ concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    environment: { name: github-pages, url: "${{ steps.d1.outputs.page_url || steps.d2.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
       - id: now # what this build would be made of; if that has been published already, stop here
@@ -39,8 +39,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         if: steps.go.outputs.yes == 'true'
         with: { path: dist }
-      - id: d
+      - id: d1
         if: steps.go.outputs.yes == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.go.outputs.yes == 'true' && steps.d1.outcome == 'failure' # the upload sometimes takes a while to show up; wait, then try once more
+        run: sleep 90
+      - id: d2
+        if: steps.go.outputs.yes == 'true' && steps.d1.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - uses: actions/cache/restore@v4 # which pages the search engines already know about
         if: steps.go.outputs.yes == 'true'
