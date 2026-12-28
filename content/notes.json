@@ -1357,5 +1357,840 @@
    }
   ],
   "keep": "Assemble it the night before and bake it in the morning. Keeps 3 to 4 days in the fridge."
+ },
+ "classic-chicken-alfredo": {
+  "wrong": [
+   {
+    "q": "Why is my Alfredo sauce grainy?",
+    "a": "The Parmesan got too hot or came pre-grated. Grate it finely yourself, keep the sauce at a low simmer, and add it a handful at a time."
+   },
+   {
+    "q": "Why did my Alfredo turn thick and gluey?",
+    "a": "It tightens as it cools. Loosen it with hot pasta water a few spoonfuls at a time, right up to the moment you serve."
+   },
+   {
+    "q": "Why did the butter separate?",
+    "a": "The pan was too hot. Take it off the heat and whisk in a splash of pasta water until it comes together."
+   }
+  ],
+  "keep": "Best right away. Leftovers keep 3 to 4 days. Warm them slowly with a splash of milk."
+ },
+ "classic-lasagna": {
+  "wrong": [
+   {
+    "q": "Why is my lasagna watery?",
+    "a": "The meat sauce was too thin. Simmer it until a spoon leaves a trail across the pan, and drain the pasta sheets well."
+   },
+   {
+    "q": "Why does it slide apart when I cut it?",
+    "a": "It needs its rest. Give it the full 15 minutes, because the white sauce sets as it cools."
+   },
+   {
+    "q": "Why are the edges hard?",
+    "a": "The pasta wasn’t covered. Spread sauce right out to the corners so no bare sheet sticks out."
+   }
+  ],
+  "keep": "Assemble it a day ahead and keep it cold, then add 10 to 15 minutes in the oven. Keeps 3 to 4 days, or 3 months frozen in slices."
+ },
+ "baked-ziti": {
+  "wrong": [
+   {
+    "q": "Why is my baked ziti dry?",
+    "a": "The pasta was cooked too long before baking or there wasn’t enough sauce. Drain it 2 minutes early, and keep the foil tight for the first 20 minutes."
+   },
+   {
+    "q": "Why did my ricotta go grainy?",
+    "a": "It got too hot. Let the pasta and sauce cool for 5 minutes before you fold it in, as the recipe says, and stop baking once the top bubbles."
+   }
+  ],
+  "keep": "Assemble it a day ahead, cover and chill, then bake 10 to 15 minutes longer. Keeps 3 to 4 days and freezes for 3 months."
+ },
+ "beef-birria-tacos": {
+  "wrong": [
+   {
+    "q": "Why are my birria tacos soggy?",
+    "a": "The tortillas were dipped in broth instead of the red fat on top. Skim off the fat, dip only in that, and fry in a hot dry pan."
+   },
+   {
+    "q": "Why did my tortillas crack?",
+    "a": "They were cold. Dip them first, then warm them flat in the pan for a few seconds before you fold."
+   },
+   {
+    "q": "Is birria very spicy?",
+    "a": "Guajillo chiles are mild. The heat is in the 4 chiles de árbol, so use 1 or none for a gentle broth."
+   }
+  ],
+  "keep": "The meat and broth keep 3 to 4 days together, and taste better on day two. Freeze for 3 months."
+ },
+ "classic-french-onion-soup": {
+  "wrong": [
+   {
+    "q": "Why won’t my onions brown?",
+    "a": "The pan is wet or crowded. Take the lid off, turn the heat up a little, and give them time. It can take 45 minutes on some stoves."
+   },
+   {
+    "q": "Why does my onion soup taste bitter?",
+    "a": "Some onions burned. When the bottom gets dark, add a spoonful of water and scrape. Brown is sweet and black is bitter."
+   },
+   {
+    "q": "How do I stop the bread going soggy?",
+    "a": "Toast the slices until they’re crisp all the way through, not just golden on top."
+   }
+  ],
+  "keep": "The soup keeps 3 to 4 days without the bread, or 3 months frozen. Add bread and cheese when you serve it."
+ },
+ "classic-cinnamon-rolls": {
+  "wrong": [
+   {
+    "q": "Why are my cinnamon rolls hard?",
+    "a": "Too much flour or too long in the oven. The dough should feel soft and slightly sticky, and they’re done when the tops are only light golden."
+   },
+   {
+    "q": "Why did the filling leak out?",
+    "a": "The butter was melted, not soft, or the roll was loose. Use a spreadable paste, roll tightly and pinch the seam shut."
+   },
+   {
+    "q": "What’s the best way to cut them cleanly?",
+    "a": "Slide a piece of plain dental floss under the log, cross the ends over the top and pull. A knife squashes them."
+   }
+  ],
+  "keep": "Shape them, cover the pan and leave it in the fridge overnight. Let them warm up for about an hour, then bake. They freeze for 2 months without frosting."
+ },
+ "classic-shrimp-pad-thai": {
+  "wrong": [
+   {
+    "q": "Why are my pad thai noodles mushy?",
+    "a": "They were soaked in hot water or for too long. Use room-temperature water, and drain them while they still bend without being soft. They finish in the sauce."
+   },
+   {
+    "q": "Why did my noodles clump together?",
+    "a": "There was too much in the pan. Cook 2 portions at a time and keep things moving."
+   },
+   {
+    "q": "What can I use instead of tamarind?",
+    "a": "Mix equal parts lime juice and brown sugar. It’s sharper and less fruity, but it keeps the balance."
+   }
+  ],
+  "keep": "Best straight from the pan. Leftovers keep 2 to 3 days. Reheat in a pan with a spoonful of water."
+ },
+ "indian-butter-chicken": {
+  "wrong": [
+   {
+    "q": "Why did my butter chicken sauce split?",
+    "a": "The cream boiled. Turn the heat to low before it goes in and keep it there."
+   },
+   {
+    "q": "Why does it taste sour?",
+    "a": "Some canned tomatoes are sharp. Simmer them until thick, then add sugar a pinch at a time."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Take it out of the pan a little sooner and let it finish in the sauce, just to 165°F."
+   }
+  ],
+  "keep": "Keeps 3 to 4 days, and the sauce improves overnight. Freezes for 3 months."
+ },
+ "spaghetti-carbonara": {
+  "wrong": [
+   {
+    "q": "Why did my carbonara scramble?",
+    "a": "The pan was too hot. Take it off the heat, wait 30 seconds, then add the eggs and toss fast. If it starts to clump, add cold water and keep tossing."
+   },
+   {
+    "q": "Why is my carbonara watery?",
+    "a": "Too much pasta water went in at once. Add it a tablespoon at a time and keep tossing. The starch thickens it."
+   },
+   {
+    "q": "Can I use bacon and Parmesan?",
+    "a": "Yes. Bacon adds smoke, and Parmesan is milder than Pecorino, so taste for salt at the end."
+   }
+  ],
+  "keep": "Eat it right away. Reheated carbonara turns to scrambled egg."
+ },
+ "crispy-buffalo-chicken-wings": {
+  "wrong": [
+   {
+    "q": "Why aren’t my wings crispy?",
+    "a": "They were damp or crowded. Pat them really dry, leave space between them, and cook in two batches if you need to."
+   },
+   {
+    "q": "How do I bake them instead?",
+    "a": "Put them on a rack over a tray at 425°F for 40 to 45 minutes, turning once."
+   },
+   {
+    "q": "Why does my sauce separate?",
+    "a": "The butter cooled. Warm the sauce gently and whisk it again just before you toss the wings."
+   }
+  ],
+  "keep": "Sauce only what you’ll eat now. Plain wings keep 3 to 4 days and crisp up again in 5 minutes at 400°F."
+ },
+ "beef-wellington": {
+  "wrong": [
+   {
+    "q": "How do I keep the pastry from going soggy?",
+    "a": "Cook the mushrooms until the pan is dry, and let the beef and mushrooms cool completely before you wrap. The ham keeps the last bit of juice away from the pastry."
+   },
+   {
+    "q": "Why is my beef overcooked?",
+    "a": "It keeps cooking while it rests. Use a thermometer and take it out at 120 to 125°F for medium-rare."
+   },
+   {
+    "q": "Why did my pastry burst open?",
+    "a": "The seam was loose or on top. Seal it with egg, put the seam underneath, and chill it before baking."
+   }
+  ],
+  "keep": "Wrap it in pastry up to a day ahead and keep it cold. Brush with egg and bake just before you eat."
+ },
+ "chicken-parmesan": {
+  "wrong": [
+   {
+    "q": "Why is my chicken Parmesan soggy?",
+    "a": "Too much sauce. Put a spoonful in the center only, keep the edges bare, and serve the rest underneath with the pasta."
+   },
+   {
+    "q": "Why does the breading fall off?",
+    "a": "The chicken was wet. Pat it dry, shake off extra flour, press the crumbs on, and turn it only once."
+   }
+  ],
+  "keep": "Leftovers keep 3 to 4 days. Reheat in a hot oven so the crust comes back."
+ },
+ "classic-beef-stroganoff": {
+  "wrong": [
+   {
+    "q": "Why did my sour cream curdle?",
+    "a": "It went in cold or the sauce was boiling. Warm it with a little sauce first, stir it in off the heat, and don’t let it bubble again."
+   },
+   {
+    "q": "Why is my beef tough?",
+    "a": "It cooked too long. Sear it for about a minute per side and only warm it through at the end. A cheap stewing cut won’t work in this quick version."
+   }
+  ],
+  "keep": "Keeps 3 days without the noodles. Reheat gently and don’t let it boil. It doesn’t freeze well."
+ },
+ "shepherds-pie": {
+  "wrong": [
+   {
+    "q": "Why did my mash sink into the filling?",
+    "a": "The filling was too thin or too hot. Simmer it until thick, let it cool for 10 minutes, and start spooning the mash around the edges."
+   },
+   {
+    "q": "What’s the difference from cottage pie?",
+    "a": "Shepherd’s pie uses lamb. The same dish with beef is cottage pie, and the method doesn’t change."
+   },
+   {
+    "q": "Why is my mash gluey?",
+    "a": "The potatoes were overworked. Drain them well, mash by hand, and stop when they’re smooth. A blender turns them to paste."
+   }
+  ],
+  "keep": "Assemble it a day ahead and bake for 10 to 15 minutes longer. Keeps 3 to 4 days, or 3 months frozen."
+ },
+ "classic-shrimp-scampi": {
+  "wrong": [
+   {
+    "q": "Why are my shrimp rubbery?",
+    "a": "They cooked too long. Take them out when they curl into a C. A tight O means they’re overdone."
+   },
+   {
+    "q": "Why is my butter sauce greasy?",
+    "a": "It got too hot and split. Keep the heat low, add the butter a spoonful at a time, and whisk in a splash of water if it separates."
+   }
+  ],
+  "keep": "Best right away. Leftovers keep 2 days, but the shrimp get firmer every time you heat them."
+ },
+ "classic-tiramisu": {
+  "wrong": [
+   {
+    "q": "Why is my tiramisu runny?",
+    "a": "The mascarpone was overbeaten, or it didn’t chill long enough. Stop as soon as the cream is smooth, and leave it overnight if you can."
+   },
+   {
+    "q": "Why are my ladyfingers soggy?",
+    "a": "They were soaked. Dip each side for about a second. The middle should still be dry when it goes into the dish."
+   },
+   {
+    "q": "Is tiramisu safe with raw eggs?",
+    "a": "The hot syrup heats the yolks, but the whites stay raw here. Use pasteurized eggs for anyone pregnant, very young, older or unwell."
+   }
+  ],
+  "keep": "Best on day two. Keeps 2 to 3 days in the fridge. Dust with cocoa just before you serve it."
+ },
+ "eggs-benedict": {
+  "wrong": [
+   {
+    "q": "Why did my hollandaise split?",
+    "a": "It got too hot or the butter went in too fast. Whisk a spoonful of warm water into a clean bowl and slowly whisk the split sauce into it."
+   },
+   {
+    "q": "Why do my poached eggs spread out?",
+    "a": "Old eggs or boiling water. Use the freshest eggs you have, crack each into a cup, and keep the water below a simmer."
+   }
+  ],
+  "keep": "Poach the eggs up to a day ahead and keep them in cold water in the fridge. Warm them for a minute in hot water. Make the hollandaise fresh."
+ },
+ "swedish-meatballs": {
+  "wrong": [
+   {
+    "q": "Why are my meatballs falling apart?",
+    "a": "The crumbs didn’t soak long enough or the pan was too cool. Wait the full 5 minutes, chill the shaped balls for 15, and let them brown before you turn them."
+   },
+   {
+    "q": "Why is my gravy lumpy?",
+    "a": "Add the stock a little at a time and whisk each splash smooth before the next."
+   },
+   {
+    "q": "What can I use instead of lingonberry jam?",
+    "a": "Cranberry sauce is the closest. Redcurrant jelly works too."
+   }
+  ],
+  "keep": "Meatballs and gravy keep 3 to 4 days, or 3 months in the freezer."
+ },
+ "greek-moussaka": {
+  "wrong": [
+   {
+    "q": "Why is my moussaka watery?",
+    "a": "The eggplant held water or the meat sauce was loose. Roast the slices until they’re golden, not just soft, and simmer the sauce until almost no liquid is left."
+   },
+   {
+    "q": "Why does it collapse when I cut it?",
+    "a": "It’s too hot. Wait the full 30 minutes."
+   }
+  ],
+  "keep": "Make it a day ahead. It cuts cleaner after a night in the fridge. Keeps 3 to 4 days."
+ },
+ "classic-seafood-paella": {
+  "wrong": [
+   {
+    "q": "How do I get the crispy bottom?",
+    "a": "Stop stirring once the stock is in. In the last minute or two, turn up the heat until you hear crackling and smell toast, then take it off."
+   },
+   {
+    "q": "Why is my paella mushy?",
+    "a": "It was stirred, or the rice was the wrong kind. Use bomba or another short-grain rice, spread it thin, and leave it alone."
+   },
+   {
+    "q": "Can I use arborio rice?",
+    "a": "Yes, if you can’t find bomba. It takes up less liquid, so hold back about 1/2 cup of the stock and add it only if you need it."
+   }
+  ],
+  "keep": "Best straight from the pan. Leftovers keep 1 to 2 days in the fridge."
+ },
+ "nigerian-party-jollof-rice": {
+  "wrong": [
+   {
+    "q": "Why is my jollof rice mushy?",
+    "a": "Too much liquid, or the wrong rice. Use long-grain parboiled rice, and don’t add stock until you’ve checked it after 25 minutes."
+   },
+   {
+    "q": "Why does my jollof taste sour?",
+    "a": "The pepper base wasn’t cooked down. Fry it until it’s dark and you see oil at the edges."
+   },
+   {
+    "q": "How do I get the smoky party taste?",
+    "a": "Let the bottom layer catch a little in the last few minutes over low heat. Don’t scrape up anything that’s black."
+   }
+  ],
+  "keep": "Keeps 3 to 4 days. Reheat with a splash of stock, covered, until steaming hot."
+ },
+ "classic-korean-beef-bulgogi": {
+  "wrong": [
+   {
+    "q": "Why is my bulgogi boiling instead of browning?",
+    "a": "There’s too much marinade in the pan. Let the beef drip off, cook a third at a time, and get the pan hot again between batches."
+   },
+   {
+    "q": "What can I use instead of Asian pear?",
+    "a": "A ripe ordinary pear or a sweet apple, grated. Go easy on kiwi or pineapple, because they turn thin beef mushy."
+   }
+  ],
+  "keep": "Marinate for up to a day. The raw beef freezes well in its marinade for 2 months."
+ },
+ "margherita-pizza": {
+  "wrong": [
+   {
+    "q": "Why is the middle of my pizza soggy?",
+    "a": "Wet cheese or too much sauce. Drain the mozzarella on paper towels for 30 minutes and spread the sauce thinly."
+   },
+   {
+    "q": "Why does my dough spring back?",
+    "a": "It needs a rest. Cover it, wait 10 to 15 minutes and try again."
+   },
+   {
+    "q": "What if I don’t have a pizza stone?",
+    "a": "Turn a heavy baking sheet upside down and heat it in the oven for at least 30 minutes. Slide the pizza onto it."
+   }
+  ],
+  "keep": "The dough keeps 2 days in the fridge and tastes better for it. Let it warm up for an hour before you stretch it."
+ },
+ "classic-new-orleans-jambalaya": {
+  "wrong": [
+   {
+    "q": "Why is my rice still hard?",
+    "a": "The lid came off or the pot was too cool. Add 1/4 cup of hot broth, cover and cook 5 more minutes before the shrimp go in."
+   },
+   {
+    "q": "Why did my rice go mushy?",
+    "a": "It was stirred while it cooked. Leave it alone for the full 15 minutes."
+   },
+   {
+    "q": "What’s the difference between jambalaya and gumbo?",
+    "a": "Jambalaya cooks the rice in the pot until it’s dry. Gumbo is a thick stew that’s spooned over rice."
+   }
+  ],
+  "keep": "Keeps 3 days. Reheat it with a splash of broth until steaming."
+ },
+ "classic-philly-cheesesteak": {
+  "wrong": [
+   {
+    "q": "How do I slice the steak thin enough?",
+    "a": "Freeze it until it’s firm but not solid, 30 to 45 minutes, and use your sharpest knife."
+   },
+   {
+    "q": "Can I use Cheez Whiz instead of provolone?",
+    "a": "Yes, plenty of Philadelphia shops do. Warm it and spoon it into the roll first."
+   }
+  ],
+  "keep": "Best right away. The cooked meat and onions keep 3 days, so you can fill a fresh roll."
+ },
+ "korean-fried-chicken": {
+  "wrong": [
+   {
+    "q": "Why fry it twice?",
+    "a": "The first fry cooks the chicken and the second drives out the water left in the crust. That’s why it stays crunchy under the sauce."
+   },
+   {
+    "q": "Why did my coating come off?",
+    "a": "The wings were wet or got moved too early. Pat them dry first, and don’t touch them for the first 2 minutes in the oil."
+   },
+   {
+    "q": "Is it very spicy?",
+    "a": "No, it’s sweet first. Use 2 tablespoons of gochujang for a mild sauce."
+   }
+  ],
+  "keep": "Best fresh. Unsauced wings keep 3 days and crisp up again in 5 minutes at 400°F."
+ },
+ "molten-chocolate-lava-cakes": {
+  "wrong": [
+   {
+    "q": "Why isn’t the middle of my lava cake runny?",
+    "a": "It baked too long. A minute matters here. Take them out when the tops are set but still dip when you touch them."
+   },
+   {
+    "q": "Why did my cake stick to the dish?",
+    "a": "Butter every bit of the ramekin and coat it with sugar. Wait 2 minutes, then run a thin knife around the edge."
+   },
+   {
+    "q": "Is the runny middle safe?",
+    "a": "The center isn’t fully cooked. Use pasteurized eggs for anyone pregnant, very young, older or unwell."
+   }
+  ],
+  "keep": "Fill the ramekins up to a day ahead and keep them in the fridge. Bake from cold with 1 to 2 minutes more."
+ },
+ "classic-brussels-waffles": {
+  "wrong": [
+   {
+    "q": "Why are my waffles soft?",
+    "a": "They were stacked, or came out early. Wait until the steam stops, and keep them on a rack in one layer."
+   },
+   {
+    "q": "Why do they stick to the iron?",
+    "a": "It wasn’t hot enough or needed oil. Heat it fully, brush it lightly, and don’t lift the lid for the first 4 minutes."
+   }
+  ],
+  "keep": "Freeze them flat and reheat in the toaster. They keep 2 months."
+ },
+ "steak-fajitas": {
+  "wrong": [
+   {
+    "q": "Why is my fajita steak chewy?",
+    "a": "Skirt steak has long fibers. Slice it thinly across them, not along them, after it rests."
+   },
+   {
+    "q": "Can I marinate it overnight?",
+    "a": "Better not with this much lime. After about 4 hours the outside starts to go soft and mealy."
+   },
+   {
+    "q": "Why are my peppers soggy?",
+    "a": "The pan was too cool. Get it smoking again after the steak and leave the vegetables still for a minute at a time."
+   }
+  ],
+  "keep": "The steak and vegetables keep 3 to 4 days."
+ },
+ "pasta-alla-vodka": {
+  "wrong": [
+   {
+    "q": "What does the vodka do?",
+    "a": "It carries flavors from the tomato that water can’t. Most of the alcohol cooks off but some stays, so leave it out and use pasta water if you avoid alcohol."
+   },
+   {
+    "q": "Why is my vodka sauce orange and greasy?",
+    "a": "The cream split because the heat was high. Lower it, add a splash of pasta water and toss hard."
+   }
+  ],
+  "keep": "The sauce keeps 3 to 4 days and freezes for 2 months. Toss it with fresh pasta."
+ },
+ "classic-pumpkin-pie": {
+  "wrong": [
+   {
+    "q": "Why did my pumpkin pie crack?",
+    "a": "It baked too long. Take it out when the edge is set and the middle still wobbles a little. Whipped cream covers any crack."
+   },
+   {
+    "q": "Why is my pumpkin pie crust soggy?",
+    "a": "Bake it on the lowest rack on a hot baking sheet. The first 15 minutes at 425°F are there to set the crust."
+   },
+   {
+    "q": "Can I use pumpkin pie mix?",
+    "a": "No, not in place of plain puree. It’s already sweetened and spiced. Check that the can says 100% pumpkin."
+   }
+  ],
+  "keep": "Bake it the day before. It keeps 3 to 4 days in the fridge, and shouldn’t sit out for more than 2 hours."
+ },
+ "classic-snickerdoodle-cookies": {
+  "wrong": [
+   {
+    "q": "Why did my snickerdoodles go flat?",
+    "a": "The butter was too soft. Chill the balls for 20 minutes before they go in."
+   },
+   {
+    "q": "Can I leave out the cream of tartar?",
+    "a": "It gives the tang and the chew. If you have none, replace it and the baking soda with 2 teaspoons of baking powder. They’ll taste more like sugar cookies."
+   },
+   {
+    "q": "Why are my snickerdoodles hard?",
+    "a": "They stayed in too long. The middles should look slightly underdone when you take them out."
+   }
+  ],
+  "keep": "They keep 4 to 5 days in a closed box. Freeze the rolled balls for up to 3 months."
+ },
+ "classic-monkey-bread": {
+  "wrong": [
+   {
+    "q": "Why is my monkey bread raw in the middle?",
+    "a": "A Bundt pan holds a lot of dough. If the top browns early, lay foil over it and keep baking until the middle reaches 190°F."
+   },
+   {
+    "q": "Why did it stick to the pan?",
+    "a": "It cooled too long and the caramel set. Turn it out after 10 minutes. If it’s stuck, warm the pan for 3 minutes in the oven."
+   }
+  ],
+  "keep": "Best warm. Leftovers keep 2 days. Warm them for 15 minutes at 300°F."
+ },
+ "irish-beef-stew": {
+  "wrong": [
+   {
+    "q": "Why does my Guinness stew taste bitter?",
+    "a": "The stout needs time and something sweet beside it. Simmer it for the full time, and stir in a teaspoon of brown sugar if it’s still sharp."
+   },
+   {
+    "q": "Why is the beef still tough?",
+    "a": "Chuck needs time. Give it another 20 to 30 minutes at a bare simmer before the carrots and potatoes go in."
+   }
+  ],
+  "keep": "Better the next day. Keeps 3 to 4 days, or 3 months frozen."
+ },
+ "chicken-pot-pie": {
+  "wrong": [
+   {
+    "q": "Why is my pot pie runny?",
+    "a": "The sauce needs to coat a spoon before it goes in the crust, and the baked pie needs its rest."
+   },
+   {
+    "q": "Why is the bottom crust soggy?",
+    "a": "The filling was hot. Cool it first, and bake on the lowest rack on a preheated tray."
+   },
+   {
+    "q": "Can I use leftover chicken?",
+    "a": "Yes. Use about 3 cups and stir it in with the peas. Skip the browning step."
+   }
+  ],
+  "keep": "Make the filling up to 2 days ahead. The baked pie keeps 3 to 4 days. Reheat it in the oven, not the microwave."
+ },
+ "classic-sloppy-joes": {
+  "wrong": [
+   {
+    "q": "Why are my sloppy joes watery?",
+    "a": "Drain the fat well, then simmer without the lid until a spoon dragged through the pan leaves a clean line."
+   },
+   {
+    "q": "How do I stop the bun going soggy?",
+    "a": "Toast it. The butter and the crust hold the sauce back for a few minutes."
+   }
+  ],
+  "keep": "The meat keeps 3 to 4 days and freezes for 3 months."
+ },
+ "classic-spinach-artichoke-dip": {
+  "wrong": [
+   {
+    "q": "Why is my dip watery?",
+    "a": "The spinach. Squeeze it in a towel until nothing more comes out, then squeeze it once more."
+   },
+   {
+    "q": "Can I use fresh spinach?",
+    "a": "Yes. Wilt about 1 pound, cool it and squeeze it dry."
+   }
+  ],
+  "keep": "Mix it a day ahead and keep it cold. Add 5 to 10 minutes to the baking time. Keeps 3 to 4 days."
+ },
+ "japanese-souffle-pancakes": {
+  "wrong": [
+   {
+    "q": "Why did my soufflé pancakes collapse?",
+    "a": "They were undercooked or the egg whites were too soft. Beat to stiff peaks, keep the heat very low, and cook until they spring back."
+   },
+   {
+    "q": "Why are they burnt outside and raw inside?",
+    "a": "The heat was too high. Use the lowest setting with the lid on. A spoonful of water in the pan makes steam and helps them set."
+   }
+  ],
+  "keep": "Eat them right away, because they sink within minutes."
+ },
+ "miso-ramen": {
+  "wrong": [
+   {
+    "q": "Why does my miso broth taste flat?",
+    "a": "Miso loses its smell when it’s boiled hard. Keep it at a gentle simmer."
+   },
+   {
+    "q": "Why are my noodles gummy?",
+    "a": "They need a big pot of water of their own. Drain them well and serve at once."
+   },
+   {
+    "q": "My broth is too salty. What now?",
+    "a": "Stir in hot water or unsalted stock. Miso brands vary a lot, so taste before you add the 2 teaspoons of salt."
+   }
+  ],
+  "keep": "Keep the broth, noodles and eggs apart. The broth keeps 3 to 4 days and the eggs 3."
+ },
+ "classic-basil-pesto-pasta": {
+  "wrong": [
+   {
+    "q": "Why did my pesto turn brown?",
+    "a": "Air and heat. The 30-second blanch keeps it green. Never cook pesto. Toss it with the pasta off the heat."
+   },
+   {
+    "q": "Why is my pesto bitter?",
+    "a": "Usually the olive oil. Strong oil can turn bitter in a fast blender. Use a mild one, or stir the oil in by hand at the end."
+   },
+   {
+    "q": "What can I use instead of pine nuts?",
+    "a": "Walnuts, almonds or cashews. Toast them the same way."
+   }
+  ],
+  "keep": "Pesto keeps 4 to 5 days in the fridge under a thin layer of oil. Freeze it in ice cube trays for 3 months."
+ },
+ "beef-bourguignon": {
+  "wrong": [
+   {
+    "q": "Which wine should I use?",
+    "a": "A dry red you’d drink, like Pinot Noir or Côtes du Rhône. Skip “cooking wine”, because it’s salted."
+   },
+   {
+    "q": "Why is my sauce thin?",
+    "a": "Lift out the meat and boil the sauce down until it coats a spoon."
+   },
+   {
+    "q": "Why is my beef dry even though it’s soft?",
+    "a": "The cut was too lean. Use chuck. Lean beef dries out in a long braise, sauce or no sauce."
+   }
+  ],
+  "keep": "Better the next day. Keeps 3 to 4 days, or 3 months frozen."
+ },
+ "hungarian-goulash": {
+  "wrong": [
+   {
+    "q": "Why does my goulash taste bitter?",
+    "a": "The paprika burned. Take the pot off the heat before it goes in, and add a splash of water straight away."
+   },
+   {
+    "q": "Is goulash a soup or a stew?",
+    "a": "In Hungary, gulyás is a soup, like this one. The thick version is called pörkölt."
+   }
+  ],
+  "keep": "Keeps 3 to 4 days. The little noodles soften, so add them fresh if you cook ahead."
+ },
+ "filipino-chicken-adobo": {
+  "wrong": [
+   {
+    "q": "Why is my adobo too sour?",
+    "a": "The vinegar wasn’t boiled first. Let it bubble without stirring or a lid for a few minutes, so the sharpness goes."
+   },
+   {
+    "q": "Why is my adobo too salty?",
+    "a": "Reducing the sauce concentrates it. Add water and a pinch of sugar. Check which soy sauce you used, because brands differ a lot."
+   }
+  ],
+  "keep": "Keeps 4 days and tastes better on day two."
+ },
+ "jamaican-jerk-chicken-rice-peas": {
+  "wrong": [
+   {
+    "q": "Why did my jerk chicken burn?",
+    "a": "The marinade has sugar in it. Give it a short time over direct heat, then move it to the cooler side."
+   },
+   {
+    "q": "Can I make it in the oven?",
+    "a": "Yes. Roast on a rack at 400°F for 45 to 50 minutes, to 175°F in the thigh, then broil for 2 minutes to char it."
+   },
+   {
+    "q": "How do I make it less hot?",
+    "a": "Take out the seeds and white ribs of the Scotch bonnet, or use half. Wear gloves."
+   }
+  ],
+  "keep": "Marinate for up to 24 hours. Cooked chicken keeps 3 to 4 days."
+ },
+ "spaghetti-aglio-e-olio": {
+  "wrong": [
+   {
+    "q": "Why does my garlic taste bitter?",
+    "a": "It got too brown. Start it in cool oil over low heat and stop at pale gold. It darkens more off the heat."
+   },
+   {
+    "q": "Why is my pasta oily?",
+    "a": "The oil and water didn’t come together. Toss hard with starchy pasta water until it looks creamy."
+   }
+  ],
+  "keep": "Eat it right away. It takes 20 minutes from nothing."
+ },
+ "tacos-al-pastor": {
+  "wrong": [
+   {
+    "q": "Can I marinate it for longer?",
+    "a": "No. The pineapple and vinegar start to break down the meat, and it goes mushy."
+   },
+   {
+    "q": "How do I get the crispy edges without a spit?",
+    "a": "Get the pan very hot, cook in small batches, then chop the meat and give it another minute in the pan."
+   }
+  ],
+  "keep": "Marinate for up to 12 hours. Cooked pork keeps 3 to 4 days."
+ },
+ "british-fish-and-chips": {
+  "wrong": [
+   {
+    "q": "Why is my batter soggy?",
+    "a": "It was warm, or the oil was. Mix the batter just before you use it with ice-cold lager, and check the oil is at 185°C (365°F)."
+   },
+   {
+    "q": "Why did the batter slide off the fish?",
+    "a": "The fish was wet. Pat it dry, dust it with flour and shake off the extra before it goes in the batter."
+   },
+   {
+    "q": "Which fish should I use?",
+    "a": "Cod or haddock. Pollock is cheaper and works well. Pick thick pieces, so they don’t dry out."
+   }
+  ],
+  "keep": "Eat right away. Leftovers crisp up in a 400°F (200°C) oven, not the microwave."
+ },
+ "austrian-wiener-schnitzel": {
+  "wrong": [
+   {
+    "q": "Why doesn’t my crust puff up?",
+    "a": "The crumbs were pressed on, or the pan had too little fat. Coat it lightly, and keep swirling so hot fat washes over the top."
+   },
+   {
+    "q": "Can I use pork or chicken?",
+    "a": "Yes, but then it’s “Schnitzel Wiener Art”. Cook pork to 145°F and chicken to 165°F."
+   }
+  ],
+  "keep": "Eat right away. The potato salad can be made a few hours ahead."
+ },
+ "classic-canadian-poutine": {
+  "wrong": [
+   {
+    "q": "What can I use instead of cheese curds?",
+    "a": "Chunks of low-moisture mozzarella torn by hand. They won’t squeak, but they soften the same way."
+   },
+   {
+    "q": "Why are my fries limp?",
+    "a": "They need two fries and dry potatoes. Soak them, dry them fully, and get the oil to 375°F for the second round."
+   }
+  ],
+  "keep": "Make the gravy ahead and reheat it. Fry the fries just before you serve."
+ },
+ "greek-chicken-gyros": {
+  "wrong": [
+   {
+    "q": "Why is my tzatziki watery?",
+    "a": "The cucumber. Grate it, salt it, wait 10 minutes and squeeze it hard in a towel."
+   },
+   {
+    "q": "Why does my pita crack?",
+    "a": "It’s cold or dry. Warm it in a pan for a minute and keep it wrapped in a towel until you fill it."
+   }
+  ],
+  "keep": "Marinate overnight if you can. The tzatziki keeps 2 to 3 days."
+ },
+ "garlic-butter-lobster-tails": {
+  "wrong": [
+   {
+    "q": "Why is my lobster rubbery?",
+    "a": "It cooked too long. Allow about a minute per ounce under the broiler and check early. The meat should be white all the way through and still juicy."
+   },
+   {
+    "q": "Why did the meat stick to the shell?",
+    "a": "It was still partly frozen, or undercooked. Thaw it fully and loosen it with your fingers before cooking."
+   }
+  ],
+  "keep": "Thaw frozen tails overnight in the fridge. Eat them the day you cook them."
+ },
+ "chinese-kung-pao-chicken": {
+  "wrong": [
+   {
+    "q": "Do I eat the dried chilies?",
+    "a": "No. They flavor the oil. Push them to the side of the plate."
+   },
+   {
+    "q": "Why did my chilies turn black and bitter?",
+    "a": "The pan was too hot. They only need about 30 seconds over medium heat, until they darken slightly."
+   },
+   {
+    "q": "How do I make it milder?",
+    "a": "Leave the chilies whole and use 4 instead of 8."
+   }
+  ],
+  "keep": "Keeps 3 to 4 days. Add fresh peanuts when you reheat it, because they go soft."
+ },
+ "egg-fried-rice": {
+  "wrong": [
+   {
+    "q": "Why is my egg fried rice clumpy?",
+    "a": "The rice was warm and wet. Chill it, then break it up with damp hands before it goes in the wok."
+   },
+   {
+    "q": "Why did my egg disappear into the rice?",
+    "a": "Cook it first and take it out. Fold it back in at the end so it stays in soft pieces."
+   }
+  ],
+  "keep": "Keeps 3 to 4 days if it’s chilled within 2 hours. Reheat until steaming."
+ },
+ "tteokbokki": {
+  "wrong": [
+   {
+    "q": "Why are my rice cakes hard?",
+    "a": "They were cold or old. Soak them in warm water for 10 minutes, or 30 if they’re stiff from the fridge."
+   },
+   {
+    "q": "Why is my sauce too thin?",
+    "a": "Keep simmering. The rice cakes give off starch, and the sauce thickens fast in the last few minutes. Stir so nothing sticks."
+   }
+  ],
+  "keep": "Best fresh. Leftover rice cakes harden in the fridge. Simmer them with a splash of water to bring them back."
+ },
+ "polish-potato-cheese-pierogi": {
+  "wrong": [
+   {
+    "q": "Why do my pierogi open in the water?",
+    "a": "There was flour or filling on the seam. Keep the edge clean, press the air out, pinch twice, and boil gently."
+   },
+   {
+    "q": "Why is my dough tough?",
+    "a": "It didn’t rest, or it’s too dry. Use hot water, knead until smooth, and wait the full 20 minutes."
+   },
+   {
+    "q": "Can I use ricotta instead of farmer cheese?",
+    "a": "Yes, if you drain it overnight in a cloth. Wet ricotta makes the filling leak."
+   }
+  ],
+  "keep": "Freeze them raw on a tray, then bag them for 3 months. Boil from frozen."
  }
 }
