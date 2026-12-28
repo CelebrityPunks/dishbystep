@@ -1,13 +1,13 @@
 # DishByStep: recipes with a picture for every step
 
-**[Open DishByStep](https://celebritypunks.github.io/dishbystep/)**
+**[Open DishByStep](https://dishbystep.com/)**
 
 483 recipes from around the world. Each one has a picture for every step, so you can see what it should look like before you start. Free, with no sign-up.
 
-- [All recipes](https://celebritypunks.github.io/dishbystep/recipes/)
-- [What went wrong?](https://celebritypunks.github.io/dishbystep/guides/what-went-wrong/) Why the sauce split, the cake sank or the rice went mushy, and how to fix it, dish by dish.
-- [Free mini cookbook](https://celebritypunks.github.io/dishbystep/free/) Five fast dinners to read or print.
-- [Cooking guides](https://celebritypunks.github.io/dishbystep/guides/)
+- [All recipes](https://dishbystep.com/recipes/)
+- [What went wrong?](https://dishbystep.com/guides/what-went-wrong/) Why the sauce split, the cake sank or the rice went mushy, and how to fix it, dish by dish.
+- [Free mini cookbook](https://dishbystep.com/free/) Five fast dinners to read or print.
+- [Cooking guides](https://dishbystep.com/guides/)
 
 The recipes are drafted with AI tools, and the step pictures are AI-generated illustrations, not photographs. Times are worked out from the steps.
 

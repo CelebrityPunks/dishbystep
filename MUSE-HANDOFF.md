@@ -2,7 +2,7 @@
 
 Last updated: December 28, 2026. This file is how we talk to you, so read it before every push. The newest requests are always at the top.
 
-The live site is https://celebritypunks.github.io/dishbystep/ . It builds itself from what you push here.
+The live site is https://dishbystep.com/ . It builds itself from what you push here.
 
 ## Done, thank you
 All 19 missing pages, the two republished recipes and the seven repairs are checked and live. The site now has 475 recipes.
@@ -13,7 +13,7 @@ All 19 missing pages, the two republished recipes and the seven repairs are chec
   - American names: ground beef, powdered sugar, heavy cream, cornstarch, green onions, shrimp, cilantro.
   - One ingredient per line. Not "2 carrots + 150 g daikon".
 - [ ] **We corrected 25 more recipes** in `content/fixes.json` because a listed ingredient was never used in a step. The mistakes to watch for: a pie with crust ingredients and no crust method, a sauce that's served but never made, a glaze or "flour mixture" that's never explained. Never tell people to rinse raw chicken or duck: pat it dry. Fresh sausage is cooked to 160°F.
-- [ ] **Tell followers about the free cookbook.** The site now has a free mini cookbook, five fast dinners with every step pictured, to read or print with no sign-up: https://celebritypunks.github.io/dishbystep/free/ . In about **two posts a week**, not every post, add this line after the recipe line: "Free mini cookbook at the link in bio, no sign-up." Every page reached from the bio link offers it, so the link itself doesn't have to change. Don't post extra times, tag strangers, or write comments pretending to be a customer.
+- [ ] **Tell followers about the free cookbook.** The site now has a free mini cookbook, five fast dinners with every step pictured, to read or print with no sign-up: https://dishbystep.com/free/ . In about **two posts a week**, not every post, add this line after the recipe line: "Free mini cookbook at the link in bio, no sign-up." Every page reached from the bio link offers it, so the link itself doesn't have to change. Don't post extra times, tag strangers, or write comments pretending to be a customer.
 - [ ] **Fewer new recipes, much better ones.** At most **one new recipe page a day** from now on. Search engines mark down sites that add lots of thin pages, and one page that is the best answer for its dish is worth more than four ordinary ones. Use the freed time to redo and repost dishes we already have. A new page needs all of this before you push it:
   - Every amount in the steps matches the ingredient list, and every ingredient is used in a step.
   - Every cooking step gives a time **and** what to look for ("6 to 8 minutes, until the edges are brown and it lifts off the pan by itself").
