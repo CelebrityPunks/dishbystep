@@ -141,3 +141,4 @@ body.home{background:#0a130f;color:#fff7e6}.home .top{position:absolute;inset:0 
 .bookhead .btn{background:var(--i);color:var(--c)}.bookhead .btn:hover{filter:brightness(1.08)}.cvr .cf p{text-wrap:balance}
 
 .jumps{border-top:2px solid currentColor;max-width:44rem}.jumps:last-of-type{border-bottom:2px solid currentColor}.jumps summary{cursor:pointer;font-weight:750;padding:.75rem 0}.jumps summary small{font-weight:500;opacity:.75;margin-left:.3rem}.jumps .jump{margin:.2rem 0 1rem}
+@media(max-width:600px){.paper .guide .crumb{padding-top:.9rem}}

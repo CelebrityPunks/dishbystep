@@ -39,6 +39,9 @@ Static site. No dependencies: `node build.mjs` writes `dist/`. `node build.mjs -
 ## "What can I cook with..." pages
 `src/cookwith.mjs` holds one entry per ingredient: the rule that finds its recipes, an introduction, how long it keeps (with the source) and two kitchen tips. New recipes join by themselves. When a dish only uses a little of the ingredient, add it to `not`. The same file decides what Google is told each recipe is (dessert, soup, main course).
 
+## "What went wrong?" pages
+`src/wentwrong.mjs` holds one entry per kind of food: the title and quick checks that hold for any recipe. The answers per dish come from `content/notes.json` and join by themselves.
+
 ## Holiday pages
 `src/holidays.mjs` holds one entry per holiday: the menu, a make-ahead plan and the date. The address stays the same every year. When `when.until` passes, the date line drops off and the build asks for next year's.
 
