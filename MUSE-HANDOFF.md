@@ -8,6 +8,7 @@ The live site is https://celebritypunks.github.io/dishbystep/ . It builds itself
 All 19 missing pages, the two republished recipes and the seven repairs are checked and live. The site now has 475 recipes.
 
 ## Newest requests
+- [ ] **Tell followers about the free cookbook.** The site now has a free mini cookbook, five fast dinners with every step pictured, to read or print with no sign-up: https://celebritypunks.github.io/dishbystep/free/ . In about **two posts a week**, not every post, add this line after the recipe line: "Free mini cookbook at the link in bio, no sign-up." Every page reached from the bio link offers it, so the link itself doesn't have to change. Don't post extra times, tag strangers, or write comments pretending to be a customer.
 - [ ] **Fewer new recipes, much better ones.** At most **one new recipe page a day** from now on. Search engines mark down sites that add lots of thin pages, and one page that is the best answer for its dish is worth more than four ordinary ones. Use the freed time to redo and repost dishes we already have. A new page needs all of this before you push it:
   - Every amount in the steps matches the ingredient list, and every ingredient is used in a step.
   - Every cooking step gives a time **and** what to look for ("6 to 8 minutes, until the edges are brown and it lifts off the pan by itself").
