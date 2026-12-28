@@ -92,7 +92,7 @@ export function load(){
     const p=time(r.prepTime),c=time(r.cookTime);
     r.p=p; r.c=c; r.known=!!(r.prepTime&&r.cookTime); if(!r.known) warn.push(`${r.slug}: no times yet (content/times.json)`);
     r.active=r.known?p.min+c.min:0; if(r.known&&!r.wait&&r.allTime) r.wait=Math.max(0,time(r.allTime).min-r.active); // totalTime beyond prep and cooking is waiting
-    r.total=r.active+(r.wait||0); r.revised=[r.revised,t?timesDate:'',r.notes?notesDate:'',r.date].filter(Boolean).sort().pop(); r.open=r.wait?false:t?false:p.open||c.open||(p.min+c.min<240&&/overnight|(refrigerat|chill|freeze|marinat|rest)[^.;]{0,25}?((\d+(\s*\d\/\d)?\s*[–-]?\s*)+(hr|hour)|(4[5-9]|[5-9]\d)([–-]\d+)? min)/i.test(r.steps.map(s=>s.text).join(' ')));
+    r.total=r.active+(r.wait||0); r.revised=[r.revised,t?timesDate:'',r.notes?notesDate:'',r.date].filter(Boolean).sort().pop(); r.open=r.wait||typeof w==='number'?false:t?false:p.open||c.open||(p.min+c.min<240&&/overnight|(refrigerat|chill|freeze|marinat|rest)[^.;]{0,25}?((\d+(\s*\d\/\d)?\s*[–-]?\s*)+(hr|hour)|(4[5-9]|[5-9]\d)([–-]\d+)? min)/i.test(r.steps.map(s=>s.text).join(' ')));
     r.groups=r.groups?.length?r.groups:[{title:'',items:r.ingredients}]; r.groups.forEach(g=>{ if(/^ingredients:?$/i.test(g.title)) g.title=''; });
     const words=r.slug+' '+r.ingredients.join(' ')+' '+r.steps.map(s=>s.text).join(' ');
     r.rawFish=RAW_FISH.test(words); r.done=doneness(r.ingredients).filter(d=>!(r.rawFish&&/^Fish/.test(d))); r.rawEgg=RAW_EGG.has(r.slug)||SOFT.test(words);

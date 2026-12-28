@@ -5,7 +5,7 @@
 Static recipe site. No dependencies: `node build.mjs` writes `dist/`. `node build.mjs --preview` also shows the book and email boxes before they are connected.
 
 ## Settings: `site.config.json`
-- `siteUrl`, `customDomain`: change both once the domain is registered.
+- `siteUrl`, `customDomain`: change both once the domain is registered. Rehearsed on December 28, 2026: a build with `https://dishbystep.com` and `dishbystep.com` leaves no old links. Order: point the DNS at GitHub Pages, set the domain under Settings, Pages, wait for the certificate, then change both values and push. GitHub forwards the old address by itself.
 - `emailFormAction`: the form URL from the email provider. Empty hides every sign-up box.
 - `bookLinks`: one Gumroad (or other) product link per book, plus `library` for the bundle. Empty hides that book. The build stops if a book is linked while photos are still missing.
 - `lookInside`: how many recipes shoppers can leaf through on a book's page. The preview shows the whole book.
