@@ -1,4 +1,4 @@
-import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url'; import {american} from './us.mjs';
 export const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const cfg=JSON.parse(fs.readFileSync(path.join(root,'site.config.json')));
 export const imgDir=slug=>['images','muse-images'].map(d=>path.join(root,d,slug)).find(d=>fs.existsSync(path.join(d,'00.webp')))||path.join(root,'images',slug);
@@ -78,7 +78,7 @@ export function load(){
   const {_note:_m,_date:notesDate,...notes}=JSON.parse(fs.readFileSync(path.join(root,'content/notes.json')));
   for(const s of Object.keys(notes)) if(!out.has(s)) warn.push(`notes.json: no recipe called ${s}`);
   const list=[...out.values()].map(r=>{
-    r.notes=notes[r.slug];
+    r.notes=notes[r.slug]; if(american(r)) r.revised=[r.revised||'','2026-12-28'].sort().pop();
     const local=fs.existsSync(path.join(imgDir(r.slug),'00.webp'));
     const base=cfg.museImageBase.replace(/\/$/,'');
     r.shots=[]; r.photo=false;
