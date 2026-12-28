@@ -4,3 +4,5 @@ node_modules/
 .DS_Store
 muse-images/
 photos-src/
+# the paid books must never be committed; this free one is the only exception
+!content/free/DishByStep-Five-Fast-Dinners.pdf
