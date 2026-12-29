@@ -67,8 +67,11 @@
  "chicken-biryani": {
   "when": "steam on low heat 20 minutes.",
   "replace": {
-   "steam on low heat 20 minutes.": "steam on low heat 20 to 30 minutes, until the thickest piece of chicken reads 165°F."
-  }
+   "steam on low heat 20 minutes.": "steam on low heat 20 to 30 minutes, until the thickest piece of chicken reads 165°F.",
+   "with the whole spices for": "with 2 bay leaves, 4 cardamom pods and 1 cinnamon stick for",
+   " and all the spices, then coat": ", 2 tsp Kashmiri chili powder, 1 tsp turmeric, 2 tsp garam masala and 1 tsp cumin, then coat"
+  },
+  "date": "2026-12-29"
  },
  "classic-lobster-bisque": {
   "when": "and the lobster tails, then simmer 25 minutes.",
@@ -182,15 +185,17 @@
    "and rest off the heat 20 minutes.": "and rest, covered, off the heat 20 minutes. The thickest part of the thigh should read 165°F. If it doesn’t, simmer 5 minutes more and check again.",
    "1 tbsp sea salt, rinse, and stuff": "1 tbsp sea salt, wipe it off with paper towels, and stuff",
    "a pinch of salt into the ginger sauce.": "a pinch of salt into the ginger sauce. For the soy dressing, stir 2 tbsp light soy sauce with 1 tbsp broth and a few drops of sesame oil.",
-   "over the fragrant rice with cucumber, the sauces,": "over the fragrant rice, spoon over the soy dressing, and serve with cucumber, coriander, the sauces"
+   "over the fragrant rice with cucumber, the sauces,": "over the fragrant rice, spoon over the soy dressing, and serve with cucumber, cilantro, the sauces"
   },
   "date": "2026-12-28"
  },
  "turkish-doner-kebab": {
   "when": "until the edges are deeply charred.",
   "replace": {
-   "until the edges are deeply charred.": "until the edges are deeply charred and the middle of the stack reads 165°F."
-  }
+   "until the edges are deeply charred.": "until the edges are deeply charred and the middle of the stack reads 165°F.",
+   "garlic, and all the spices into": "garlic, 2 tsp cumin, 2 tsp paprika, 1 tsp oregano, 1 tsp fine salt, 1/2 tsp black pepper and 1/4 tsp cayenne into"
+  },
+  "date": "2026-12-29"
  },
  "classic-scotch-egg": {
   "when": "until deep golden and crisp.",
@@ -200,7 +205,11 @@
  },
  "filipino-lumpia": {
   "when": "24 square lumpia wrappers",
-  "servings": "24 lumpia"
+  "servings": "24 lumpia",
+  "replace": {
+   " and the seasonings": ", 1 tsp sesame oil, 1/2 tsp salt and 1/2 tsp pepper"
+  },
+  "date": "2026-12-29"
  },
  "korean-cream-cheese-garlic-bread": {
   "when": "4 soft dinner rolls",
@@ -532,9 +541,10 @@
  "turkish-pide": {
   "when": "and fold the edges up into boat shapes.",
   "replace": {
-   "and fold the edges up into boat shapes.": "top with 150g shredded cheese and fold the edges up into boat shapes."
+   "and fold the edges up into boat shapes.": "top with 150g shredded cheese and fold the edges up into boat shapes.",
+   "tomatoes and spices": "tomatoes and 1 tsp paprika"
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29"
  },
  "classic-chinese-hot-pot": {
   "when": "with ginger, garlic, scallions and spices for 20 minutes.",
@@ -581,11 +591,11 @@
  "nepalese-chicken-momos": {
   "when": "spices and 1/4 cup water for juiciness",
   "replace": {
-   "spices and 1/4 cup water for juiciness": "spices, 1 1/2 tsp salt, 2 tbsp melted butter and 1/4 cup water for juiciness",
+   "spices and 1/4 cup water for juiciness": "1 tsp each turmeric, chili powder and garam masala, 1 1/2 tsp salt, 2 tbsp melted butter and 1/4 cup water for juiciness",
    "Simmer 4 chopped tomatoes with the chilies, garlic and ginger for 5 minutes": "Heat 1 tbsp oil and fry the garlic, ginger, dried chilies, 1/2 tsp turmeric and 1 tsp chili powder for 30 seconds. Add 4 chopped tomatoes and simmer 5 minutes",
    "sesame seeds and cilantro.": "sesame seeds and cilantro. Salt to taste."
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29"
  },
  "vietnamese-bun-cha": {
   "when": "1 Tbsp fish sauce",
@@ -768,7 +778,8 @@
  "classic-german-christmas-stollen": {
   "when": "flour, yeast, spices,",
   "replace": {
-   "flour, yeast, spices,": "flour, yeast, 1 tsp salt, spices,"
+   "flour, yeast, spices,": "flour, yeast, 1 tsp salt, spices,",
+   "1 tsp salt, spices,": "1 tsp salt, 1 tsp cardamom, 1/2 tsp nutmeg, 1/2 tsp cinnamon,"
   },
   "date": "2026-12-29"
  },
@@ -993,6 +1004,203 @@
    "Warm the soup again if you need to, without boiling it, and ladle it into 4 bowls.",
    "Serve the sandwiches on the side for dipping."
   ],
+  "date": "2026-12-29"
+ },
+ "baja-fish-tacos": {
+  "when": "baking powder and the spices",
+  "replace": {
+   "baking powder and the spices": "baking powder, 1 tsp smoked paprika, 1/2 tsp garlic powder and 1/2 tsp ground cumin"
+  },
+  "date": "2026-12-29"
+ },
+ "chicken-enchiladas": {
+  "when": "the flour and seasonings into",
+  "replace": {
+   "the flour and seasonings into": "the flour, 1/4 tsp oregano and 1/2 tsp fine salt into"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-beef-stroganoff": {
+  "when": "and both sauces",
+  "replace": {
+   "and both sauces": ", 1 tablespoon Worcestershire and 1 tablespoon Dijon mustard"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-birria-ramen": {
+  "when": "vinegar, and spices until",
+  "replace": {
+   "vinegar, and spices until": "vinegar, 1 tsp cumin, 1 tsp oregano and 1/2 tsp cinnamon until"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-chicken-fajitas": {
+  "when": "lime juice and the spices",
+  "replace": {
+   "lime juice and the spices": "lime juice, 1 tbsp chili powder, 1 tsp cumin, 1 tsp smoked paprika and 1 tsp garlic powder"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-eggnog": {
+  "when": "cream and the spices to",
+  "replace": {
+   "cream and the spices to": "cream, 1/2 tsp ground cinnamon and the cinnamon stick to"
+  },
+  "date": "2026-12-29"
+ },
+ "greek-moussaka": {
+  "when": "tomatoes, spices, bay and lamb",
+  "replace": {
+   "tomatoes, spices, bay and lamb": "tomatoes, 1 teaspoon oregano, 1 teaspoon cinnamon, 1/4 teaspoon allspice, the bay leaves and the lamb"
+  },
+  "date": "2026-12-29"
+ },
+ "falafel-wraps": {
+  "when": "garlic, and spices to",
+  "replace": {
+   "garlic, and spices to": "garlic, 1 1/2 tsp ground coriander, 1 tsp cumin and 1/4 tsp cayenne to"
+  },
+  "date": "2026-12-29"
+ },
+ "greek-chicken-gyros": {
+  "when": "garlic cloves, spices, herbs,",
+  "replace": {
+   "garlic cloves, spices, herbs,": "garlic cloves, 2 tsp each coriander, cumin and smoked paprika, the herbs,"
+  },
+  "date": "2026-12-29"
+ },
+ "greek-dolmades": {
+  "when": "the rice, herbs, pine nuts",
+  "replace": {
+   "the rice, herbs, pine nuts": "the rice, 2 tbsp parsley, 2 tbsp dill, 1 tbsp mint, pine nuts"
+  },
+  "date": "2026-12-29"
+ },
+ "jamaican-oxtail": {
+  "when": "soy sauce, and the spices",
+  "replace": {
+   "soy sauce, and the spices": "soy sauce, and 1 tsp each allspice, black pepper and salt"
+  },
+  "date": "2026-12-29"
+ },
+ "korean-cheese-dakgalbi": {
+  "when": "garlic, ginger and spices",
+  "replace": {
+   "garlic, ginger and spices": "garlic, ginger, 1 tsp curry powder and 1/2 tsp black pepper"
+  },
+  "date": "2026-12-29"
+ },
+ "lebanese-shish-tawook": {
+  "when": "vinegar, and all the spices",
+  "replace": {
+   "vinegar, and all the spices": "vinegar, 2 tsp paprika, 1 tsp cumin, 1 tsp oregano, 1/2 tsp turmeric and 1/2 tsp black pepper"
+  },
+  "date": "2026-12-29"
+ },
+ "tacos-al-pastor": {
+  "when": "garlic + spices",
+  "replace": {
+   "garlic + spices": "garlic, 1 tsp oregano, 1 tsp cumin and 1 1/2 tsp kosher salt"
+  },
+  "date": "2026-12-29"
+ },
+ "thai-massaman-curry": {
+  "when": "shrimp paste and spices into",
+  "replace": {
+   "shrimp paste and spices into": "shrimp paste, 1 tbsp toasted coriander seeds, 1 tsp toasted cumin seeds, 1/2 tsp cinnamon and the seeds from 4 cardamom pods into"
+  },
+  "date": "2026-12-29"
+ },
+ "turkish-lahmacun": {
+  "when": "tomato paste, spices and parsley",
+  "replace": {
+   "tomato paste, spices and parsley": "tomato paste, garlic, 1 tsp paprika, 1 tsp cumin, 1/2 tsp black pepper and parsley"
+  },
+  "date": "2026-12-29"
+ },
+ "portuguese-piri-piri-chicken": {
+  "when": "paprika, herbs, sugar",
+  "replace": {
+   "paprika, herbs, sugar": "paprika, 1 teaspoon oregano, 1 teaspoon thyme, the sugar"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-crab-rangoon": {
+  "when": "soy sauce and seasonings",
+  "replace": {
+   "soy sauce and seasonings": "soy sauce, 1/2 tsp garlic powder and 1/4 tsp sugar"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-chicken-vindaloo": {
+  "when": "ginger and the spices with",
+  "replace": {
+   "ginger and the spices with": "ginger, 1 tsp cumin seeds, 1 tsp coriander seeds, 1/2 tsp mustard seeds, 1/2 tsp turmeric, 1 tsp sugar and 1 1/2 tsp salt with"
+  },
+  "date": "2026-12-29"
+ },
+ "indian-butter-chicken": {
+  "when": "naan",
+  "steps": [
+   "In a bowl, mix 1/2 cup yogurt, 1 tablespoon lemon juice, 2 teaspoons of the garam masala, 1 teaspoon of the cumin, 1 teaspoon turmeric, 1 teaspoon chili powder and 1 teaspoon of the salt. Coat 1 1/2 lb chicken and chill for at least 30 minutes, or overnight.",
+   "Finely dice 1 onion, mince 4 garlic cloves and grate 1 tablespoon ginger. The sauce moves fast once it starts, so have it all ready.",
+   "Heat a wide pan over medium-high. Lift the chicken out of the marinade, shake it off, and sear in a single layer for 3–4 minutes per side, in batches, until dark in spots and 165°F inside. Take it out.",
+   "In the same pan, melt 1 tablespoon of the butter over medium heat. Cook the onion for 6–8 minutes, scraping up the brown bits, until soft and golden. Add the garlic and ginger for 1 minute.",
+   "Stir in the other 1 1/2 teaspoons garam masala, 1 teaspoon cumin and 1 teaspoon coriander for 30 seconds, until you can smell them.",
+   "Add 14 ounces crushed tomatoes, 1 teaspoon sugar and 1/2 teaspoon salt. Simmer about 12 minutes, until it’s thick and darker. For a smooth restaurant-style sauce, blend it now.",
+   "Turn the heat to low. Stir in 1 cup cream and the other 2 tablespoons butter. Don’t let it boil hard or it can split.",
+   "Put the chicken back with its juices and simmer gently for 5 minutes.",
+   "Sprinkle with 1/4 cup cilantro and serve with basmati rice and warm naan."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-british-christmas-pudding": {
+  "when": " and all the spices together",
+  "replace": {
+   " and all the spices together": ", 1 tsp mixed spice, 1/2 tsp cinnamon, 1/4 tsp nutmeg and a pinch of salt together"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-canadian-poutine": {
+  "when": "then the sauces and spices;",
+  "replace": {
+   "then the sauces and spices;": "then 2 tsp Worcestershire, 1 tsp soy sauce, 1/2 tsp garlic powder and 1/4 tsp pepper;"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-gingerbread-cookies": {
+  "when": "baking soda, salt and spices",
+  "replace": {
+   "baking soda, salt and spices": "baking soda, 1/2 tsp salt, 1 tbsp ginger, 1 tbsp cinnamon, 1/2 tsp allspice and 1/2 tsp cloves"
+  },
+  "date": "2026-12-29"
+ },
+ "indian-samosas": {
+  "when": "peas, spices, and crumbled potatoes",
+  "replace": {
+   "peas, spices, and crumbled potatoes": "peas, 1 tsp garam masala, 1 tsp coriander, 1/2 tsp cumin, 1/2 tsp amchur, 3/4 tsp fine salt, the cilantro and the crumbled potatoes"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-shrimp-po-boy": {
+  "when": "hot sauce, spices and pickles",
+  "replace": {
+   "hot sauce, spices and pickles": "1 tbsp hot sauce, 1 tsp Cajun seasoning, 1 tsp paprika and the pickles"
+  },
+  "date": "2026-12-29"
+ },
+ "jamaican-jerk-chicken-rice-peas": {
+  "when": " and all measured jerk seasonings into",
+  "replace": {
+   " and all measured jerk seasonings into": ", 1 tablespoon allspice, 1 tablespoon thyme leaves, 2 tablespoons brown sugar, 2 tablespoons soy sauce, 2 tablespoons lime juice, 1 tablespoon vinegar, 2 tablespoons oil, 1 teaspoon salt, 1 teaspoon pepper, 1/2 teaspoon cinnamon and 1/4 teaspoon nutmeg into"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-paneer-butter-masala": {
+  "when": "the spices, 1 tsp salt",
+  "replace": {
+   "the spices, 1 tsp salt": "1 tsp Kashmiri chili powder, 1 tsp garam masala, 1/2 tsp turmeric, 1 tsp salt"
+  },
   "date": "2026-12-29"
  }
 }
