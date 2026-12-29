@@ -675,16 +675,18 @@
  "classic-chicken-65": {
   "when": "1 1/2 tsp chili powder, 1 tsp garam masala, ginger-garlic paste and lemon, then",
   "replace": {
-   "1 1/2 tsp chili powder, 1 tsp garam masala, ginger-garlic paste and lemon, then": "1 1/2 tsp chili powder, 1/4 tsp turmeric, 1 tsp garam masala, 1 tsp salt, 1 tsp lemon juice, the ginger-garlic paste and the chopped curry leaves, then"
+   "1 1/2 tsp chili powder, 1 tsp garam masala, ginger-garlic paste and lemon, then": "1 1/2 tsp chili powder, 1/4 tsp turmeric, 1 tsp garam masala, 1 tsp salt, 1 tsp lemon juice, the ginger-garlic paste and the chopped curry leaves, then",
+   "until deep red, crisp and cooked through.": "until deep red and crisp. Cut the biggest piece open. It should have no pink and read 165°F."
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29"
  },
  "brazilian-coxinha": {
   "when": "1/2 cup cream cheese and parsley.",
   "replace": {
    "1/2 cup cream cheese and parsley.": "1/2 cup cream cheese, parsley and 1 tsp paprika. Season with salt and pepper.",
    "then stir in 2 cups flour.": "then stir in 2 cups flour and 1/2 tsp salt.",
-   "Flatten a palm of dough, add 1 Tbsp filling and pinch into a teardrop.": "Divide the dough into 20 pieces. Flatten one in your palm, add about 2 Tbsp filling, and pinch it shut into a teardrop. Repeat with the rest."
+   "Flatten a palm of dough, add 1 Tbsp filling and pinch into a teardrop.": "Divide the dough into 20 pieces. Flatten one in your palm, add about 2 Tbsp filling, and pinch it shut into a teardrop. Repeat with the rest.",
+   "with 1 tsp salt for 20 minutes, then reserve": "with 1 tsp salt for about 20 minutes, until the thickest part reads 165°F. Reserve"
   },
   "date": "2026-12-29",
   "ingredients": {
@@ -3364,7 +3366,7 @@
    "Whisk 3 Tbsp oyster sauce, 2 Tbsp light soy, 1 Tbsp dark soy, 2 tsp sugar, 1/4 cup broth, 1 tsp sesame oil and 1 Tbsp cornstarch.",
    "Toss the chicken with 2 Tbsp light soy, 1 Tbsp cornstarch, 1 tsp sesame oil and 1/2 tsp white pepper. Leave 15 minutes. This keeps it juicy.",
    "Boil the noodles for 2 minutes less than the pack says. Drain very well and toss with the last 1 tsp sesame oil, so they don’t stick.",
-   "Get everything chopped and next to the stove, because it goes fast. Heat 1 Tbsp oil in a large wok over high heat until it just smokes. Spread out the chicken, leave it 1 minute, then stir-fry 2 to 3 minutes, until cooked through. Take it out.",
+   "Get everything chopped and next to the stove, because it goes fast. Heat 1 Tbsp oil in a large wok over high heat until it just smokes. Spread out the chicken, leave it 1 minute, then stir-fry 2 to 3 minutes, until no pink is left. Take it out.",
    "Add the other 1 Tbsp oil. Cook the garlic and ginger for 15 seconds, then the carrot and cabbage for 2 minutes. They should still crunch.",
    "Put back the chicken with the bean sprouts and most of the green onions, and toss for 1 minute.",
    "Add the noodles. Stir the sauce again and pour it around the edge. Toss with tongs over high heat for 2 minutes, until everything is shiny.",
@@ -5000,7 +5002,8 @@
   "when": "Spoon 1 tbsp filling into the center of each round.",
   "date": "2026-12-29",
   "replace": {
-   "Spoon 1 tbsp filling into the center of each round.": "Spoon 3 level tbsp of filling into the center of each round. That looks like a lot, but the pleats need something to gather around."
+   "Spoon 1 tbsp filling into the center of each round.": "Spoon 3 level tbsp of filling into the center of each round. That looks like a lot, but the pleats need something to gather around.",
+   "until the khinkali float and the dough turns tender.": "until the khinkali float and the dough turns tender. Cut one open. The meat should have no pink and read 160°F."
   }
  },
  "jamaican-beef-patties": {
@@ -5056,5 +5059,88 @@
   "servings": "6",
   "date": "2026-12-29"
  },
- "italian-gnocchi-alla-sorrentina": {"when": "San Marzano tomatoes, crushed by hand", "steps": ["Heat the oven to 425°F (220°C). Heat 2 tbsp olive oil in a large oven-safe skillet over medium heat. Cook 2 sliced garlic cloves with 1/4 tsp red pepper flakes for 1 minute, until it smells good. Don’t let the garlic brown.", "Add 28 oz crushed tomatoes, 1 tsp kosher salt, 1 tsp sugar and 1/2 tsp pepper. Simmer 15 minutes, stirring now and then, until a spoon leaves a trail in the sauce. Thin sauce makes a watery bake.", "While it simmers, bring a large pot of water to a rolling boil and add 1 tbsp kosher salt.", "Boil 2 lb gnocchi for 2 to 3 minutes, just until they float. Drain them well. They cook more in the oven, so don’t leave them in the water.", "Stir the gnocchi into the sauce with half of the basil until every piece is coated. If your skillet can’t go in the oven, tip everything into a baking dish.", "Pat 8 oz torn mozzarella dry with a paper towel. Scatter it over the top, and tuck a few pieces down into the sauce so you find melted pockets later.", "Sprinkle 1/2 cup Parmesan evenly on top. That’s what browns.", "Bake 12 to 15 minutes, until the edges bubble and the top has golden spots. Rest 5 minutes, because the cheese is very hot. Top with the rest of the basil and 2 tbsp olive oil."], "date": "2026-12-29"}
+ "italian-gnocchi-alla-sorrentina": {
+  "when": "San Marzano tomatoes, crushed by hand",
+  "steps": [
+   "Heat the oven to 425°F (220°C). Heat 2 tbsp olive oil in a large oven-safe skillet over medium heat. Cook 2 sliced garlic cloves with 1/4 tsp red pepper flakes for 1 minute, until it smells good. Don’t let the garlic brown.",
+   "Add 28 oz crushed tomatoes, 1 tsp kosher salt, 1 tsp sugar and 1/2 tsp pepper. Simmer 15 minutes, stirring now and then, until a spoon leaves a trail in the sauce. Thin sauce makes a watery bake.",
+   "While it simmers, bring a large pot of water to a rolling boil and add 1 tbsp kosher salt.",
+   "Boil 2 lb gnocchi for 2 to 3 minutes, just until they float. Drain them well. They cook more in the oven, so don’t leave them in the water.",
+   "Stir the gnocchi into the sauce with half of the basil until every piece is coated. If your skillet can’t go in the oven, tip everything into a baking dish.",
+   "Pat 8 oz torn mozzarella dry with a paper towel. Scatter it over the top, and tuck a few pieces down into the sauce so you find melted pockets later.",
+   "Sprinkle 1/2 cup Parmesan evenly on top. That’s what browns.",
+   "Bake 12 to 15 minutes, until the edges bubble and the top has golden spots. Rest 5 minutes, because the cheese is very hot. Top with the rest of the basil and 2 tbsp olive oil."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-chicken-curry": {
+  "when": "1 1/2 lb boneless skinless chicken thighs, cut into chunks",
+  "replace": {
+   "until tender and cooked through.": "until tender and at least 165°F in the thickest piece."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-chicken-karahi": {
+  "when": "bone-in chicken, cut into small pieces",
+  "replace": {
+   "simmer 10 minutes until the chicken is tender.": "simmer 10 minutes, until the chicken is tender and the thickest piece reads 165°F."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-chicken-marsala": {
+  "when": "2 large boneless skinless chicken breasts (about 1 1/2 pounds), halved horizontally",
+  "replace": {
+   "until the chicken is cooked through and the sauce clings": "until the chicken reads 165°F and the sauce clings"
+  },
+  "date": "2026-12-29"
+ },
+ "indonesian-chicken-nasi-goreng": {
+  "when": "4 cups cold day-old cooked jasmine rice",
+  "replace": {
+   "until browned and cooked through, then transfer": "until browned with no pink left, then transfer"
+  },
+  "date": "2026-12-29"
+ },
+ "japanese-omurice": {
+  "when": "3 1/2 cups cooked Japanese short-grain rice, warm",
+  "replace": {
+   "in 2 tablespoons butter until opaque, then": "in 2 tablespoons butter for 4 to 5 minutes, until no pink is left, then"
+  },
+  "date": "2026-12-29"
+ },
+ "malaysian-laksa": {
+  "when": "4 shallots, quartered",
+  "replace": {
+   "until the chicken is cooked through.": "until the chicken has no pink left."
+  },
+  "date": "2026-12-29"
+ },
+ "malaysian-nasi-lemak": {
+  "when": "8 chicken wings",
+  "replace": {
+   "until deep golden and cooked through.": "until deep golden and 165°F next to the bone."
+  },
+  "date": "2026-12-29"
+ },
+ "thai-pad-see-ew": {
+  "when": "fresh flat rice noodles (sen yai)",
+  "replace": {
+   "until cooked through, then set aside": "until no pink is left, then set aside"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-italian-wedding-soup": {
+  "when": "3/4 cup orzo",
+  "replace": {
+   "simmer 5 minutes until cooked through.": "simmer 5 minutes. Cut one open. It should have no pink and read 160°F."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-chicken-paprikash": {
+  "when": "chicken thighs",
+  "replace": {
+   "until the chicken is tender and cooked through.": "until the chicken is tender and at least 165°F next to the bone."
+  },
+  "date": "2026-12-29"
+ }
 }
