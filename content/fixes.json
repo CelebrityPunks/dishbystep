@@ -1023,10 +1023,17 @@
   "date": "2026-12-29"
  },
  "chicken-enchiladas": {
-  "when": "the flour and seasonings into",
-  "replace": {
-   "the flour and seasonings into": "the flour, 1/4 tsp oregano and 1/2 tsp fine salt into"
-  },
+  "when": "green chiles",
+  "steps": [
+   "Heat the oven to 375°F. Warm 2 tbsp oil in a saucepan over medium heat. Whisk in 2 tbsp flour, 3 tbsp chili powder, 1/2 tsp cumin, 1/2 tsp garlic powder, 1/4 tsp oregano and 1/2 tsp fine salt for 1 minute. Slowly whisk in 2 cups broth and the tomato sauce, and simmer 8 to 10 minutes, until it coats a spoon.",
+   "Stir 3 cups shredded chicken, 1 cup Monterey Jack, 1/2 cup sour cream and the green chiles together. Taste it, and add salt if your chicken is plain.",
+   "Warm the tortillas in a dry skillet for about 20 seconds per side, so they roll without cracking and don’t soak up so much sauce.",
+   "Share the filling between the 8 tortillas, about 1/2 cup each, and roll them up snugly.",
+   "Spread 1/2 cup sauce in a 9x13-inch baking dish. Lay in the rolls seam side down, close together.",
+   "Pour the rest of the sauce down the middle and leave the ends bare, so they crisp. Scatter over 1 cup Monterey Jack.",
+   "Bake 20 to 25 minutes, until the sauce bubbles and the cheese has brown spots.",
+   "Wait 5 minutes, or they fall apart when you lift them. Top with red onion, cilantro and sour cream."
+  ],
   "date": "2026-12-29"
  },
  "classic-beef-stroganoff": {
@@ -1052,11 +1059,21 @@
   "date": "2026-12-29"
  },
  "classic-chicken-fajitas": {
-  "when": "lime juice and the spices",
-  "replace": {
-   "lime juice and the spices": "lime juice, 1 tbsp chili powder, 1 tsp cumin, 1 tsp smoked paprika and 1 tsp garlic powder"
-  },
-  "date": "2026-12-29"
+  "when": "guacamole",
+  "steps": [
+   "Slice 1 1/2 lb chicken into strips 1/2 inch thick, across the grain. Toss with 2 tbsp of the olive oil, 2 tbsp lime juice, 1 tbsp chili powder, 1 tsp cumin, 1 tsp smoked paprika, 1 tsp garlic powder, 1 tsp fine salt and 1/2 tsp pepper.",
+   "Leave for 20 minutes while you slice the peppers and onion about as thick as a pencil. Don’t go past 4 hours, because the lime turns the chicken mealy.",
+   "Get a cast-iron skillet very hot. Cook the chicken in 2 batches for 5 to 6 minutes, turning once, until charred at the edges and 165°F inside. Take it out.",
+   "Add the last 1 tbsp olive oil. Cook the onion and peppers over high heat for about 5 minutes and stir only now and then, so they char but keep some bite.",
+   "Put the chicken back with its juices and toss for 1 minute, scraping up the spice stuck to the pan.",
+   "Warm the tortillas in a dry skillet for 30 seconds per side, and keep them in a towel so they stay soft.",
+   "Fill the tortillas with chicken, peppers and onion.",
+   "Squeeze over plenty of lime and serve with sour cream, guacamole and cilantro."
+  ],
+  "date": "2026-12-29",
+  "ingredients": {
+   "Salt and black pepper, to taste": "1 tsp fine salt and 1/2 tsp black pepper"
+  }
  },
  "classic-eggnog": {
   "when": "cream and the spices to",
@@ -1312,6 +1329,102 @@
    "Wait 1 to 2 minutes so the cheese sets, then cut each one into 4.",
    "Serve with sour cream, guacamole, pico de gallo, cilantro and lime wedges."
   ],
+  "date": "2026-12-29"
+ },
+ "better-than-takeout-beef-broccoli": {
+  "when": "flank steak",
+  "steps": [
+   "Slice 1 lb flank steak 1/4 inch thick, across the lines you see in the meat. Toss with 2 tbsp low-sodium soy sauce, 1 tbsp cornstarch and 1 tbsp oil, and leave for 15 minutes. The cornstarch is what keeps takeout beef so tender.",
+   "Whisk 1/3 cup low-sodium soy sauce, 1/4 cup oyster sauce, 2 tbsp brown sugar, 1 tbsp cornstarch and 1/2 cup beef broth until there are no lumps.",
+   "Boil 4 cups broccoli for 2 minutes, until bright green and still crisp. Drain it well and let it steam dry. Wet broccoli thins the sauce.",
+   "Heat 2 tbsp oil in a wok or large skillet over high heat until it just smokes. Sear the beef in 2 batches, about 1 minute per side, until brown at the edges and a little pink. Take it out.",
+   "Turn the heat to medium. Stir-fry the garlic and ginger for 30 seconds, without letting them brown.",
+   "Whisk the sauce again, because the cornstarch sinks, and pour it in. Put back the beef and broccoli.",
+   "Toss for 1 to 2 minutes, until the sauce bubbles, turns glossy and sticks to the beef. If it gets too thick, add a splash of water.",
+   "Serve right away over steamed rice, with the green onions on top."
+  ],
+  "date": "2026-12-29",
+  "ingredients": {
+   "2 tbsp soy sauce": "2 tbsp low-sodium soy sauce",
+   "1/3 cup soy sauce": "1/3 cup low-sodium soy sauce"
+  }
+ },
+ "creamy-tuscan-chicken": {
+  "when": "sun-dried",
+  "steps": [
+   "If the chicken breasts are thick, cut them in half flat, so they cook evenly. Pat dry and season with 1 tsp salt, 1/2 tsp pepper, 1 tsp Italian seasoning and 1/2 tsp paprika.",
+   "Heat 2 tbsp olive oil in a large skillet over medium-high. Cook the chicken without moving it, 5 to 6 minutes per side for whole breasts or 3 to 4 for thin ones, until golden. Take it out. It finishes in the sauce.",
+   "Turn the heat to medium. Melt 3 tbsp butter and cook the garlic for 30 seconds, without browning it.",
+   "Pour in 1/2 cup broth and scrape up the brown bits, then add 1 cup cream. Simmer gently for 3 to 4 minutes, until it thickens a little.",
+   "Turn the heat to low. Stir in 1/2 cup Parmesan a bit at a time, then the sun-dried tomatoes. If it boils now, the cheese goes grainy.",
+   "Put the chicken back with its juices. Simmer gently for about 5 minutes, until the thickest part reads 165°F.",
+   "Tuck in 2 cups spinach and stir about 1 minute, until it wilts. Taste before you add salt, since the Parmesan and tomatoes are salty.",
+   "Scatter with basil and serve with pasta, rice or bread for the sauce."
+  ],
+  "date": "2026-12-29"
+ },
+ "marry-me-chicken": {
+  "when": "sun-dried",
+  "steps": [
+   "Halve thick chicken breasts flat, or pound them to 3/4 inch. Season with 1 tsp salt, 1/2 tsp pepper and 1/2 tsp garlic powder. Coat in 1/4 cup flour and shake off the extra. The flour gives you a golden crust and thickens the sauce.",
+   "Heat 2 tbsp olive oil in a large skillet over medium-high. Cook the chicken 4 to 6 minutes per side, until deep golden. Take it out.",
+   "Turn the heat to medium. Cook the garlic, 1 tbsp tomato paste, 1 tsp Italian seasoning and 1/2 tsp red pepper flakes for 1 minute, until the paste darkens.",
+   "Pour in 1/2 cup broth and scrape up the brown bits. Add 1 cup cream and bring to a gentle simmer.",
+   "Turn the heat to low. Stir in 1/2 cup Parmesan a bit at a time, then the sun-dried tomatoes. Don’t let it boil, or it can split.",
+   "Put the chicken back and spoon the sauce over. Simmer on low 5 to 10 minutes, until the thickest part reads 165°F.",
+   "Stir in 2 cups spinach for about 1 minute, until just wilted. If the sauce is too thick, add a splash of broth.",
+   "Scatter with basil and serve over pasta or rice, with all the sauce."
+  ],
+  "date": "2026-12-29"
+ },
+ "honey-garlic-salmon": {
+  "when": "salmon fillets",
+  "steps": [
+   "Pat the salmon very dry, especially the skin, and season both sides with 1/2 tsp salt and 1/2 tsp pepper.",
+   "Whisk 1/4 cup honey, 3 tbsp soy sauce, the garlic and 1 tbsp lemon juice.",
+   "Heat 2 tbsp olive oil in a large skillet over medium-high until it shimmers. A pan that isn’t hot enough is why fish sticks.",
+   "Lay the salmon in skin side down and press it flat for 10 seconds. Cook 4 to 5 minutes without moving it. When the skin is crisp, it lets go by itself.",
+   "Turn it over and cook 1 to 2 minutes. It should still be a bit dark in the center, because it finishes in the sauce.",
+   "Turn the heat to medium-low. Pour the sauce around the fish, not over the skin, and add 1 tbsp butter. Honey burns fast, so keep it at a gentle bubble.",
+   "Spoon the sauce over for 1 to 2 minutes, until it’s sticky and the salmon flakes when you press it. The safe mark is 145°F in the thickest part.",
+   "Sprinkle with green onions and sesame seeds, and serve with lemon wedges."
+  ],
+  "date": "2026-12-29"
+ },
+ "spaghetti-and-meatballs": {
+  "when": "ground pork",
+  "steps": [
+   "In a large bowl, stir 1/2 cup breadcrumbs, 1/2 cup Parmesan, 2 eggs, 1/4 cup parsley, 2 minced garlic cloves, 1 tsp fine salt and 1/2 tsp pepper. Leave for 5 minutes so the crumbs soften. Add the beef and pork and mix with your fingers, only until it holds together.",
+   "Wet your hands and roll 16 meatballs, about 1 1/2 inches each. Roll them lightly. Packed meatballs are tough.",
+   "Heat 2 tbsp olive oil in a wide pot over medium-high. Brown the meatballs for 6 to 8 minutes, and turn them only when they come away easily. They don’t need to be cooked through. Take them out.",
+   "Cook the onion in the same pot over medium heat for 4 to 5 minutes. Add the other 2 garlic cloves, 1 tsp oregano and 1/2 tsp red pepper flakes for 30 seconds.",
+   "Pour in the tomatoes with 1/2 tsp sugar and 1 tsp fine salt, and scrape up the brown bits. Put the meatballs back, cover partway and simmer gently for 20 minutes, until the biggest one reads 160°F.",
+   "Boil the spaghetti in well-salted water until just short of tender, 1 minute less than the box says. Save 1 cup of the water, then drain.",
+   "Lift out the meatballs. Toss the spaghetti in the sauce over medium heat for 1 minute, with a splash of the pasta water, until it clings. Stir in the basil.",
+   "Twirl into warm bowls and top with the meatballs, more sauce and more Parmesan."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-shrimp-scampi": {
+  "when": "large shrimp",
+  "steps": [
+   "Pat 1 pound shrimp dry. Toss with the 2 grated garlic cloves, 1 teaspoon kosher salt and 1 tablespoon olive oil, and chill for 30 minutes. The salt makes them juicy and firm.",
+   "Heat the other 2 tablespoons oil in a large skillet over medium-high. Cook the shrimp in 2 batches, about 1 minute per side, until just pink at the edges. Take them out while they’re still underdone.",
+   "Turn the heat to medium. Cook the 2 sliced garlic cloves and 1/4 teaspoon red pepper flakes for about 1 minute. Pull the pan off if the garlic starts to brown, because brown garlic is bitter.",
+   "Pour in 1/4 cup wine and 1 tablespoon lemon juice. Simmer about 2 minutes, until there’s half as much.",
+   "Turn the heat to low and whisk in 1/4 cup cold butter, 1 tablespoon at a time. Going slowly gives you a creamy sauce and not a pool of grease.",
+   "Put the shrimp and their juices back for 1 to 2 minutes, until they’re white all the way through and curled like a C. A tight O means they’re overcooked.",
+   "Take the pan off the heat and stir in the parsley.",
+   "Slice the warm bread thick. You’ll want it for the sauce.",
+   "Serve right away, straight from the pan or tossed with hot spaghetti."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-steak-frites": {
+  "when": "until deeply browned.",
+  "replace": {
+   "until deeply browned.": "until deep brown and about 130°F inside for medium-rare. The official safe mark is 145°F."
+  },
   "date": "2026-12-29"
  }
 }
