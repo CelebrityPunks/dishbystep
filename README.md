@@ -20,6 +20,16 @@
 - [Slow-cooked dinners to start early](https://dishbystep.com/guides/make-ahead-dinners/)
 - [26 New Year’s Eve Recipes, Step by Step](https://dishbystep.com/holidays/new-years/)
 
+## Cook what you bought
+Sorted by how much you have, with the time each dinner takes.
+- [Ground beef](https://dishbystep.com/what-can-i-cook/ground-beef/)
+- [Chicken breast](https://dishbystep.com/what-can-i-cook/chicken-breast/)
+- [Chicken thighs](https://dishbystep.com/what-can-i-cook/chicken-thighs/)
+- [Shrimp](https://dishbystep.com/what-can-i-cook/shrimp/)
+- [Steak](https://dishbystep.com/what-can-i-cook/steak/)
+- [Ground pork](https://dishbystep.com/what-can-i-cook/ground-pork/)
+- [Pork shoulder](https://dishbystep.com/what-can-i-cook/pork-shoulder/)
+
 ## Quick answers
 - [How long do I cook it?](https://dishbystep.com/guides/how-long-to-cook/) Eggs, rice, chicken, turkey, salmon, steak and vegetables, with a timer on every row.
 - [What can I use instead?](https://dishbystep.com/guides/substitutes/) Swaps for buttermilk, eggs, heavy cream and 31 more, with amounts that match your recipe.

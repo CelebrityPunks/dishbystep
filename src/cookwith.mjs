@@ -11,7 +11,7 @@ export const COOKWITH=[
  {slug:'chicken-thighs',n:'chicken thighs',rx:/chicken thigh/,tips:['spices','q-wash'],heat:'Safe to eat at 165°F (74°C) in the thickest part',
   p:'Thighs have more fat than breasts, so they forgive a few extra minutes and stay juicy in curries, braises and fried dishes. Most of these use boneless ones. Bone-in thighs work in the slow dishes too if you give them longer.',
   keep:'Raw chicken keeps 1 to 2 days in the fridge and 6 to 9 months in the freezer.',src:MN},
- {slug:'shrimp',n:'shrimp',rx:/shrimp(?! paste)|prawn/,not:['thai-style-herby-mango-salad','classic-chinese-hot-pot'],tips:['shrimp','chop'],heat:'Cook them until the flesh is pearly and opaque',
+ {slug:'shrimp',n:'shrimp',rx:/shrimp(?! paste)|prawn/,not:['thai-herby-mango-salad','classic-chinese-hot-pot','indonesian-chicken-nasi-goreng'],tips:['shrimp','chop'],heat:'Cook them until the flesh is pearly and opaque',
   p:'Shrimp cook in minutes, so a bag in the freezer is a fast dinner waiting to happen. Dry them well before they hit the pan or they’ll steam instead of sear, and have everything else chopped first.',
   keep:'Raw shrimp keep 3 to 4 days in the fridge and 12 to 18 months in the freezer.',src:NM},
  {slug:'steak',n:'steak',rx:/flank steak|sirloin|ribeye|cube steak|beef tenderloin|skirt steak/,not:['classic-chinese-hot-pot'],tips:['grain','velvet'],heat:'Safe to eat at 145°F (63°C), then a 3 minute rest',
