@@ -9,6 +9,8 @@ const mode=async(slug,x0,x1,y0,y1)=>{const im=sharp(path.join(imgDir(slug),'00-s
 const REGION={'haitian-griot-pikliz':[.36,.62,.03,.2],'turkish-menemen':[.4,.7,.02,.12]};
 const DARK=[22,20,16],CREAM=[255,247,230];
 for(const slug of ['images','muse-images'].flatMap(d=>fs.existsSync(path.join(root,d))?fs.readdirSync(path.join(root,d)):[])){ if(!fs.existsSync(path.join(imgDir(slug),'00-s.webp')))continue;
+  { const full=path.join(imgDir(slug),'00.webp'), mid=path.join(imgDir(slug),'00-m.webp'); // the cover at the size a phone shows it
+    if(fs.existsSync(full)&&(!fs.existsSync(mid)||fs.statSync(mid).mtimeMs<fs.statSync(full).mtimeMs)) await sharp(full).resize({width:560,withoutEnlargement:true}).webp({quality:60}).toFile(mid); }
   const wall=await mode(slug,...(REGION[slug]||[.12,.88,.06,.40])); // push the plaster just far enough to read on: darker keeps its colour, lighter turns chalky
   const push=(ink,to,min)=>{let pg=[...wall],k=0;while(con(pg,ink)<min&&k++<60)pg=pg.map((c,j)=>to?c+(to[j]-c)*.04:c*.965);return{pg,ink,cost:Math.hypot(...pg.map((c,j)=>c-wall[j]))*(to?1.7:1)}};
   const {pg:page,ink}=[push(DARK,[255,250,240],7),push(CREAM,null,6.2)].sort((a,b)=>a.cost-b.cost)[0]; const hex=c=>'#'+c.map(v=>Math.round(v).toString(16).padStart(2,'0')).join(''); out[slug]={w:hex(wall),bg:hex(page),ink:hex(ink)}; }
