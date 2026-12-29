@@ -162,8 +162,10 @@
  "french-chocolate-souffle": {
   "when": "Whisk 1/2 cup milk with 2 tbsp flour into a smooth thick paste.",
   "replace": {
-   "Whisk 1/2 cup milk with 2 tbsp flour into a smooth thick paste.": "Whisk 1/2 cup milk with 2 tbsp flour in a small pan until smooth, then stir over medium heat 2 to 3 minutes until it bubbles into a thick paste."
-  }
+   "Whisk 1/2 cup milk with 2 tbsp flour into a smooth thick paste.": "Whisk 1/2 cup milk with 2 tbsp flour in a small pan until smooth, then stir over medium heat 2 to 3 minutes until it bubbles into a thick paste.",
+   "for 12 to 15 minutes, dust": "for 12 to 15 minutes without opening the door, until they’re tall and the middle wobbles a little. Dust"
+  },
+  "date": "2026-12-29"
  },
  "french-chocolate-eclairs": {
   "when": "Whisk 2 cups hot milk into the yolks and cook until thick and bubbling.",
@@ -340,15 +342,6 @@
   "when": "2 tablespoons fresh parsley, chopped",
   "ingredients": {
    "2 tablespoons fresh parsley, chopped": "1/4 cup fresh parsley, chopped, divided"
-  },
-  "date": "2026-12-28"
- },
- "classic-mac-and-cheese": {
-  "when": "with 1 tbsp melted butter until crisp",
-  "replace": {
-   "Bake 50 g baguette pieces with 1 tbsp melted butter until crisp": "Heat the oven to 200°C (400°F). Toss 50 g baguette pieces with 1 tbsp melted butter and bake about 5 minutes, until crisp",
-   "200°C for": "200°C (400°F) for",
-   "into the navy baking dish": "into a baking dish"
   },
   "date": "2026-12-28"
  },
@@ -575,9 +568,10 @@
  "classic-french-cassoulet": {
   "when": "garlic and bouquet garni in 2 litres",
   "replace": {
-   "garlic and bouquet garni in 2 litres": "garlic, bay leaves and bouquet garni in 2 litres"
+   "garlic and bouquet garni in 2 litres": "garlic, bay leaves and bouquet garni in 2 litres",
+   "tip into a deep ovenproof dish": "tip into a deep 4 to 5-quart ovenproof pot or dish"
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29"
  },
  "vietnamese-pho": {
   "when": "Top with basil, sprouts, lime, scallions, and chilies.",
@@ -759,14 +753,16 @@
  "classic-lobster-mac-and-cheese": {
   "when": "Dijon, paprika, and cayenne until",
   "replace": {
-   "Dijon, paprika, and cayenne until": "Dijon, paprika, cayenne, and 1/2 tsp pepper until"
+   "Dijon, paprika, and cayenne until": "Dijon, paprika, cayenne, and 1/2 tsp pepper until",
+   "into a buttered baking dish": "into a buttered 9x13-inch baking dish"
   },
   "date": "2026-12-29"
  },
  "puerto-rican-mofongo": {
   "when": "6 minced garlic cloves and 1 tsp salt.",
   "replace": {
-   "6 minced garlic cloves and 1 tsp salt.": "6 minced garlic cloves, 1 tsp salt and 1/4 tsp pepper."
+   "6 minced garlic cloves and 1 tsp salt.": "6 minced garlic cloves, 1 tsp salt and 1/4 tsp pepper.",
+   "in 1 cup hot canola oil": "in 1 cup canola oil at 350°F"
   },
   "date": "2026-12-29"
  },
@@ -1601,6 +1597,92 @@
    "Take out the bay leaves and add 1/2 tsp pepper. Taste it before you add salt. Clam juice and bacon are salty, so you may need only a pinch.",
    "Ladle into warm bowls and top with the bacon and chives."
   ],
+  "date": "2026-12-29"
+ },
+ "baked-feta-pasta": {
+  "when": "in the center of a baking dish",
+  "replace": {
+   "in the center of a baking dish": "in the center of a 9x13-inch baking dish"
+  },
+  "date": "2026-12-29"
+ },
+ "christmas-crack-toffee": {
+  "when": "Line a rimmed sheet pan",
+  "replace": {
+   "Line a rimmed sheet pan": "Line a rimmed 10x15-inch sheet pan with foil, spray it,"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-apple-crumble": {
+  "when": "into a buttered baking dish",
+  "replace": {
+   "into a buttered baking dish": "into a buttered 8-inch square (2-quart) baking dish"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-peach-cobbler": {
+  "when": "into a buttered baking dish",
+  "replace": {
+   "into a buttered baking dish": "into a buttered 9x13-inch baking dish",
+   "until golden and bubbling, then cool": "until the top is golden and the juice bubbles in the middle, then cool"
+  },
+  "date": "2026-12-29"
+ },
+ "shepherds-pie": {
+  "when": "into a medium baking dish",
+  "replace": {
+   "into a medium baking dish": "into an 8-inch square (2-quart) baking dish"
+  },
+  "date": "2026-12-29"
+ },
+ "greek-pastitsio": {
+  "when": "in a buttered dish",
+  "replace": {
+   "in a buttered dish": "in a buttered, deep 9x13-inch dish"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-ube-cake": {
+  "when": "Pour into an ungreased tube pan",
+  "replace": {
+   "Pour into an ungreased tube pan": "Pour into an ungreased 10-inch tube pan",
+   "for 45 to 50 minutes.": "for 45 to 50 minutes, until the top springs back when you press it and a skewer comes out clean."
+  },
+  "date": "2026-12-29"
+ },
+ "black-forest-cake": {
+  "when": "for 30 to 35 minutes. Cool",
+  "replace": {
+   "for 30 to 35 minutes. Cool": "for 30 to 35 minutes, until the middle springs back when you press it. Cool"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-coconut-cake": {
+  "when": "for 25 to 30 minutes.",
+  "replace": {
+   "for 25 to 30 minutes.": "for 25 to 30 minutes, until a toothpick comes out clean."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-yule-log-cake": {
+  "when": "for 8 to 10 minutes.",
+  "replace": {
+   "for 8 to 10 minutes.": "for 8 to 10 minutes, until it springs back when you press it. Don’t go longer, or it cracks when you roll it."
+  },
+  "date": "2026-12-29"
+ },
+ "mexican-chilaquiles-rojos": {
+  "when": "in 1 cup hot oil until",
+  "replace": {
+   "in 1 cup hot oil until": "in batches in 1 cup oil at 350°F until"
+  },
+  "date": "2026-12-29"
+ },
+ "palestinian-maqluba": {
+  "when": "in hot oil until golden",
+  "replace": {
+   "in hot oil until golden": "in batches in 1/2 inch of oil at 350°F until golden"
+  },
   "date": "2026-12-29"
  }
 }
