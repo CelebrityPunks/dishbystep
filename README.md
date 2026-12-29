@@ -13,7 +13,7 @@
 ## Pick a dinner
 - [91 dishes you can finish in 35 minutes or less](https://dishbystep.com/guides/dinners-in-35-minutes/)
 - [74 High-Protein Dinners With 30 Grams or More](https://dishbystep.com/guides/high-protein-dinners/): with the grams per serving
-- [39 Dinners Under 500 Calories, Rice and Bread Included](https://dishbystep.com/guides/dinners-under-500-calories/): sides counted
+- [40 Dinners Under 500 Calories, Rice and Bread Included](https://dishbystep.com/guides/dinners-under-500-calories/): sides counted
 - [39 Vegetarian Dinners You’d Cook Anyway](https://dishbystep.com/guides/vegetarian-dinners/): checked for hidden stock, fish sauce and gelatin
 - [A Week of Dinners for Four, With One Shopping List](https://dishbystep.com/guides/weekly-dinner-plan/): five dinners, already added up
 - [What to Make With a Rotisserie Chicken: 13 Dinners](https://dishbystep.com/guides/rotisserie-chicken/): how many cups, what to skip, and when it goes in
