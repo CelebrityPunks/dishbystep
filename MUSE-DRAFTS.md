@@ -528,4 +528,4 @@ Have all five up by January 31, because people start looking about two weeks ahe
 **If it goes wrong**
 - Why is mine pink and foamy? It was blended too long. Leave it an hour and the foam settles.
 - How do I make it hotter? Leave the seeds in the jalapeño, or add a second one.
-- **Leftovers:** 5 days in the fridge. Don’t can or seal this one for the cupboard. It hasn’t been tested for that and may not be safe.
+- **Leftovers:** 5 days in the fridge. Don’t can or seal this one for the cupboard. Safe canning needs a recipe made for it.
