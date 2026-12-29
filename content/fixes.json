@@ -81,10 +81,18 @@
   }
  },
  "classic-british-scones": {
-  "when": "Tip 350g flour,",
-  "replace": {
-   "Tip 350g flour,": "Tip 350g self-raising flour,"
-  }
+  "when": "lotted cream",
+  "steps": [
+   "Heat the oven to 425°F with a baking sheet inside. Stir 3 cups (350 g) self-rising flour, 1 tsp baking powder and 1/4 tsp salt together in a big bowl.",
+   "Rub in 6 tbsp (85 g) cold butter with your fingertips until it looks like crumbs. Be quick, so it stays cold. Stir in 3 tbsp sugar.",
+   "Warm 3/4 cup (175 ml) milk until it’s hand-hot. Add 1 tsp vanilla and a squeeze of lemon.",
+   "Pour it in all at once and mix with a table knife for a few seconds, just until it holds together. It should be soft and sticky.",
+   "Tip onto a floured counter, fold it over 2 or 3 times, and pat it out 1 1/2 inches thick. Cut 8 rounds with a 2-inch cutter, straight down. Twisting stops them rising.",
+   "Brush only the tops with egg. If it runs down the sides, they rise crooked. Slide onto the hot sheet and bake 10 to 12 minutes, until tall and golden.",
+   "Cool for 5 minutes and split by hand.",
+   "Serve warm with jam and clotted cream. They’re best the day you bake them."
+  ],
+  "date": "2026-12-29"
  },
  "classic-victoria-sponge-cake": {
   "when": "Fold in 200g flour,",
@@ -636,11 +644,18 @@
   "date": "2026-12-29"
  },
  "vietnamese-pho": {
-  "when": "Top with basil, sprouts, lime, scallions, and chilies.",
-  "replace": {
-   "Top with basil, sprouts, lime, scallions, and chilies.": "Top with basil, cilantro, sprouts, lime, scallions, and chilies."
-  },
-  "date": "2026-12-28"
+  "when": "beef marrow and knuckle",
+  "steps": [
+   "Char the onions and ginger, cut side down, in a dry skillet or under the broiler for about 5 minutes per side, until black in spots. Rinse off any loose black bits.",
+   "Toast the coriander, cloves, star anise, cinnamon and fennel in a dry pan for 1 minute, until you can smell them. Tie them in cheesecloth or a tea ball.",
+   "Boil the bones hard for 10 minutes, then drain and rinse them and the pot. This is what makes a clear broth. Put them back with the brisket.",
+   "Add 4 quarts cold water, the onions, ginger and spices. Bring to a bare simmer and skim. A hard boil turns it cloudy. After about 2 hours, when the brisket is tender, take it out, cool it in water, and chill. Simmer the bones for 4 more hours.",
+   "Strain the broth and skim off most of the fat. Stir in 1/4 cup fish sauce, 1 tbsp kosher salt and 1 tbsp sugar. Taste it. It should be a bit too salty on its own. Soak the noodles in hot water for 10 minutes.",
+   "Slice the brisket. Freeze the sirloin for 20 minutes so you can slice it paper thin. Boil the noodles for 1 minute, drain, and divide between 6 bowls. Lay the brisket and raw sirloin on top.",
+   "Bring the broth to a full rolling boil and ladle it over, so it cooks the beef. For anyone pregnant, very young, older or unwell, cook the sirloin in the pot first.",
+   "Top with the scallions, red onion and cilantro. Put the basil, sprouts, lime, jalapeno, hoisin and sriracha on the table for everyone to add."
+  ],
+  "date": "2026-12-29"
  },
  "classic-korean-jajangmyeon": {
   "when": "2 tbsp vegetable oil",
@@ -1169,10 +1184,17 @@
   ]
  },
  "classic-birria-ramen": {
-  "when": "vinegar, and spices until",
-  "replace": {
-   "vinegar, and spices until": "vinegar, 1 tsp cumin, 1 tsp oregano and 1/2 tsp cinnamon until"
-  },
+  "when": "chipotle chiles in adobo",
+  "steps": [
+   "Toast the guajillo and ancho chiles in a dry skillet for 30 to 60 seconds per side, until you can smell them. If they go black, the broth turns bitter. Soak in hot water for 20 minutes, then drain.",
+   "Blend the soaked chiles with the 2 chipotles, the quartered onion, 5 garlic cloves, the tomatoes, vinegar, 1 tsp cumin, 1 tsp oregano, 1/2 tsp cinnamon and 1/4 tsp cloves until smooth. Use 1 chipotle for less heat.",
+   "Pat the beef dry and season with 1 1/2 tsp kosher salt and 1/2 tsp pepper. Brown it in 1 tbsp oil in a heavy pot, 3 to 4 minutes per side.",
+   "Push the sauce through a strainer into the pot. Add 4 cups broth and the bay leaves. Cover and simmer gently for 2 1/2 to 3 hours, until the beef falls apart.",
+   "Take out the bay. Shred the beef in the pot. Spoon off some of the red fat and keep it. Taste the broth and add salt until it’s strong, because the noodles soften it.",
+   "Boil the ramen in a separate pot for 1 minute less than the pack says, and drain it well.",
+   "Divide the noodles between 4 bowls. Ladle over the beef and boiling broth, and top with the cheese so it melts.",
+   "Add the green onions, diced onion, cilantro, some of the red fat and chili oil. Squeeze over the lime."
+  ],
   "date": "2026-12-29"
  },
  "classic-chicken-fajitas": {
@@ -1630,15 +1652,21 @@
   "date": "2026-12-29"
  },
  "general-tsos-chicken": {
-  "when": "Whisk 1/4 cup soy sauce",
+  "when": "hoisin",
   "ingredients": {
    "1/4 cup soy sauce": "1/4 cup low-sodium soy sauce",
    "1 tsp salt": "1/2 tsp salt"
   },
-  "replace": {
-   "2 egg whites, 1 tsp salt": "2 egg whites, 1/2 tsp salt",
-   "Whisk 1/4 cup soy sauce": "Whisk 1/4 cup low-sodium soy sauce"
-  },
+  "steps": [
+   "Toss the chicken with 2 egg whites, 1/2 tsp salt and 1/2 tsp white pepper until it’s sticky.",
+   "Press each piece into 1 cup cornstarch, shake off the extra, and leave on a rack for 10 minutes so the coating holds.",
+   "Heat 2 inches of oil to 350°F. Fry in 3 batches for 5 to 6 minutes, until deep golden and 165°F inside. For more crunch, fry it all again at 375°F for 1 minute. Drain on a rack.",
+   "Whisk 1/4 cup low-sodium soy sauce, 1/4 cup rice vinegar, 3 tbsp hoisin, 3 tbsp brown sugar, 1/4 cup water or stock, 1 tbsp cornstarch and 1 tsp sesame oil.",
+   "Heat 1 tbsp oil in a wok over medium heat. Cook the chilies, garlic and ginger for 30 seconds. Don’t let the chilies go black. They’re for flavor, so you don’t have to eat them.",
+   "Stir the sauce again, pour it in, and boil 1 to 2 minutes, until thick and shiny.",
+   "Turn off the heat and toss in the chicken until it’s coated.",
+   "Serve right away over rice with green onions and sesame seeds."
+  ],
   "date": "2026-12-29"
  },
  "classic-french-onion-soup": {
@@ -1808,11 +1836,17 @@
   "date": "2026-12-29"
  },
  "classic-ube-cake": {
-  "when": "Pour into an ungreased tube pan",
-  "replace": {
-   "Pour into an ungreased tube pan": "Pour into an ungreased 10-inch tube pan",
-   "for 45 to 50 minutes.": "for 45 to 50 minutes, until the top springs back when you press it and a skewer comes out clean."
-  },
+  "when": "ube halaya",
+  "steps": [
+   "Heat the oven to 325°F. Whisk 1 1/2 cups cake flour, 1/3 cup ube powder, 1 tsp baking powder and 1 tsp kosher salt.",
+   "In a second bowl, whisk 5 egg yolks with half of the 1 1/4 cups sugar, 1/4 cup ube halaya, 2/3 cup coconut milk, 1/2 cup oil and 2 tsp ube extract. Whisk in the flour mix, just until smooth.",
+   "In a clean bowl, beat 5 egg whites with 1/4 tsp cream of tartar until foamy. Add the rest of the sugar slowly and whip until the peaks stand up straight.",
+   "Fold the whites into the purple batter in 3 parts. Go gently, because the air is what lifts this cake.",
+   "Pour into a 10-inch tube pan. Don’t grease it, or the cake can’t climb. Bake 45 to 50 minutes, until the top springs back and a skewer comes out clean.",
+   "Turn the pan upside down straight away and cool for 1 hour, so it doesn’t sink. Run a knife around the edge and take it out.",
+   "Beat 1 cup soft butter with 2 cups powdered sugar for 3 minutes. Beat in 1/2 cup ube halaya, 1/2 cup cream and 1 tsp ube extract until fluffy.",
+   "Frost the cold cake, top with macapuno and slice."
+  ],
   "date": "2026-12-29"
  },
  "black-forest-cake": {
@@ -2766,6 +2800,197 @@
    "Taste it. Flat hummus needs more salt first, then lemon.",
    "Spread it on a plate and make a dip in it with the back of a spoon.",
    "Fill the dip with olive oil. Top with paprika, a few chickpeas and parsley, and serve with warm pita."
+  ],
+  "date": "2026-12-29"
+ },
+ "better-than-takeout-orange-chicken": {
+  "when": "fresh orange juice",
+  "steps": [
+   "Season 1 1/2 lb chicken pieces with 1 tsp salt and 1/2 tsp pepper. Dip in the beaten eggs, let them drip, then press into 1 cup cornstarch until dry all over.",
+   "Heat 3 cups oil to 350°F. Fry half the chicken for 4 to 5 minutes, until golden and 165°F inside. Drain on a rack.",
+   "Let the oil heat up again and fry the rest. For extra crunch, turn the oil up to 375°F and fry it all once more for 1 minute.",
+   "Whisk 1 cup orange juice, 1 tbsp zest, 1/3 cup sugar, 1/4 cup rice vinegar and 2 tbsp soy sauce. Grate only the orange part of the peel, because the white is bitter.",
+   "In a clean skillet, cook the garlic, ginger and red pepper flakes in 1 tbsp of the oil for 30 seconds.",
+   "Pour in the sauce and simmer 3 to 4 minutes. Stir the cornstarch and water again, pour it in, and boil 1 minute, until shiny and thick enough to coat a spoon.",
+   "Take it off the heat and toss in the chicken. Do this at the last minute, so it stays crisp.",
+   "Serve right away over rice, with green onions and sesame seeds."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-chicken-lo-mein": {
+  "when": "dried lo mein noodles",
+  "steps": [
+   "Whisk 3 Tbsp oyster sauce, 2 Tbsp light soy, 1 Tbsp dark soy, 2 tsp sugar, 1/4 cup broth, 1 tsp sesame oil and 1 Tbsp cornstarch.",
+   "Toss the chicken with 2 Tbsp light soy, 1 Tbsp cornstarch, 1 tsp sesame oil and 1/2 tsp white pepper. Leave 15 minutes. This keeps it juicy.",
+   "Boil the noodles for 2 minutes less than the pack says. Drain very well and toss with the last 1 tsp sesame oil, so they don’t stick.",
+   "Get everything chopped and next to the stove, because it goes fast. Heat 1 Tbsp oil in a large wok over high heat until it just smokes. Spread out the chicken, leave it 1 minute, then stir-fry 2 to 3 minutes, until cooked through. Take it out.",
+   "Add the other 1 Tbsp oil. Cook the garlic and ginger for 15 seconds, then the carrot and cabbage for 2 minutes. They should still crunch.",
+   "Put back the chicken with the bean sprouts and most of the green onions, and toss for 1 minute.",
+   "Add the noodles. Stir the sauce again and pour it around the edge. Toss with tongs over high heat for 2 minutes, until everything is shiny.",
+   "Serve right away with the rest of the green onions."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-potato-gnocchi": {
+  "when": "russet potatoes",
+  "steps": [
+   "Put 2 lb russets, whole and in their skins, in cold salted water. Boil 30 to 40 minutes, until a knife slides through, and drain. Skins on keeps the water out, and dry potatoes make light gnocchi.",
+   "Peel them while they’re hot, holding them in a towel. Push through a ricer onto the counter, spread out, and let the steam go for 5 to 10 minutes.",
+   "Sprinkle on 1 tsp salt and 1 1/4 cups flour, and pour on the egg. Fold together gently and add the last 1/4 cup only if it sticks to your hands. Stop as soon as it’s a soft dough. Kneading makes them gummy.",
+   "Cut into 8 pieces and roll each into a rope 3/4 inch thick. Cut into 1-inch pieces. Roll them over a fork if you like, so the ridges hold the butter.",
+   "Boil one first as a test. If it falls apart, add a little more flour. Cook the rest in batches in salted water, 2 to 3 minutes. Lift out 20 seconds after they float.",
+   "Meanwhile, melt 6 tbsp butter in a large skillet over medium heat for about 3 minutes, until it smells like nuts and has brown specks.",
+   "Add the sage and garlic for 1 minute, until the leaves are crisp. Watch it, because brown turns to black fast.",
+   "Add the gnocchi with a spoonful of their water and toss for 1 minute. Take it off the heat and add 1/2 cup Parmesan and 1/4 tsp pepper."
+  ],
+  "date": "2026-12-29"
+ },
+ "french-quiche-lorraine": {
+  "when": "lardons",
+  "steps": [
+   "Rub 6 tbsp (85 g) cold butter into 1 1/2 cups (175 g) flour and 1/2 tsp salt until it looks like crumbs.",
+   "Stir in 2 tbsp cold water, and a third if it needs it, just until it holds together. Flatten, wrap and chill for 30 minutes. Start heating the oven to 400°F about 20 minutes before you bake.",
+   "Roll it out and ease it into a 9-inch tart pan. Don’t stretch it, or it shrinks. Prick the bottom and chill for 20 minutes.",
+   "Line with parchment, fill with dried beans to the rim, and bake 15 minutes. Take out the beans and paper and bake 5 to 8 minutes more, until dry and pale gold. This stops a soggy bottom.",
+   "Meanwhile, fry the bacon over medium heat for 8 to 10 minutes, until crisp. Drain it well.",
+   "Turn the oven down to 350°F. Scatter the bacon and Gruyere over the crust.",
+   "Whisk 3 eggs, 1 1/4 cups (300 ml) cream, 1/3 cup plus 1 tbsp (100 ml) milk, 1/4 tsp nutmeg, 1/4 tsp salt and some pepper. The bacon and cheese are salty, so go easy. Pour it in.",
+   "Bake 30 to 35 minutes, until the edge is set and the middle still wobbles a little, at least 160°F. Rest 15 minutes, so it cuts cleanly. Serve warm."
+  ],
+  "date": "2026-12-29"
+ },
+ "crispy-pork-carnitas-tacos": {
+  "when": "boneless pork shoulder",
+  "steps": [
+   "Season the pork with 1 tbsp kosher salt, 1 tsp pepper, 1 tsp cumin and 1 tsp oregano. Leave the fat on. It melts and keeps the meat juicy.",
+   "Put it in a heavy pot with the onion quarters, garlic and bay. Squeeze in the orange halves and drop them in. Add 1/2 cup orange juice and 1 cup water.",
+   "Bring to a boil, then cover and cook on low for 2 1/2 to 3 hours, until a fork pulls it apart with no effort. If it fights you, give it 20 more minutes.",
+   "Lift out the pork and shred it into big pieces. Throw away the onion, garlic, bay and orange. Boil the juices for 10 minutes, until there’s about 1 cup.",
+   "Heat 1 tbsp oil in a skillet over medium-high. Spread out half the pork and don’t touch it for 3 to 4 minutes, until the bottom is brown and crisp. Do the rest in the other 1 tbsp oil.",
+   "Spoon some of the juices over the crisp pork, so it’s crunchy and juicy at once. Taste for salt.",
+   "Warm the tortillas in a dry skillet, 30 seconds per side, and keep them in a towel.",
+   "Fill with pork, diced onion and cilantro. Serve with lime and salsa verde."
+  ],
+  "date": "2026-12-29"
+ },
+ "italian-eggplant-parmigiana": {
+  "when": "sweating the eggplant",
+  "steps": [
+   "Toss the eggplant slices with 1 tbsp salt and leave in a colander for 30 minutes. Rinse quickly and pat very dry. This gets the water out. Start heating the oven to 425°F about 20 minutes before you bake.",
+   "Brush both sides with the olive oil and lay in one layer on 2 lined baking sheets. Roast 25 to 30 minutes, turning once, until soft and brown. Pale eggplant makes a watery dish.",
+   "Cook the onion in 2 tbsp olive oil for 5 minutes. Add the garlic for 1 minute, then the tomatoes, 1 tsp oregano and 1/2 tsp pepper. Simmer 15 minutes without a lid, until thick. Taste before you add salt, because the eggplant is salty.",
+   "Pat the mozzarella dry with paper towels. Spread a little sauce in a 9x13-inch dish. Add a third of the eggplant, sauce, mozzarella, Parmesan and basil.",
+   "Do that twice more, and finish with sauce, mozzarella and Parmesan.",
+   "Turn the oven down to 375°F and bake 30 to 35 minutes, until it bubbles in the middle and is brown on top.",
+   "Rest for at least 15 minutes. It holds together much better.",
+   "Add fresh basil, cut into squares and serve warm."
+  ],
+  "date": "2026-12-29"
+ },
+ "french-macarons": {
+  "when": "cream of tartar",
+  "steps": [
+   "Weigh everything on a scale, because cups aren’t exact enough here. Sift 100 g almond flour with 200 g powdered sugar twice and throw away any bits.",
+   "In a spotless bowl, whip 100 g egg whites with 1/4 tsp cream of tartar to soft peaks. Add 50 g sugar slowly, then whip until stiff and shiny, and the bowl can be turned upside down.",
+   "Fold in the almond mix in 2 parts, with a few drops of gel color. Keep folding until the batter falls off the spatula in a slow ribbon and sinks back in after about 20 seconds. Too few strokes and they crack. Too many and they spread.",
+   "Pipe 1 1/2-inch rounds onto parchment. Bang the tray hard on the counter 5 times, and pop any bubbles with a toothpick.",
+   "Leave them out for 30 to 60 minutes, until the tops are dry and don’t stick to your finger. On a damp day it takes longer. Start heating the oven to 300°F about 20 minutes before you bake.",
+   "Bake one tray at a time for 15 to 18 minutes, until a shell doesn’t wobble on its feet when you nudge it. Cool completely before you lift them.",
+   "Beat the butter for 2 minutes, then beat in 190 g powdered sugar, the vanilla, cream and salt until fluffy. Match up shells of the same size, pipe filling on one, and close.",
+   "Chill in a sealed box for 24 hours. It’s hard to wait, but that’s when they turn soft and chewy. Take them out 30 minutes before you eat them."
+  ],
+  "date": "2026-12-29"
+ },
+ "indian-chicken-tikka-masala": {
+  "when": "tikka curry paste",
+  "ingredients": {
+   "salt and black pepper, to taste": "1 tsp salt, plus more salt and black pepper to taste"
+  },
+  "steps": [
+   "Mix 1/2 cup plus 2 tbsp (150 g) yogurt, 2 tbsp tikka paste, 2 tbsp lemon juice, the garlic, ginger and 1 tsp salt. Stir in the chicken and chill for 30 minutes, or up to overnight. Soak wooden skewers in water.",
+   "Shake off the extra yogurt and thread on the chicken. Cook under a hot broiler, 4 inches from the heat, for 10 to 12 minutes, turning once, until it has black spots. It finishes in the sauce.",
+   "Meanwhile, cook the onion in 2 tbsp oil over medium heat for 10 minutes, until soft and golden. Don’t rush it. It gives the sauce its body.",
+   "Stir in 2 tbsp tomato paste and 1 tsp ground chili for 2 minutes, until the oil turns red.",
+   "Add the tomatoes and 3/4 cup plus 1 tbsp (200 ml) water. Simmer 15 minutes, until thick. Blend it if you like it smooth.",
+   "Add the chicken and simmer 5 minutes, until it reads 165°F.",
+   "Turn the heat to low and stir in 1/3 cup plus 1 tbsp (100 ml) cream for 2 minutes. Taste it. Add salt first, then a pinch of sugar if it’s sharp.",
+   "Scatter with cilantro and serve with naan and basmati rice."
+  ],
+  "date": "2026-12-29"
+ },
+ "japanese-chicken-katsu-curry": {
+  "when": "Japanese curry roux",
+  "steps": [
+   "Rinse 2 cups rice until the water is nearly clear, cook it the way the pack says, and keep it warm.",
+   "Cut the onions into wedges, the carrots into chunks and the potatoes into 1-inch pieces.",
+   "Cook the onions and carrots in 2 tbsp oil over medium heat for 8 to 10 minutes, until the onions are golden.",
+   "Add the potatoes and 4 cups stock. Cover and simmer 15 minutes, until a knife slides through the potatoes.",
+   "Turn off the heat. Break up 4 oz curry roux and stir until it has melted. In boiling liquid it goes lumpy. Then simmer on low for 5 minutes, stirring, until thick.",
+   "Pound the chicken to 1/2 inch thick. Season with 2 tsp kosher salt and 1 tsp pepper.",
+   "Coat each piece in flour, then egg, then panko. Press the crumbs on.",
+   "Heat the 2 cups of oil in a deep skillet to 350°F. Fry one or two at a time, 3 to 4 minutes per side, until golden and 165°F inside.",
+   "Drain on a rack for 5 minutes, then cut into strips.",
+   "Put the rice on one side of the plate and the curry on the other. Lay the chicken on the rice, so it stays crisp, and add the pickles."
+  ],
+  "date": "2026-12-29"
+ },
+ "japanese-pork-gyoza": {
+  "when": "gyoza wrappers",
+  "steps": [
+   "Toss the cabbage with 1/2 tsp kosher salt, leave 10 minutes, then squeeze it hard in a towel. Wet cabbage makes soggy gyoza.",
+   "Mix the pork, cabbage, green onions, ginger, garlic, sake, 2 tsp sesame oil, 2 tsp soy sauce and 1/4 tsp pepper. Stir hard in one direction for 2 minutes, until it’s sticky.",
+   "Keep the wrappers under a damp towel. Put about 2 teaspoons of filling in the middle of one, and wet the edge with water.",
+   "Fold it over and pinch the middle. Make 5 or 6 pleats on the front side, and press out the air as you seal it. Set it down so it gets a flat bottom.",
+   "Heat 1 tbsp oil in a nonstick skillet over medium-high. Set in about 10 gyoza, flat side down and not touching, and cook 2 to 3 minutes, until golden.",
+   "Pour in 1/4 cup water and cover right away, because it spits. Steam 4 to 5 minutes, until the wrappers look see-through and the pork is cooked.",
+   "Take off the lid and let the water boil away. Add 1 tsp sesame oil and cook 1 to 2 minutes, until the bottoms are brown and crisp. Do the rest in batches.",
+   "Mix 2 tbsp soy sauce, 2 tbsp rice vinegar and 1/2 tsp chili oil. Turn the gyoza out crisp side up and dip."
+  ],
+  "date": "2026-12-29"
+ },
+ "chinese-sweet-and-sour-pork": {
+  "when": "pineapple chunks",
+  "steps": [
+   "Pat the pork dry and season with 1 tsp salt and 1/2 tsp white pepper.",
+   "Whisk 1/3 cup cornstarch, 1/3 cup flour, the egg and 3 tbsp cold water to a thick batter, like pancake batter. Stir in the pork until it’s coated.",
+   "Heat 2 cups oil to 350°F in a wok or deep pan. Drop in the pork a piece at a time, in 3 batches, so they don’t stick together. Fry 4 to 5 minutes, until deep golden and at least 145°F inside. Drain on a rack.",
+   "Pour off all but 1 tbsp of the oil. Stir-fry the peppers and onion over high heat for 2 to 3 minutes. They should still crunch. Take them out.",
+   "Whisk 1/2 cup rice vinegar, 1/2 cup sugar, 1/4 cup ketchup, 2 tbsp soy sauce, 1 tbsp cornstarch and 1/3 cup water.",
+   "Pour it into the wok and boil 2 to 3 minutes, stirring, until thick and shiny. Taste it. Too sour? Add a spoonful of sugar.",
+   "Add the pineapple, peppers and onion, then the pork. Toss for a few seconds, off the heat, so it stays crisp.",
+   "Serve right away over rice."
+  ],
+  "date": "2026-12-29",
+  "ingredients": {
+   "1/3 cup water": "1/3 cup water, plus 3 tbsp for the batter"
+  }
+ },
+ "tres-leches-cake": {
+  "when": "sweetened condensed milk",
+  "steps": [
+   "Heat the oven to 350°F and grease a 9x13-inch pan. Whisk 1 cup (125 g) flour, 1 1/2 tsp baking powder and 1/4 tsp salt.",
+   "Beat 5 egg yolks with 3/4 cup (150 g) sugar for 3 minutes, until pale and thick. Stir in 1/3 cup (80 ml) milk and 1 tsp vanilla, then fold in the flour mix.",
+   "In a clean bowl, whip the egg whites to soft peaks. Add the other 1/4 cup sugar slowly and whip until stiff and shiny.",
+   "Fold the whites into the batter in 3 parts, gently, just until you see no white streaks. The air is what makes it rise.",
+   "Spread it in the pan and bake 25 to 30 minutes, until golden and a toothpick comes out clean.",
+   "Cool for 15 minutes, then poke holes all over with a fork, right to the bottom.",
+   "Whisk the evaporated milk, condensed milk and 1/4 cup cream. Pour it over slowly, starting at the edges. It looks like far too much, but the cake drinks it in. Chill at least 4 hours, or overnight.",
+   "Whip 1 1/2 cups cold cream with 3 tbsp powdered sugar and 1 tsp vanilla to soft peaks. Spread it on top and finish with strawberries and cinnamon."
+  ],
+  "date": "2026-12-29"
+ },
+ "beef-bourguignon": {
+  "when": "lardons",
+  "steps": [
+   "Heat the oven to 325°F. Pat 3 lb beef very dry, then season with 1 1/2 tsp kosher salt and pepper.",
+   "Cook the bacon in 1 tbsp oil in a heavy ovenproof pot until crisp, and take it out. Brown the beef in the fat in 3 batches, about 8 minutes each, until dark on two sides. Don’t crowd it. Set aside.",
+   "Cook the onion and carrots in the same pot over medium heat for 6 to 8 minutes, until lightly browned.",
+   "Stir in the garlic, 2 tbsp tomato paste and 2 tbsp flour for 1 to 2 minutes.",
+   "Pour in 3 cups red wine, scrape up the brown bits, and boil for 5 minutes, so the wine loses its sharp taste.",
+   "Add the beef, bacon, 2 cups stock, thyme and bay. Bring to a simmer, cover, and cook in the oven for 2 1/2 to 3 hours, until a fork goes through the beef with no push.",
+   "Near the end, brown the mushrooms and pearl onions in a skillet, one after the other, about 8 minutes each. Cooked in the stew, they’d turn pale and soft.",
+   "Take out the thyme and bay and spoon off the fat. Stir in the mushrooms and onions and simmer 10 minutes without the lid, until the sauce coats a spoon. Taste for salt.",
+   "Scatter with parsley and serve with mashed potatoes or bread. It’s even better the next day."
   ],
   "date": "2026-12-29"
  }
