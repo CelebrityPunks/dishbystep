@@ -87,6 +87,7 @@ export function load(){
     if(f.servings) r.servings=f.servings; r.revised=f.date||'';
     if(f.replace) for(const [a,b] of Object.entries(f.replace)){ if(!r.steps.some(s=>s.text.includes(a))) warn.push(`fixes.json: ${slug} has no "${a.slice(0,50)}" to replace`); r.steps.forEach(s=>s.text=s.text.replace(a,()=>b)); }
     if(f.steps){if(f.steps.length!==r.steps.length) throw Error(`fixes.json: ${slug} needs ${r.steps.length} steps`); r.steps.forEach((s,i)=>s.text=f.steps[i])}
+    if(f.pics){if(f.pics.length!==r.steps.length) throw Error(`fixes.json: ${slug} needs ${r.steps.length} pics`); r.steps.forEach((s,i)=>s.img=String(f.pics[i]+1).padStart(2,'0'))} // which original picture goes with each step
     warn.push(`${slug}: repaired from content/fixes.json`);}
   const {_note:_m,_date:notesDate,...notes}=JSON.parse(fs.readFileSync(path.join(root,'content/notes.json')));
   for(const s of Object.keys(notes)) if(!out.has(s)) warn.push(`notes.json: no recipe called ${s}`);
