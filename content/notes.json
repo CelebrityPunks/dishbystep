@@ -7371,5 +7371,155 @@
    }
   ],
   "keep": "4 days in the fridge. Reheat at 375°F, uncovered, so the tots crisp up."
+ },
+ "classic-vegetable-soup": {
+  "wrong": [
+   {
+    "q": "Why does it taste flat?",
+    "a": "It needs salt or something sour. Add lemon juice a teaspoon at a time, or drop in a Parmesan rind while it simmers."
+   },
+   {
+    "q": "What else can go in?",
+    "a": "Zucchini or spinach for the last 5 minutes, or a can of drained white beans with the corn."
+   }
+  ],
+  "keep": "4 days in the fridge or 3 months frozen. The potatoes get a little soft after freezing."
+ },
+ "hearty-lentil-soup": {
+  "wrong": [
+   {
+    "q": "Can I use red lentils?",
+    "a": "Yes. They fall apart and cook in about 15 minutes, so you can skip the blender."
+   },
+   {
+    "q": "Why are my lentils still hard?",
+    "a": "They’re old. Keep simmering and add hot water."
+   }
+  ],
+  "keep": "4 days in the fridge or 3 months frozen. It thickens, so add water when you reheat it."
+ },
+ "split-pea-soup": {
+  "wrong": [
+   {
+    "q": "Why are the peas still hard?",
+    "a": "They’re old, or the water is very hard. Keep simmering for up to 45 more minutes."
+   },
+   {
+    "q": "What if I have no ham bone?",
+    "a": "Use 8 cups of low-sodium chicken broth in place of the water, and add 1 tsp smoked paprika."
+   }
+  ],
+  "keep": "4 days in the fridge or 3 months frozen. It sets solid when it’s cold. Add water and warm it slowly."
+ },
+ "slow-cooker-beef-stew": {
+  "wrong": [
+   {
+    "q": "Why is mine watery?",
+    "a": "Nothing boils off in a slow cooker. Don’t add extra broth, and don’t skip the cornstarch."
+   },
+   {
+    "q": "Can the beef go in frozen?",
+    "a": "No. It warms up too slowly to be safe. Thaw it in the fridge first."
+   },
+   {
+    "q": "Can I get it ready the night before?",
+    "a": "Yes. Brown the beef fully, chill it apart from the vegetables, and load the cooker in the morning."
+   }
+  ],
+  "keep": "4 days in the fridge or 3 months frozen."
+ },
+ "slow-cooker-salsa-chicken": {
+  "wrong": [
+   {
+    "q": "Can I leave it for 8 hours?",
+    "a": "Use boneless thighs instead of breasts. They stay juicy on low for 6 to 8 hours."
+   },
+   {
+    "q": "Why is it thin?",
+    "a": "The salsa was watery. Cook it on high for 20 minutes without the lid."
+   },
+   {
+    "q": "Can the chicken go in frozen?",
+    "a": "No. Thaw it in the fridge first, because it warms up too slowly to be safe."
+   }
+  ],
+  "keep": "4 days in the fridge or 3 months frozen."
+ },
+ "turkey-chili": {
+  "wrong": [
+   {
+    "q": "Why does it taste bland?",
+    "a": "Turkey needs more salt and acid than beef. Add lime first, then salt."
+   },
+   {
+    "q": "Why does it taste dry?",
+    "a": "The turkey was extra-lean. Use 93/7 or darker."
+   },
+   {
+    "q": "Can I taste the cocoa?",
+    "a": "No. It just makes the chili darker and deeper."
+   }
+  ],
+  "keep": "Better the next day. 4 days in the fridge or 3 months frozen."
+ },
+ "egg-roll-in-a-bowl": {
+  "wrong": [
+   {
+    "q": "Why is it watery?",
+    "a": "The pan was too full or not hot enough, so the cabbage steamed. Use your biggest skillet, on high."
+   },
+   {
+    "q": "Can I use turkey or chicken?",
+    "a": "Yes. Add an extra tablespoon of oil, because both are lean, and cook them to 165°F."
+   }
+  ],
+  "keep": "4 days in the fridge. Warm it quickly in a hot skillet."
+ },
+ "overnight-oats": {
+  "wrong": [
+   {
+    "q": "Which oats should I use?",
+    "a": "Old-fashioned rolled oats. Quick oats turn to paste, and steel-cut oats stay hard."
+   },
+   {
+    "q": "How do I make other flavors?",
+    "a": "Peanut butter and banana: stir in 1 tbsp peanut butter. Apple pie: add 1/4 cup grated apple and 1/4 tsp cinnamon. Chocolate: add 1 tbsp cocoa powder and 1 more tsp of syrup."
+   },
+   {
+    "q": "Can I make a week’s worth?",
+    "a": "Yes, five jars at a time. Keep fruit and nuts out until the morning."
+   }
+  ],
+  "keep": "4 to 5 days in the fridge, with the lid on."
+ },
+ "sheet-pan-chicken-and-vegetables": {
+  "wrong": [
+   {
+    "q": "Why is everything soggy?",
+    "a": "The sheet was crowded. Food needs space around it to brown."
+   },
+   {
+    "q": "Can I use chicken breasts?",
+    "a": "Yes. Pound them to 3/4 inch thick and check them after 16 minutes."
+   }
+  ],
+  "keep": "4 days in the fridge. Warm it at 400°F for 8 minutes."
+ },
+ "chewy-oatmeal-cookies": {
+  "wrong": [
+   {
+    "q": "Why did mine spread flat?",
+    "a": "The butter was too warm, or the dough wasn’t chilled. Chill it 30 more minutes."
+   },
+   {
+    "q": "Why are mine dry?",
+    "a": "They baked too long. Take them out while the middles still look wet."
+   },
+   {
+    "q": "Can I freeze the dough?",
+    "a": "Yes, in balls, for 3 months. Bake them from frozen and add 2 minutes."
+   }
+  ],
+  "keep": "5 days in a closed container. A slice of bread in there keeps them soft."
  }
 }

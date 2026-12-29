@@ -1457,3 +1457,428 @@ Have all five up by January 31, because people start looking about two weeks ahe
 - Why are my tots soft? The oven was too cool, or the dish was covered. Finish it under the broiler for 2 minutes, and watch it.
 - Can I make it ahead? Make the filling up to 2 days ahead and chill it. Add the frozen tots just before baking, and give it 10 more minutes.
 - **Leftovers:** 4 days in the fridge. Reheat at 375°F, uncovered, so the tots crisp up.
+
+---
+
+# January: soups, slow cooker and lighter dinners
+
+## 38. Vegetable Soup
+**Slug** `classic-vegetable-soup` · **Country** United States · **Serves** 6 · **Publish by January 12**
+**prepTime** PT20M · **cookTime** PT40M · **totalTime** PT1H
+**description** Hearty vegetable soup where nothing is mushy, because each vegetable goes in when it should. Tomato, herbs and a bright finish.
+
+- 2 tbsp olive oil
+- 1 onion, diced
+- 3 carrots, sliced 1/4 inch thick
+- 2 celery stalks, sliced
+- 4 garlic cloves, minced
+- 2 tbsp tomato paste
+- 1 tsp dried thyme
+- 1 tsp fine salt
+- 1/2 tsp black pepper
+- 6 cups (1.4 liters) low-sodium vegetable broth
+- 1 can (28 oz / 794 g) diced tomatoes
+- 1 lb (450 g) Yukon Gold potatoes, in 3/4-inch cubes
+- 2 bay leaves
+- 1 1/2 cups (170 g) green beans, in 1-inch pieces
+- 1 cup (150 g) frozen corn
+- 1 cup (130 g) frozen peas
+- 1 tbsp lemon juice
+- 1/4 cup chopped parsley
+
+**Steps**
+1. Heat the oil in a big pot over medium. Cook the onion, carrots and celery with the salt for 8 minutes, until the onion is soft.
+   → soft onion, carrots and celery
+2. Stir in the garlic, thyme, pepper and tomato paste. Cook 2 minutes, until the paste turns a darker red. This is where the deep flavor comes from.
+   → dark red tomato paste on the vegetables
+3. Pour in the broth and the tomatoes with their juice. Add the potatoes and bay leaves and bring to a boil.
+   → full pot of soup
+4. Turn down and simmer for 12 minutes, until the potatoes are almost tender.
+   → knife testing a potato
+5. Add the green beans and simmer 8 minutes. Any earlier and they turn gray.
+   → bright green beans in the soup
+6. Stir in the corn and peas for the last 3 minutes. They only need to heat through.
+   → corn and peas going in
+7. Take the pot off the heat and remove the bay leaves. Stir in the lemon juice and parsley, and taste for salt.
+   → finished bowl
+
+**If it goes wrong**
+- Why does it taste flat? It needs salt or something sour. Add lemon juice a teaspoon at a time, or drop in a Parmesan rind while it simmers.
+- What else can go in? Zucchini or spinach for the last 5 minutes, or a can of drained white beans with the corn.
+- **Leftovers:** 4 days in the fridge or 3 months frozen. The potatoes get a little soft after freezing.
+
+---
+
+## 39. Lentil Soup
+**Slug** `hearty-lentil-soup` · **Country** United States · **Serves** 6 · **Publish by January 13**
+**prepTime** PT15M · **cookTime** PT45M · **totalTime** PT1H
+**description** Thick, cozy lentil soup with cumin, tomato and lemon. No soaking, one pot, and plenty of protein without meat.
+
+- 3 tbsp olive oil
+- 1 onion, diced
+- 2 carrots, diced
+- 2 celery stalks, diced
+- 4 garlic cloves, minced
+- 2 tsp ground cumin
+- 1 tsp paprika
+- 1/2 tsp dried thyme
+- 1 can (14.5 oz / 411 g) diced tomatoes, drained
+- 1 1/2 cups (300 g) brown or green lentils, rinsed
+- 6 cups (1.4 liters) low-sodium vegetable broth
+- 1 1/4 tsp fine salt
+- 1/2 tsp black pepper
+- 3 cups (90 g) chopped kale or spinach
+- 1 lemon, juiced
+
+**Steps**
+1. Spread the lentils on a plate and pick out any small stones. Rinse them in a strainer.
+   → lentils on a plate
+2. Heat the oil in a big pot over medium. Cook the onion, carrots and celery for 8 minutes, until soft.
+   → soft vegetables
+3. Add the garlic, cumin, paprika and thyme. Stir for 1 minute, until you can smell the spices.
+   → spiced vegetables
+4. Add the tomatoes and cook 3 minutes, then stir in the lentils, broth, salt and pepper. Bring to a boil.
+   → soup coming to a boil
+5. Turn down, set the lid ajar and simmer 25 to 30 minutes, until the lentils are soft but still whole.
+   → tender lentils on a spoon
+6. Move 2 cups of the soup to a blender, leave the center of the lid open under a towel so steam gets out, and blend until smooth. Pour it back. That’s what makes it creamy.
+   → smooth soup going back into the pot
+7. Stir in the greens for 3 to 5 minutes, until soft. Take it off the heat, add the lemon juice, and taste for salt.
+   → bowl of thick soup with greens
+
+**If it goes wrong**
+- Can I use red lentils? Yes. They fall apart and cook in about 15 minutes, so you can skip the blender.
+- Why are my lentils still hard? They’re old. Keep simmering and add hot water.
+- **Leftovers:** 4 days in the fridge or 3 months frozen. It thickens, so add water when you reheat it.
+
+---
+
+## 40. Split Pea Soup With Ham
+**Slug** `split-pea-soup` · **Country** United States · **Serves** 6 · **Publish by January 5, for leftover holiday ham**
+**prepTime** PT15M · **cookTime** PT1H45M · **totalTime** PT2H
+**description** Thick split pea soup made from a leftover ham bone. No soaking, no blender, and good for the freezer.
+
+- 2 tbsp (28 g) unsalted butter
+- 1 onion, diced
+- 3 carrots, diced
+- 2 celery stalks, diced
+- 3 garlic cloves, minced
+- 1 lb (450 g) dried green split peas, rinsed
+- 1 meaty ham bone, or 2 smoked ham hocks
+- 8 cups (1.9 liters) water
+- 2 bay leaves
+- 1/2 tsp dried thyme
+- 1/2 tsp black pepper
+- 1 1/2 cups (200 g) diced cooked ham
+- 1 tbsp lemon juice or cider vinegar
+
+**Steps**
+1. Rinse the peas in a strainer and pick out any stones. They don’t need soaking.
+   → rinsed split peas
+2. Melt the butter in a big pot over medium. Cook the onion, carrots and celery for 8 minutes, until soft. Add the garlic for 1 minute.
+   → soft vegetables in the pot
+3. Add the peas, ham bone, water, bay leaves, thyme and pepper. Bring to a boil and skim off the foam. Don’t add salt yet, because the ham has plenty.
+   → ham bone in the pot
+4. Turn to low, set the lid ajar, and simmer 1 hour 15 minutes to 1 hour 30 minutes. Stir every 10 minutes near the end, right down to the bottom, because peas burn easily.
+   → thickening green soup
+5. Lift out the bone and the bay leaves. When the bone is cool enough to touch, pull off the meat and chop it.
+   → chopped meat from the bone
+6. Beat the soup with a wooden spoon until the peas fall apart. Put the meat back with the diced ham and warm it through for 5 minutes.
+   → thick soup with ham
+7. Stir in the lemon juice. Taste now, and add salt only if it needs it.
+   → bowl with bread
+
+**If it goes wrong**
+- Why are the peas still hard? They’re old, or the water is very hard. Keep simmering for up to 45 more minutes.
+- What if I have no ham bone? Use 8 cups of low-sodium chicken broth in place of the water, and add 1 tsp smoked paprika.
+- **Leftovers:** 4 days in the fridge or 3 months frozen. It sets solid when it’s cold. Add water and warm it slowly.
+
+---
+
+## 41. Slow Cooker Beef Stew
+**Slug** `slow-cooker-beef-stew` · **Country** United States · **Serves** 6 · **Publish by January 10**
+**prepTime** PT25M · **cookTime** PT8H15M · **totalTime** PT8H40M
+**description** Slow cooker beef stew with a thick, glossy gravy, not a watery one. Twenty-five minutes of work in the morning, dinner at night.
+
+- 2 1/2 lb (1.1 kg) beef chuck, cut into 1 1/2-inch cubes
+- 2 tsp fine salt, divided
+- 1/2 tsp black pepper
+- 2 tbsp vegetable oil
+- 1 large onion, diced
+- 4 garlic cloves, minced
+- 3 tbsp tomato paste
+- 1 1/2 cups (360 ml) low-sodium beef broth
+- 1 tbsp Worcestershire sauce
+- 1 tsp dried thyme
+- 2 bay leaves
+- 1 1/2 lb (680 g) baby potatoes, halved
+- 4 carrots, in 1-inch pieces
+- 3 tbsp cornstarch
+- 1 cup (130 g) frozen peas
+
+**Steps**
+1. Pat the beef dry and season it with 1 1/2 tsp salt and the pepper.
+   → dry seasoned beef cubes
+2. Heat the oil in a large skillet over medium-high. Brown the beef in 2 batches, about 6 minutes each. It’s the one step worth doing before work, because a slow cooker can’t brown anything.
+   → browned beef in a skillet
+3. In the same skillet, cook the onion for 4 minutes. Stir in the garlic and tomato paste for 1 minute. Pour in the broth and scrape up all the brown bits.
+   → scraping the pan with broth
+4. Put the potatoes and carrots in the bottom of a 6-quart slow cooker, where it’s hottest. They take longer than the meat.
+   → potatoes and carrots in the slow cooker
+5. Add the beef, the skillet sauce, the Worcestershire, thyme, bay leaves and last 1/2 tsp salt. Cover and cook on low for 8 hours or high for 4 to 5. Don’t lift the lid, because each look adds about 20 minutes.
+   → full slow cooker
+6. Stir the cornstarch into 3 tbsp cold water until smooth. Stir it into the stew with the peas, cover, and cook on high for 15 minutes, until the gravy coats a spoon.
+   → glossy thick gravy
+7. Take out the bay leaves, taste for salt, and serve.
+   → bowl of stew
+
+**If it goes wrong**
+- Why is mine watery? Nothing boils off in a slow cooker. Don’t add extra broth, and don’t skip the cornstarch.
+- Can the beef go in frozen? No. It warms up too slowly to be safe. Thaw it in the fridge first.
+- Can I get it ready the night before? Yes. Brown the beef fully, chill it apart from the vegetables, and load the cooker in the morning.
+- **Leftovers:** 4 days in the fridge or 3 months frozen.
+
+---
+
+## 42. Slow Cooker Salsa Chicken
+**Slug** `slow-cooker-salsa-chicken` · **Country** United States · **Serves** 6 · **Publish by January 14**
+**prepTime** PT10M · **cookTime** PT4H · **totalTime** PT4H10M
+**description** Shredded salsa chicken from the slow cooker for tacos, bowls and burritos. Ten minutes of work and it doesn’t dry out.
+
+- 2 lb (900 g) boneless, skinless chicken breasts
+- 1 tbsp chili powder
+- 1 tsp ground cumin
+- 1/2 tsp garlic powder
+- 3/4 tsp fine salt
+- 1 1/2 cups (390 g) thick jarred salsa
+- 1 can (15 oz / 425 g) black beans, drained and rinsed
+- 1 cup (150 g) frozen corn
+- 4 oz (115 g) cream cheese, cubed
+- 1 lime, juiced
+- 1/4 cup chopped cilantro
+
+**Steps**
+1. Mix the chili powder, cumin, garlic powder and salt. Rub it all over the chicken.
+   → spiced chicken
+2. Lay the chicken flat in the bottom of a 6-quart slow cooker, in one layer.
+   → chicken in one layer
+3. Pour the salsa over, then scatter the beans and corn on top. Don’t add water. The chicken makes its own.
+   → salsa, beans and corn on top
+4. Cover and cook on low for 3 1/2 to 4 hours, until the thickest piece reads 165°F. Breasts dry out if they stay in all day.
+   → thermometer in the chicken
+5. Lift out the chicken and shred it with two forks.
+   → shredding on a board
+6. Stir the cream cheese into the hot sauce until it melts. It turns creamy.
+   → creamy orange sauce
+7. Put the chicken back with the lime juice and leave it 5 minutes to soak up the sauce. Top with cilantro.
+   → bowl over rice
+
+**If it goes wrong**
+- Can I leave it for 8 hours? Use boneless thighs instead of breasts. They stay juicy on low for 6 to 8 hours.
+- Why is it thin? The salsa was watery. Cook it on high for 20 minutes without the lid.
+- Can the chicken go in frozen? No. Thaw it in the fridge first, because it warms up too slowly to be safe.
+- **Leftovers:** 4 days in the fridge or 3 months frozen.
+
+---
+
+## 43. Turkey Chili
+**Slug** `turkey-chili` · **Country** United States · **Serves** 6 · **Publish by January 15**
+**prepTime** PT15M · **cookTime** PT50M · **totalTime** PT1H5M
+**description** Thick turkey chili with as much flavor as beef. The trick is browning the turkey hard and toasting the spices.
+
+- 2 tbsp olive oil, divided
+- 2 lb (900 g) ground turkey, 93/7
+- 1 1/2 tsp fine salt, divided
+- 1 onion, diced
+- 1 red bell pepper, diced
+- 4 garlic cloves, minced
+- 3 tbsp chili powder
+- 1 tbsp ground cumin
+- 1 tsp smoked paprika
+- 1 tsp dried oregano
+- 2 tbsp tomato paste
+- 1 can (28 oz / 794 g) crushed tomatoes
+- 1 1/2 cups (360 ml) low-sodium chicken broth
+- 2 cans (15 oz / 425 g each) kidney or pinto beans, drained and rinsed
+- 1 tbsp unsweetened cocoa powder
+- 1 lime, juiced
+
+**Steps**
+1. Heat 1 tbsp oil in a big pot over medium-high. Press the turkey into one flat layer, add 1 tsp salt, and leave it alone for 5 minutes, until the bottom is brown.
+   → flat layer of browning turkey
+2. Break it up and cook 4 minutes more, until no pink is left and the water has boiled off. Scoop it out.
+   → browned crumbles
+3. Turn the heat to medium. Cook the onion and bell pepper in the last 1 tbsp oil for 7 minutes, until soft.
+   → soft onion and pepper
+4. Stir in the garlic, chili powder, cumin, paprika, oregano and tomato paste for 1 to 2 minutes, until dark and fragrant. Toasting wakes up the spices.
+   → dark spice paste
+5. Add the tomatoes, broth, cocoa and last 1/2 tsp salt. Scrape up the brown bits and put the turkey back.
+   → chili coming together
+6. Simmer with the lid ajar for 20 minutes. Add the beans and simmer 10 minutes more, until thick.
+   → thick chili with beans
+7. Stir in the lime juice and taste for salt. Serve with your favorite toppings.
+   → bowl with toppings
+
+**If it goes wrong**
+- Why does it taste bland? Turkey needs more salt and acid than beef. Add lime first, then salt.
+- Why does it taste dry? The turkey was extra-lean. Use 93/7 or darker.
+- Can I taste the cocoa? No. It just makes the chili darker and deeper.
+- **Leftovers:** Better the next day. 4 days in the fridge or 3 months frozen.
+
+---
+
+## 44. Egg Roll in a Bowl
+**Slug** `egg-roll-in-a-bowl` · **Country** United States · **Serves** 4 · **Publish by January 11**
+**prepTime** PT10M · **cookTime** PT12M · **totalTime** PT22M
+**description** The inside of an egg roll, in a bowl, in 22 minutes. Pork, cabbage, ginger and sesame from one skillet, with cabbage that keeps its crunch.
+
+- 1 lb (450 g) ground pork
+- 1 tbsp neutral oil
+- 1/2 onion, thinly sliced
+- 4 garlic cloves, minced
+- 1 tbsp minced fresh ginger
+- 1 bag (14 oz / 400 g) coleslaw mix, or 6 cups shredded cabbage and carrot
+- 3 tbsp low-sodium soy sauce
+- 1 tbsp rice vinegar
+- 1 tbsp toasted sesame oil
+- 1 tsp sriracha
+- 3 green onions, sliced
+- 1 tsp sesame seeds
+
+**Steps**
+1. Stir the soy sauce, vinegar and sriracha in a small bowl. The cooking goes fast, so have everything ready.
+   → sauce and chopped vegetables ready
+2. Heat a large skillet over medium-high. Press in the pork and leave it for 3 minutes, until the bottom is brown. Break it up and cook 3 minutes more, until no pink is left.
+   → browned crumbled pork
+3. Pour off all but about 1 tbsp of the fat.
+   → spooning off fat
+4. Push the pork to one side. Add the neutral oil, onion, garlic and ginger to the empty side and stir for 1 minute.
+   → garlic and ginger frying beside the pork
+5. Add the coleslaw mix and turn the heat to high. Toss for 2 to 3 minutes, until it’s just wilted but still has a bite.
+   → wilting cabbage
+6. Pour in the sauce and toss for 1 minute. Take it off the heat and stir in the sesame oil.
+   → glossy pork and cabbage
+7. Top with the green onions and sesame seeds.
+   → finished bowl
+
+**If it goes wrong**
+- Why is it watery? The pan was too full or not hot enough, so the cabbage steamed. Use your biggest skillet, on high.
+- Can I use turkey or chicken? Yes. Add an extra tablespoon of oil, because both are lean, and cook them to 165°F.
+- **Leftovers:** 4 days in the fridge. Warm it quickly in a hot skillet.
+
+---
+
+## 45. Overnight Oats
+**Slug** `overnight-oats` · **Country** United States · **Serves** 1 · **Publish by January 8**
+**prepTime** PT5M · **cookTime** PT0M · **totalTime** PT8H5M (includes 8 hours in the fridge)
+**description** Creamy overnight oats with the ratio that works every time, three flavors, and how to make five jars on Sunday.
+
+- 1/2 cup (45 g) old-fashioned rolled oats
+- 1/2 cup (120 ml) milk of any kind
+- 1/4 cup (60 g) plain Greek yogurt
+- 1 tbsp chia seeds
+- 2 tsp maple syrup or honey
+- 1/4 tsp vanilla extract
+- 1 pinch of salt
+- 1/2 cup (75 g) berries, to serve
+
+**Steps**
+1. Put the oats, chia seeds and salt in a jar that holds at least 12 ounces. Shake them, so the chia doesn’t clump.
+   → dry oats and chia in a jar
+2. Add the milk, yogurt, maple syrup and vanilla.
+   → milk and yogurt going in
+3. Stir well, right into the corners. Leave it 5 minutes, then stir again. The second stir is what stops chia lumps at the bottom.
+   → stirring a jar
+4. Close the lid and chill overnight, or for at least 4 hours.
+   → closed jar in the fridge
+5. Stir in the morning. Too thick? Add a splash of milk. Too thin? Wait 10 minutes, or use less milk next time.
+   → thick creamy oats
+6. Top with the berries and eat it cold. Or warm it for 60 to 90 seconds in the microwave.
+   → jar topped with berries
+
+**If it goes wrong**
+- Which oats should I use? Old-fashioned rolled oats. Quick oats turn to paste, and steel-cut oats stay hard.
+- How do I make other flavors? Peanut butter and banana: stir in 1 tbsp peanut butter. Apple pie: add 1/4 cup grated apple and 1/4 tsp cinnamon. Chocolate: add 1 tbsp cocoa powder and 1 more tsp of syrup.
+- Can I make a week’s worth? Yes, five jars at a time. Keep fruit and nuts out until the morning.
+- **Leftovers:** 4 to 5 days in the fridge, with the lid on.
+
+---
+
+## 46. Sheet Pan Chicken and Vegetables
+**Slug** `sheet-pan-chicken-and-vegetables` · **Country** United States · **Serves** 4 · **Publish by January 9**
+**prepTime** PT15M · **cookTime** PT35M · **totalTime** PT50M
+**description** Sheet pan chicken thighs, potatoes and broccoli that all finish together, because they don’t all start together.
+
+- 1 lb (450 g) baby potatoes, halved
+- 3 tbsp olive oil, divided
+- 1 1/2 tsp fine salt, divided
+- 1/2 tsp black pepper
+- 1 1/2 lb (680 g) boneless, skinless chicken thighs
+- 2 tsp dried oregano
+- 1 tsp garlic powder
+- 1 tsp paprika
+- 12 oz (340 g) broccoli florets
+- 1 red onion, cut into wedges
+- 1 lemon
+
+**Steps**
+1. Heat the oven to 425°F with a large rimmed baking sheet inside. The hot metal starts the browning.
+   → empty sheet in the oven
+2. Toss the potatoes with 1 tbsp oil, 1/2 tsp salt and the pepper. Tip them onto the hot sheet, cut side down, and roast 10 minutes. They need a head start.
+   → potatoes cut side down
+3. Rub the chicken with 1 tbsp oil, the oregano, garlic powder, paprika and 3/4 tsp salt. Toss the broccoli and onion with the last 1 tbsp oil and 1/4 tsp salt.
+   → seasoned chicken and oiled vegetables
+4. Push the potatoes to one side. Lay the chicken in the middle and the broccoli and onion around it, all in one layer. Use a second sheet if it’s tight.
+   → loaded sheet
+5. Roast 20 to 25 minutes, until the chicken reads at least 165°F and the broccoli has dark edges.
+   → roasted sheet pan
+6. Squeeze half the lemon over everything and toss the vegetables in the pan juices.
+   → squeezing lemon
+7. Serve with the other half of the lemon, cut into wedges.
+   → plated dinner
+
+**If it goes wrong**
+- Why is everything soggy? The sheet was crowded. Food needs space around it to brown.
+- Can I use chicken breasts? Yes. Pound them to 3/4 inch thick and check them after 16 minutes.
+- **Leftovers:** 4 days in the fridge. Warm it at 400°F for 8 minutes.
+
+---
+
+## 47. Chewy Oatmeal Cookies
+**Slug** `chewy-oatmeal-cookies` · **Country** United States · **Makes** 24 cookies · **Publish by January 22**
+**prepTime** PT15M · **cookTime** PT24M · **totalTime** PT1H9M (includes 30 minutes of chilling)
+**description** Thick, chewy oatmeal cookies with crisp edges and soft middles. Raisins or chocolate chips, your call.
+
+- 1 cup (226 g) unsalted butter, softened
+- 1 cup (200 g) packed brown sugar
+- 1/2 cup (100 g) granulated sugar
+- 2 large eggs
+- 2 tsp vanilla extract
+- 1 1/2 cups (190 g) all-purpose flour
+- 1 tsp baking soda
+- 1 tsp ground cinnamon
+- 1/2 tsp fine salt
+- 3 cups (270 g) old-fashioned rolled oats
+- 1 cup (150 g) raisins or chocolate chips
+
+**Steps**
+1. Beat the butter with both sugars for 2 minutes, until pale and creamy. The extra brown sugar is what keeps them chewy.
+   → creamy butter and sugar
+2. Beat in the eggs one at a time, then the vanilla.
+   → glossy batter
+3. Whisk the flour, baking soda, cinnamon and salt, and stir them in until you see no dry flour.
+   → thick dough
+4. Fold in the oats and raisins.
+   → oat dough with raisins
+5. Chill the dough for 30 minutes. The oats soak up some moisture, so the cookies stay thick. Heat the oven to 350°F while you wait, and line 2 baking sheets.
+   → chilled dough
+6. Scoop 24 balls, about 2 tablespoons each, and space them 2 inches apart. Bake one sheet at a time for 10 to 12 minutes, until the edges are golden but the middles look underdone.
+   → cookies with pale middles
+7. Leave them on the sheet for 5 minutes to finish setting, then move them to a rack.
+   → cookies on a rack
+
+**If it goes wrong**
+- Why did mine spread flat? The butter was too warm, or the dough wasn’t chilled. Chill it 30 more minutes.
+- Why are mine dry? They baked too long. Take them out while the middles still look wet.
+- Can I freeze the dough? Yes, in balls, for 3 months. Bake them from frozen and add 2 minutes.
+- **Leftovers:** 5 days in a closed container. A slice of bread in there keeps them soft.

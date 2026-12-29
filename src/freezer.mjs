@@ -16,6 +16,13 @@ export const FREEZE=[
   ['classic-stuffed-shells','Put together, unbaked',3,'Bake from frozen, covered, for about an hour.']]],
  ['Cook once, freeze the pot','Soups, stews and braises come back the closest to fresh, and many taste better for the wait. Warm them on the stove over low heat, with a splash of water.','pot',[
   ['classic-beef-chili','Cooked',3,'Add the toppings fresh.'],
+  ['turkey-chili','Cooked',3,'Add the toppings fresh.'],
+  ['slow-cooker-beef-stew','Cooked',3,'The potatoes go a little soft.'],
+  ['slow-cooker-salsa-chicken','Cooked',3,'Warm it in its sauce for tacos or bowls.'],
+  ['hearty-lentil-soup','Cooked',3,'Add water. It thickens a lot.'],
+  ['split-pea-soup','Cooked',3,'Add water and warm it slowly. It sets solid.'],
+  ['oven-beef-brisket','Sliced, in the gravy',3,'Warm it covered at 325°F.'],
+  ['salisbury-steak','Cooked, in the gravy',3,'Warm it covered over low heat.'],
   ['beef-bourguignon','Cooked',3,'Warm it slowly so the beef stays whole.'],
   ['classic-pot-roast','Cooked, in its gravy',3,'Lift the hard fat off first.'],
   ['classic-braised-beef-short-ribs','Cooked, in the sauce',3,'Lift the hard fat off first.'],

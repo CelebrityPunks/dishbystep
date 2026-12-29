@@ -1,7 +1,8 @@
+import {cfg} from './lib.mjs';
 import {human} from './lib.mjs';
 // Each guide is written once; recipe lists fill themselves in from real recipe data.
 export function guides(list){
-  const ph=list.filter(r=>r.photo), by=s=>list.find(r=>r.slug===s);
+  const ph=list.filter(r=>r.photo||(cfg.finishedWithoutPhotos||[]).includes(r.slug)), by=s=>list.find(r=>r.slug===s);
   const fast=ph.filter(r=>r.total&&r.total<=35&&!r.open).sort((a,b)=>a.total-b.total);
   const few=ph.filter(r=>r.ingredients.length<=9).sort((a,b)=>a.ingredients.length-b.ingredients.length);
   const L=(r,note)=>({r,note});
