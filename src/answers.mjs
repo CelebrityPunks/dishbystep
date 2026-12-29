@@ -10,7 +10,7 @@ const KIND=[
  ['last',/\b(lasts?|keeps?|good for|still good|fridge|refrigerat\w*|freez\w*|frozen|leftovers?|stor(?:e|ed|ing|age)|expir\w*|gone? (?:bad|off)|spoil\w*|safe to eat|days?)\b/g],
  ['cook',/\b(how long|how many minutes|long|times?|minutes?|temp\w*|degrees?|bak(?:e|ed|ing)|boil\w*|roast(?:ing)?|grill\w*|broil\w*|when is|done)\b/g]];
 const FILL=new Set(words('a an the and or of in on for to with my i me how do does did it is are be can could you your will what whats when should at from after before cook cooked cooking make making left out have use using much many per pound oven pan stove lb pound ounce oz inch recipe raw fresh best way up need buy serve feed there'));
-export function ask(help,text){ const t=norm(text).replace(/\b(crock ?pots?|slow cook(?!er)\w*)\b/g,'slow cooker'), hit=KIND.find(([,re])=>t.search(re)>=0), kind=hit?.[0];
+export function ask(help,text){ const t=norm(text).replace(/\b(crock ?pots?|slow cook(?!er)\w*)\b/g,'slow cooker').replace(/\b(?:baking |cake )?(?:pan|tin|dish) (?:sizes?|conver\w*|substitut\w*|swaps?)\b/g,'pansize'), hit=KIND.find(([,re])=>t.search(re)>=0), kind=hit?.[0];
   let rest=t; if(hit) rest=t.replace(kind==='save'?/$^/:hit[1],' '); if(kind==='last') rest=rest.replace(KIND.at(-1)[1],' ');
   const w=[...new Set(words(rest))].filter(x=>!FILL.has(x)&&!/^\d+$/.test(x)); if(!w.length) return {top:[],asked:false,rest:''};
   // "roast chicken" is a dish and "how long to roast chicken" is a question
