@@ -1,6 +1,6 @@
 # Recipes written and ready for pictures
 
-For the Muse agents. The text is finished: use the amounts, times and steps exactly as they are, one picture per step. Make them in this order. After you publish one, write its slug in `MUSE-REPLIES.md`.
+For the Muse agents. The text is finished: use the amounts, times and steps exactly as they are, one picture per step. Work by the "Publish by" dates, earliest first. After you publish one, write its slug in `MUSE-REPLIES.md`.
 
 The line after each arrow (→) says what the picture has to show. It's for you, so keep it off the page. The picture must match the step: same pan, same amount of food, nothing added early. Everything else in `MUSE-HANDOFF.md` still applies (US amounts first, times and description in the JSON-LD, no text on the pictures).
 
@@ -327,3 +327,205 @@ The line after each arrow (→) says what the picture has to show. It's for you,
 - Why won’t they peel? Very fresh eggs stick. Use eggs that are a week old.
 - Why is the filling lumpy? The mayonnaise went in before the yolks were mashed.
 - **Leftovers:** 2 days in the fridge. Don’t leave them out for more than 2 hours.
+
+---
+
+# Super Bowl batch (game day is Sunday, February 14)
+
+Have all five up by January 31, because people start looking about two weeks ahead.
+
+---
+
+## 9. Jalapeño Poppers
+**Slug** `jalapeno-poppers` · **Country** United States · **Makes** 24 halves · **Publish by January 24**
+**prepTime** PT25M · **cookTime** PT25M · **totalTime** PT50M
+**description** Baked jalapeño poppers with a smoky cream cheese filling and bacon wrapped around each one. The filling stays in the pepper.
+
+- 12 medium jalapeños
+- 8 oz (225 g) full-fat block cream cheese, soft
+- 1 cup (115 g) sharp cheddar, freshly grated
+- 2 green onions, finely sliced
+- 1/2 tsp garlic powder
+- 1/2 tsp smoked paprika
+- 1/4 tsp fine salt
+- 12 slices regular bacon (not thick-cut), halved crosswise
+
+**Steps**
+1. Heat the oven to 400°F. Set a wire rack on a foil-lined baking sheet, so the fat drips away and the bacon crisps underneath.
+   → rack on a foil-lined sheet
+2. Put on gloves. Cut the jalapeños in half lengthwise and leave the stems on. Scrape out the seeds and white ribs with a small spoon. That’s where most of the heat is.
+   → clean jalapeño halves and a spoon with seeds
+3. Mix the cream cheese, cheddar, green onions, garlic powder, paprika and salt until even.
+   → thick orange-flecked filling in a bowl
+4. Fill each half level with the edge, about 2 teaspoons. Heaped filling is what leaks out.
+   → peppers filled level
+5. Wrap half a slice of bacon around each one, with the ends tucked underneath. Set them on the rack with space between.
+   → wrapped raw poppers on the rack
+6. Bake 22 to 28 minutes, until the bacon is brown and crisp and the peppers are soft.
+   → browned poppers on the rack
+7. Leave them 5 minutes before serving. The filling is much hotter than it looks.
+   → poppers on a platter
+
+**If it goes wrong**
+- Why did the filling run out? The peppers were too full, or the cream cheese was the whipped kind. Use a block and fill them level.
+- My hands are burning. Rub them with oil first, then wash with dish soap. Keep them away from your eyes.
+- **Leftovers:** Fill and wrap them a day ahead and keep them cold. Baked, they keep 3 days. Crisp them at 375°F for 8 minutes.
+
+---
+
+## 10. Cheeseburger Sliders
+**Slug** `cheeseburger-sliders` · **Country** United States · **Makes** 12 · **Publish by January 26**
+**prepTime** PT15M · **cookTime** PT35M · **totalTime** PT55M (includes 5 minutes of resting)
+**description** Twelve cheeseburger sliders baked in one pan on soft rolls, with melted cheese, pickles and buttery sesame tops. The buns stay dry.
+
+- 1 package (12) Hawaiian sweet rolls, still joined together
+- 2 lb (900 g) ground beef, 80/20
+- 1 tsp fine salt
+- 1/2 tsp black pepper
+- 1 tsp garlic powder
+- 1 tbsp Worcestershire sauce
+- 12 slices American or cheddar cheese
+- 1/2 cup (75 g) onion, very finely diced
+- 1/2 cup dill pickle slices, patted dry
+- 3 tbsp (42 g) unsalted butter, melted
+- 1 tbsp sesame seeds
+- Ketchup and mustard, to serve
+
+**Steps**
+1. Heat the oven to 375°F. Mix the beef, salt, pepper, garlic powder and Worcestershire with your hands, only until combined.
+   → seasoned raw beef in a bowl
+2. Press it flat and even in a 9x13-inch pan, right to the edges. It shrinks as it cooks.
+   → raw beef slab filling the pan
+3. Bake 15 to 18 minutes, until the middle reads 160°F.
+   → cooked slab with juice around it
+4. Lift the slab onto a board and pour away the fat. Wipe the pan dry. Skip this and the bottom buns go soggy.
+   → beef slab on a board, clean pan beside it
+5. Cut the whole block of rolls in half through the middle. Lay the bottom half in the pan and cover it with 6 slices of cheese. The cheese keeps the juice out of the bread.
+   → bottom buns covered in cheese in the pan
+6. Add the beef slab, the onion, the pickles and the other 6 slices of cheese. Put on the tops.
+   → stacked sliders with plain tops
+7. Brush the tops with the butter and scatter over the sesame seeds. Cover loosely with foil and bake 10 minutes. Take off the foil and bake 5 minutes more, until the tops are golden.
+   → golden glossy sliders in the pan
+8. Leave 5 minutes, then cut between the rolls with a long knife. Serve with ketchup and mustard.
+   → cut sliders on a board, melted cheese showing
+
+**If it goes wrong**
+- Why are the buns soggy? The fat wasn’t drained, or the sauce went in before baking. Serve the sauce on the side.
+- Can I make them ahead? Cook the beef a day ahead. Build and bake them just before the game, with 5 more minutes under the foil.
+- **Leftovers:** 3 days in the fridge. Warm at 325°F, covered, for 12 minutes.
+
+---
+
+## 11. Pigs in a Blanket
+**Slug** `pigs-in-a-blanket` · **Country** United States · **Makes** 32 · **Publish by January 28**
+**prepTime** PT15M · **cookTime** PT15M · **totalTime** PT30M
+**description** Little sausages in golden crescent dough with everything seasoning and a honey mustard dip. Crisp on the bottom too.
+
+- 1 can (8 oz / 226 g) refrigerated crescent roll dough
+- 32 cocktail sausages, about 11 oz (310 g)
+- 1 large egg, beaten with 1 tsp water
+- 1 tbsp everything bagel seasoning
+- 1/4 cup (60 g) mayonnaise
+- 2 tbsp Dijon mustard
+- 1 tbsp honey
+
+**Steps**
+1. Heat the oven to 375°F and line a dark baking sheet with parchment. A dark sheet browns the bottoms better.
+   → lined baking sheet
+2. Pat the sausages very dry with paper towels. Wet sausages make the dough slide and go soggy.
+   → dry sausages on paper towels
+3. Unroll the cold dough into its 8 triangles. Cut each one into 4 long, thin triangles.
+   → 32 thin dough triangles
+4. Set a sausage on the wide end and roll toward the point. Lay it with the point underneath, or it unrolls in the oven.
+   → rolled pigs, points tucked under
+5. Space them 1 inch apart. Brush with the egg and sprinkle with the seasoning.
+   → glossy seeded rolls before baking
+6. Bake 12 to 15 minutes, until deep golden on top and brown underneath. Lift one to check.
+   → golden rolls, one tipped to show the bottom
+7. Stir the mayonnaise, mustard and honey into a dip, and serve them hot.
+   → platter with the dip
+
+**If it goes wrong**
+- Why are the bottoms pale? The sheet was shiny or crowded. Move it to the lowest rack for the last 3 minutes.
+- Can I make them ahead? Roll them up to a day ahead, cover and chill. Brush with egg just before baking.
+- **Leftovers:** 3 days in the fridge. Warm at 350°F for 6 minutes. The microwave makes them soft.
+- Whole cocktail sausages are a choking risk for children under 4. Cut theirs lengthwise into quarters.
+
+---
+
+## 12. Seven Layer Dip
+**Slug** `seven-layer-dip` · **Country** United States · **Serves** 12 · **Publish by January 30**
+**prepTime** PT25M · **cookTime** PT0M · **totalTime** PT1H25M (includes 1 hour of chilling)
+**description** Cold seven layer dip with beans, guacamole, sour cream, cheese and fresh toppings, in clean layers that don’t turn watery.
+
+- 1 can (16 oz / 450 g) refried beans
+- 2 tbsp taco seasoning, divided
+- 1 lime, juiced, divided
+- 3 ripe avocados
+- 1/2 tsp fine salt
+- 1 1/2 cups (360 g) sour cream
+- 4 oz (115 g) cream cheese, soft
+- 1 1/2 cups (170 g) Monterey Jack or cheddar, grated
+- 3 Roma tomatoes, seeded and diced
+- 1 can (2.25 oz / 64 g) sliced black olives, drained
+- 3 green onions, sliced
+- Tortilla chips, to serve
+
+**Steps**
+1. Stir the beans with 1 tbsp of the taco seasoning and 1 tbsp lime juice. Spread in a clear 2-quart dish, right to the edges.
+   → smooth bean layer in a glass dish
+2. Mash the avocados with the salt and the rest of the lime juice. Spread it over the beans.
+   → green layer over the beans
+3. Beat the sour cream, cream cheese and the last 1 tbsp taco seasoning until smooth. The cream cheese makes it firm, so the layers don’t slide.
+   → thick pale orange cream in a bowl
+4. Spoon it on in small dollops, then join them up with the back of a spoon. Go to the glass on all sides, which keeps air off the avocado.
+   → even cream layer sealing the dish
+5. Shake the diced tomatoes in a strainer and pat them dry. Watery tomatoes are why this dip weeps.
+   → tomatoes draining in a strainer
+6. Scatter over the cheese, then the tomatoes, olives and green onions.
+   → finished layers, seen from the side
+7. Cover and chill for 1 hour, up to 8. Serve cold with sturdy chips.
+   → dip with a chip pulling up the layers
+
+**If it goes wrong**
+- Why is it watery? The tomatoes were wet, or salsa went in. Serve salsa on the side.
+- How far ahead can I make it? Up to 8 hours. Add the tomatoes and green onions in the last hour.
+- **Leftovers:** 2 days in the fridge. Throw it away if it has been out for more than 2 hours.
+
+---
+
+## 13. Restaurant-Style Salsa
+**Slug** `restaurant-style-salsa` · **Country** United States · **Makes** 3 cups · **Publish by January 31**
+**prepTime** PT10M · **cookTime** PT0M · **totalTime** PT40M (includes 30 minutes of chilling)
+**description** Smooth, bright red blender salsa like the bowl at a Tex-Mex restaurant. Ten minutes of work and never watery.
+
+- 1 can (14.5 oz / 411 g) whole peeled tomatoes
+- 1 can (10 oz / 283 g) diced tomatoes with green chiles
+- 1/3 cup (50 g) white onion, roughly chopped
+- 1 jalapeño, seeded and roughly chopped
+- 1 garlic clove
+- 1/2 cup loosely packed cilantro
+- 1 tbsp lime juice
+- 1/2 tsp fine salt
+- 1/4 tsp ground cumin
+- 1/4 tsp sugar
+- Tortilla chips, to serve
+
+**Steps**
+1. Drain both cans in a strainer over a bowl. Keep the juice. Draining first is what stops it being watery.
+   → tomatoes in a strainer, juice in the bowl
+2. Pulse the onion, jalapeño, garlic and cilantro in a food processor 5 or 6 times, until finely chopped.
+   → fine green and white bits
+3. Add the drained tomatoes, lime juice, salt, cumin and sugar. Pulse 6 to 8 times, one second each. Stop while there are still small pieces.
+   → red salsa with small pieces
+4. Too thick? Stir in the saved juice, 1 tbsp at a time.
+   → salsa dripping slowly off a spoon
+5. Taste it on a chip, not a spoon, because the chip brings its own salt. Add lime or salt if it needs it.
+   → chip dipped in the salsa
+6. Cover and chill for 30 minutes, so the onion softens and the flavors come together. Serve with chips.
+   → bowl of salsa with chips
+
+**If it goes wrong**
+- Why is mine pink and foamy? It was blended too long. Leave it an hour and the foam settles.
+- How do I make it hotter? Leave the seeds in the jalapeño, or add a second one.
+- **Leftovers:** 5 days in the fridge. Don’t can or seal this one for the cupboard. It hasn’t been tested for that and may not be safe.
