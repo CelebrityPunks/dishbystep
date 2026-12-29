@@ -3357,5 +3357,12 @@
    "sear 1 lb diced chicken for 4 to 5 minutes until golden, then remove it.": "sear 1 lb diced chicken for 4 to 5 minutes until golden, then remove it. It should read 165°F."
   },
   "date": "2026-12-29"
+ },
+ "classic-nanaimo-bars": {
+  "when": "then whisk in the beaten egg for 2 to 3 minutes.",
+  "replace": {
+   "then whisk in the beaten egg for 2 to 3 minutes.": "then whisk in the beaten egg. Keep whisking over the steam for 2 to 3 minutes, until it’s thick and reads 160°F, because the bars never go in the oven."
+  },
+  "date": "2026-12-29"
  }
 }
