@@ -15,6 +15,7 @@
 - [56 High-Protein Dinners With 30 Grams or More](https://dishbystep.com/guides/high-protein-dinners/): with the grams per serving
 - [28 Dinners Under 500 Calories, Rice and Bread Included](https://dishbystep.com/guides/dinners-under-500-calories/): sides counted
 - [37 Vegetarian Dinners You’d Cook Anyway](https://dishbystep.com/guides/vegetarian-dinners/): checked for hidden stock, fish sauce and gelatin
+- [50 Dairy-Free Dinners, Even the Creamy Ones](https://dishbystep.com/guides/dairy-free-dinners/): with what to check on each label
 - [50 Gluten-Free Dinners With Nothing to Replace](https://dishbystep.com/guides/gluten-free-dinners/): with what to check on each label
 - [51 recipes with nine ingredients or fewer](https://dishbystep.com/guides/short-ingredient-lists/)
 - [Slow-cooked dinners to start early](https://dishbystep.com/guides/make-ahead-dinners/)
