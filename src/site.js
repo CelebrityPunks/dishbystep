@@ -3,6 +3,8 @@
 const rack=$('[data-shelf]'); if(rack){ const st=$('.stand',rack), solid=$('.solid',st); let on;
   const take=b=>{ if(b===on) return; on?.classList.remove('gone'); on=b; b.classList.add('gone'); st.href=b.href; solid.style.setProperty('--c',b.style.getPropertyValue('--c')); solid.replaceChildren(b.querySelector('template').content.cloneNode(true)); $('b:not(.cvr b)',st).textContent=b.dataset.t; st.lastElementChild.textContent=b.dataset.d; solid.classList.remove('in'); void solid.offsetWidth; solid.classList.add('in'); };
   $$('.bk',rack).forEach((b,i)=>{ b.addEventListener('pointerenter',()=>take(b)); if(!i){on=b;b.classList.add('gone')} }); }
+// "what can I use instead": tap how much the recipe asks for
+$$('[data-swap]').forEach(w=>{const B=$$('.amts button',w);B.forEach((x,i)=>x.addEventListener('click',()=>{B.forEach(y=>y.setAttribute('aria-pressed',y===x));$$('[data-a]',w).forEach(p=>p.textContent=JSON.parse(p.dataset.a)[i]);$('[data-said]',w).textContent=`Amounts now for ${x.textContent}`}))});
 // timers on the "how long do I cook it" pages
 {let ac,lock;const two=n=>String(n).padStart(2,'0'),tone=()=>{for(let i=0;i<9;i++){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.45;o.frequency.value=880;g.gain.setValueAtTime(.25,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.32)}};
 $$('.tm').forEach(t=>{const name=t.textContent,say=t.getAttribute('aria-label');let iv=0;t.addEventListener('click',()=>{const was=t.className!=='tm';clearInterval(iv);t.className='tm';t.textContent=name;t.setAttribute('aria-label',say);
