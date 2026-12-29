@@ -129,11 +129,18 @@
   "date": "2026-12-29"
  },
  "turkish-baklava": {
-  "when": "Simmer 1 1/2 cups sugar, 1 1/2 cups water, and 1 tbsp lemon juice for 10 minutes.",
-  "replace": {
-   "Simmer 1 1/2 cups sugar, 1 1/2 cups water, and 1 tbsp lemon juice for 10 minutes.": "While it bakes, simmer 1 1/2 cups sugar, 1 1/2 cups water, and 1 tbsp lemon juice for 10 minutes, then take it off the heat to cool.",
-   "Pour the warm syrup over the hot baklava, cool 4 hours": "Pour the cooled syrup over the hot baklava so the phyllo stays crisp, leave 4 hours"
-  }
+  "when": "pistachios",
+  "steps": [
+   "Heat the oven to 325°F. Melt 1 cup butter and spoon off the white foam, because it burns. Keep the phyllo under a damp towel.",
+   "Trim the phyllo to fit a 9x13-inch pan. Lay in 10 sheets and brush each one with butter.",
+   "Scatter over half the pistachios.",
+   "Add 5 more buttered sheets, then the rest of the pistachios.",
+   "Lay on the rest of the phyllo, buttering each sheet. Cut all the way down into diamonds with a sharp knife.",
+   "Bake 45 to 55 minutes, until deep golden and crisp all over.",
+   "While it bakes, simmer 1 1/2 cups sugar, 1 1/2 cups water and 1 tbsp lemon juice for 10 minutes, until it’s a little thicker. Take it off the heat and let it cool.",
+   "Pour the cooled syrup slowly over the hot baklava, along the cuts. Leave it for 4 hours without a cover, so it drinks in the syrup and stays crisp."
+  ],
+  "date": "2026-12-29"
  },
  "air-fryer-pumpkin-spice-donuts": {
   "when": "pumpkin pie spice",
@@ -414,11 +421,18 @@
   "date": "2026-12-28"
  },
  "japanese-tonkotsu-ramen": {
-  "when": "Simmer the bones with 1 onion",
-  "replace": {
-   "Simmer the bones with 1 onion, 1 head garlic, ginger and 12 cups water for 4 hours, skimming often.": "Put the bones back with 1 onion, 1 head garlic, ginger and 12 cups water. Boil at a steady roll for 4 hours, topping up with hot water, until the broth turns milky white. A quiet simmer stays clear."
-  },
-  "date": "2026-12-28"
+  "when": "pork neck bones",
+  "steps": [
+   "Boil 3 lb pork bones in plenty of water for 10 minutes. Drain, and scrub off all the brown and gray bits under the tap. This is what makes the broth clean and white.",
+   "Put the bones back with the onion, garlic, ginger and 12 cups water. Boil hard, not a quiet simmer, for 4 hours or more, until it’s milky white. Add hot water whenever the bones start to show.",
+   "Strain it. You want about 6 cups. Stir in 2 tbsp soy sauce, 1 tbsp mirin and 1 tsp salt, then taste. It should be a bit too salty on its own, because the noodles soften it.",
+   "Boil 4 eggs for 6 1/2 minutes for soft yolks, chill in ice water for 5 minutes, then peel and halve.",
+   "Brown the sliced chashu in 1 tbsp sesame oil for about 1 minute per side.",
+   "Boil the noodles in a separate pot of water for about 2 minutes. Shake them very dry, or they water down the broth. Do this last.",
+   "Put the noodles in 4 hot bowls and pour over the boiling broth.",
+   "Top with the pork, eggs, green onions and nori. Add chili oil and eat right away."
+  ],
+  "date": "2026-12-29"
  },
  "classic-cherry-pie": {
   "when": "tart cherries",
@@ -521,11 +535,18 @@
   "date": "2026-12-28"
  },
  "classic-spaghetti-bolognese": {
-  "when": "1 1/2 tsp salt, and 1/2 tsp pepper.",
-  "replace": {
-   "1 1/2 tsp salt, and 1/2 tsp pepper.": "1 1/2 tsp salt, 1/2 tsp pepper, and 1 tsp oregano."
-  },
-  "date": "2026-12-28"
+  "when": "ground pork",
+  "steps": [
+   "Cook the onion, carrot and celery in 2 tbsp olive oil over medium heat for 8 to 10 minutes, until soft and sweet. Stir in the garlic for 1 minute.",
+   "Turn the heat to medium-high. Add the beef and pork and break them up. Cook 8 to 10 minutes, until the water has gone and the meat sizzles and turns brown. Gray meat makes a dull sauce.",
+   "Pour in 2/3 cup red wine, scrape up the brown bits, and simmer 3 minutes, until almost gone.",
+   "Stir in 2 tbsp tomato paste, then the crushed tomatoes, bay leaves, 1 1/2 tsp kosher salt, 1/2 tsp pepper and 1 tsp oregano.",
+   "Simmer on low for 1 1/2 to 2 hours with the lid half off, stirring now and then. Add a splash of water if it gets too dry. It’s done when it’s thick and the fat shows at the edge. Take out the bay.",
+   "Boil 1 lb spaghetti in salted water for 1 minute less than the box says. Save 1 cup of the water, then drain.",
+   "Toss the spaghetti in the sauce over medium heat for 1 minute, with a splash of the water so it clings. Stir in 3/4 cup Parmesan off the heat.",
+   "Serve with basil and more Parmesan. It’s even better the next day."
+  ],
+  "date": "2026-12-29"
  },
  "italian-bomboloni": {
   "when": "then add warm milk and eggs.",
@@ -568,11 +589,21 @@
   "date": "2026-12-29"
  },
  "japanese-chicken-teriyaki": {
-  "when": "2 tbsp sake, and 2 tbsp sugar until",
-  "replace": {
-   "2 tbsp sake, and 2 tbsp sugar until": "2 tbsp sake, 1 minced garlic clove, and 2 tbsp sugar until"
+  "when": "mirin",
+  "ingredients": {
+   "1 tsp kosher salt": "1/2 tsp kosher salt"
   },
-  "date": "2026-12-28"
+  "steps": [
+   "Whisk 1/3 cup soy sauce, 1/4 cup mirin, 2 tbsp sake, 2 tbsp sugar, 1 tsp grated ginger and the garlic until the sugar dissolves.",
+   "Pat the chicken very dry. Season with 1/2 tsp of the kosher salt and 1/2 tsp pepper. The sauce is salty, so go easy.",
+   "Heat 1 tbsp oil in a skillet over medium heat. Lay the chicken in skin side down and leave it for 7 to 9 minutes, until the skin is deep golden and crisp.",
+   "Turn and cook about 5 minutes more, until the thickest part reads 165°F. Pour off most of the fat, so the sauce sticks.",
+   "Pour in the sauce and simmer 2 to 3 minutes, spooning it over, until it’s shiny and coats a spoon. Sugar burns fast, so turn the heat down if it darkens.",
+   "Rest the chicken 3 minutes, then slice it.",
+   "Set it on hot rice, skin side up, and spoon over the sauce.",
+   "Finish with sesame seeds, scallions and pickled ginger."
+  ],
+  "date": "2026-12-29"
  },
  "japanese-curry-rice": {
   "when": "and 1 1/2 tsp ketchup, then add",
@@ -839,10 +870,28 @@
   "date": "2026-12-29"
  },
  "greek-spanakopita": {
-  "when": "dill, parsley and nutmeg.",
-  "replace": {
-   "dill, parsley and nutmeg.": "dill, parsley, nutmeg, 1/2 tsp salt and 1/4 tsp pepper."
+  "when": "ricotta",
+  "ingredients": {
+   "1 box (16 oz), thawed phyllo dough": "1 box (16 oz) phyllo dough, thawed (you need 12 sheets)",
+   "1/2 cup, plus more for brushing extra-virgin olive oil": "1/2 cup extra-virgin olive oil, plus more if needed",
+   "1 medium, finely chopped yellow onion": "1 medium yellow onion, finely chopped",
+   "3 cloves, minced garlic": "3 garlic cloves, minced",
+   "1 lb (or 10 oz frozen, thawed and squeezed dry) fresh spinach": "1 lb fresh spinach (or 10 oz frozen, thawed)",
+   "1 cup (6 oz), crumbled feta cheese": "1 cup (6 oz) crumbled feta cheese",
+   "2, beaten large eggs": "2 large eggs, beaten",
+   "1/4 cup, chopped fresh dill": "1/4 cup chopped fresh dill",
+   "1/4 cup, chopped fresh parsley": "1/4 cup chopped fresh parsley"
   },
+  "steps": [
+   "Heat the oven to 375°F. Cook the onion in 2 tbsp olive oil over medium heat for 5 minutes, until soft. Stir in the garlic for 1 minute.",
+   "Add the spinach in handfuls and cook until wilted. Cool it, then squeeze it in a clean towel until nothing more drips out. Wet spinach makes a soggy bottom.",
+   "Mix the spinach and onion with the feta, ricotta, eggs, dill, parsley, nutmeg, 1/2 tsp salt and 1/4 tsp pepper.",
+   "Oil a 9x13-inch dish. Lay in 6 sheets of phyllo and brush each one with oil. Keep the rest under a damp towel, because it dries out in minutes.",
+   "Spread the filling over it, right to the edges.",
+   "Lay 6 more sheets on top, brushing each one. Tuck in the edges. Cut through the top layers into squares, so it doesn’t shatter later.",
+   "Bake 35 to 45 minutes, until deep golden all over, not just at the edges.",
+   "Rest 10 minutes, then cut all the way through. It’s good warm or cold."
+  ],
   "date": "2026-12-29"
  },
  "japanese-jiggly-cheesecake": {
@@ -1165,10 +1214,17 @@
   "date": "2026-12-29"
  },
  "falafel-wraps": {
-  "when": "garlic, and spices to",
-  "replace": {
-   "garlic, and spices to": "garlic, 1 1/2 tsp ground coriander, 1 tsp cumin and 1/4 tsp cayenne to"
-  },
+  "when": "dried chickpeas",
+  "steps": [
+   "The night before, cover 1 cup dried chickpeas with plenty of cold water and soak 8 to 12 hours. Don’t use canned ones, or the falafel falls apart in the oil.",
+   "Drain them well and pat dry. Pulse in a food processor with the herbs, onion, garlic, 1 1/2 tsp coriander, 1 tsp cumin, 1 tsp salt and 1/4 tsp cayenne. Stop when it looks like coarse sand and holds together when you squeeze it.",
+   "Stir in 1/4 cup flour and 2 tsp baking powder. Chill for 1 to 2 hours, so it firms up.",
+   "With wet hands, press it into 20 to 24 balls, a bit smaller than a golf ball.",
+   "Heat 2 inches of oil to 350°F. Fry one first. If it breaks, mix in another tablespoon of flour.",
+   "Fry 6 at a time for 4 to 5 minutes, turning, until deep brown. Drain on a rack.",
+   "Whisk 1/3 cup tahini, 1/3 cup yogurt, 1/4 cup lemon juice and 1/4 cup water, and add salt to taste. It goes thick, then smooth. Add more water until it pours.",
+   "Fill the warm pitas with lettuce, tomato, cucumber and falafel, and pour over plenty of sauce."
+  ],
   "date": "2026-12-29"
  },
  "greek-chicken-gyros": {
@@ -1547,14 +1603,20 @@
   "date": "2026-12-29"
  },
  "thai-tom-yum-goong": {
-  "when": "in 5 cups water with 1 tsp salt",
+  "when": "nam prik pao",
   "ingredients": {
    "1 tsp salt": "1/4 tsp salt"
   },
-  "replace": {
-   "with 1 tsp salt": "with 1/4 tsp salt",
-   "Season with 3 tbsp fish sauce and 2 tsp sugar; taste and adjust.": "Stir in 2 tbsp of the fish sauce and 2 tsp sugar. Taste, then add the last 1 tbsp if you want it saltier."
-  },
+  "steps": [
+   "Simmer the shrimp shells in 5 cups water with 1/4 tsp salt for 15 minutes, then strain. That’s your stock, and it’s where the flavor is.",
+   "Bring it back to a boil with the lemongrass, galangal and lime leaves. Simmer 5 minutes.",
+   "Add the mushrooms and tomatoes and cook 2 to 3 minutes.",
+   "Stir in 2 tbsp chili paste (nam prik pao) and the chilies. Use 2 chilies for mild and all 6 for very hot.",
+   "Add the shrimp and cook about 2 minutes, just until pink and curled like a C.",
+   "Stir in 2 tbsp of the fish sauce and 2 tsp sugar.",
+   "Take it off the heat, then add 1/4 cup lime juice. Boiled lime turns bitter. Taste, and add the last 1 tbsp fish sauce if you want it saltier. It should be sour, salty and hot all at once.",
+   "Ladle into bowls with cilantro and rice on the side. Leave the lemongrass, galangal and lime leaves behind. They’re only for flavor."
+  ],
   "date": "2026-12-29"
  },
  "classic-hot-and-sour-soup": {
@@ -2560,6 +2622,151 @@
   "replace": {
    "1 1/2 tsp oregano, 1 tsp salt and": "1 1/2 tsp oregano, 1 1/2 tsp salt and"
   },
+  "date": "2026-12-29"
+ },
+ "thai-green-curry": {
+  "when": "green curry paste",
+  "steps": [
+   "Cut 1 lb chicken thighs into 1-inch pieces and slice the pepper. Start the rice now. The curry takes about 20 minutes.",
+   "Heat 1 tbsp oil in a wide pan over medium heat. Fry 3 tbsp curry paste for 2 minutes, stirring, until it smells strong and looks oily. Don’t rush this, because raw paste tastes flat.",
+   "Add 1/4 cup of the coconut milk and stir until it bubbles. Add the chicken and cook 3 minutes, until the outside is no longer pink.",
+   "Pour in the rest of the coconut milk. Stir in 2 tbsp fish sauce and 1 tbsp brown sugar.",
+   "Add the bamboo shoots and lime leaves. Bring to a gentle simmer. A hard boil makes the coconut milk split.",
+   "Simmer 8 to 10 minutes, until the chicken reads 165°F. Add the pepper for the last 3 minutes, so it keeps some bite.",
+   "Taste it. Not salty enough? Add a little fish sauce. Too sharp? Add a pinch of sugar.",
+   "Take it off the heat and stir in most of the basil. Spoon over the rice and top with the rest, plus the sliced chile if you like it hot."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-yorkshire-puddings": {
+  "when": "Roast beef and gravy",
+  "ingredients": {
+   "12 tsp sunflower oil": "12 tsp sunflower oil or beef dripping (1 tsp for each hole)",
+   "1 tsp oil per hole": "",
+   "or beef dripping": ""
+  },
+  "steps": [
+   "Whisk 1 cup plus 3 tbsp (140 g) flour with 1/2 tsp salt in a large bowl.",
+   "Beat in 4 eggs until there are no lumps, then whisk in the milk a little at a time.",
+   "Pour it into a jug and rest for 30 minutes on the counter. It should be as thin as cream.",
+   "Heat the oven to 425°F. Put 1 tsp of oil in each hole of a 12-hole muffin tin. Olive oil and butter burn, so use sunflower oil or beef dripping.",
+   "Put the tin in the oven for 10 minutes, until the oil is smoking hot. That’s the secret to a high rise.",
+   "Pull out the shelf and work fast. Pour in the batter, no more than half full. It should sizzle.",
+   "Bake 20 to 25 minutes, until tall, brown and crisp. Don’t open the door for the first 20, or they fall flat.",
+   "Serve right away with roast beef and gravy."
+  ],
+  "date": "2026-12-29"
+ },
+ "greek-chicken-souvlaki": {
+  "when": "tzatziki",
+  "steps": [
+   "Whisk 1/4 cup olive oil, 1/4 cup lemon juice, the garlic, 1 tbsp oregano, 1 tbsp red wine vinegar, 1 tsp kosher salt and 1/2 tsp pepper.",
+   "Cut the chicken into even 1-inch cubes, toss in the marinade, and chill for 30 minutes to 2 hours. Longer than that and the lemon turns it mushy. If your skewers are wooden, soak them in water now.",
+   "Let the extra marinade drip off and thread on the chicken, 5 or 6 pieces to a skewer, with a little space between.",
+   "Cook on a hot, oiled grill or grill pan over medium-high heat for 8 to 12 minutes in all, turning every few minutes, until charred in spots and 165°F inside.",
+   "Rest them for 3 minutes. Warm the pitas on the grill for 30 seconds a side, just until soft.",
+   "Spread tzatziki over each pita.",
+   "Pile on the chicken, tomatoes, onion and feta.",
+   "Squeeze over some lemon, fold and eat."
+  ],
+  "date": "2026-12-29"
+ },
+ "french-croissants": {
+  "when": "1 egg beaten with 1 tbsp milk",
+  "steps": [
+   "Mix 4 cups flour, 1/4 cup sugar, 2 tsp salt and the yeast. Add 1 1/4 cups milk and 2 tbsp soft butter and stir to a rough dough.",
+   "Knead 4 to 5 minutes, until smooth. Don’t go longer, or it fights you when you roll. Flatten it, wrap, and chill for 1 hour.",
+   "Beat 1 1/4 cups cold butter flat between two sheets of parchment into a 7-inch square. Roll the dough into a 10-inch square, set the butter on it like a diamond, and fold the corners in to seal. The butter should bend without cracking.",
+   "Roll into a long rectangle, about 8 x 24 inches, and fold in thirds like a letter. Wrap and chill for 1 hour. Do this 3 times. If butter shows or it feels soft, stop and chill it.",
+   "Roll the dough 1/4 inch thick on a floured counter. Cut into 12 long triangles, about 4 inches wide at the base.",
+   "Roll each one up from the wide end and set it on a lined sheet with the tip underneath. Cover and let rise for about 2 hours at cool room temperature, under 78°F, or the butter melts out. Start heating the oven to 400°F about 20 minutes before you bake.",
+   "They’re ready when they’re puffy and wobble when you shake the tray. Brush gently with egg wash. Bake 18 to 22 minutes, until deep brown, not just gold.",
+   "Cool on a rack for 15 minutes, so the inside sets. Eat them the same day."
+  ],
+  "date": "2026-12-29"
+ },
+ "mexican-churros": {
+  "when": "frying",
+  "steps": [
+   "Bring 1 cup water, 1/2 cup butter, 1 tbsp sugar and 1/2 tsp salt to a boil.",
+   "Take it off the heat, tip in 1 cup flour, and stir hard. Put it back on medium heat and stir for 2 minutes, until it’s one smooth ball and leaves a film on the pan.",
+   "Cool for 5 minutes, or the eggs scramble. Beat in the eggs, one at a time, then 1 tsp vanilla. It looks split at first, then turns smooth.",
+   "Fit a big star tip in a strong piping bag. Pipe 6-inch strips onto parchment. Use a star and not a round tip. The ridges let steam out, and smooth churros can burst in the oil.",
+   "Pour 3/4 cup hot cream over 4 oz chocolate, wait 1 minute, and stir until smooth. Stir in 1 tbsp butter and 1/2 tsp vanilla.",
+   "Heat 2 inches of oil to 375°F. Fry 4 at a time for 3 to 4 minutes, turning once, until deep golden. Let the oil heat up again between batches.",
+   "Drain on a rack for 1 minute. Mix 1/2 cup sugar with 1 1/2 tsp cinnamon.",
+   "Roll them in the cinnamon sugar while they’re hot, so it sticks. Eat right away with the chocolate."
+  ],
+  "date": "2026-12-29"
+ },
+ "french-creme-brulee": {
+  "when": "vanilla bean",
+  "steps": [
+   "Heat 2 cups cream with the vanilla bean and its seeds until it steams. Don’t boil it. Take it off the heat and leave 15 minutes.",
+   "Heat the oven to 325°F. Set 6 ramekins in a deep roasting pan and boil a kettle of water.",
+   "Whisk 5 egg yolks with 1/2 cup sugar and 1/8 tsp salt, just until smooth. Go gently, because foam leaves bubbles on top.",
+   "Take out the vanilla bean. Pour the warm cream into the yolks in a thin stream, whisking, then strain it into a jug.",
+   "Fill the ramekins. Pour hot water into the pan until it comes halfway up their sides. Do this at the oven, so nothing splashes in.",
+   "Bake 30 to 40 minutes, until the edges are set and the middle wobbles like jelly, about 175°F. They firm up as they cool. Longer and they turn grainy.",
+   "Lift them out of the water and cool 30 minutes. Chill at least 4 hours.",
+   "Right before serving, dab the tops dry and cover each with 2 tsp sugar. Move a torch in circles until it’s amber and bubbling. Wait 2 minutes, then crack it."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-greek-baklava": {
+  "when": "walnuts, finely chopped",
+  "steps": [
+   "Heat the oven to 325°F. Simmer 1 cup sugar, 1/2 cup honey, 3/4 cup water and 2 tbsp lemon juice for 5 minutes, then leave it to cool completely.",
+   "Mix the walnuts with 1 tsp cinnamon. They should be chopped fine, but not to powder.",
+   "Trim the phyllo to fit a 9x13-inch pan and keep it under a damp towel. Butter the pan and lay in 10 sheets, brushing each one with melted butter. A torn sheet is fine. Nobody sees the middle.",
+   "Scatter on 3/4 cup of walnuts and add 5 buttered sheets. Do that 3 more times, then finish with the last of the walnuts.",
+   "Lay on 10 more buttered sheets and brush the top well. Cut all the way through into diamonds with a sharp knife. After baking it shatters.",
+   "Bake 50 to 60 minutes, until deep golden brown all over. Pale baklava goes soggy.",
+   "Pour the cold syrup over the hot baklava slowly, along the cuts. You should hear it sizzle. Cold on hot keeps it crisp. Leave it for at least 4 hours without a cover.",
+   "Sprinkle with pistachios. It keeps for a week on the counter, lightly covered."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-chicken-piccata": {
+  "when": "capers",
+  "steps": [
+   "Cut 4 chicken breasts in half flat, or pound them to 1/4 inch thick. Pat dry and season with 1 tsp salt and 1/2 tsp pepper.",
+   "Coat each piece in flour and shake off the extra. Do it right before cooking, or it goes gummy.",
+   "Heat half the olive oil and half the 2 tbsp butter in a large skillet over medium-high heat, until the butter stops foaming.",
+   "Cook half the chicken for 3 to 4 minutes per side, until golden and 165°F inside, and move to a plate. Do the rest with the other half of the oil and butter.",
+   "Pour in 1/2 cup white wine, scrape up the brown bits, and boil for 1 minute.",
+   "Add 1 cup broth, 3 tbsp capers and half the lemon juice. Simmer 4 to 5 minutes, until about half is left. Taste, and add as much of the rest of the lemon as you like. Lemons vary a lot.",
+   "Turn off the heat and stir in 2 tbsp cold butter until the sauce is shiny. If it boils now, it splits.",
+   "Put the chicken back for a minute to warm. Top with parsley and lemon slices."
+  ],
+  "date": "2026-12-29"
+ },
+ "japanese-chicken-katsudon": {
+  "when": "dashi",
+  "steps": [
+   "Pound 2 chicken breasts to 1/2 inch thick. Season with 1/2 tsp kosher salt and 1/4 tsp pepper.",
+   "Coat them in flour, then the 1 beaten egg, then the panko. Press the crumbs on.",
+   "Heat 1/2 cup oil in a skillet to 340°F. Fry 3 to 4 minutes per side, until deep golden and 165°F inside. Drain on a rack for 5 minutes, then cut into strips.",
+   "In a clean skillet, simmer the onion with 1 1/3 cups dashi, 3 Tbsp soy sauce, 3 Tbsp mirin, 3 Tbsp sake and 1 Tbsp sugar for about 5 minutes, until soft.",
+   "Lay the chicken on the onion, crust side up, so the top stays crisp.",
+   "Beat the other 4 eggs only a little, so you still see streaks of white. Pour them around the chicken, cover, and cook 1 to 2 minutes, until set to your liking. For fully cooked eggs, wait until nothing runs.",
+   "Put the hot rice in 2 bowls and slide the egg and chicken on top, with all the sauce.",
+   "Scatter with green onions and eat right away."
+  ],
+  "date": "2026-12-29"
+ },
+ "lebanese-hummus": {
+  "when": "tahini",
+  "steps": [
+   "In a food processor, whip 1/4 cup tahini with 1/4 cup lemon juice for 1 minute, until pale and thick. Doing this first makes it fluffy.",
+   "Add the garlic, 2 tbsp olive oil, 1/2 tsp cumin and 3/4 tsp kosher salt. Blend 30 seconds.",
+   "Add the drained chickpeas and blend 2 minutes, scraping down the sides once. For the smoothest hummus, simmer them with 1/2 tsp baking soda for 15 minutes first, then rinse.",
+   "With the machine running, add 2 to 3 tbsp ice water, a spoonful at a time, until it’s silky.",
+   "Keep blending 3 to 4 minutes more. It feels too long, but it’s what makes it smooth.",
+   "Taste it. Flat hummus needs more salt first, then lemon.",
+   "Spread it on a plate and make a dip in it with the back of a spoon.",
+   "Fill the dip with olive oil. Top with paprika, a few chickpeas and parsley, and serve with warm pita."
+  ],
   "date": "2026-12-29"
  }
 }
