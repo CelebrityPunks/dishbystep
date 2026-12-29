@@ -52,6 +52,19 @@ function legacy(slug,html){ // reads the pages the Muse agents publish into /rec
   return {slug,about:d.description&&d.description.length>50&&!/step-by-step photos/.test(d.description)?unesc(d.description):'',published:/^\d{4}-\d\d-\d\d/.exec(d.datePublished||'')?.[0]||'',prepTime:isoTxt(d.prepTime),cookTime:isoTxt(d.cookTime),allTime:isoTxt(d.totalTime),title:unesc(d.name),country:({'Türkiye':'Turkey','USA':'United States','UK':'United Kingdom','Korea':'South Korea'})[d.recipeCuisine]||d.recipeCuisine,servings:d.recipeYield||'',groups,ingredients:(d.recipeIngredient||[]).map(amountFirst),
     steps:(d.recipeInstructions||[]).map(s=>({title:'',text:unesc(s.text),file:file(s.image)})),coverFile:file(d.image?.[0]),sources:[]};
 }
+// a recipe that bakes but never says to heat the oven: said in the first step, or in the last long wait before the baking
+const NO_OVEN=new Set(['mexican-chicken-quesadilla','classic-french-toast','classic-brussels-waffles','classic-baked-alaska','margherita-pizza','garlic-butter-lobster-tails']); // a warm holding oven, a torch, a broiler, or already said
+const LONG=/overnight|\b(hours?|hrs?)\b|(?:[3-9]\d|1\d\d)(?:\s*(?:[–-]|to)\s*\d+)?\s*min/i, WAITS=/overnight|chill|refrigerat|freez|rest|ris(e|ing)|proof|soak|marinat|simmer|doubled|stand|leave|cool|dry/i;
+export function ovenFirst(r){
+  if(NO_OVEN.has(r.slug)) return false;
+  const t=r.steps.map(s=>s.text), i=t.findIndex(x=>/\b(bake|roast|oven)\b/i.test(x)&&/\d{3}°F/.test(x)); if(i<0) return false;
+  if(t.some(x=>/(heat|preheat|turn|set|warm)[^.]{0,40}\boven\b|oven (heats|to \d)/i.test(x))) return false;
+  const temp=/\b(?:bake|roast|cook in a|oven)\b[\s\S]*?(\d{3}°F(?: \(\d+°C\))?)/i.exec(t[i])?.[1]; if(!temp) return false;
+  let j=i-1; while(j>=0&&!(LONG.test(t[j])&&WAITS.test(t[j]))) j--;
+  if(j>=0) r.steps[j].text=t[j].replace(/([^.!?])$/,'$1.')+` Start heating the oven to ${temp} about 20 minutes before you bake.`;
+  else r.steps[0].text=`Heat the oven to ${temp}. `+t[0];
+  return true;
+}
 export function load(){
   const seenPath=path.join(root,'content/first-seen.json'); const seen=JSON.parse(fs.readFileSync(seenPath));
   const today=new Date().toISOString().slice(0,10), out=new Map(), warn=[];
@@ -78,7 +91,7 @@ export function load(){
   const {_note:_m,_date:notesDate,...notes}=JSON.parse(fs.readFileSync(path.join(root,'content/notes.json')));
   for(const s of Object.keys(notes)) if(!out.has(s)) warn.push(`notes.json: no recipe called ${s}`);
   const list=[...out.values()].map(r=>{
-    r.notes=notes[r.slug]; if(american(r)) r.revised=[r.revised||'','2026-12-28'].sort().pop();
+    r.notes=notes[r.slug]; if(american(r)) r.revised=[r.revised||'','2026-12-28'].sort().pop(); if(ovenFirst(r)) r.revised='2026-12-29';
     const local=fs.existsSync(path.join(imgDir(r.slug),'00.webp'));
     const base=cfg.museImageBase.replace(/\/$/,'');
     r.shots=[]; r.photo=false;
