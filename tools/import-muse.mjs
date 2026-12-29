@@ -10,9 +10,9 @@ for(const slug of fs.readdirSync(src).sort()){ if(!/^[a-z0-9-]+$/.test(slug)) co
   if(fs.existsSync(path.join(root,'images',slug,'00.webp'))) continue; // studio photos win
   const have=fs.readdirSync(dir), want=[r.coverFile,have.find(f=>/^02-ingredients?\./.test(f))||r.coverFile,...r.steps.map(s=>s.file)], miss=want.filter(f=>!have.includes(f));
   if(miss.length){ notes.push(`${slug}: missing ${miss.join(', ')}`); continue }
-  ok++; const to=path.join(out,slug), stamp=want.map(f=>f+fs.statSync(path.join(dir,f)).size).join('|')+(seams[slug]?'|seam'+seams[slug]:''), sf=path.join(to,'.from'); if(fs.existsSync(sf)&&fs.readFileSync(sf,'utf8')===stamp){same++;continue}
-  fs.rmSync(to,{recursive:true,force:true}); fs.mkdirSync(to,{recursive:true}); want.forEach((f,i)=>jobs.push({src:path.join(dir,f),out:path.join(to,pad(i)),to,cover:!i,seam:i?0:seams[slug]})); jobs.push({stamp,sf}); }
-// Some cover pictures arrive with a plain wall pasted over the top and a hard line under it. content/photo-seams.json says where the line is (share of the height);
+  ok++; const to=path.join(out,slug), stamp=want.map(f=>f+fs.statSync(path.join(dir,f)).size).join('|')+(seams[slug]?'|seam'+JSON.stringify(seams[slug]):''), sf=path.join(to,'.from'); if(fs.existsSync(sf)&&fs.readFileSync(sf,'utf8')===stamp){same++;continue}
+  fs.rmSync(to,{recursive:true,force:true}); fs.mkdirSync(to,{recursive:true}); want.forEach((f,i)=>jobs.push({src:path.join(dir,f),out:path.join(to,pad(i)),to,cover:!i,seam:seams[slug]?.[pad(i)]})); jobs.push({stamp,sf}); }
+// Some pictures arrive with a plain wall pasted over the top and a hard line under it. content/photo-seams.json says where the line is (share of the height);
 // the wall is replaced with a soft mirror of the background just below the line.
 async function healed(f,at){ const {width:w,height:h}=await sharp(f).metadata(), y=Math.round(h*at), b=Math.round(h*.06), photo=await sharp(f).extract({left:0,top:y,width:w,height:h-y}).png().toBuffer();
   const top=await sharp(await sharp(f).extract({left:0,top:y,width:w,height:b}).flip().png().toBuffer()).resize(w,y,{fit:'fill'}).png().toBuffer(), join=await sharp({create:{width:w,height:h,channels:3,background:'#888'}}).composite([{input:top,left:0,top:0},{input:photo,left:0,top:y}]).png().toBuffer();

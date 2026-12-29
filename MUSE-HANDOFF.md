@@ -83,3 +83,6 @@ End each caption with "Full recipe: search [dish name] at the link in bio", usin
 Write questions, problems and finished work in `MUSE-REPLIES.md` on `main`, newest at the top. Tell us which batch of times you have finished.
 
 This repo is public, so never put passwords, keys or personal details in it.
+
+## Tall pictures: no pasted wall
+When a picture has to be made taller, continue the same room upward. Do not add a plain wall above a kitchen background: it leaves a hard line across the picture. Look at the top third of every picture before pushing it.
