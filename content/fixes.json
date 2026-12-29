@@ -367,11 +367,19 @@
   "date": "2026-12-28"
  },
  "crispy-buffalo-chicken-wings": {
-  "when": "crisp and cooked through",
-  "replace": {
-   "crisp and cooked through": "crisp and at least 165°F at the bone"
-  },
-  "date": "2026-12-28"
+  "when": "Frank's RedHot",
+  "steps": [
+   "Separate 2 pounds of wings into flats and drumettes if you need to. Pat them very dry with paper towels. Water is what stops skin from crisping.",
+   "Toss with 2 tablespoons oil, 1 teaspoon kosher salt and 1/2 teaspoon pepper.",
+   "Lay the wings in the air fryer in one layer with gaps between them. Most baskets need two batches. Cook at 400°F for 12 minutes.",
+   "Turn them and cook 13–18 minutes more, until deep golden and crisp. They’re safe at 165°F by the bone, but 185°F or higher is more tender.",
+   "Whisk 2/3 cup hot sauce into 4 tablespoons melted butter while it’s still warm, so it doesn’t separate.",
+   "Stir 1/2 cup sour cream, 1/4 cup mayonnaise, 1/2 cup blue cheese, 1 tablespoon milk, 1 tablespoon lemon juice, 1/2 teaspoon Worcestershire and most of the scallions into a dip.",
+   "Put the hot wings in a big bowl, pour over the sauce and toss until they’re coated. Do it at the last minute, because sauced wings soften fast.",
+   "Cut the carrots and celery into sticks and set them around the dip.",
+   "Pile the wings on a platter, sprinkle with the rest of the scallions and serve right away."
+  ],
+  "date": "2026-12-29"
  },
  "protein-style-burger": {
   "when": "Flip and cook 2 min more.",
@@ -429,9 +437,10 @@
   "when": "coat both sides generously with the dry rub, then rest",
   "replace": {
    "coat both sides generously with the dry rub, then rest": "coat both sides with the dry rub: 1/4 cup brown sugar, 2 tbsp each smoked paprika and coarse pepper, 1 tbsp salt, 2 tsp each garlic and onion powder, and 1 tsp each dry mustard and chili flakes. Rest",
-   "simmer all the sauce ingredients for 10 minutes": "simmer the sauce (ketchup, 1/4 cup brown sugar, vinegar, molasses, Worcestershire and the last, smaller amounts of spices) for 10 minutes"
+   "simmer all the sauce ingredients for 10 minutes": "simmer the sauce (ketchup, 1/4 cup brown sugar, vinegar, molasses, Worcestershire and the last, smaller amounts of spices) for 10 minutes",
+   "bake at 275F for 2 1/2 to 3 hours.": "bake at 275°F for 2 1/2 to 3 hours. They’re ready when a rack bends easily and the meat has pulled back from the bone ends. If they’re still stiff, give them 30 minutes more."
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29"
  },
  "swedish-princess-cake": {
   "when": "3/4 cup sugar for 8 minutes until pale and tripled, then fold in the flour mixture.",
@@ -1216,6 +1225,93 @@
   "replace": {
    "the 5 spices and 3/4 teaspoon salt": "1 teaspoon paprika, 1/2 teaspoon cardamom, 1/2 teaspoon cumin, 1/4 teaspoon cinnamon, 1/4 teaspoon red pepper flakes and 3/4 teaspoon salt"
   },
+  "date": "2026-12-29"
+ },
+ "classic-cheeseburger": {
+  "when": "brioche burger buns",
+  "steps": [
+   "Put 1 1/2 lb cold ground beef in a bowl, drizzle over 1 tbsp Worcestershire and break it into 4 loose piles. Don’t add the salt yet. Salt mixed into the meat makes it firm, like sausage.",
+   "Gently press each pile into a patty about 1/2 inch wider than the bun, since they shrink. Push a thumbprint in the middle so they stay flat. Season both sides with 1 tsp kosher salt, 1/2 tsp pepper and 1 tsp garlic powder right before they go in the pan.",
+   "Get a cast-iron skillet very hot. Cook the patties 3 to 4 minutes without pressing on them, until a brown crust forms. Flip and cook 3 to 4 minutes more, until the middle reads 160°F.",
+   "Lay a slice of cheese on each, cover the pan and turn off the heat. Give it 1 minute to melt.",
+   "Toast the buns cut side down in the beef fat for 1 to 2 minutes, so they don’t go soggy.",
+   "Stir 1/4 cup mayonnaise, 2 tbsp ketchup, 1 tbsp mustard and 1 tbsp diced pickles into a sauce.",
+   "Spread sauce on both halves of the buns. Put the lettuce on the bottom to catch the juice, then the patty, tomato, onion and pickles.",
+   "Put on the lids and eat right away."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-pulled-pork-sandwich": {
+  "when": "coleslaw mix",
+  "steps": [
+   "Mix 2 Tbsp brown sugar, 1 Tbsp smoked paprika, 2 tsp garlic powder, 2 tsp onion powder, 1 Tbsp kosher salt and 1 tsp pepper.",
+   "Cut the pork into 3 or 4 big chunks. You get more crust and it cooks evenly. Rub the spices all over and leave for 15 minutes.",
+   "Heat 1 Tbsp oil in a skillet over medium-high. Sear the pork 3 to 4 minutes per side, until deep brown.",
+   "Put the onion in the slow cooker with 3/4 cup broth and 1/4 cup vinegar, and set the pork on top. Cover and cook on low for about 8 hours, until it reads 195 to 205°F and a fork twists in it easily. Don’t lift the lid to check. Every look costs you 20 minutes.",
+   "Lift out the pork and shred it with two forks. Skim the fat off the juices. Stir about 1/2 cup of the juices into the meat, then 1 cup barbecue sauce.",
+   "Toss the coleslaw mix with 1/4 cup mayonnaise, 1 Tbsp vinegar and 1 tsp sugar just before serving, so it stays crunchy.",
+   "Toast 6 buns and pile them high with pork.",
+   "Top with the slaw and pickles. For a party, keep the pork warm in the slow cooker with a splash of its juices."
+  ],
+  "date": "2026-12-29",
+  "ingredients": {
+   "1 tsp kosher salt": "1 Tbsp kosher salt"
+  }
+ },
+ "classic-loaded-nachos": {
+  "when": "taco seasoning",
+  "steps": [
+   "Heat the oven to 200°C. Heat 1 tbsp olive oil in a skillet over medium-high and brown the beef 6 to 8 minutes, breaking it up small, until there’s no pink left. Drain off the fat, which would soak the chips.",
+   "Stir in 2 tbsp taco seasoning and 60 ml water. Simmer 2 to 3 minutes, until it’s thick with no liquid in the pan.",
+   "Spread half the chips on a sheet pan. Scatter over half the cheese first, then half the beef and beans. Cheese right on the chips keeps them crisp.",
+   "Add the rest of the chips, then the beef and beans, and finish with the rest of the cheese. Two thin layers mean every chip gets some.",
+   "Bake 8 to 10 minutes, until the cheese is melted and bubbling and the edges of the chips are just golden.",
+   "Scatter over the tomatoes, onion and jalapeños. Shake the tomatoes dry first.",
+   "Spoon on the guacamole and sour cream in small dollops and squeeze over some lime.",
+   "Sprinkle with cilantro and eat straight from the pan while the cheese still stretches."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-beef-tacos": {
+  "when": "Roma tomatoes",
+  "steps": [
+   "Heat 1 Tbsp olive oil in a large skillet over medium-high. Cook 1/2 cup diced white onion for 3 minutes, until soft.",
+   "Add 3 minced garlic cloves for 30 seconds.",
+   "Add 1 lb ground beef and leave it alone for 2 minutes so it browns. Then break it up small and cook 5 to 6 minutes more, until there’s no pink left. Drain the fat, but keep about 1 Tbsp for the spices.",
+   "Stir in 1 1/2 tsp chili powder, 1 tsp cumin, 1/2 tsp smoked paprika, 1/2 tsp oregano, 3/4 tsp salt and 1/4 tsp pepper for 30 seconds, until they smell toasty.",
+   "Stir in 2 Tbsp tomato paste, 1/4 cup broth and 1 Tbsp lime juice. Simmer 3 to 5 minutes and stop while it’s still glossy. Dry taco meat has been cooked too long.",
+   "Warm the tortillas in a dry skillet over high heat for 30 seconds per side, until they have a few dark spots. Stack them in a towel so they stay soft and don’t crack.",
+   "Fill the tortillas with beef, then the cheese so it melts, then the lettuce, tomatoes, red onion and cilantro.",
+   "Add sour cream and jalapeño, and serve with lime wedges."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-guacamole": {
+  "when": "Hass avocados",
+  "steps": [
+   "Pick avocados that give a little when you press near the stem. Halve 4, take out the pits and scoop them into a bowl.",
+   "Mash with a fork and stop while there are still chunks.",
+   "Stir in the juice of 1 lime and 1/2 tsp kosher salt. Doing this now seasons the avocado and slows the browning.",
+   "Pat the tomato dry with a paper towel, so the guacamole doesn’t go watery. Fold it in with 1/2 cup red onion.",
+   "Fold in the jalapeño, garlic and 1/4 cup cilantro. For more heat, leave in some of the jalapeño seeds.",
+   "Taste it on a chip, not a spoon, because the chips are salty. Add more lime or salt if it’s flat.",
+   "Press plastic wrap right onto the surface so no air gets in, and leave for 10 minutes for the flavors to mix.",
+   "Serve with tortilla chips and lime wedges."
+  ],
+  "date": "2026-12-29"
+ },
+ "mexican-chicken-quesadilla": {
+  "when": "pico de gallo",
+  "steps": [
+   "Toss the chicken with 2 tbsp olive oil, 1 tsp chili powder, 1 tsp cumin, 1/2 tsp smoked paprika, 1/2 tsp garlic powder, 1/2 tsp fine salt and 1/4 tsp pepper.",
+   "Heat a large skillet over medium-high. Cook the chicken in one layer for 5 to 6 minutes, turning once, until it’s browned and 165°F inside. Take it out and chop it small, so it stays put when you cut.",
+   "Cook the onion, bell pepper and corn in the same skillet for 4 to 5 minutes, until soft and the pan is dry. Wet vegetables make a soggy quesadilla. Wipe out the pan.",
+   "Turn the heat to medium and melt 1/2 tbsp butter. Lay in a tortilla. On one half, put a handful of cheese, a quarter of the chicken and vegetables, then a little more cheese. The cheese on both sides glues it shut.",
+   "Fold it over and press gently. Cook 2 to 3 minutes per side, until deep golden and the cheese has melted. If it’s dark before the cheese melts, turn the heat down.",
+   "Do the same with the rest, using 1/2 tbsp butter each. Keep the finished ones on a rack in a 200°F oven.",
+   "Wait 1 to 2 minutes so the cheese sets, then cut each one into 4.",
+   "Serve with sour cream, guacamole, pico de gallo, cilantro and lime wedges."
+  ],
   "date": "2026-12-29"
  }
 }
