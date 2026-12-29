@@ -2,7 +2,7 @@
 
 **[Open DishByStep](https://dishbystep.com/)**
 
-485 recipes from around the world, with a picture for every step, so you can see what your pan should look like before you start. Amounts are in US cups and Fahrenheit. Every recipe prints on one or two pages. Free, with no sign-up.
+542 recipes from 58 countries. 484 of them have a picture for every step, so you can see what your pan should look like before you start. Amounts are in US cups and Fahrenheit. Every recipe prints on one or two pages. Free, with no sign-up.
 
 ## Start cooking
 - [All recipes](https://dishbystep.com/recipes/)
@@ -11,18 +11,18 @@
 - [Cookbooks](https://dishbystep.com/book/)
 
 ## Pick a dinner
-- [75 dishes you can finish in 35 minutes or less](https://dishbystep.com/guides/dinners-in-35-minutes/)
-- [56 High-Protein Dinners With 30 Grams or More](https://dishbystep.com/guides/high-protein-dinners/): with the grams per serving
-- [28 Dinners Under 500 Calories, Rice and Bread Included](https://dishbystep.com/guides/dinners-under-500-calories/): sides counted
-- [37 Vegetarian Dinners You’d Cook Anyway](https://dishbystep.com/guides/vegetarian-dinners/): checked for hidden stock, fish sauce and gelatin
+- [91 dishes you can finish in 35 minutes or less](https://dishbystep.com/guides/dinners-in-35-minutes/)
+- [74 High-Protein Dinners With 30 Grams or More](https://dishbystep.com/guides/high-protein-dinners/): with the grams per serving
+- [39 Dinners Under 500 Calories, Rice and Bread Included](https://dishbystep.com/guides/dinners-under-500-calories/): sides counted
+- [39 Vegetarian Dinners You’d Cook Anyway](https://dishbystep.com/guides/vegetarian-dinners/): checked for hidden stock, fish sauce and gelatin
 - [A Week of Dinners for Four, With One Shopping List](https://dishbystep.com/guides/weekly-dinner-plan/): five dinners, already added up
 - [What to Make With a Rotisserie Chicken: 13 Dinners](https://dishbystep.com/guides/rotisserie-chicken/): how many cups, what to skip, and when it goes in
-- [47 Freezer Meals, and Exactly When to Freeze Each One](https://dishbystep.com/guides/freezer-meals/): raw or cooked, how long it keeps, and how to cook it later
+- [54 Freezer Meals, and Exactly When to Freeze Each One](https://dishbystep.com/guides/freezer-meals/): raw or cooked, how long it keeps, and how to cook it later
 - [50 Dairy-Free Dinners, Even the Creamy Ones](https://dishbystep.com/guides/dairy-free-dinners/): with what to check on each label
 - [50 Gluten-Free Dinners With Nothing to Replace](https://dishbystep.com/guides/gluten-free-dinners/): with what to check on each label
-- [51 recipes with nine ingredients or fewer](https://dishbystep.com/guides/short-ingredient-lists/)
+- [73 recipes with nine ingredients or fewer](https://dishbystep.com/guides/short-ingredient-lists/)
 - [Slow-cooked dinners to start early](https://dishbystep.com/guides/make-ahead-dinners/)
-- [26 New Year’s Eve Recipes, Step by Step](https://dishbystep.com/holidays/new-years/)
+- [What to cook for New Year’s Eve and New Year’s Day](https://dishbystep.com/holidays/new-years/)
 
 ## Cook what you bought
 Sorted by how much you have, with the time each dinner takes.
@@ -36,6 +36,12 @@ Sorted by how much you have, with the time each dinner takes.
 
 ## Quick answers
 - [How long do I cook it?](https://dishbystep.com/guides/how-long-to-cook/) Eggs, rice, chicken, turkey, salmon, steak and vegetables, with a timer on every row.
+- [Baking pan sizes](https://dishbystep.com/guides/baking-pan-sizes/) The recipe wants a 9x13 and you have an 8x8: pick both pans and see how much to make.
+- [Slow cooker times](https://dishbystep.com/guides/how-long-to-cook/slow-cooker/) Low, high, and when to start if you want to eat at six.
+- [Air fryer times](https://dishbystep.com/guides/how-long-to-cook/air-fryer/)
+- [How much per person?](https://dishbystep.com/guides/how-much-per-person/) Type how many people are coming and see what to buy.
+- [How long does it last?](https://dishbystep.com/guides/how-long-does-it-last/) Fridge and freezer times.
+- [What to do with leftovers](https://dishbystep.com/guides/leftovers/) Ham, turkey, rice, bread, egg whites and more.
 - [What can I use instead?](https://dishbystep.com/guides/substitutes/) Swaps for buttermilk, eggs, heavy cream and 31 more, with amounts that match your recipe.
 - [Can I save it?](https://dishbystep.com/guides/can-i-save-it/) Quick fixes for runny cheesecake, salty soup and other disasters.
 - [What went wrong?](https://dishbystep.com/guides/what-went-wrong/) Why it happened, dish by dish.
