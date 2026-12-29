@@ -1,0 +1,15 @@
+// A week of dinners with one shopping list. The amounts were added up by hand from the recipes; NEED makes the build complain if a recipe changes.
+export const WEEK=[
+ ['Monday','honey-garlic-salmon','Serve it with rice and broccoli. Cook 2 cups of dry rice, which makes about 6 cups. Keep back 2 cups for Thursday, spread them on a plate to cool, and get them into the fridge within 2 hours.'],
+ ['Tuesday','classic-beef-tacos','Use 8 of the 12 tortillas and half the sour cream and cilantro.'],
+ ['Wednesday','classic-chicken-tortilla-soup','The last 4 tortillas become the crisp strips, and the rest of the sour cream goes on top. It serves 6, so two people have lunch.'],
+ ['Thursday','egg-fried-rice','Monday’s cold rice fries better than fresh. Heat it until it steams all the way through.'],
+ ['Friday','classic-penne-arrabbiata','Nothing here is in a hurry, so it still works if you skip a night and cook it next week.']];
+export const NEED={'honey-garlic-salmon':['4 salmon fillets','1/4 cup honey','3 tbsp soy','2 green onions'],'classic-beef-tacos':['1 lb ground beef','8 small corn','1/2 cup sour cream','2 Roma','1 cup shredded cheddar','2 limes'],'classic-chicken-tortilla-soup':['4 cups chicken broth','2 cups shredded cooked chicken','4 corn tortillas','1/2 cup sour cream','1 can (15 oz) black beans'],'egg-fried-rice':['(300 g) cooked','3 large eggs','1 cup frozen peas','2 green onions'],'classic-penne-arrabbiata':['14 oz (400 g) penne','2 cans (14 oz','4 garlic']};
+export const SHOP=[
+ ['Meat and fish',['4 salmon fillets, about 6 oz each','1 lb ground beef (80/20)','1 small rotisserie chicken, or 2 cups cooked chicken']],
+ ['Vegetables and fruit',['2 heads of garlic','1 large yellow onion','1 small white onion','1 small red onion','1 bunch green onions','2 jalapeños','2 Roma tomatoes','1 small head iceberg lettuce','1 bunch cilantro','1 small pack fresh basil','1 avocado','1 lemon','5 limes','1 lb broccoli']],
+ ['Dairy and eggs',['1 tub (8 oz) sour cream','4 oz cheddar','4 oz Monterey Jack','3 oz pecorino or Parmesan','3 eggs','Butter, 1 tablespoon']],
+ ['Shelves and freezer',['12 small corn tortillas','1 lb box penne (you’ll use 14 oz)','2 cups dry long-grain rice','3 cans (14.5 oz) diced tomatoes','1 can (15 oz) black beans','1 small can tomato paste','1 carton (32 oz) chicken broth','1/4 cup beef broth, or use water','Frozen corn, 1 cup','Frozen peas and carrots, 1 cup']],
+ ['Check that you have',['Olive oil and vegetable oil','Honey, 1/4 cup','Soy sauce, 1/4 cup','Toasted sesame oil, 1 teaspoon','Sesame seeds, 1 tablespoon','Chili powder, 2 1/2 teaspoons','Ground cumin, 2 teaspoons','Smoked paprika, oregano, chili flakes','Sugar, salt, black pepper, white pepper']]];
+export const weekOk=(get,warn)=>Object.entries(NEED).every(([s,l])=>{ const r=get(s), miss=r&&l.find(x=>!r.ingredients.some(i=>i.toLowerCase().includes(x.toLowerCase()))); if(!r||miss) warn.push(`weekly plan: ${s} ${r?`no longer says "${miss}", so the shopping list may be wrong`:'is missing'}`); return r&&!miss });
