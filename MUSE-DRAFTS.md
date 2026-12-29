@@ -776,8 +776,8 @@ Have all five up by January 31, because people start looking about two weeks ahe
    → full rolling boil
 2. Turn the heat down so it bubbles gently. Lower the eggs in with a spoon, one at a time, so they don’t crack.
    → lowering an egg on a spoon
-3. Start the timer: 7 minutes for a runny middle, 9 for jammy, 12 for firm all the way through. Keep the water at a gentle boil.
-   → three halved eggs at 7, 9 and 12 minutes
+3. Start the timer: 6 minutes for a runny middle, 7 for jammy, 9 for creamy with a firm edge, and 11 to 12 for firm all the way through. Keep the water at a gentle boil.
+   → four halved eggs at 6, 7, 9 and 12 minutes
 4. While they cook, fill a big bowl with the ice and cold water.
    → bowl of ice water
 5. Move the eggs straight to the ice water for 10 minutes. This stops the cooking, and it stops the gray ring around the yolk.
@@ -915,8 +915,8 @@ Have all five up by January 31, because people start looking about two weeks ahe
 
 ## 24. Honey Mustard Pork Tenderloin
 **Slug** `honey-mustard-pork-tenderloin` · **Country** United States · **Serves** 4 · **Publish by February 9**
-**prepTime** PT10M · **cookTime** PT22M · **totalTime** PT40M (includes 8 minutes of resting)
-**description** Juicy pork tenderloin seared and roasted in one skillet, with a sticky honey mustard glaze. On the table in 40 minutes.
+**prepTime** PT10M · **cookTime** PT28M · **totalTime** PT46M (includes 8 minutes of resting)
+**description** Juicy pork tenderloin seared and roasted in one skillet, with a sticky honey mustard glaze. On the table in 45 minutes.
 
 - 1 pork tenderloin, about 1 1/2 lb (680 g)
 - 1 tsp fine salt
@@ -936,7 +936,7 @@ Have all five up by January 31, because people start looking about two weeks ahe
    → seasoned pork and glaze
 3. Heat 1 tbsp oil in an ovenproof skillet over medium-high. Brown the pork for 2 minutes on each of 3 sides.
    → browned pork in a skillet
-4. Spoon half the glaze over the pork and put the skillet in the oven. Roast 10 to 14 minutes, until the thickest part reads 145°F.
+4. Spoon half the glaze over the pork and put the skillet in the oven. Roast 14 to 20 minutes, until the thickest part reads 145°F. Start checking at 12, because thin ones go fast.
    → glazed pork in the oven
 5. Move the pork to a board and rest it 8 minutes. The pan handle is very hot, so leave an oven mitt on it.
    → pork resting, mitt on the handle
