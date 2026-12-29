@@ -608,5 +608,54 @@
    "until golden and cooked through": "until golden and 165°F (74°C) at the bone"
   },
   "date": "2026-12-28"
+ },
+ "chinese-wonton-soup": {
+  "when": "soy sauce, wine and 1 tsp sesame oil",
+  "replace": {
+   "soy sauce, wine and 1 tsp sesame oil": "1 tbsp soy sauce, the wine, 1 tsp sesame oil, 1/2 tsp salt and 1/4 tsp white pepper"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-beef-burritos": {
+  "when": "1/2 cup tomato sauce and 1/4 cup water, simmer",
+  "replace": {
+   "1/2 cup tomato sauce and 1/4 cup water, simmer": "1/2 cup tomato sauce, 1/4 cup water and 1/2 tsp salt, then simmer"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-huevos-rancheros": {
+  "when": "for 10 minutes until thick.",
+  "replace": {
+   "for 10 minutes until thick.": "for 10 minutes until thick. Mash or blend with 1/2 tsp salt."
+  },
+  "date": "2026-12-29"
+ },
+ "mexican-flan": {
+  "when": "eggs, and vanilla until smooth",
+  "replace": {
+   "eggs, and vanilla until smooth": "eggs, vanilla and 1/4 tsp salt until smooth"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-stuffed-shells": {
+  "when": "and 1/4 cup basil into a creamy filling",
+  "replace": {
+   "and 1/4 cup basil into a creamy filling": "1/4 cup basil, 1/4 tsp salt and 1/4 tsp pepper into a creamy filling"
+  },
+  "date": "2026-12-29"
+ },
+ "risotto-alla-milanese": {
+  "when": "3/4 cup grated Parmigiano-Reggiano.",
+  "replace": {
+   "3/4 cup grated Parmigiano-Reggiano.": "3/4 cup grated Parmigiano-Reggiano. Taste, then add up to 1 tsp salt. Some stocks are already salty."
+  },
+  "date": "2026-12-29"
+ },
+ "taiwanese-popcorn-chicken": {
+  "when": "1 egg white and 1 Tbsp cornstarch, then",
+  "replace": {
+   "1 egg white and 1 Tbsp cornstarch, then": "1/2 tsp each sugar, salt and white pepper, 1 egg white and 1 Tbsp cornstarch, then"
+  },
+  "date": "2026-12-29"
  }
 }
