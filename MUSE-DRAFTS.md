@@ -529,3 +529,465 @@ Have all five up by January 31, because people start looking about two weeks ahe
 - Why is mine pink and foamy? It was blended too long. Leave it an hour and the foam settles.
 - How do I make it hotter? Leave the seeds in the jalapeño, or add a second one.
 - **Leftovers:** 5 days in the fridge. Don’t can or seal this one for the cupboard. Safe canning needs a recipe made for it.
+
+---
+
+# Everyday basics (no deadline, except where one is given)
+
+## 14. Shrimp Étouffée
+**Slug** `shrimp-etouffee` · **Country** United States · **Serves** 4 · **Publish by January 24**
+**prepTime** PT20M · **cookTime** PT45M · **totalTime** PT1H5M
+**description** Tender shrimp in a buttery Louisiana gravy over rice, with a peanut butter colored roux that takes 10 minutes and doesn’t break.
+
+- 6 tbsp (85 g) unsalted butter, divided
+- 1/3 cup (40 g) all-purpose flour
+- 1 onion, finely diced
+- 1 green bell pepper, finely diced
+- 2 celery stalks, finely diced
+- 4 garlic cloves, minced
+- 2 tsp salt-free Cajun seasoning
+- 1 tsp fine salt
+- 2 cups (480 ml) seafood or chicken stock, warm
+- 1/2 cup (120 g) canned diced tomatoes, drained
+- 1 bay leaf
+- 1 1/2 lb (680 g) large shrimp, peeled and deveined
+- 1 tbsp lemon juice
+- 3 green onions, sliced
+- 4 cups cooked white rice, to serve
+
+**Steps**
+1. Chop everything before you turn on the stove, because the roux can’t be left alone. Pat the shrimp dry and keep them in the fridge.
+   → chopped vegetables in bowls, shrimp on a paper towel
+2. Melt 5 tbsp butter in a heavy pot over medium-low. Whisk in 1/3 cup flour and stir for 8 to 10 minutes, until it’s the color of peanut butter. Black specks mean it burnt, so start again.
+   → peanut butter colored roux
+3. Add the onion, bell pepper and celery. Cook 8 minutes, stirring often, until soft. Stir in the garlic, 2 tsp Cajun seasoning and 1 tsp salt for 1 minute.
+   → soft vegetables coated in roux
+4. Pour in the warm stock a little at a time, stirring until smooth before you add more. Cold stock all at once is what makes it lumpy.
+   → smooth gravy forming
+5. Add the tomatoes and bay leaf. Simmer gently for 15 minutes, until the gravy coats a spoon.
+   → thick gravy on the back of a spoon
+6. Stir in the shrimp and simmer 3 to 4 minutes, until they’re white all the way through and curled like a C. A tight O means they’re overcooked.
+   → pink curled shrimp in gravy
+7. Take the pot off the heat. Remove the bay leaf, and stir in the last 1 tbsp butter, the lemon juice and half the green onions.
+   → glossy finished étouffée
+8. Spoon it around a scoop of hot rice and top with the rest of the green onions.
+   → bowl with rice in the middle
+
+**If it goes wrong**
+- Can I use crawfish? Yes. Use 1 lb of cooked, peeled crawfish tails with their juice, and warm them for 3 minutes at the end.
+- Why is mine thin? It needs longer without the lid. Do this before the shrimp go in, not after.
+- **Leftovers:** 2 days in the fridge, without the rice. Warm it gently, because boiling makes the shrimp rubbery.
+
+---
+
+## 15. Baked Chicken Breast
+**Slug** `baked-chicken-breast` · **Country** United States · **Serves** 4 · **Publish by January 20**
+**prepTime** PT10M · **cookTime** PT20M · **totalTime** PT35M (includes 5 minutes of resting)
+**description** Juicy baked chicken breast in 35 minutes at 425°F. Pound it even, and take it out by temperature, not by the clock.
+
+- 4 boneless, skinless chicken breasts, about 8 oz (225 g) each
+- 2 tbsp olive oil
+- 1 tsp fine salt
+- 1 tsp paprika
+- 1 tsp garlic powder
+- 1/2 tsp dried oregano
+- 1/2 tsp black pepper
+- 1 tbsp brown sugar
+
+**Steps**
+1. Heat the oven to 425°F. Line a rimmed baking sheet with parchment.
+   → lined sheet
+2. Lay the chicken under a sheet of plastic wrap and pound the thick end until the whole piece is about 3/4 inch thick. An uneven breast dries out at one end while the other is still raw.
+   → flattened even breast next to a thick one
+3. Pat it very dry and rub with 2 tbsp oil.
+   → oiled chicken on the sheet
+4. Mix the salt, paprika, garlic powder, oregano, pepper and brown sugar. Rub it over both sides. The sugar helps the outside brown before the inside dries.
+   → chicken coated in red spice
+5. Space the pieces apart and bake 16 to 20 minutes. Start checking at 15 minutes with a thermometer in the thickest part. It’s done at 165°F.
+   → thermometer in the thick end reading 165
+6. Rest it 5 minutes on a plate, loosely covered, so the juice stays in when you cut.
+   → resting under foil
+7. Slice across the grain and spoon the pan juices over the top.
+   → juicy slices on a plate
+
+**If it goes wrong**
+- Why is mine always dry? It stayed in too long. Two or three minutes matter here, so trust the thermometer.
+- How long at 350°F? About 25 to 30 minutes for a piece this thick, still to 165°F. It browns less.
+- Can I bake it from frozen? Yes, plan on about half again as long. The spices won’t stick well, so add them after 15 minutes.
+- **Leftovers:** 4 days in the fridge. Slice it cold for salads and sandwiches, or warm it covered with a spoonful of water.
+
+---
+
+## 16. Crispy Baked Chicken Thighs
+**Slug** `baked-chicken-thighs` · **Country** United States · **Serves** 4 · **Publish by January 24**
+**prepTime** PT10M · **cookTime** PT40M · **totalTime** PT55M (includes 5 minutes of resting)
+**description** Bone-in chicken thighs with crackling skin and juicy meat, baked at 425°F with no flipping and one dirty pan.
+
+- 8 bone-in, skin-on chicken thighs, about 3 lb (1.4 kg) total
+- 1 tbsp olive oil
+- 1 1/2 tsp fine salt
+- 1 tsp smoked paprika
+- 1 tsp garlic powder
+- 1/2 tsp onion powder
+- 1/2 tsp dried thyme
+- 1/2 tsp black pepper
+- 1 lemon, cut into wedges
+
+**Steps**
+1. Heat the oven to 425°F. Set a wire rack on a foil-lined rimmed baking sheet, so the fat drips away from the skin.
+   → rack over a foil-lined sheet
+2. Pat the thighs very dry with paper towels, both sides. Wet skin steams and stays soft.
+   → drying the skin
+3. Trim off any skin that hangs far over the edge, then rub the thighs with 1 tbsp oil.
+   → trimmed oiled thighs
+4. Mix the salt, paprika, garlic powder, onion powder, thyme and pepper. Season both sides and a little under the skin.
+   → seasoned thighs
+5. Lay them on the rack, skin side up, with space between. Don’t flip them at any point.
+   → thighs spaced on the rack
+6. Bake 35 to 40 minutes, until the skin is deep golden and the meat reads 175 to 185°F away from the bone. They’re safe at 165°F, but thighs get more tender above that.
+   → crisp golden thighs
+7. Rest 5 minutes without covering them, or the skin goes soft. Serve with lemon wedges.
+   → plate with lemon
+
+**If it goes wrong**
+- Why is the skin rubbery? It went in wet, or the pan was crowded. Put them under the broiler for 1 to 2 minutes and watch them.
+- What about boneless thighs? They take 18 to 22 minutes at 425°F.
+- **Leftovers:** 4 days in the fridge. Crisp them at 400°F for 10 to 12 minutes. The microwave softens the skin.
+
+---
+
+## 17. Crispy Roasted Potatoes
+**Slug** `crispy-roasted-potatoes` · **Country** United States · **Serves** 4 · **Publish by January 26**
+**prepTime** PT15M · **cookTime** PT55M · **totalTime** PT1H10M
+**description** Roasted potatoes with a thick, crunchy crust and fluffy middles. A short boil first is what makes the difference.
+
+- 2 1/2 lb (1.1 kg) Yukon Gold potatoes
+- 1 tbsp plus 1/2 tsp fine salt, divided
+- 1/2 tsp baking soda
+- 1/4 cup (60 ml) olive oil
+- 3 garlic cloves, minced
+- 1 tbsp chopped fresh rosemary
+- 1/4 tsp black pepper
+
+**Steps**
+1. Heat the oven to 450°F. Peel the potatoes and cut them into even 1 1/2-inch chunks.
+   → even chunks on a board
+2. Put them in a big pot with 8 cups water, 1 tbsp salt and the baking soda. Bring to a boil, then simmer 8 to 10 minutes, until a knife goes into the edge easily. The baking soda softens the outside, which is what turns crunchy.
+   → potatoes simmering
+3. Drain, and leave them in the colander for 2 minutes to steam dry.
+   → steaming potatoes in a colander
+4. Put them back in the dry pot with the oil, 1/2 tsp salt and the pepper. Put on the lid and shake hard, until the outsides look rough and pasty, like mashed potato. Those rough edges crisp.
+   → rough, fuzzy-edged potatoes
+5. Spread them on a rimmed baking sheet with space between. Roast 20 minutes without touching them.
+   → spread out on the sheet
+6. Turn them with a thin metal spatula and roast 15 to 20 minutes more, until deep golden all over.
+   → deep golden potatoes
+7. Toss with the garlic and rosemary while they’re hot, and serve right away. Garlic added earlier burns.
+   → bowl with garlic and rosemary
+
+**If it goes wrong**
+- Why are they stuck to the pan? They weren’t ready to turn. Give them 5 more minutes and they let go.
+- Why are they soft? The pan was crowded, so they steamed. Use two sheets.
+- **Leftovers:** 4 days in the fridge. Crisp them at 425°F for 10 minutes.
+
+---
+
+## 18. Baked Salmon
+**Slug** `baked-salmon` · **Country** United States · **Serves** 4 · **Publish by January 28**
+**prepTime** PT5M · **cookTime** PT15M · **totalTime** PT20M
+**description** Tender baked salmon with lemon and garlic butter in 20 minutes at 400°F, and how to tell it’s done before it dries out.
+
+- 4 salmon fillets, about 6 oz (170 g) each, 1 inch thick
+- 2 tbsp (28 g) unsalted butter, melted
+- 2 garlic cloves, finely grated
+- 1 lemon
+- 3/4 tsp fine salt
+- 1/4 tsp black pepper
+- 1 tbsp chopped fresh dill or parsley
+
+**Steps**
+1. Heat the oven to 400°F and line a baking sheet with parchment.
+   → lined sheet
+2. Pat the salmon dry. Run a finger along each fillet and pull out any bones with tweezers.
+   → checking for bones
+3. Stir the butter with the garlic and 1 tbsp lemon juice from half the lemon. Slice the other half.
+   → garlic butter in a small bowl
+4. Lay the fillets skin side down with space between. Season with the salt and pepper and spoon on the butter.
+   → buttered fillets on the sheet
+5. Bake 10 to 14 minutes. Thin tail pieces need 7 to 9, so take them out first.
+   → salmon in the oven
+6. Press the top with a fork. It’s done when it flakes and the thickest part reads 145°F.
+   → flaking salmon
+7. Scatter with dill, add the lemon slices, and serve right away.
+   → plated with lemon
+
+**If it goes wrong**
+- What’s the white stuff? Protein that squeezes out when salmon cooks fast or too long. It’s safe to eat. Wipe it off if you like.
+- Can I bake it from frozen? Yes. Rinse off the ice, pat dry, and bake about 20 minutes. Add the butter halfway.
+- **Leftovers:** 2 days in the fridge. Eat it cold on a salad, because reheating dries it out.
+
+---
+
+## 19. Fluffy Scrambled Eggs
+**Slug** `scrambled-eggs` · **Country** United States · **Serves** 2 · **Publish by January 30**
+**prepTime** PT3M · **cookTime** PT4M · **totalTime** PT7M
+**description** Soft, fluffy scrambled eggs in 7 minutes, with big folds and no puddle of water on the plate.
+
+- 5 large eggs
+- 2 tbsp whole milk
+- 1/4 tsp fine salt
+- 1 tbsp (14 g) unsalted butter
+- 1 tbsp chopped chives
+- Black pepper, to finish
+
+**Steps**
+1. Crack the eggs into a bowl. Add the milk and salt and beat with a fork for 30 seconds, until there are no clear streaks. The streaks turn into white patches.
+   → evenly yellow beaten eggs
+2. Melt the butter in a nonstick skillet over medium-low until it foams. If it browns, the pan is too hot. Let it cool a minute.
+   → foaming butter
+3. Pour in the eggs and leave them for 20 seconds, until the edges just set.
+   → edges setting
+4. Push the eggs from the edge to the middle with a rubber spatula, so the runny part flows into the gap. Do this slowly, all the way around. Slow pushes make big folds.
+   → big soft folds
+5. Keep going for 2 to 3 minutes. When they’re still shiny but nothing runs, take the pan off the heat. They finish cooking on their own.
+   → shiny, just-set eggs
+6. Put them on a plate right away, because the hot pan keeps cooking them. Top with chives and pepper.
+   → plate of eggs with chives
+
+**If it goes wrong**
+- Why are mine watery? They cooked too long. Overdone eggs squeeze out their water. Take them off sooner.
+- Why are mine rubbery or brown? The heat was too high.
+- Can I leave out the milk? Yes. They’ll be a little richer and less soft.
+- **Leftovers:** Best right away. They keep 2 days in the fridge, and work in a breakfast burrito.
+
+---
+
+## 20. Hard-Boiled Eggs
+**Slug** `hard-boiled-eggs` · **Country** United States · **Makes** 6 eggs · **Publish by February 1**
+**prepTime** PT2M · **cookTime** PT12M · **totalTime** PT24M (includes 10 minutes of cooling)
+**description** Hard-boiled eggs that peel cleanly, with the exact minutes for runny, jammy and firm yolks.
+
+- 6 large eggs, cold from the fridge
+- 8 cups water
+- 4 cups ice cubes
+
+**Steps**
+1. Bring the water to a full boil in a medium pot. Starting eggs in hot water is what makes the shell let go.
+   → full rolling boil
+2. Turn the heat down so it bubbles gently. Lower the eggs in with a spoon, one at a time, so they don’t crack.
+   → lowering an egg on a spoon
+3. Start the timer: 7 minutes for a runny middle, 9 for jammy, 12 for firm all the way through. Keep the water at a gentle boil.
+   → three halved eggs at 7, 9 and 12 minutes
+4. While they cook, fill a big bowl with the ice and cold water.
+   → bowl of ice water
+5. Move the eggs straight to the ice water for 10 minutes. This stops the cooking, and it stops the gray ring around the yolk.
+   → eggs in ice water
+6. Tap each egg all over and peel it under a little running water, starting at the wide end where the air pocket is.
+   → clean peeled egg
+
+**If it goes wrong**
+- Why won’t mine peel? They’re very fresh. Eggs about a week old peel best.
+- Why is there a green ring? It cooked too long or cooled too slowly. It’s safe to eat.
+- Are runny yolks safe? Young children, older adults, and anyone pregnant or unwell should have them firm.
+- **Leftovers:** 7 days in the fridge, in the shell or peeled. Don’t leave them out for more than 2 hours.
+
+---
+
+## 21. Crispy Chicken Tenders
+**Slug** `crispy-chicken-tenders` · **Country** United States · **Serves** 4 · **Publish by February 3**
+**prepTime** PT20M · **cookTime** PT20M · **totalTime** PT1H10M (includes 30 minutes in the buttermilk)
+**description** Craggy, crunchy chicken tenders soaked in buttermilk and fried in a skillet, with a honey mustard dip.
+
+- 1 1/2 lb (680 g) chicken tenderloins
+- 1 cup (240 ml) buttermilk
+- 1 large egg
+- 2 tsp fine salt, divided
+- 1 1/2 cups (190 g) all-purpose flour
+- 1/2 cup (60 g) cornstarch
+- 2 tsp paprika
+- 1 tsp garlic powder
+- 1/2 tsp black pepper
+- 1 tsp baking powder
+- 3 cups (720 ml) vegetable oil, for frying
+- 1/3 cup (80 g) mayonnaise
+- 2 tbsp honey
+- 1 tbsp Dijon mustard
+
+**Steps**
+1. Whisk the buttermilk, egg and 1 tsp salt. Add the chicken, cover, and chill 30 minutes or up to a day.
+   → chicken in buttermilk
+2. Mix the flour, cornstarch, paprika, garlic powder, pepper, baking powder and 1 tsp salt in a wide dish. Rub in 3 tbsp of the buttermilk with your fingers until there are small clumps. The clumps become the crunchy bits.
+   → clumpy flour
+3. Lift out a tender, let it drip, and press it hard into the flour on every side. Set it on a rack. Leave them all 10 minutes, so the coating sticks.
+   → coated tenders on a rack
+4. Heat the oil in a deep skillet to 350°F. It should come about 1 inch up the side and no more than halfway.
+   → thermometer in the oil
+5. Fry 4 or 5 at a time for 3 to 4 minutes per side, until deep golden and 165°F inside. Let the oil get back to 350°F before the next batch.
+   → tenders frying
+6. Drain them on a clean rack, not on paper towels, which make the bottoms soggy.
+   → golden tenders on a rack
+7. Stir the mayonnaise, honey and mustard into a dip, and serve hot.
+   → tenders with dip
+
+**If it goes wrong**
+- Why did the coating fall off? It didn’t rest, or it was turned too soon. Leave each side for 3 minutes.
+- Can I bake them? Yes. Spray them well with oil and bake on a rack at 425°F for 18 to 22 minutes. They’re crisp, but not as craggy.
+- **Leftovers:** 3 days in the fridge. Crisp them at 400°F for 8 to 10 minutes.
+
+---
+
+## 22. Chicken Salad
+**Slug** `classic-chicken-salad` · **Country** United States · **Serves** 4 · **Publish by February 5**
+**prepTime** PT15M · **cookTime** PT15M · **totalTime** PT1H (includes 30 minutes of chilling)
+**description** Creamy chicken salad with celery and lemon, made from gently poached chicken so it’s juicy and not stringy.
+
+- 1 1/2 lb (680 g) boneless, skinless chicken breasts
+- 1 1/2 tsp fine salt, divided
+- 1/2 cup (115 g) mayonnaise
+- 1 tbsp lemon juice
+- 1 tsp Dijon mustard
+- 1/4 tsp black pepper
+- 2 celery stalks, finely diced
+- 2 green onions, finely sliced
+- 2 tbsp chopped parsley
+- 8 slices bread or 1 head of lettuce, to serve
+
+**Steps**
+1. Put the chicken in a pot in one layer, cover with cold water by an inch and add 1 tsp salt. Starting cold cooks it evenly.
+   → chicken covered with cold water
+2. Bring it just to a simmer over medium heat, then turn to low. Cook 10 to 14 minutes with only small bubbles, until it reads 165°F. A hard boil makes it tough.
+   → gentle simmer
+3. Lift it out and leave it 10 minutes. Then cut it into 1/2-inch cubes, or shred it.
+   → cubed chicken on a board
+4. Spread it on a plate and chill 20 minutes, until cold. Warm chicken melts the mayonnaise and makes it greasy.
+   → chicken cooling on a plate
+5. Stir the mayonnaise, lemon juice, mustard, pepper and 1/2 tsp salt in a big bowl.
+   → smooth dressing
+6. Fold in the chicken, celery, green onions and parsley. Taste for salt and lemon.
+   → mixed chicken salad
+7. Pile it onto bread or into lettuce cups.
+   → chicken salad sandwich
+
+**If it goes wrong**
+- Can I use rotisserie chicken? Yes, about 4 cups. Skip to step 5 and go easy on the salt.
+- Why is it watery? The chicken was still warm, or the celery was wet. Dry the celery after you wash it.
+- What else goes in? Halved grapes and toasted pecans, or chopped pickles and a little dill.
+- **Leftovers:** 3 to 4 days in the fridge. Don’t freeze it, and don’t leave it out for more than 2 hours.
+
+---
+
+## 23. Creamy Coleslaw
+**Slug** `creamy-coleslaw` · **Country** United States · **Serves** 8 · **Publish by February 7**
+**prepTime** PT15M · **cookTime** PT0M · **totalTime** PT1H45M (includes 1 hour 30 minutes of draining and chilling)
+**description** Creamy, tangy coleslaw that stays crunchy and doesn’t leave a puddle in the bowl, because the cabbage drains first.
+
+- 1 small green cabbage, about 2 lb (900 g)
+- 2 carrots, coarsely grated
+- 1 tbsp granulated sugar
+- 1 tsp fine salt
+- 2/3 cup (150 g) mayonnaise
+- 2 tbsp apple cider vinegar
+- 1 tbsp honey
+- 2 tsp Dijon mustard
+- 1/2 tsp celery seed
+- 1/4 tsp black pepper
+
+**Steps**
+1. Quarter the cabbage, cut out the core, and slice it as thin as you can. A big sharp knife is fine.
+   → thinly sliced cabbage
+2. Toss it with the carrots, sugar and salt in a colander over a bowl. Leave 30 minutes. This pulls out the water that would end up in your dressing.
+   → cabbage draining in a colander
+3. Squeeze it by the handful and pat it dry with a clean towel.
+   → squeezing the cabbage
+4. Whisk the mayonnaise, vinegar, honey, mustard, celery seed and pepper in a big bowl.
+   → dressing in a bowl
+5. Toss the cabbage in the dressing until every strand is coated.
+   → tossed slaw
+6. Chill for 1 hour, so the flavors come together. Stir, taste for salt, and serve cold.
+   → bowl of coleslaw
+
+**If it goes wrong**
+- Can I use a bag of slaw mix? Yes, two 14 oz bags. Salt and drain it the same way.
+- Why is it salty? It wasn’t squeezed enough. Stir in more cabbage or a spoonful of honey.
+- **Leftovers:** 3 days in the fridge. Pour off any liquid and stir.
+
+---
+
+## 24. Honey Mustard Pork Tenderloin
+**Slug** `honey-mustard-pork-tenderloin` · **Country** United States · **Serves** 4 · **Publish by February 9**
+**prepTime** PT10M · **cookTime** PT22M · **totalTime** PT40M (includes 8 minutes of resting)
+**description** Juicy pork tenderloin seared and roasted in one skillet, with a sticky honey mustard glaze. On the table in 40 minutes.
+
+- 1 pork tenderloin, about 1 1/2 lb (680 g)
+- 1 tsp fine salt
+- 1/2 tsp black pepper
+- 1/2 tsp garlic powder
+- 1 tbsp olive oil
+- 3 tbsp honey
+- 2 tbsp Dijon mustard
+- 1 tbsp soy sauce
+- 2 garlic cloves, finely grated
+- 1 tbsp (14 g) unsalted butter
+
+**Steps**
+1. Heat the oven to 400°F. Slide a thin knife under the shiny white strip on the pork and cut it away. It doesn’t soften, and it makes the meat curl.
+   → trimming the silver skin
+2. Pat the pork dry and season it all over with the salt, pepper and garlic powder. Stir the honey, mustard, soy sauce and grated garlic in a bowl.
+   → seasoned pork and glaze
+3. Heat 1 tbsp oil in an ovenproof skillet over medium-high. Brown the pork for 2 minutes on each of 3 sides.
+   → browned pork in a skillet
+4. Spoon half the glaze over the pork and put the skillet in the oven. Roast 10 to 14 minutes, until the thickest part reads 145°F.
+   → glazed pork in the oven
+5. Move the pork to a board and rest it 8 minutes. The pan handle is very hot, so leave an oven mitt on it.
+   → pork resting, mitt on the handle
+6. Put the skillet over medium-low with the rest of the glaze and 2 tbsp water. Bubble for 1 to 2 minutes, then stir in the butter.
+   → bubbling glaze
+7. Slice the pork 1/2 inch thick and pour the glaze over it.
+   → sliced pork, slightly pink, with glaze
+
+**If it goes wrong**
+- Is pink pork safe? Yes, at 145°F after a 3 minute rest. The middle should be a little pink and juicy.
+- Is this the same as pork loin? No. A loin is much wider and takes over an hour. Don’t swap them here.
+- **Leftovers:** 3 to 4 days in the fridge. Warm slices gently in the glaze.
+
+---
+
+## 25. Corned Beef and Cabbage
+**Slug** `corned-beef-and-cabbage` · **Country** United States · **Serves** 6 · **Publish by February 20, for St. Patrick’s Day (March 17)**
+**prepTime** PT15M · **cookTime** PT3H45M · **totalTime** PT4H15M (includes 15 minutes of resting)
+**description** Tender corned beef with cabbage, potatoes and carrots from one pot. The vegetables go in late, so nothing turns to mush.
+
+- 1 corned beef brisket, flat cut, 3 1/2 lb (1.6 kg), with its spice packet
+- 1 onion, quartered
+- 3 garlic cloves, smashed
+- 2 bay leaves
+- 1 1/2 lb (680 g) small red potatoes, halved
+- 4 carrots, cut into 2-inch pieces
+- 1 small green cabbage, about 2 lb (900 g), cut into 8 wedges
+- 2 tbsp (28 g) unsalted butter
+- 2 tbsp chopped parsley
+- 1/4 cup whole-grain mustard, to serve
+
+**Steps**
+1. Rinse the corned beef under cold water. It’s cured in salt, and this keeps it from tasting too strong. Pat it dry.
+   → rinsed brisket
+2. Put it in a big pot, fat side up, with the spice packet, onion, garlic and bay leaves. Cover with cold water by an inch. Don’t add salt.
+   → beef and spices in the pot
+3. Bring to a boil and skim off the foam. Turn down to a low simmer, cover, and cook about 3 hours. Only a few bubbles should break the surface. Boiling makes it tough.
+   → gentle simmer
+4. It’s ready when a fork slides in and twists easily, around 195 to 205°F. If it fights back, give it 20 minutes and try again.
+   → fork twisting in the meat
+5. Lift the beef onto a board, cover it with foil and rest it for at least 15 minutes. The vegetables cook now.
+   → beef resting under foil
+6. Add the potatoes and carrots to the same broth and simmer 15 minutes. Lay the cabbage wedges on top, cover, and cook 12 to 15 minutes more, until everything is just tender.
+   → cabbage wedges on top of the pot
+7. Find which way the lines in the meat run, and slice across them, about 1/4 inch thick. Cut the other way and it’s stringy.
+   → slicing across the grain
+8. Lift out the vegetables and toss them with the butter and parsley. Serve with the beef, a ladle of broth and the mustard.
+   → full platter
+
+**If it goes wrong**
+- Why is mine tough? It needs more time, not less. Keep simmering until a fork twists easily.
+- Can I use a slow cooker? Yes. Cook the beef on low for 8 to 9 hours. Boil the vegetables in some of the broth on the stove at the end.
+- Is this what they eat in Ireland? Not really. It started with Irish families in New York, who bought corned beef instead of bacon.
+- **Leftovers:** 4 days in the fridge. Fry chopped beef and potatoes in butter for hash, or make Reubens.

@@ -7027,5 +7027,181 @@
    }
   ],
   "keep": "5 days in the fridge. Don’t can or seal this one for the cupboard. Safe canning needs a recipe made for it."
+ },
+ "shrimp-etouffee": {
+  "wrong": [
+   {
+    "q": "Can I use crawfish?",
+    "a": "Yes. Use 1 lb of cooked, peeled crawfish tails with their juice, and warm them for 3 minutes at the end."
+   },
+   {
+    "q": "Why is mine thin?",
+    "a": "It needs longer without the lid. Do this before the shrimp go in, not after."
+   }
+  ],
+  "keep": "2 days in the fridge, without the rice. Warm it gently, because boiling makes the shrimp rubbery."
+ },
+ "baked-chicken-breast": {
+  "wrong": [
+   {
+    "q": "Why is mine always dry?",
+    "a": "It stayed in too long. Two or three minutes matter here, so trust the thermometer."
+   },
+   {
+    "q": "How long at 350°F?",
+    "a": "About 25 to 30 minutes for a piece this thick, still to 165°F. It browns less."
+   },
+   {
+    "q": "Can I bake it from frozen?",
+    "a": "Yes, plan on about half again as long. The spices won’t stick well, so add them after 15 minutes."
+   }
+  ],
+  "keep": "4 days in the fridge. Slice it cold for salads and sandwiches, or warm it covered with a spoonful of water."
+ },
+ "baked-chicken-thighs": {
+  "wrong": [
+   {
+    "q": "Why is the skin rubbery?",
+    "a": "It went in wet, or the pan was crowded. Put them under the broiler for 1 to 2 minutes and watch them."
+   },
+   {
+    "q": "What about boneless thighs?",
+    "a": "They take 18 to 22 minutes at 425°F."
+   }
+  ],
+  "keep": "4 days in the fridge. Crisp them at 400°F for 10 to 12 minutes. The microwave softens the skin."
+ },
+ "crispy-roasted-potatoes": {
+  "wrong": [
+   {
+    "q": "Why are they stuck to the pan?",
+    "a": "They weren’t ready to turn. Give them 5 more minutes and they let go."
+   },
+   {
+    "q": "Why are they soft?",
+    "a": "The pan was crowded, so they steamed. Use two sheets."
+   }
+  ],
+  "keep": "4 days in the fridge. Crisp them at 425°F for 10 minutes."
+ },
+ "baked-salmon": {
+  "wrong": [
+   {
+    "q": "What’s the white stuff?",
+    "a": "Protein that squeezes out when salmon cooks fast or too long. It’s safe to eat. Wipe it off if you like."
+   },
+   {
+    "q": "Can I bake it from frozen?",
+    "a": "Yes. Rinse off the ice, pat dry, and bake about 20 minutes. Add the butter halfway."
+   }
+  ],
+  "keep": "2 days in the fridge. Eat it cold on a salad, because reheating dries it out."
+ },
+ "scrambled-eggs": {
+  "wrong": [
+   {
+    "q": "Why are mine watery?",
+    "a": "They cooked too long. Overdone eggs squeeze out their water. Take them off sooner."
+   },
+   {
+    "q": "Why are mine rubbery or brown?",
+    "a": "The heat was too high."
+   },
+   {
+    "q": "Can I leave out the milk?",
+    "a": "Yes. They’ll be a little richer and less soft."
+   }
+  ],
+  "keep": "Best right away. They keep 2 days in the fridge, and work in a breakfast burrito."
+ },
+ "hard-boiled-eggs": {
+  "wrong": [
+   {
+    "q": "Why won’t mine peel?",
+    "a": "They’re very fresh. Eggs about a week old peel best."
+   },
+   {
+    "q": "Why is there a green ring?",
+    "a": "It cooked too long or cooled too slowly. It’s safe to eat."
+   },
+   {
+    "q": "Are runny yolks safe?",
+    "a": "Young children, older adults, and anyone pregnant or unwell should have them firm."
+   }
+  ],
+  "keep": "7 days in the fridge, in the shell or peeled. Don’t leave them out for more than 2 hours."
+ },
+ "crispy-chicken-tenders": {
+  "wrong": [
+   {
+    "q": "Why did the coating fall off?",
+    "a": "It didn’t rest, or it was turned too soon. Leave each side for 3 minutes."
+   },
+   {
+    "q": "Can I bake them?",
+    "a": "Yes. Spray them well with oil and bake on a rack at 425°F for 18 to 22 minutes. They’re crisp, but not as craggy."
+   }
+  ],
+  "keep": "3 days in the fridge. Crisp them at 400°F for 8 to 10 minutes."
+ },
+ "classic-chicken-salad": {
+  "wrong": [
+   {
+    "q": "Can I use rotisserie chicken?",
+    "a": "Yes, about 4 cups. Skip to step 5 and go easy on the salt."
+   },
+   {
+    "q": "Why is it watery?",
+    "a": "The chicken was still warm, or the celery was wet. Dry the celery after you wash it."
+   },
+   {
+    "q": "What else goes in?",
+    "a": "Halved grapes and toasted pecans, or chopped pickles and a little dill."
+   }
+  ],
+  "keep": "3 to 4 days in the fridge. Don’t freeze it, and don’t leave it out for more than 2 hours."
+ },
+ "creamy-coleslaw": {
+  "wrong": [
+   {
+    "q": "Can I use a bag of slaw mix?",
+    "a": "Yes, two 14 oz bags. Salt and drain it the same way."
+   },
+   {
+    "q": "Why is it salty?",
+    "a": "It wasn’t squeezed enough. Stir in more cabbage or a spoonful of honey."
+   }
+  ],
+  "keep": "3 days in the fridge. Pour off any liquid and stir."
+ },
+ "honey-mustard-pork-tenderloin": {
+  "wrong": [
+   {
+    "q": "Is pink pork safe?",
+    "a": "Yes, at 145°F after a 3 minute rest. The middle should be a little pink and juicy."
+   },
+   {
+    "q": "Is this the same as pork loin?",
+    "a": "No. A loin is much wider and takes over an hour. Don’t swap them here."
+   }
+  ],
+  "keep": "3 to 4 days in the fridge. Warm slices gently in the glaze."
+ },
+ "corned-beef-and-cabbage": {
+  "wrong": [
+   {
+    "q": "Why is mine tough?",
+    "a": "It needs more time, not less. Keep simmering until a fork twists easily."
+   },
+   {
+    "q": "Can I use a slow cooker?",
+    "a": "Yes. Cook the beef on low for 8 to 9 hours. Boil the vegetables in some of the broth on the stove at the end."
+   },
+   {
+    "q": "Is this what they eat in Ireland?",
+    "a": "Not really. It started with Irish families in New York, who bought corned beef instead of bacon."
+   }
+  ],
+  "keep": "4 days in the fridge. Fry chopped beef and potatoes in butter for hash, or make Reubens."
  }
 }

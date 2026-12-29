@@ -73,7 +73,7 @@ export const HOLIDAYS=[
    ['new-orleans-beignets','Beignets','1','1','2']],
    after:['One king cake is 12 slices. One batch of beignets is 24.','Cook two batches of jambalaya in two pots. In one deep pot, the rice at the bottom turns to mush before the top is done.']},
   sets:[
-   ['The big pots',[['classic-new-orleans-gumbo','Dark roux, chicken, sausage and okra'],['classic-new-orleans-jambalaya','Everything in one pot, 65 minutes'],['red-beans-and-rice','Creamy beans, the Monday dish'],['shrimp-etouffee','Shrimp in a buttery gravy']]],
+   ['The big pots',[['classic-new-orleans-gumbo','Dark roux, chicken, sausage and okra'],['classic-new-orleans-jambalaya','Everything in one pot, 65 minutes'],['red-beans-and-rice','Creamy beans, the Monday dish'],['shrimp-etouffee','Shrimp in a buttery gravy, 1 hour']]],
    ['Shrimp, two ways',[['classic-shrimp-po-boy','Crisp shrimp, crusty roll'],['classic-shrimp-and-grits','Cheesy grits, bacon, pan sauce']]],
    ['On the side, or on a weeknight',[['classic-honey-butter-cornbread','For the gumbo'],['creamy-cajun-chicken-pasta','Not from New Orleans, but the same spices']]],
    ['Something sweet',[['king-cake','Soft the next day'],['new-orleans-beignets','Makes 24, buried in sugar']]]]},
