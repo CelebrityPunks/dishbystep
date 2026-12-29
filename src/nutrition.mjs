@@ -1,7 +1,7 @@
 // Calories and protein per portion, worked out from the ingredient list. An estimate, and the page says so.
 // A row is [what it matches, kcal per 100 g, protein g per 100 g, grams in a cup, grams in one]. First match wins, so the special case goes above the general one.
 // Meat is raw and as bought: bone-in cuts carry the numbers for what's left after the bone. If a measured ingredient matches nothing, the recipe gets no number.
-const T=[
+const T=[[/gnocchi/,155,3.8,150,0],
  // names that would fool a broader row further down
  [/puff pastry/,550,7,0,245],[/tuna in (?:olive )?oil/,190,27,0,140],[/tuna in water/,115,25,0,140],[/cherries in water/,45,.8,240,400],[/pineapple (?!juice)/,50,.5,165,60],[/pomegranate seeds|arils/,83,1.7,170,0],[/jackfruit/,95,1.7,165,0],[/corn husks|banana leaves|grape leaves|peel of|\bpeel$|dried herbs|mixed herbs|ajwain|belacan|terasi|ras el hanout|baharat|sambar powder|chil[ie]s? \(or|ground chil|ground fennel|\bgim\b|marzipan rose|browning sauce/,0,0,0,0],
  [/live lobster|mud crab|whole crab/,22,4.5,0,600],[/candied (?:orange |lemon )?peel/,310,.3,150,0],[/marrow|neck bones|soup bones|knuckle/,40,3,0,0],[/celery/,16,.7,100,40],[/lasagna noodles/,355,12.5,0,19],[/chicken fat/,880,0,205,0],[/serrano chile|serrano pepper/,32,1.7,90,10],[/serrano/,240,30,0,20],[/(?:egg|spring) roll (?:wrap|pastry)|lumpia wrap/,290,9,0,18],[/fresh (?:wide |flat )*rice noodles/,130,2,170,0],[/shirataki/,10,0,125,200],[/dried .*noodles/,362,11,100,0],[/uncooked .*rice/,362,7,190,0],[/pepitas/,570,28,130,0],[/whole peeled/,20,.9,240,790],[/unsweetened .*coconut/,650,7,80,0],
