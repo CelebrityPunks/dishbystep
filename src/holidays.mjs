@@ -24,7 +24,7 @@ export const HOLIDAYS=[
    ['Quick at suhoor',[['turkish-menemen','Soft eggs with tomato and pepper'],['classic-shakshuka','Eggs poached in tomato sauce']]],
    ['Sweets, now and for Eid',[['palestinian-knafeh','Hot cheese, crisp pastry, syrup'],['turkish-baklava','Pistachio. Needs 4 hours to cool'],['indian-gulab-jamun','Warm, in cardamom syrup'],['indian-falooda','Cold rose milk and ice cream']]]]},
  {slug:'super-bowl',n:'the Super Bowl',title:'Super Bowl Party Food Recipes',h:'What to cook for the Super Bowl',
-  when:{until:'2027-02-14',say:'The next one is Sunday, February 14, 2027. Yes, that’s Valentine’s Day.'},
+  when:{until:'2027-02-14',say:'The next one is Sunday, February 14, 2027. It’s also Valentine’s Day.'},
   p:'Good game food can be eaten with one hand and doesn’t need you in the kitchen at kickoff. Pick one big pot or slow roast, one thing that’s crisp, and one dip. That’s enough. Let somebody else bring the drinks.',
   know:['Don’t leave food out for more than two hours in total.','Keep hot food at 140°F or above. A slow cooker on warm is made for this.','Keep dips with dairy at 40°F or below, in a bowl set over ice.'],
   plan:['The day before: make the chili and bake the brownies.','That morning: start the pulled pork. It takes 8 hours on low.','Just before kickoff: bake the wings, the dip and the nachos.'],
@@ -33,7 +33,19 @@ export const HOLIDAYS=[
    ['Dips and things to dip',[['classic-spinach-artichoke-dip','Hot and bubbly, serves 8'],['classic-guacamole','Make it the same day'],['classic-loaded-nachos','Layered, so no chip is bare'],['german-soft-pretzels','Chewy, with mustard'],['crispy-cheesy-potato-stacks','Baked in a muffin tin']]],
    ['Big batches',[['classic-beef-chili','Even better the next day'],['classic-pulled-pork-sandwich','8 hours in the slow cooker'],['american-bbq-ribs','Low and slow, then glazed'],['classic-honey-butter-cornbread','For the chili']]],
    ['Handheld',[['classic-sloppy-joes','One pan, 35 minutes'],['classic-philly-cheesesteak','Ribeye, onions, provolone'],['mexican-chicken-quesadilla','Cut into wedges to share'],['classic-pepperoni-pizza','Homemade dough, hot oven']]],
-   ['Something sweet',[['classic-fudgy-brownies','Makes 24'],['classic-smores-bars','Makes 16, no campfire']]]]}
+   ['Something sweet',[['classic-fudgy-brownies','Makes 24'],['classic-smores-bars','Makes 16, no campfire']]]]},
+ {slug:'valentines-day',n:'Valentine’s Day',title:'Valentine’s Day Dinner Recipes for Two',h:'What to cook for Valentine’s Day, for two',
+  when:{until:'2027-02-14',say:'In 2027 it’s Sunday, February 14, the same day as the Super Bowl.'},
+  p:'Cook one thing that feels special and keep the rest simple. The best dinner for two is one where you’re both at the table and nobody is stuck at the stove. Pick a main that takes under an hour, and a dessert you made earlier.',
+  know:['Most of these recipes serve four. Tap Half above the ingredients and the amounts change to two. The steps keep the full amounts, so go by the list.','Use a smaller pan when you halve. Cooking times stay about the same, but sauces thicken faster, so watch them.','Half of 3 eggs? Beat one and use half of it, about 2 tablespoons.'],
+  plan:['The day before: make the dessert. Mousse, panna cotta, crème brûlée and lava cakes all wait in the fridge. Move frozen lobster or shrimp to the fridge to thaw overnight.','That afternoon: chop everything and set the table.','An hour before: open the wine and start the main. Take the steaks out of the fridge 30 minutes before they cook.','After you sit down: put the lava cakes in. From the fridge they take about 10 to 12 minutes.'],
+  sets:[
+   ['Steakhouse at home',[['classic-steak-frites','Already made for two'],['garlic-butter-steak-bites','20 minutes, one pan'],['beef-wellington','The showstopper. Wrap it the day before']]],
+   ['From the sea',[['garlic-butter-lobster-tails','One tail each, 25 minutes'],['classic-shrimp-scampi','Half a pound of shrimp feeds two'],['creamy-tuscan-salmon','One pan, 30 minutes'],['classic-lobster-bisque','A starter, or dinner with bread']]],
+   ['Chicken worth dressing up for',[['marry-me-chicken','It’s all in the name'],['classic-chicken-marsala','Mushrooms and sweet wine, 40 minutes']]],
+   ['Pasta and other cozy things',[['spaghetti-carbonara','30 minutes, five ingredients'],['classic-cheese-ravioli','Make them together'],['classic-mushroom-risotto','No meat. Stir and talk'],['swiss-cheese-fondue','One pot, two forks']]],
+   ['Dessert',[['molten-chocolate-lava-cakes','Fill them the day before'],['french-chocolate-souffle','Bake it while you clear the plates'],['french-creme-brulee','Only the sugar is left to do'],['classic-chocolate-mousse','Made ahead, no baking'],['classic-chocolate-fondue','With strawberries'],['classic-chocolate-truffles','Makes 24. Put some in a box']]],
+   ['Breakfast in bed',[['classic-french-crepes','Thin, with whatever you like'],['japanese-souffle-pancakes','Tall and wobbly'],['eggs-benedict','Poach the eggs the night before']]]]}
 ];
 export function holidays(get,day,warn){
   return HOLIDAYS.map(h=>{ const sets=h.sets.map(([t,l])=>[t,l.map(([s,note])=>({r:get(s),note,s})).filter(x=>x.r||void warn.push(`holiday ${h.slug}: no recipe called ${x.s}, left out`))]).filter(x=>x[1].length);
