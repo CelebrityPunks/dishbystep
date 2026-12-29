@@ -2,13 +2,23 @@
 
 **[Open DishByStep](https://dishbystep.com/)**
 
-485 recipes from around the world, with a picture for every step, so you can see what your pan should look like before you start. Amounts are in US cups and Fahrenheit. Free, with no sign-up.
+485 recipes from around the world, with a picture for every step, so you can see what your pan should look like before you start. Amounts are in US cups and Fahrenheit. Every recipe prints on one or two pages. Free, with no sign-up.
 
 ## Start cooking
 - [All recipes](https://dishbystep.com/recipes/)
 - [What can I cook with what I have?](https://dishbystep.com/what-can-i-cook/)
 - [Free mini cookbook](https://dishbystep.com/free/): five fast dinners to read or print
 - [Cookbooks](https://dishbystep.com/book/)
+
+## Pick a dinner
+- [75 dishes you can finish in 35 minutes or less](https://dishbystep.com/guides/dinners-in-35-minutes/)
+- [56 High-Protein Dinners With 30 Grams or More](https://dishbystep.com/guides/high-protein-dinners/): with the grams per serving
+- [28 Dinners Under 500 Calories, Rice and Bread Included](https://dishbystep.com/guides/dinners-under-500-calories/): sides counted
+- [37 Vegetarian Dinners You’d Cook Anyway](https://dishbystep.com/guides/vegetarian-dinners/): checked for hidden stock, fish sauce and gelatin
+- [50 Gluten-Free Dinners With Nothing to Replace](https://dishbystep.com/guides/gluten-free-dinners/): with what to check on each label
+- [51 recipes with nine ingredients or fewer](https://dishbystep.com/guides/short-ingredient-lists/)
+- [Slow-cooked dinners to start early](https://dishbystep.com/guides/make-ahead-dinners/)
+- [26 New Year’s Eve Recipes, Step by Step](https://dishbystep.com/holidays/new-years/)
 
 ## Quick answers
 - [How long do I cook it?](https://dishbystep.com/guides/how-long-to-cook/) Eggs, rice, chicken, turkey, salmon, steak and vegetables, with a timer on every row.
