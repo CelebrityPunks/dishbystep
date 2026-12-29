@@ -6,7 +6,18 @@
    "1.5 fine salt": "1 1/2 tsp fine salt",
    "amount: 500": "500 g all-purpose flour (about 4 cups)",
    "unit: g": null
-  }
+  },
+  "steps": [
+   "Stir 4 cups (500 g) flour, 2 1/4 tsp (7 g) yeast, 1 tsp sugar and 1 1/2 tsp salt, then mix in 1 1/3 cups (325 ml) warm water and 2 tbsp olive oil until a shaggy dough forms.",
+   "Knead 8 to 10 minutes until smooth and elastic, then rise in an oiled bowl for 1 hour until doubled. Start heating the oven to 450°F (230°C) about 20 minutes before you bake.",
+   "Divide the dough into 4 pieces and roll each into a 10-inch (25 cm) circle on a floured surface.",
+   "Spread 2 oz (60 g) ricotta on one half of each circle, then add 1 3/4 oz (50 g) mozzarella, 2 tbsp (12 g) Parmesan, a quarter of the pepperoni, 1/4 tsp oregano and a little of the black pepper.",
+   "Fold the bare half over the filling and crimp the edges firmly to seal, pressing out any air pockets.",
+   "Brush each calzone with olive oil, cut two steam vents, and bake at 450°F (230°C) for 15 to 18 minutes until deeply golden and the filling is at least 145°F (63°C) in the center.",
+   "Let the golden calzones rest 5 minutes so the molten cheese sets before slicing.",
+   "Slice and serve warm with 1 cup of warm marinara sauce for dipping."
+  ],
+  "date": "2026-12-29"
  },
  "classic-pumpkin-pie": {
   "when": "Small white bowl with sugar",
@@ -255,7 +266,18 @@
   "when": "until deep golden and crisp.",
   "replace": {
    "until deep golden and crisp.": "until deep golden and the sausage reads 160°F."
-  }
+  },
+  "steps": [
+   "Boil 4 eggs for 6 minutes, cool in ice water, then peel very carefully.",
+   "Mix 11 oz (300 g) sausage meat with 1 tsp thyme, 1 Tbsp parsley, 1 green onion, salt and plenty of black pepper.",
+   "Divide the sausage meat into 4 portions and flatten each into a round about 5 inches wide.",
+   "Wrap each egg in sausage meat, sealing the edges well with no gaps or air pockets.",
+   "Roll each ball in 1/3 cup plus 1 tbsp (50 g) flour, dip in 1 beaten egg, then coat all over in 1 2/3 cups (100 g) panko breadcrumbs.",
+   "Chill the coated eggs for 30 minutes so the crumb sets and stays crisp.",
+   "Deep-fry in 350°F (175°C) oil for 8 to 10 minutes until deep golden and the sausage reads 160°F.",
+   "Drain on a wire rack, rest 5 minutes, halve and serve warm with mustard and salad leaves."
+  ],
+  "date": "2026-12-29"
  },
  "filipino-lumpia": {
   "when": "24 square lumpia wrappers",
@@ -264,7 +286,17 @@
    " and the seasonings": ", 1 tsp sesame oil, 1/2 tsp salt and 1/2 tsp pepper",
    "turning once, until deep golden.": "turning once, until deep golden. Cut one open to check. The pork should read 160°F."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Combine 1 lb ground pork, 1/2 lb chopped shrimp, the minced vegetables, garlic, 2 tbsp soy sauce, 1 tsp sesame oil, 1/2 tsp salt and 1/2 tsp pepper.",
+   "Spoon 2 tbsp filling near one corner of each wrapper and shape it into a tight log.",
+   "Fold the sides in, roll tight, and brush the far edge with beaten egg to seal.",
+   "Heat 4 cups oil in a deep pan to 350°F over medium-high heat.",
+   "Fry the lumpia in batches for 3 to 4 minutes, turning once, until deep golden. Cut one open to check. The pork should read 160°F.",
+   "Lift out with tongs and drain on a wire rack for 2 minutes.",
+   "Stack the lumpia on a platter with a bowl of dipping sauce: 1/2 cup sweet chili sauce, 2 tbsp rice vinegar and the green onions, stirred together.",
+   "Serve hot and crunchy with extra sauce for dipping."
+  ]
  },
  "korean-cream-cheese-garlic-bread": {
   "when": "4 soft dinner rolls",
@@ -783,7 +815,17 @@
   "date": "2026-12-29",
   "replace": {
    "until charred at the edges.": "until charred at the edges. The patties should read 160°F."
-  }
+  },
+  "steps": [
+   "Mix 1 lb ground pork with the garlic, shallot, 1 Tbsp fish sauce, 1 Tbsp sugar, and 1 tsp pepper, then shape 12 small patties.",
+   "Toss 3/4 lb sliced pork belly with 1 Tbsp fish sauce, 1 Tbsp sugar, 1 Tbsp oil, and 1 tsp five-spice, then marinate 30 minutes.",
+   "Whisk 1/2 cup warm water, 3 Tbsp fish sauce, 2 Tbsp sugar, and 2 Tbsp lime juice with 1 garlic clove and 1 sliced chili.",
+   "Soak 8 oz rice vermicelli in hot water for 8 minutes, then drain and rinse until cool.",
+   "Toss the julienned carrot with 1 Tbsp rice vinegar and 1 tsp sugar and pickle 10 minutes.",
+   "Grill the patties and pork belly over medium-high heat for 3 to 4 minutes per side until charred at the edges. The patties should read 160°F.",
+   "Warm the dipping sauce and add the grilled pork and pickled carrot to the bowl.",
+   "Serve with vermicelli, lettuce leaves, and fresh herbs, and dip everything into the warm sauce."
+  ]
  },
  "egyptian-koshari": {
   "when": "drain and toss with 1 tbsp oil",
@@ -800,7 +842,17 @@
   "replace": {
    "until golden and cooked through": "until golden and 165°F (74°C) at the bone"
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29",
+  "steps": [
+   "Mix 1 tbsp sumac, 1 tbsp cumin, 1/2 tsp cinnamon, 1/2 tsp allspice, 4 minced garlic cloves, lemon juice and 1/4 cup (60 ml) olive oil.",
+   "Rub the spice mix all over 8 bone-in chicken pieces, season with 1 tsp salt and 1/2 tsp black pepper, and rest 30 minutes. Start heating the oven to 400°F (200°C) about 20 minutes before you bake.",
+   "Cook 4 thinly sliced red onions in 1/2 cup (120 ml) olive oil over medium-low heat for 25 minutes until deep golden and soft.",
+   "Stir 2 tbsp sumac and 1 tsp salt into the onions and cook 2 minutes more.",
+   "Roast the chicken skin-side up at 400°F (200°C) for 35 to 40 minutes until golden and 165°F (74°C) at the bone.",
+   "Brush each flatbread with the onion oil and toast 2 minutes per side until crisp at the edges.",
+   "Toast 1/4 cup (40 g) pine nuts in a dry pan for 2 to 3 minutes until golden.",
+   "Layer the flatbreads with the sumac onions and chicken, scatter pine nuts, parsley and 1 tbsp sumac, and serve hot with lemon wedges."
+  ]
  },
  "chinese-wonton-soup": {
   "when": "soy sauce, wine and 1 tsp sesame oil",
@@ -822,7 +874,17 @@
   "replace": {
    "for 10 minutes until thick.": "for 10 minutes until thick. Mash or blend with 1/2 tsp salt."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Simmer 4 chopped Roma tomatoes, 1/2 onion, 1 serrano, and 1 garlic clove in 1 tbsp oil for 10 minutes until thick. Mash or blend with 1/2 tsp salt.",
+   "Warm 1 can refried beans with 1/4 cup water and 1/2 tsp cumin over medium heat for 3 minutes until steaming.",
+   "Fry 8 corn tortillas in 2 tbsp hot oil until crisp at the edges, about 30 seconds per side.",
+   "Fry 8 eggs sunny-side up until the whites set and the yolks stay runny, about 4 minutes. Season with salt and pepper.",
+   "Spread beans on each tortilla and spoon warm salsa over the top.",
+   "Top each tortilla with a fried egg, crumbled queso fresco, and sliced avocado.",
+   "Scatter 1/4 cup cilantro over the top and squeeze lime over each plate.",
+   "Serve right away with warm salsa and extra lime wedges."
+  ]
  },
  "mexican-flan": {
   "when": "eggs, and vanilla until smooth",
@@ -1017,7 +1079,17 @@
   "replace": {
    "until the mussels open.": "until the mussels open. Throw out any that stay shut. Add 1 tsp pepper and salt to taste."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Heat 1/3 cup olive oil in a large pot over medium heat. Soften the onions, leeks, and fennel for 6 minutes until tender.",
+   "Stir in the garlic, chopped tomatoes, thyme, bay leaves, saffron, and orange zest. Cook 5 minutes, stirring.",
+   "Pour in 1 1/2 cups white wine and 6 cups fish stock. Bring to a gentle simmer and cook 20 minutes.",
+   "Add the 1 1/2 lb fish chunks. Simmer gently for 5 minutes, until just opaque.",
+   "Add the mussels and shrimp. Cover and cook 4 minutes, until the mussels open. Throw out any that stay shut. Add 1 tsp pepper and salt to taste.",
+   "Whisk the mayonnaise, garlic, lemon juice, saffron, cayenne, and olive oil into a smooth, golden rouille.",
+   "Slice the baguette and toast until golden and crisp for dunking.",
+   "Ladle the saffron broth over the seafood, dollop with rouille, scatter with parsley, and serve with the toasted baguette."
+  ]
  },
  "greek-spanakopita": {
   "when": "ricotta",
@@ -3463,7 +3535,17 @@
   "replace": {
    "until browned all over, then set aside.": "until browned all over, then set aside. The middle should read 160°F."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Cook 8 pork sausages in 1 tbsp oil in a large frying pan over medium heat for 10-12 minutes until browned all over, then set aside. The middle should read 160°F.",
+   "Fry 8 rashers of back bacon in the same pan for 2-3 minutes per side until crisp at the edges.",
+   "Fry 4 slices of black pudding for 2 minutes per side until crisp outside and hot through.",
+   "Grill 4 halved tomatoes and 8 flat mushrooms for 4-5 minutes until softened and lightly charred. Season with salt and pepper.",
+   "Fry 4 eggs in 1 tbsp butter in a clean pan for 2-3 minutes until the whites set and the yolks stay runny.",
+   "Warm 1 can (14 oz / 400 g) baked beans in a small pan over low heat for 3-4 minutes.",
+   "Toast 4 thick slices of bread and butter them generously.",
+   "Plate the sausages, bacon, eggs, beans, tomatoes, mushrooms, black pudding and toast, then serve hot with brown sauce."
+  ]
  },
  "classic-new-orleans-jambalaya": {
   "when": "rest covered off heat for 5 minutes.",
@@ -3627,7 +3709,7 @@
   "steps": [
    "Dip 4 cups basil in boiling water for 30 seconds, then straight into ice water. This keeps the pesto bright green. Squeeze it very dry, or the pesto goes thin.",
    "Toast 1/3 cup pine nuts in a dry skillet over medium-low heat for 3 to 4 minutes, shaking the pan. Tip them out the moment they’re golden, because they burn fast.",
-   "Put the basil and pine nuts in a food processor or blender and blend with 3 garlic cloves, 1/2 tsp salt and 1/4 tsp pepper with 1/4 cup olive oil. Scrape down the sides once.",
+   "Put the basil and pine nuts in a food processor or blender with 3 garlic cloves, 1/2 tsp salt and 1/4 tsp pepper. Blend with 1/4 cup olive oil. Scrape down the sides once.",
    "With the food processor running, pour in another 1/4 cup oil in a thin stream until smooth. Keep it short, because heat from the blade turns the basil dark.",
    "Stir in 1/2 cup Parmesan by hand. Blended, it can go gummy.",
    "Boil 12 oz spaghetti in salted water until it still has a little bite. Scoop out 1 cup of the water before you drain it.",
@@ -3884,7 +3966,7 @@
    "Leave it alone for 1 minute, then whisk from the middle outward until glossy, with no specks.",
    "Return it to low heat for 2 to 3 minutes, whisking, until it coats the back of a spoon. It thickens more as it cools.",
    "Stir in 1 tsp vanilla. Whip 1/2 cup cold cream with 1 tbsp powdered sugar and 1/2 tsp vanilla to soft peaks.",
-   "Pour into small cups, because it’s rich. Top with the cream and a dusting of cocoa, and serve hot."
+   "Pour into small cups, because it’s rich. Top with the cream and a dusting of cocoa, and serve hot, with croissants or cookies to dip."
   ],
   "date": "2026-12-29"
  },
@@ -4025,6 +4107,48 @@
    "Butter 4 slices of bread right to the edges, which keeps the sauce from soaking in. Spread with 2 tbsp tonkatsu sauce and 1 tbsp mayonnaise.",
    "Lay the cabbage on 2 slices. Set the strips on top, close together as they were before you cut them, then add the other bread. Press down gently with a cutting board for 1 minute, so it holds together.",
    "Cut off the crusts with a sharp serrated knife, wiping it between cuts. Cut each sandwich in half and serve cut side up."
+  ],
+  "date": "2026-12-29"
+ },
+ "peruvian-pollo-a-la-brasa": {
+  "when": "Rub the marinade all over a 4 lb whole chicken, under the sk",
+  "steps": [
+   "Whisk 3 tbsp soy sauce, 2 tbsp vinegar, 2 tbsp oil, 1 tbsp aji panca paste, 4 minced garlic cloves, 1/4 cup dark beer, 1 tsp each of cumin, paprika, oregano and salt, and 1/2 tsp pepper into a dark marinade.",
+   "Rub the marinade all over a 4 lb whole chicken, under the skin too, then chill 4 hours or overnight. Start heating the oven to 425°F about 20 minutes before you bake.",
+   "Roast at 425°F for 60 to 70 minutes until the thigh reads 165°F and the skin is deep golden.",
+   "Rest the chicken 10 minutes, then carve into quarters.",
+   "Blend 1 cup cilantro, 1 jalapeno, 2 garlic cloves, 1/4 cup mayo, 2 tbsp lime juice, 1 tbsp vinegar, and 2 tbsp olive oil into a bright green sauce.",
+   "Toss 2 lb potato fries with 2 tbsp oil and 1 tsp salt, then bake at 425°F for 25 to 30 minutes until crisp.",
+   "Toss 2 sliced tomatoes, 1 sliced red onion, and 4 cups lettuce with lime juice and a pinch of salt.",
+   "Plate the carved chicken with crispy fries, fresh salad, lime wedges, and a generous spoonful of green sauce."
+  ],
+  "date": "2026-12-29"
+ },
+ "lebanese-fried-kibbeh": {
+  "when": "Process the bulgur with 1 lb cold ground meat, grated onion,",
+  "steps": [
+   "Soak 2 cups fine bulgur in cold water for 20 minutes, then drain and squeeze it very dry in a clean towel.",
+   "Process the bulgur with 1 lb cold ground meat, grated onion, allspice, cinnamon, salt and pepper until smooth and paste-like.",
+   "Knead in up to 1/4 cup ice water a spoonful at a time, then chill the shell mixture for 30 minutes.",
+   "Cook the chopped onion in 1 tbsp olive oil for 4 minutes, add 1/2 lb ground meat and brown 6 to 8 minutes to 160°F (71°C).",
+   "Stir in the toasted pine nuts, allspice, cinnamon, salt and pepper, then cool the filling completely.",
+   "With wet hands, shape the shell mixture into 18 balls and hollow each one into a thin cup with your thumb.",
+   "Fill each cup with about 1 tbsp filling, pinch the top closed into a pointed oval, and chill 15 minutes.",
+   "Fry in batches at 350°F (175°C) for 4 to 5 minutes until deep golden and 160°F (71°C) inside, then scatter with mint and parsley and serve with lemon and yogurt."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-bangers-and-mash": {
+  "when": "Brown 8 pork sausages in 1 tbsp oil over medium heat for 10 ",
+  "steps": [
+   "Boil 2 1/4 lb (1 kg) peeled potatoes in salted water for 15 to 20 minutes, until tender.",
+   "Brown 8 pork sausages in 1 tbsp oil over medium heat for 10 to 12 minutes, turning often. The middle should read 160°F.",
+   "Soften 2 sliced onions in the same pan with 1 tsp sugar for 10 minutes, until golden.",
+   "Stir in 1 tbsp all-purpose flour and cook for 1 minute, coating the onions.",
+   "Pour in 1 2/3 cups (400 ml) beef stock and 1 tbsp Worcestershire sauce, stirring well.",
+   "Simmer the gravy for 5 minutes, until glossy and thickened.",
+   "Mash the drained potatoes with 3 1/2 tbsp (50 g) butter and 1/3 cup plus 1 tbsp (100 ml) warm milk until smooth and fluffy. Season with salt and pepper.",
+   "Spoon the mash onto plates, top with the sausages, pour over the gravy and serve with mustard."
   ],
   "date": "2026-12-29"
  }
