@@ -43,3 +43,4 @@
 @media print{.w-foods,.w-more,.w-saved,.w-fridge,.w-deal,.w-clock{display:none!important}}
 
 .asks{display:flex;gap:.5rem;overflow-x:auto;scrollbar-width:none;margin:1rem calc(-1*clamp(1rem,3.3vw,3rem)) 0;padding:.2rem clamp(1rem,3.3vw,3rem)}.asks::-webkit-scrollbar{display:none}.asks a{flex:none;padding:.6rem .95rem;border:2px solid currentColor;border-radius:8px;font-weight:650;text-decoration:none}.asks a:hover{background:var(--ink);color:#fff}
+@media(min-width:900px){.asks{flex-wrap:wrap;overflow:visible}}
