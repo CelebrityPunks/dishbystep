@@ -1385,10 +1385,17 @@
   "date": "2026-12-29"
  },
  "classic-british-christmas-pudding": {
-  "when": " and all the spices together",
-  "replace": {
-   " and all the spices together": ", 1 tsp mixed spice, 1/2 tsp cinnamon, 1/4 tsp nutmeg and a pinch of salt together"
-  },
+  "when": "suet",
+  "steps": [
+   "Soak the dried fruit, dates and peel in 1/2 cup plus 2 tbsp (150 ml) brandy overnight, until plump.",
+   "In a big bowl, stir the flour, breadcrumbs, suet, brown sugar, almonds, 1 tsp mixed spice, 1/2 tsp cinnamon, 1/4 tsp nutmeg and a pinch of salt.",
+   "Beat the 2 eggs. Stir in the grated apple and the orange and lemon zest.",
+   "Stir the eggs and the soaked fruit, brandy and all, into the flour mix. It should drop slowly off the spoon.",
+   "Spoon into a greased 1.2-quart heatproof bowl. Cover with parchment and foil, folded with a pleat in the middle so it can rise, and tie with string.",
+   "Set it on an upside-down saucer in a big pot. Add boiling water halfway up the bowl, cover, and steam for 5 hours. Top it up with boiling water as you go. Don’t let it run dry.",
+   "Cool and wrap in fresh parchment and foil. It keeps for weeks somewhere cool and dark, and gets better. On the day, steam 2 hours more and turn out onto a warm plate.",
+   "To flame it, turn off the lights. Warm 2 tbsp brandy in a small pan, light it with a long match, and pour it over, away from anything that burns. When it goes out, add holly, but don’t eat it. Serve with custard."
+  ],
   "date": "2026-12-29"
  },
  "classic-canadian-poutine": {
@@ -3220,6 +3227,34 @@
    "Whip the cream with 1 tbsp powdered sugar to firm peaks. Beat the cold custard smooth and fold in the cream.",
    "Cut the pastry into 3 equal rectangles with a serrated knife. Spread half the cream on one, add the second, spread the rest, and keep the best piece for the top.",
    "Mix 1 1/3 cups (150 g) powdered sugar with 2 to 3 tbsp water and spread it on top. Pipe on lines of melted chocolate and drag a toothpick across. Chill 30 minutes, then cut with a serrated knife. Serve with the berries the same day."
+  ],
+  "date": "2026-12-29"
+ },
+ "italian-meatballs-marinara": {
+  "when": "16 even meatballs",
+  "steps": [
+   "Stir the breadcrumbs, egg, Parmesan, garlic, parsley, 1 tsp kosher salt and 1/2 tsp pepper together, and leave 5 minutes so the crumbs soften. Mix in 1 lb beef and 1/2 lb pork with your hands, just until it holds. Too much mixing makes them tough.",
+   "With wet hands, roll 16 meatballs, about 1 1/2 inches wide.",
+   "Heat 2 tbsp olive oil in a wide pan over medium-high heat. Brown the meatballs in 2 batches, 2 to 3 minutes per side, and take them out. They finish cooking in the sauce.",
+   "Cook the onion in the same pan for 5 minutes, until soft, then add the 2 garlic cloves for 30 seconds.",
+   "Add 28 oz crushed tomatoes, 1 tsp oregano and 1/2 tsp salt. Scrape up the brown bits and simmer 10 minutes.",
+   "Put the meatballs back, cover, and simmer 15 minutes, until they reach 160°F in the middle.",
+   "Meanwhile, boil 12 oz spaghetti in salted water until it still has a little bite. Save a cup of the water, then drain.",
+   "Toss the spaghetti with some of the sauce and a splash of the water. Top with the meatballs, the rest of the sauce, basil and Parmesan."
+  ],
+  "date": "2026-12-29"
+ },
+ "moroccan-chicken-bastilla": {
+  "when": "phyllo",
+  "steps": [
+   "Simmer the chicken with the onions, 3 tbsp olive oil, ginger, cinnamon, turmeric, saffron water, salt, pepper and 1 1/2 cups water, covered, for 35 to 40 minutes, until it reaches 175°F.",
+   "Lift out the chicken, shred it and throw away the bones. Boil the sauce for 8 to 10 minutes, until thick. Any extra liquid makes the pastry soggy.",
+   "Turn the heat to low. Stir in 6 beaten eggs for 3 to 4 minutes, until you have soft curds. Stir in 2 tbsp butter, the parsley and cilantro, and let it cool.",
+   "Heat the oven to 350°F. Toast the almonds for 8 to 10 minutes, then turn it up to 375°F. Pulse the almonds with 1/3 cup powdered sugar, 1 tsp cinnamon, 2 tbsp melted butter and a pinch of salt, and leave them coarse.",
+   "Butter a 9-inch round pan. Lay in 6 sheets of phyllo, brushing each with butter and letting the edges hang over. Keep the rest under a damp towel, because it dries out in minutes.",
+   "Spread in the eggs, then the chicken, then the almonds.",
+   "Fold the edges in. Lay on 6 more buttered sheets, tuck them down the sides and brush the top. Bake 30 to 35 minutes, until deep golden.",
+   "Rest 10 minutes. Dust with 2 tbsp powdered sugar and 1 tsp cinnamon and serve warm."
   ],
   "date": "2026-12-29"
  }
