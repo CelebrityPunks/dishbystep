@@ -1,6 +1,6 @@
 // The inside of a book. One layout for the PDF, the printed edition and the book you can flip through on the site.
 import {cfg,esc,human} from './lib.mjs'; import {cover,coverCSS} from './books.mjs';
-const makes=r=>{const v=String(r.servings); return /^[\d–\- ]+$/.test(v)||/^\d+ (people|adults)/.test(v)||/^\d+[^a-z]*\(/.test(v)?'Serves '+esc(v):'Makes '+esc(v)};
+const makes=r=>{const v=String(r.servings).replace(/^serves /i,''); return /^[\d–\- ]+$/.test(v)||/^\d+ (people|adults)/.test(v)||/^\d+[^a-z]*\(/.test(v)?'Serves '+esc(v):'Makes '+esc(v)};
 const T=r=>r.known?human(r.total)+(r.open?' + resting':''):'', site=esc(cfg.siteUrl.replace('https://',''));
 export const pagesCSS=`*{box-sizing:border-box}
 .p{width:8.5in;height:11in;position:relative;overflow:hidden;break-after:page;padding:.6in;font:9.6pt/1.4 S,Schibsted;color:#14201b;background:#fff}.p:last-child{break-after:auto}h1,h2,h3{margin:0;letter-spacing:-.005em;line-height:.96}h1,h2{font-family:R,Rakkas;font-weight:400!important}.full{padding:0}.full>img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}.full .t{position:absolute;left:.6in;right:.6in;top:.6in}.full h2{font-size:54pt;max-width:6.4in}.full .m{font-size:13pt;font-weight:600;margin-bottom:.12in}

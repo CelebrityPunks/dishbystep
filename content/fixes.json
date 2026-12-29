@@ -366,7 +366,7 @@
  },
  "classic-opera-cake": {
   "when": "fold in meringue, flour and melted butter",
-  "servings": "8",
+  "servings": "16 slices",
   "steps": [
    "Whisk 6 eggs with 200 g almond flour and 200 g powdered sugar for 5 minutes until pale. Whip 6 egg whites with 40 g sugar to firm peaks. Fold 60 g flour, then the whites, then 40 g melted butter into the eggs.",
    "Spread thinly over 2 lined 13 by 18 inch sheet pans and bake at 425°F for 7 to 9 minutes until just springy. Cool, then cut one large square from each sheet and piece the offcuts together to make a third layer.",
@@ -376,7 +376,8 @@
    "Layer sponge, half the buttercream, sponge, all the ganache, then the pieced sponge on top. Finish with a thin, level coat of the remaining buttercream and chill 1 hour until firm.",
    "Melt 100 g dark chocolate with 1 tbsp oil, cool until barely warm, and pour it over the cold cake in one smooth pass.",
    "Chill 1 hour more, trim the edges with a hot dry knife, and cut into slim slices."
-  ]
+  ],
+  "date": "2026-12-29"
  },
  "chicken-pot-pie": {
   "when": "mise en place size",
@@ -705,7 +706,8 @@
    "Pour it into a warm fondue pot over the lowest flame. No fondue pot? Set the bowl over a pan of hot water, and warm it again when it thickens.",
    "Arrange the fruit, marshmallows, pretzels, cake and crackers around the pot. Something salty makes the chocolate taste better.",
    "Dip, twirl and let the extra drip off. If it gets thick, stir in a spoonful of warm cream."
-  ]
+  ],
+  "servings": "8"
  },
  "french-tarte-tatin": {
   "when": "Roll one puff pastry sheet into",
@@ -1163,7 +1165,8 @@
    "Bake 20 to 25 minutes, only until it bubbles and the top is golden. Longer makes the lobster tough.",
    "Wait 5 minutes, then scatter with chives."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "servings": "6"
  },
  "puerto-rican-mofongo": {
   "when": "6 minced garlic cloves and 1 tsp salt.",
@@ -1928,7 +1931,8 @@
    "Spoon on the guacamole and sour cream in small dollops and squeeze over some lime.",
    "Sprinkle with cilantro and eat straight from the pan while the cheese still stretches."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "servings": "8 as a snack"
  },
  "classic-beef-tacos": {
   "when": "Roma tomatoes",
@@ -2417,7 +2421,8 @@
    "Put one layer on a plate and spread it with frosting. Add the second layer upside down, so the top is flat. Frost the top and sides.",
    "Cut with a hot, dry knife and serve at room temperature. It’s even better the next day."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "servings": "12 slices"
  },
  "classic-carrot-cake": {
   "when": "cream cheese",
@@ -2550,7 +2555,8 @@
    "Toss in the pasta. If it’s too thick, loosen it with a splash of the pasta water. Taste for salt now, then lay the chicken on top with its juices.",
    "Scatter with green onions and serve right away, since the sauce thickens as it sits."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "servings": "6"
  },
  "classic-smores-bars": {
   "when": "mini marshmallows",
@@ -3046,7 +3052,8 @@
    "Beat 1 1/2 cups soft butter for 2 minutes, until pale. Add 5 1/2 cups confectioners’ sugar a cup at a time, then 1/3 cup cream, 3 tsp vanilla and 1/8 tsp salt. Beat 2 minutes more, until fluffy.",
    "Stack the cold layers with frosting between, and cover the outside. Press on more sprinkles and slice."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "servings": "16 slices"
  },
  "classic-strawberry-shortcake": {
   "when": "coarse sugar",
@@ -3733,7 +3740,8 @@
    "Cut the pastry into 3 equal rectangles with a serrated knife. Spread half the cream on one, add the second, spread the rest, and keep the best piece for the top.",
    "Mix 1 1/3 cups (150 g) powdered sugar with 2 to 3 tbsp water and spread it on top. Pipe on lines of melted chocolate and drag a toothpick across. Chill 30 minutes, then cut with a serrated knife. Serve with the berries the same day."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "servings": "8"
  },
  "italian-meatballs-marinara": {
   "when": "16 even meatballs",
@@ -4686,7 +4694,8 @@
    "Melt 8 oz dark chocolate with 1/2 cup cream and 1 Tbsp butter until silky, then stir in 1 tsp vanilla and a pinch of salt.",
    "Slice each puff, fill with a scoop of vanilla ice cream, and spoon the warm chocolate sauce over the top."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "servings": "8"
  },
  "classic-linzer-cookies": {
   "when": "Beat in 2 egg yolks, 1 tsp vanilla, 1/4 tsp almond extract a",
@@ -4952,7 +4961,8 @@
    "Wipe the skillet and turn the heat to low. Pour in the beaten egg, tilt it thin, and cook until set but not brown. Roll it up and slice into thin strips.",
    "Toss it all with the spinach and green onions, using your hands or tongs. Taste for soy sauce and sugar, since it should be a little sweet. Top with the egg and 1 tbsp sesame seeds. Serve warm or at room temperature."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "servings": "4 as a side"
  },
  "korean-kimbap": {
   "when": "leaving 1 inch bare at the top edge",
@@ -5035,5 +5045,15 @@
   "replace": {
    "Scoop 1 tbsp portions of ganache": "Scoop heaped tablespoons of ganache"
   }
+ },
+ "classic-new-york-cheesecake": {
+  "when": "cream cheese",
+  "servings": "12 slices",
+  "date": "2026-12-29"
+ },
+ "black-sesame-ice-cream": {
+  "when": "black sesame",
+  "servings": "6",
+  "date": "2026-12-29"
  }
 }

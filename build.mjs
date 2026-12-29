@@ -13,7 +13,7 @@ const countLine=(n=>n>500?`More than ${Math.floor((n-1)/50)*50} recipes, every s
 const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
 // calories and protein a portion, only where every measured ingredient is known
 const nutri=r=>{ if(r.nu===undefined){ const x=nutritionOf(r); r.nu=x&&!x.miss.length?{kcal:x.kcal,protein:x.protein,per:/slices each/.test(r.servings)?'a slice':/^(?:about |makes )?\d+ (?!serv|plate|bowl|generous|as a|\()[a-z]/i.test(r.servings)?'each':'a serving'}:null } return r.nu };
-const servesTxt=r=>{const s=String(r.servings||'');return !s?'':/^[\d–\- ]+$/.test(s)?`Serves ${s}`:/serving|plate|bowl|portion/i.test(s)?`Serves ${s.match(/\d+(?:[–-]\d+)?/)?.[0]||s}`:`Makes ${(s[0].toLowerCase()+s.slice(1)).replace(/^makes /,'')}`};
+const servesTxt=r=>{const s=String(r.servings||'').replace(/^serves /i,''); return !s?'':/^\d[\d–-]*( as a \w+)?( \(.*\))?$/.test(s)?`Serves ${s}`:/serving|plate|bowl|portion/i.test(s)?`Serves ${s.match(/\d+(?:[–-]\d+)?/)?.[0]||s}`:`Makes ${(s[0].toLowerCase()+s.slice(1)).replace(/^makes /,'')}`};
 const timeTxt=r=>r.total?`${human(r.total)}${r.open?' plus resting':''}`:'';
 
 // ---------- the wall: every dish as one row (also data.json), the sixteen foods, the tips, and today's order
