@@ -616,14 +616,34 @@
   "replace": {
    "then add butter, vanilla, honey and salt.": "then add butter, vanilla, honey, salt and a pinch of cinnamon."
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29",
+  "steps": [
+   "Chop 12 oz dark chocolate finely, so it melts evenly. Put it in a completely dry bowl. A few drops of water can turn chocolate stiff.",
+   "Warm 1 cup cream and 1/2 cup milk in a saucepan until it steams and small bubbles show at the edge. Don’t let it boil.",
+   "Pour the hot cream over the chocolate and leave it alone for 2 minutes.",
+   "Stir slowly from the center outward until it’s silky, then add 1 tbsp butter, 1 tsp vanilla, 1 tbsp honey, 1/4 tsp salt and a pinch of cinnamon.",
+   "Cut the fruit into pieces big enough to stay on a fork, and pat it dry. Chocolate slides off wet fruit. Cut the apple and banana last, so they don’t go brown.",
+   "Pour it into a warm fondue pot over the lowest flame. No fondue pot? Set the bowl over a pan of hot water, and warm it again when it thickens.",
+   "Arrange the fruit, marshmallows, pretzels, cake and crackers around the pot. Something salty makes the chocolate taste better.",
+   "Dip, twirl and let the extra drip off. If it gets thick, stir in a spoonful of warm cream."
+  ]
  },
  "french-tarte-tatin": {
   "when": "Roll one puff pastry sheet into",
   "replace": {
    "Roll one puff pastry sheet into": "On a lightly floured counter, roll one puff pastry sheet into"
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29",
+  "steps": [
+   "Heat the oven to 375°F. Peel, core and halve 6 large firm apples. Use a kind that holds its shape, like Honeycrisp or Braeburn. Soft ones turn to sauce.",
+   "Melt 1/2 cup butter with 3/4 cup sugar in a 10-inch ovenproof skillet over medium heat. Swirl the pan instead of stirring, until it’s deep amber, about the color of a penny.",
+   "Take it off the heat and stir in 1 tsp vanilla and 1/4 tsp salt. Stand back, because it spits.",
+   "Pack the apples in tightly, rounded side down. That side ends up on top. They shrink a lot, so squeeze in as many as you can.",
+   "Cook over medium heat for 12 to 15 minutes, until the apples start to soften and the juice is thick and syrupy. Thin juice now means a soggy crust later.",
+   "Roll the cold puff pastry into a 12-inch round on a lightly floured counter. Lay it over the apples and tuck the edge down inside the pan. Cut a few small slits for the steam.",
+   "Bake 35 to 40 minutes, until the pastry is puffed and deep golden, not just blond.",
+   "Rest 5 minutes, no longer, or the caramel sets and grips the pan. Put a plate on top, hold it tight with oven mitts and flip in one move. Serve warm with crème fraîche."
+  ]
  },
  "classic-gingerbread-house": {
   "when": "Decorate with candies and sprinkles,",
@@ -730,7 +750,17 @@
   "replace": {
    "with ginger, garlic, scallions and spices for 20 minutes.": "with the ginger, smashed garlic, scallions, 2 tbsp soy sauce, 1 tbsp Shaoxing wine, star anise, peppercorns and dried chiles for 20 minutes, then strain."
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29",
+  "steps": [
+   "Simmer 8 cups stock with the ginger, smashed garlic, scallions, 2 tbsp soy sauce, 1 tbsp Shaoxing wine, star anise, peppercorns and chiles for 20 minutes. Strain it, so nobody bites a peppercorn.",
+   "Lay the beef, pork, shrimp and fish balls on separate cold plates. Keep them in the fridge until everyone’s sitting down.",
+   "Cut the tofu, bok choy, cabbage, mushrooms and corn into bite-size pieces. Put them on their own platter, away from the raw meat.",
+   "Whisk 1/3 cup sesame paste with 3 tbsp soy sauce, 2 tbsp black vinegar, 2 tbsp chili oil and the minced garlic. Thin it with a spoonful of hot broth until it pours, then add the herbs.",
+   "Bring the broth to a steady bubble in a pot on a burner at the table. Put the corn in first, because it takes the longest and sweetens the broth.",
+   "Swish the beef and pork for 30 to 60 seconds, until no pink is left, and cook the shrimp for 1 to 2 minutes, until they curl. Wait for the bubbles to come back each time. Use one pair of tongs for raw food, and your own chopsticks to eat.",
+   "Cook the tofu, vegetables, mushrooms and fish balls for 3 to 5 minutes. Fish balls float when they’re hot. Top up with hot stock or water when it gets low.",
+   "Save the noodles for last. Cook them 2 to 3 minutes in the broth, which has been getting better all evening, then ladle it over."
+  ]
  },
  "classic-french-cassoulet": {
   "when": "garlic and bouquet garni in 2 litres",
@@ -1514,7 +1544,18 @@
    "garlic + spices": "garlic, 1 tsp oregano, 1 tsp cumin and 1 1/2 tsp kosher salt",
    "Chop 1 onion, 1 cup cilantro + 3 limes.": "Chop 1 onion and 1 cup cilantro, and cut 3 limes into wedges."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Toast 4 guajillos and 1 ancho in a dry pan for 30 seconds per side, until you can smell them. Burned chiles are bitter, so don’t walk away. Cover with hot water for 15 minutes, until they bend easily.",
+   "Drain the chiles and blend with 3 tbsp achiote, 1/2 cup pineapple juice, 1/4 cup vinegar, 3 garlic cloves, 1 tsp oregano, 1 tsp cumin and 1 1/2 tsp kosher salt, until completely smooth.",
+   "Coat 2 lb thinly sliced pork, getting between the slices. Cover and refrigerate for 4 to 12 hours. Don’t go longer, because the pineapple turns the meat mushy.",
+   "Slice some of the pineapple for charring and dice the rest. Chop 1 onion and 1 cup cilantro, and cut 3 limes into wedges.",
+   "Get a heavy pan hot over medium-high heat. Let the extra marinade drip off, then cook the pork in batches, 3 to 4 minutes per side, until dark at the edges and at least 145°F. A crowded pan steams it. Char the pineapple alongside.",
+   "Rest the pork for 5 minutes, then chop it and the charred pineapple small. For crisp edges, put it back in the hot pan for a minute.",
+   "Warm 12 tortillas in a dry pan for 20 to 30 seconds per side, until soft with a few brown spots. Keep them wrapped in a towel.",
+   "Use two tortillas for each taco, so the juice doesn’t break through. Divide the pork and pineapple between them.",
+   "Top with onion and cilantro, and squeeze over plenty of lime. Eat them while the tortillas are warm."
+  ]
  },
  "thai-massaman-curry": {
   "when": "shrimp paste and spices into",
@@ -3513,7 +3554,17 @@
   "replace": {
    "until deeply browned.": "until deeply browned. For medium-rare, take it out at 130°F. The official safe mark is 145°F."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Pulse the parsley, oregano and garlic in short bursts, or chop them by hand, until fine but not a paste. Stir in 1/3 cup olive oil, 2 tbsp vinegar, 1/2 tsp red pepper flakes, 1/2 tsp kosher salt and 1/4 tsp pepper. Leave it while you cook, because it gets better.",
+   "Pat 1 1/2 lb flank steak very dry, so it browns. Season all over with 1 tsp kosher salt and 1/2 tsp black pepper.",
+   "Heat 1 tbsp olive oil in a heavy skillet over high heat until it just smokes. Sear the steak 4 to 5 minutes per side, until deep brown. For medium-rare, take it out at 130°F. The official safe mark is 145°F.",
+   "Rest it for 5 minutes on a board. Cut it now, and the juice runs out onto the board.",
+   "Look for the lines running along the meat, and slice thinly across them. Along the lines, even a perfect steak is chewy.",
+   "Spoon the chimichurri over the slices, and put the rest on the table.",
+   "Add the lemon wedges and a pinch of flaky salt.",
+   "Serve hot with crusty bread or grilled vegetables."
+  ]
  },
  "creamy-tuscan-salmon": {
   "when": "simmer 2 to 3 minutes until cooked through.",
@@ -4179,6 +4230,118 @@
    "Stir 1 1/2 tbsp cornstarch into 2 tbsp water and add it. Simmer 2 minutes, until thick and glossy. Take it off the heat, fold in the char siu and green onions, and cool completely. A cold filling is stiff, so it’s far easier to wrap.",
    "Punch the dough down and divide it into 12 pieces. Roll each into a 4-inch round, thinner at the edge than in the middle, so the top doesn’t end up a lump of dough.",
    "Spoon filling into each, then pleat and pinch shut. Rest 15 to 20 minutes on squares of parchment, until puffy. Steam 12 minutes with space between them and a towel around the lid. Turn off the heat, wait 2 minutes, then open and serve hot."
+  ],
+  "date": "2026-12-29"
+ },
+ "italian-osso-buco": {
+  "when": "fresh gremolata",
+  "steps": [
+   "Tie kitchen string around each of the 4 veal shanks, so they hold their shape. Season with 2 tsp kosher salt and 1 tsp pepper, then dust lightly with 1/2 cup flour and shake off the extra.",
+   "Heat 3 tbsp olive oil and 2 tbsp butter in a heavy, ovenproof pot over medium-high heat. Sear the shanks 4 minutes per side, until deep golden. Take them out. Start heating the oven to 325°F.",
+   "Turn the heat to medium. Add 2 tbsp butter with the onion, carrots, celery and 4 garlic cloves, and cook 8 minutes, until soft and sweet. Don’t let them brown.",
+   "Pour in 1 cup dry white wine, scrape up the brown bits, and simmer 3 minutes, until it no longer smells sharp.",
+   "Add the tomatoes, 2 cups stock, bay leaves and thyme, and put back the shanks. The liquid should come about halfway up. Cover and cook in the oven for 2 hours, until a fork slides in and the meat pulls from the bone.",
+   "Mix the lemon zest, parsley and 1 small garlic clove. This is gremolata, and its sharpness is what keeps the dish from feeling heavy. Make it at the last minute.",
+   "Lift out the shanks carefully, and take out the bay, thyme and string. Simmer the sauce without a lid for 10 minutes, until it coats a spoon. Put the shanks back to warm.",
+   "Spoon over creamy polenta or risotto with plenty of sauce, and top with gremolata. Give everyone a small spoon for the marrow."
+  ],
+  "date": "2026-12-29"
+ },
+ "crispy-rice-salmon-bites": {
+  "when": "neat rectangles",
+  "steps": [
+   "Mix 2 tbsp rice vinegar, 1 tbsp sugar and 1/2 tsp salt into 2 cups warm sushi rice. It has to be warm, or it won’t stick together.",
+   "Line a small pan with plastic wrap. Press the rice in hard, about 3/4 inch thick, and chill for 2 hours, until firm. Cut into 12 pieces with a wet knife.",
+   "Heat 3 tbsp oil in a nonstick pan over medium-high heat. Fry the rice 3 to 4 minutes per side, until deep golden. Don’t move it early. It lets go of the pan when the crust has formed. Drain on a rack.",
+   "Take 12 oz salmon, frozen for eating raw, straight from the fridge. Dice it and stir with 3 tbsp Japanese mayonnaise, 1 tbsp sriracha, 1 tsp soy sauce and 1 tsp sesame oil. Keep it cold until the rice is ready.",
+   "Let the rice cool for a minute, so it’s warm but not hot. Spoon on the salmon.",
+   "Top each one with a slice of avocado and a thin round of jalapeño.",
+   "Sprinkle with 2 tbsp green onions and 1 tsp sesame seeds.",
+   "Serve right away with soy sauce. The whole point is cold, creamy salmon on hot, crunchy rice."
+  ],
+  "date": "2026-12-29"
+ },
+ "brazilian-pao-de-queijo": {
+  "when": "like fondant",
+  "steps": [
+   "Heat the oven to 400°F. Bring 1 1/4 cups milk, 1/2 cup water, 6 tbsp oil and 2 tsp kosher salt to a full boil, and take it off the heat at once, because it rises fast.",
+   "Pour it over 4 cups tapioca flour and stir hard, until it’s white and sticky, like fondant. It looks wrong at this stage. It isn’t. Let it cool until you can touch it, or the eggs will scramble.",
+   "Beat in 2 eggs, one at a time. The dough slides around, then comes back together. Wait for that before you add the second.",
+   "Work in 1 1/2 cups Parmesan and 1 cup mozzarella, a handful at a time.",
+   "Rest the dough for 10 minutes. It should be soft and sticky, but hold a shape on a spoon.",
+   "Wet or oil your hands and roll it into about 30 balls, the size of golf balls. Set them 1 1/2 inches apart on a lined tray, because they puff.",
+   "Bake 15 to 20 minutes, until puffed, with golden spots. Keep the oven door shut for the first 15, or they sink.",
+   "Eat them warm, when the middle is stretchy. They’re at their best in the first half hour."
+  ],
+  "date": "2026-12-29"
+ },
+ "brazilian-moqueca": {
+  "when": "swirl gently through the stew",
+  "steps": [
+   "Toss 2 lb fish chunks and 1 lb shrimp with the lime juice, 1 tsp salt and 1/2 tsp pepper. Leave for 15 minutes, no longer, because lime starts to firm up the fish.",
+   "Heat 2 tbsp olive oil in a large, wide pot over medium heat. Cook the garlic and chili for 1 minute, until you can smell them.",
+   "Layer in the onion, peppers and tomatoes, then tuck in the fish. Hold back the shrimp, because they cook much faster. The vegetables protect the fish from the hot pan.",
+   "Pour in the coconut milk, cover, and bring it to a gentle simmer over medium heat.",
+   "Simmer 8 to 10 minutes, tuck in the shrimp, and cook 4 to 5 minutes more. The fish should flake at 145°F, and the shrimp should be pink and curled like a C. Shake the pot. Don’t stir, or the fish breaks up.",
+   "Drizzle in 2 tbsp dendê (red palm oil) and swirl the pot. This gives the stew its color and the taste of Bahia.",
+   "Scatter over the cilantro and squeeze in some lime. Taste it now, and add salt if it’s flat.",
+   "Ladle over white rice, with plenty of broth and lime wedges."
+  ],
+  "date": "2026-12-29"
+ },
+ "colombian-cheese-arepas": {
+  "when": "molten core",
+  "steps": [
+   "Pour 2 1/2 cups (590 ml) warm water into a bowl with 1 tsp salt and 2 tbsp melted butter. Rain in 2 cups (300 g) masarepa, stirring, so it doesn’t clump. Rest 10 minutes while it drinks up the water.",
+   "Knead for a minute or two, until smooth like soft clay, then make 8 balls. If the edges crack when you press one, work in warm water a spoonful at a time.",
+   "Press each ball into a disc 1/2 inch thick and about 3 inches wide. Smooth any cracks with a wet finger.",
+   "Put a small mound of mozzarella in the middle of each, fold the dough up around it and pinch it shut. Pat it back into a disc. Any gap lets the cheese out in the pan.",
+   "Heat a skillet over medium heat with a little of the oil. A crumb of dough should sizzle softly.",
+   "Cook 6 to 7 minutes per side, a few at a time, until there’s a deep golden crust that sounds hollow when you tap it. If they brown sooner, turn the heat down, so the middle cooks too.",
+   "Rest them for 2 minutes. The cheese is hot enough to burn you.",
+   "Serve warm with butter or salsa, and pull one open while the cheese still stretches."
+  ],
+  "date": "2026-12-29"
+ },
+ "indian-falooda": {
+  "when": "swell into a clear gel",
+  "steps": [
+   "Stir 2 tbsp basil seeds into 1 cup water and leave for 15 minutes, until each one has a clear jelly coat. Drain off any extra water.",
+   "Boil the vermicelli for 4 to 5 minutes, until soft. Drain and rinse in cold water, then keep it in cold water so it doesn’t clump.",
+   "Stir 2 tbsp sugar into 4 cups cold milk until it dissolves. Chill until it’s very cold, about 30 minutes. Put the glasses in the fridge too.",
+   "Pour 2 tbsp rose syrup into each of 4 tall glasses.",
+   "Spoon in the basil seeds, then a small nest of drained vermicelli. Go gently, so the layers show.",
+   "Pour the milk in slowly over the back of a spoon. Stop 2 inches from the top to leave room for the ice cream.",
+   "Add a scoop of vanilla ice cream to each glass.",
+   "Drizzle with more rose syrup and scatter with pistachios and rose petals. Serve at once with a long spoon and a wide straw, and stir as you go."
+  ],
+  "date": "2026-12-29"
+ },
+ "hawaiian-poke-bowl": {
+  "when": "arrange the poke",
+  "steps": [
+   "Rinse 1 1/2 cups short-grain rice until the water is nearly clear. Simmer it covered with 2 cups water for 15 minutes, then rest 10 minutes with the lid on.",
+   "Fold 2 tbsp rice vinegar, 1 tbsp sugar and 1/2 tsp salt into the warm rice with cutting strokes. Let it cool to just warm, so it doesn’t cook the fish.",
+   "Take 1 1/2 lb tuna, frozen for eating raw, straight from the fridge. Cut it into 3/4-inch cubes with a sharp knife, pulling, not sawing. Put it back in the fridge.",
+   "Whisk 1/4 cup soy sauce, 1 tbsp sesame oil, 1 tbsp rice vinegar, 2 tsp sriracha and 1 tsp Hawaiian sea salt.",
+   "Toss the tuna with the sauce, the sweet onion and most of the green onions. Chill for 15 minutes. Much longer, and the soy starts to cure the fish and make it firm.",
+   "Dice 1 avocado, slice 1 cucumber, julienne 1 carrot and warm 1 cup edamame.",
+   "Divide the rice between 4 bowls. Pile the poke in the middle, with the toppings around it.",
+   "Sprinkle with the sesame seeds, the rest of the green onions and the macadamia nuts. Eat right away, while the fish is cold and the rice is warm."
+  ],
+  "date": "2026-12-29"
+ },
+ "homemade-sushi-rolls": {
+  "when": "bare nori border",
+  "steps": [
+   "Rinse 2 cups short-grain rice until the water is nearly clear. Simmer it covered with 2 1/2 cups water for 15 minutes, then rest 10 minutes with the lid on.",
+   "Warm 1/4 cup rice vinegar with 2 tbsp sugar and 1 tsp salt until they dissolve. Fold it into the hot rice with cutting strokes, so you don’t crush it. Spread it out until it’s body temperature. Hot rice wilts the nori.",
+   "Cut the cold tuna and salmon into strips as thick as a pencil. Julienne the cucumber, slice the avocado and stir the mayonnaise with the sriracha.",
+   "Lay a nori sheet shiny side down on a bamboo mat. With wet fingers, spread about 3/4 cup rice in a thin layer, so you can still just see the nori through it. Leave 1 inch bare at the far edge.",
+   "Lay the tuna, salmon, cucumber, avocado, spicy mayo and sesame seeds in a narrow strip across the near third. Less than you think. Too much, and it won’t close.",
+   "Lift the near edge of the mat over the filling and tuck it in tight, then keep rolling. Wet the bare edge to seal it. Rest the roll seam side down for a minute.",
+   "Cut each roll into 8 pieces with a very sharp knife. Wipe it with a wet cloth between cuts, or the rice drags.",
+   "Serve right away with soy sauce, pickled ginger and wasabi, while the nori is still crisp."
   ],
   "date": "2026-12-29"
  }
