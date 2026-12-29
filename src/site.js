@@ -3,6 +3,15 @@
 const rack=$('[data-shelf]'); if(rack){ const st=$('.stand',rack), solid=$('.solid',st); let on;
   const take=b=>{ if(b===on) return; on?.classList.remove('gone'); on=b; b.classList.add('gone'); st.href=b.href; solid.style.setProperty('--c',b.style.getPropertyValue('--c')); solid.replaceChildren(b.querySelector('template').content.cloneNode(true)); $('b:not(.cvr b)',st).textContent=b.dataset.t; st.lastElementChild.textContent=b.dataset.d; solid.classList.remove('in'); void solid.offsetWidth; solid.classList.add('in'); };
   $$('.bk',rack).forEach((b,i)=>{ b.addEventListener('pointerenter',()=>take(b)); if(!i){on=b;b.classList.add('gone')} }); }
+// timers on the "how long do I cook it" pages
+{let ac,lock;const two=n=>String(n).padStart(2,'0'),tone=()=>{for(let i=0;i<9;i++){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.45;o.frequency.value=880;g.gain.setValueAtTime(.25,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.32)}};
+$$('.tm').forEach(t=>{const name=t.textContent,say=t.getAttribute('aria-label');let iv=0;t.addEventListener('click',()=>{const was=t.className!=='tm';clearInterval(iv);t.className='tm';t.textContent=name;t.setAttribute('aria-label',say);
+  if(was){if(!$('.tm.go')){lock?.release();lock=null}return}
+  ac=ac||new(window.AudioContext||webkitAudioContext)();ac.resume();navigator.wakeLock?.request('screen').then(l=>lock=l).catch(()=>{});
+  const end=Date.now()+t.dataset.tm*6e4;t.className='tm go';t.setAttribute('aria-label','Stop this timer');
+  const k=()=>{const s=Math.max(0,Math.ceil((end-Date.now())/1e3)),h=Math.floor(s/3600);t.textContent=(h?`${h}:${two(Math.floor(s/60)%60)}`:Math.floor(s/60))+`:${two(s%60)}`;
+    if(!s){clearInterval(iv);t.className='tm end';t.textContent='Check it';t.setAttribute('aria-label','Time to check it. Clear this timer');tone();navigator.vibrate?.([300,200,300,200,300])}};
+  iv=setInterval(k,500);k()})})}
 const pre=u=>{const i=new Image;i.src=u;return i};
 // drag-to-cook
 $$('.scrub[data-frames]').forEach(el=>{const F=JSON.parse(el.dataset.frames),img=$('.stage img',el),r=$('input',el),o=$('output',el);let loaded=false,ready,touched=false;
