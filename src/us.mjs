@@ -50,7 +50,7 @@ const FOOD=[[/Maris Piper potatoes/g,'Yukon Gold potatoes'],[/\bswede\b/gi,'ruta
 export const words=(s,food,first)=>{ s=s.replace(/(?:caster sugar \(superfine sugar\))/i,'superfine sugar').replace(/icing sugar \(powdered sugar\)/i,'powdered sugar'); for(const [r,w] of WORDS) s=s.replace(r,typeof w==='function'?w:/\$/.test(w)?w:m=>keep(m,w)); if(food) for(const [r,w] of FOOD) s=s.replace(r,first?w:w.replace(/ \(.*\)/,'')); return s; };
 // some recipes arrive with "0.25 cup", "0 salt (to taste)" or the weight in square brackets at the end of the line
 const DEC={25:'1/4',5:'1/2',75:'3/4',33:'1/3',67:'2/3'};
-export const tidy=s=>s.replace(/ ?\bdegrees ([FC])\b/g,'°$1').replace(/^0 (\w)([^(]*?) \(to taste\)$/,(m,a,b)=>`${a.toUpperCase()}${b}, to taste`)
+export const tidy=s=>s.replace(/ ?\bdegrees ([FC])\b/g,'°$1').replace(/\b(\d{3}) F\b/g,'$1°F').replace(/^0 (\w)([^(]*?) \(to taste\)$/,(m,a,b)=>`${a.toUpperCase()}${b}, to taste`)
   .replace(/(?<![\d.\/])(\d+)\.(25|50?|75|33|67)(?=(?:-| )(?:cups?|tsp|tbsp|teaspoons?|tablespoons?|lbs?|pounds?|inch|inches|quarts?|hours?|to \d+ hours)\b)/gi,(m,w,d)=>`${+w?w+' ':''}${DEC[d==='50'?5:d]}`)
   .replace(/^([\d ./]+ (?:cups?|tsp|tbsp|lbs?)) (.*?) \[(about )?(\d[\d.]*) ?(g|kg|ml|L)\]$/,(m,q,n,ab,x,u)=>`${q} (${ab||''}${x} ${u==='L'?'liters':u}) ${n}`)
   .replace(/\[(\d[^\]]*)\]/g,'($1)').replace(/\((\d+)(g|kg|ml)\)/g,'($1 $2)');
