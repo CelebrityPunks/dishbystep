@@ -47,7 +47,9 @@ ${ld.map(x=>`<script type="application/ld+json">${JSON.stringify(x).replace(/</g
   const dir=path.join(dist,url); fs.mkdirSync(dir,{recursive:true}); fs.writeFileSync(path.join(dir,'index.html'),html); pages.push({url,noindex,html});
 }
 // search titles: as much as fits before Google cuts them off, the dish always first
-const recipeTitle=t=>[' Recipe, Step by Step | DishByStep',' Recipe | DishByStep',' Recipe',''].map(s=>t+s).find(x=>x.length<=60)||t;
+// what the search result says: the dish as people type it, then the time when it's short enough to be good news, then what we have that others don't
+const recipeTitle=r=>{ const t=r.title.replace(/^(?:(?:Easy|Hearty|Authentic|Classic) )+/,''), n=r.steps.length, time=r.total&&!r.open&&r.total<=90?human(r.total).replace(/ min/,' Min').replace(/ hr/,' Hr'):'', pic=r.photo==='local'?`${n} Steps in Pictures`:'';
+  return [time&&pic?` Recipe: ${time}, ${pic}`:'',time&&pic?` Recipe: ${time}, With Pictures`:'',pic?` Recipe, ${pic}`:'',time?` Recipe: Ready in ${time}`:'',' Recipe With Pictures',' Recipe',''].filter((s,i)=>s||i===6).filter(s=>pic||!/Pictures/.test(s)).map(s=>t+s).find(x=>x.length<=62)||t };
 const listLD=slugs=>({'@context':'https://schema.org','@type':'ItemList',itemListElement:slugs.map((s,i)=>({'@type':'ListItem',position:i+1,url:`${S}/recipes/${s}/`}))}), crumbLD=trail=>({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:trail.map(([name,u],i)=>({'@type':'ListItem',position:i+1,name,item:`${S}/${u}`}))});
 const USE=cookWith(list), inUse=new Map(list.map(r=>[r.slug,USE.filter(k=>k.rs.includes(r))]));
 for(const r of list){ const i=inUse.get(r.slug).map(k=>({'ground-beef':'b','chicken-breast':'c','chicken-thighs':'t','ground-pork':'p','pork-shoulder':'o','canned-tomatoes':'n','coconut-milk':'k','leftover-rice':'r'})[k.slug]||'').join(''); if(i) rowOf.get(r.slug).i=i } // what search can find by the packet you have
@@ -96,7 +98,7 @@ for(const r of list){
   const crumbs=crumbLD([['Recipes','recipes/'],[food.k,`food/${food.slug}/`],[r.title,url]]);
   const rt=new Set(tagsOf(r)), rel=ph.filter(x=>x!==r).map(x=>[x,(x.country===r.country?3:0)+tagsOf(x).filter(t=>rt.has(t)).length/2]).sort((a,b)=>b[1]-a[1]).slice(0,8).map(x=>x[0]);
   const pin=`https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(`${S}/${url}`)}&media=${encodeURIComponent(`${S}/images/${r.slug}/pin.jpg`)}&description=${encodeURIComponent(r.title+' recipe, step by step')}`;
-  page(url,{title:recipeTitle(r.title),desc:about.length>158?about.slice(0,157).replace(/\s+\S*$/,'')+'…':about,image:r.photo==='local'?`${S}/images/${r.slug}/pin.jpg`:r.cover,ld:[ld,crumbs],noindex,cls:'recipe',type:'article',script:r.photo==='local'?'recipe.js':'',style:WALLS[r.slug]?`--wall:${WALLS[r.slug].bg};--on:${WALLS[r.slug].ink}`:['--wall:#24503f;--on:#fff7e6','--wall:#274b78;--on:#fff7e6','--wall:#7a2f2a;--on:#fff7e6','--wall:#6b440a;--on:#fff7e6'][r.slug.length%4],body:b=>{
+  page(url,{title:recipeTitle(r),desc:about.length>158?about.slice(0,157).replace(/\s+\S*$/,'')+'…':about,image:r.photo==='local'?`${S}/images/${r.slug}/pin.jpg`:r.cover,ld:[ld,crumbs],noindex,cls:'recipe',type:'article',script:r.photo==='local'?'recipe.js':'',style:WALLS[r.slug]?`--wall:${WALLS[r.slug].bg};--on:${WALLS[r.slug].ink}`:['--wall:#24503f;--on:#fff7e6','--wall:#274b78;--on:#fff7e6','--wall:#7a2f2a;--on:#fff7e6','--wall:#6b440a;--on:#fff7e6'][r.slug.length%4],body:b=>{
 const local=r.photo==='local', say=TABLE.find(t=>t.slug===r.slug)||TABLE.find(t=>get(t.slug)?.country===r.country), n=r.steps.length;
 const K=local?{f:['00','01',...r.steps.map(s=>s.n),'00'].map(x=>`${b}images/${r.slug}/${x}.webp`),wall:WALLS[r.slug].w,box:WALLS[r.slug].b,steam:/salad|ice cream|tiramisu|cheesecake|cookies|brownies|pie\b|tabbouli|banh mi|sandwich|burger/i.test(r.title)?0:.9,...(say?{say:say.say,font:say.font,rtl:say.lang==='ar'}:{})}:null;
 return `
