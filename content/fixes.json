@@ -136,10 +136,18 @@
   }
  },
  "air-fryer-pumpkin-spice-donuts": {
-  "when": " Save this cozy fall bake.",
-  "replace": {
-   " Save this cozy fall bake.": ""
-  }
+  "when": "pumpkin pie spice",
+  "steps": [
+   "Whisk 1 3/4 cups flour, 2 tsp baking powder, 1/2 tsp baking soda, 1 tsp pumpkin pie spice, 1/2 tsp cinnamon and 1/2 tsp salt.",
+   "In another bowl, whisk 1/2 cup pumpkin puree, 3/4 cup sugar, 1/3 cup oil, 2 eggs, 1/4 cup milk and 1 tsp vanilla until smooth. Use plain pumpkin, not pie filling.",
+   "Fold the wet mix into the dry. Stop when you see no more flour, or the donuts turn tough.",
+   "Grease a silicone or metal donut pan that fits your air fryer. Fill each ring two-thirds full. A zip bag with the corner cut off makes it easy.",
+   "Heat the air fryer to 350°F for 3 minutes. Cook one pan at a time for 9 to 10 minutes, until the tops spring back. Air fryers differ, so look at 8 minutes.",
+   "Cool in the pan for 3 minutes, then turn out. Do the rest of the batter the same way.",
+   "Mix 1/2 cup sugar with 2 tsp cinnamon. Brush the warm donuts with melted butter and roll them in it.",
+   "Eat them warm, the same day."
+  ],
+  "date": "2026-12-29"
  },
  "brazilian-brigadeiros": {
   "when": " Cut one open to show the glossy fudgy center.",
@@ -385,11 +393,18 @@
   "date": "2026-12-29"
  },
  "protein-style-burger": {
-  "when": "Flip and cook 2 min more.",
-  "replace": {
-   "Flip and cook 2 min more.": "Flip and cook 2 min more, to 160°F in the center."
-  },
-  "date": "2026-12-28"
+  "when": "iceberg lettuce",
+  "steps": [
+   "Stir 2 tbsp Greek yogurt, 1 tbsp ketchup, 1 tsp mustard and 1 tsp pickle brine.",
+   "Pull off 4 big iceberg leaves in one piece each. Cut out the core first and they come away easily. Wash them and dry them really well, or the burger slides out.",
+   "Cut 2 thick slices of tomato and 3 thin rings of onion. Pat the tomato and pickles dry.",
+   "Split 8 oz beef in two and press into patties wider than you want, because they shrink. Season with 1/2 tsp kosher salt and 1/4 tsp pepper just before cooking.",
+   "Get a cast-iron skillet very hot. Cook the patties 2 to 3 minutes without touching them, until brown underneath. Turn and cook about 2 minutes more, to 160°F in the middle.",
+   "Lay a slice of cheese on each, cover, and give it 30 seconds to melt.",
+   "Overlap 2 leaves. Stack on the patties, tomato, onion, pickles and sauce, and cover with the other 2 leaves.",
+   "Wrap the bottom half tightly in parchment to hold it together, and eat it hot."
+  ],
+  "date": "2026-12-29"
  },
  "korean-fried-chicken": {
   "when": "golden and cooked through. Drain",
@@ -1129,10 +1144,17 @@
   }
  },
  "classic-eggnog": {
-  "when": "cream and the spices to",
-  "replace": {
-   "cream and the spices to": "cream, 1/2 tsp ground cinnamon and the cinnamon stick to"
-  },
+  "when": "whole cloves",
+  "steps": [
+   "Whisk 6 egg yolks, 3/4 cup sugar and 1/4 tsp salt for 2 minutes, until pale and thick.",
+   "In a saucepan, heat 2 cups milk, 1 cup cream, 1/2 tsp ground cinnamon, 1/2 tsp of the nutmeg, the cloves and the cinnamon stick over medium heat, until it steams and small bubbles show at the edge. Don’t let it boil.",
+   "Pour 1 cup of the hot milk into the yolks in a thin stream, whisking the whole time. Go slowly, or you get scrambled eggs.",
+   "Pour it all back into the pan. Stir over medium-low heat for 5 to 7 minutes, until it coats a spoon and reads 160°F. That’s the point where the eggs are safe. Don’t go past 175°F.",
+   "Strain it into a jug to catch the spices and any bits of egg. Stir in 1 tsp vanilla and chill for at least 4 hours.",
+   "Whip 1 cup cold cream with 2 tbsp powdered sugar to soft peaks.",
+   "Fold the cream into the cold eggnog. Stir in 1/2 cup bourbon or rum if you like.",
+   "Pour into 8 glasses and dust with the rest of the nutmeg. It keeps 3 days in the fridge. Stir it before you pour."
+  ],
   "date": "2026-12-29"
  },
  "greek-moussaka": {
@@ -1263,10 +1285,17 @@
   "date": "2026-12-29"
  },
  "classic-gingerbread-cookies": {
-  "when": "baking soda, salt and spices",
-  "replace": {
-   "baking soda, salt and spices": "baking soda, 1/2 tsp salt, 1 tbsp ginger, 1 tbsp cinnamon, 1/2 tsp allspice and 1/2 tsp cloves"
-  },
+  "when": "molasses",
+  "steps": [
+   "Whisk 3 1/2 cups flour with 1 tsp baking soda, 1/2 tsp salt, 1 Tbsp ginger, 1 Tbsp cinnamon, 1/2 tsp allspice and 1/2 tsp cloves.",
+   "Beat 10 Tbsp soft butter with 3/4 cup brown sugar for 2 minutes, until fluffy.",
+   "Beat in 2/3 cup molasses, 1 egg and 1 tsp vanilla. It may look curdled, and that’s fine.",
+   "Mix in the flour on low until you have a soft, sticky dough. Don’t add more flour. It firms up in the fridge.",
+   "Split into 2 flat discs, wrap and chill for 3 hours or overnight. Start heating the oven to 350°F about 20 minutes before you bake.",
+   "Roll out one disc at a time, 1/4 inch thick, on a floured counter. Cut out shapes and set them 1 inch apart on lined baking sheets. Chill the tray for 10 minutes if they’ve gone soft, so they keep their shape.",
+   "Bake 9 to 11 minutes, until the edges are set and the middles still look a little soft. Take them out sooner for chewy, later for crisp.",
+   "Cool on the pan for 5 minutes, then fully on a rack. Whisk 1 1/2 cups powdered sugar with 2 Tbsp milk, 1/2 tsp vanilla and a pinch of salt to a thick icing. Decorate, and let it dry for an hour before you stack them."
+  ],
   "date": "2026-12-29"
  },
  "indian-samosas": {
@@ -1657,10 +1686,17 @@
   "date": "2026-12-29"
  },
  "christmas-crack-toffee": {
-  "when": "Line a rimmed sheet pan",
-  "replace": {
-   "Line a rimmed sheet pan": "Line a rimmed 10x15-inch sheet pan with foil, spray it,"
-  },
+  "when": "saltine crackers",
+  "steps": [
+   "Heat the oven to 400°F. Line a rimmed 10x15-inch sheet pan with foil and spray it well. Fit 40 saltines in one tight layer, and break some to fill the gaps.",
+   "Melt 1 cup butter with 1 cup brown sugar over medium heat, stirring. Once it bubbles all over, boil for 3 full minutes and keep stirring. Less than that and it stays chewy. Off the heat, stir in 1/2 tsp vanilla and 1/4 tsp salt.",
+   "Pour it over the crackers right away and spread it to the edges. It’s much hotter than boiling water, so keep children back.",
+   "Bake 5 minutes, until it bubbles all over and turns deep gold.",
+   "Scatter over 2 cups chocolate chips. Leave them alone for 3 to 5 minutes, until they look wet and soft.",
+   "Spread the chocolate smooth. Scatter the pecans, sprinkles and flaky salt while it’s still wet, or they won’t stick.",
+   "Let it cool, then chill for 1 hour, until it snaps.",
+   "Peel off the foil and break it up. It keeps for 2 weeks in the fridge in a sealed box."
+  ],
   "date": "2026-12-29"
  },
  "classic-apple-crumble": {
@@ -1724,10 +1760,17 @@
   "date": "2026-12-29"
  },
  "classic-coconut-cake": {
-  "when": "for 25 to 30 minutes.",
-  "replace": {
-   "for 25 to 30 minutes.": "for 25 to 30 minutes, until a toothpick comes out clean."
-  },
+  "when": "canned coconut milk",
+  "steps": [
+   "Heat the oven to 350°F. Grease two 9-inch pans and line the bottoms with parchment. Whisk 2 1/2 cups cake flour, 2 tsp baking powder and 1/2 tsp salt.",
+   "Beat 3/4 cup soft butter with 1 2/3 cups sugar for 3 minutes, until pale and fluffy. Beat in 3 eggs, one at a time, then 2 tsp vanilla.",
+   "Shake the can of coconut milk well. On low, add the flour in 3 parts, with 1 cup coconut milk in between. Stop when it’s just smooth, then fold in 1 cup shredded coconut.",
+   "Divide between the pans and bake 25 to 30 minutes, until a toothpick comes out clean and the top springs back.",
+   "Cool in the pans for 10 minutes, then turn out and cool completely. Frosting slides off a warm cake.",
+   "Beat 1 cup soft butter for 2 minutes. Add 4 cups powdered sugar a cup at a time, 1/3 cup coconut milk, 1 tsp vanilla and a pinch of salt, and beat until fluffy. If it looks curdled, the milk was cold. Keep beating and it comes together.",
+   "Spread frosting between the layers, then over the top and sides.",
+   "Press 2 cups shredded coconut on while the frosting is still soft. Chill 30 minutes so it slices neatly."
+  ],
   "date": "2026-12-29"
  },
  "classic-yule-log-cake": {
@@ -2294,6 +2337,178 @@
    "Set them in a greased 9x13-inch pan, cover, and let rise 30 to 45 minutes, until puffy and touching. Start heating the oven to 375°F about 20 minutes before you bake.",
    "Bake 20 to 22 minutes, until deep golden and 190°F in the middle.",
    "Brush with 2 tbsp melted butter while they’re hot, and sprinkle with flaky salt. Serve warm."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-cheesy-garlic-bread": {
+  "when": "low-moisture mozzarella",
+  "steps": [
+   "Heat the oven to 400°F and line a baking sheet with foil.",
+   "Cut the loaf in half lengthwise and set both halves cut side up.",
+   "Mash 1/2 cup soft butter with 1 Tbsp olive oil, the garlic, 2 Tbsp parsley, 1/2 tsp kosher salt, 1/4 tsp pepper and the red pepper flakes. Chop the garlic very fine, because big bits burn.",
+   "Spread it evenly, right to the edges. Leave no lumps of butter, since they make soggy spots.",
+   "Cover with 1 1/2 cups mozzarella, then 1/2 cup Parmesan. The cheese keeps the garlic from burning.",
+   "Bake without a cover for 8 to 10 minutes, until the cheese has melted and the edges feel crisp.",
+   "Turn on the broiler for 1 to 2 minutes, until you see golden spots. Stay by the oven, because it burns in seconds.",
+   "Wait 2 minutes so the cheese doesn’t slide off. Scatter with parsley and cut into 8."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-baked-alaska": {
+  "when": "sponge cake",
+  "ingredients": {
+   "1 tsp cream of tartar": "1/2 tsp cream of tartar"
+  },
+  "steps": [
+   "Line a 2-quart bowl with plastic wrap that hangs over the edge. Let 1 quart vanilla ice cream soften for 10 minutes, pack it in with no gaps, smooth the top, and freeze 4 hours, until hard.",
+   "Spread 2 tbsp cherry jam over the 8-inch sponge. Set it on an ovenproof plate or a lined baking sheet.",
+   "Turn the ice cream out onto the sponge, peel off the wrap, and freeze for 30 minutes. It has to be rock hard.",
+   "In a very clean bowl, beat 4 egg whites with 1/2 tsp cream of tartar to soft peaks. Torching doesn’t cook them through, so buy pasteurized whites if you’re serving anyone pregnant, very young, older or unwell.",
+   "Beat in 1 cup superfine sugar, one spoonful at a time, then 1 tsp vanilla. Keep going until it’s stiff and shiny, and you can’t feel any grains when you rub a bit between your fingers.",
+   "Spread it over the dome, at least 1/2 inch thick, right down to the plate. Any gap lets the heat in and the ice cream melts. You can freeze it like this until dinner.",
+   "Brown it with a kitchen torch, or bake at 500°F for 3 to 5 minutes. Heat the oven fully first and don’t walk away.",
+   "Cut with a knife dipped in hot water and serve right away."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-peppermint-bark": {
+  "when": "candy canes",
+  "steps": [
+   "Line a 9x13-inch pan with parchment that hangs over the long sides. Crush the 8 candy canes in a bag with a rolling pin until you have 3/4 cup.",
+   "Make sure the bowl and spoon are bone dry, because one drop of water turns chocolate to paste. Melt 12 oz semisweet chocolate in the microwave, 30 seconds at a time, stirring each time.",
+   "Stir in 1/2 tsp peppermint extract and 1/4 tsp salt. Spread it evenly in the pan.",
+   "Chill for about 20 minutes, until set but still a little tacky. If it goes rock hard, the white layer won’t stick and it splits when you break it.",
+   "Melt 12 oz white chocolate the same way, but on half power. It burns easily. Let it cool for a few minutes so it doesn’t melt the dark layer.",
+   "Stir in 1/2 tsp peppermint extract and spread it over the dark chocolate quickly.",
+   "Scatter the crushed candy canes on top right away and press them in lightly.",
+   "Chill 1 hour, lift out and break into pieces. Keep it in a sealed box somewhere cool, for up to 2 weeks."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-salted-caramel-cheesecake": {
+  "when": "heavy cream",
+  "steps": [
+   "Heat the oven to 325°F. Mix 2 cups crumbs, 5 tbsp melted butter, 2 tbsp sugar and a pinch of salt. Press into a 9-inch springform pan and bake 10 minutes. Wrap the outside in 2 layers of wide foil so no water gets in.",
+   "Beat 32 oz cream cheese with 1 cup sugar on medium until there are no lumps. It has to be soft, so leave it out for 2 hours first.",
+   "Turn the mixer to low. Mix in 1 cup sour cream, 2 tsp vanilla and 2 tbsp flour, then 4 eggs, one at a time. Stop as soon as each one disappears. Too much air makes cracks.",
+   "Pour it over the crust. Set the pan in a bigger pan and pour in 1 inch of hot water. Bake 55 to 65 minutes, until the edge is set and the middle 3 inches still wobble like jelly, about 150°F.",
+   "Turn off the oven, open the door a little, and leave it in there for 1 hour. Then take it out of the water, run a knife around the edge, and chill at least 6 hours.",
+   "Melt 1 cup sugar in a heavy pan over medium heat, swirling, until it’s the color of honey. Take it off the heat. Whisk in 6 tbsp butter, then 1/2 cup warm cream, a little at a time. It bubbles up hard, so stand back. Stir in 1 tsp flaky salt.",
+   "Let the caramel cool for 20 to 30 minutes, until thick but still pourable. Hot caramel melts the cheesecake. Pour it over and push some off the edge.",
+   "Cut with a knife dipped in hot water, and finish with a little flaky salt."
+  ],
+  "date": "2026-12-29"
+ },
+ "crispy-cheesy-potato-stacks": {
+  "when": "Yukon Gold",
+  "steps": [
+   "Heat the oven to 400°F. Grease a 12-cup muffin tin really well, sides too, because cheese sticks.",
+   "Slice 2 1/2 lb Yukon Golds about 1/16 inch thick, as thin as a coin. A mandoline makes it easy, but use the guard. Pat them dry and don’t rinse them. The starch holds the stacks together.",
+   "Toss with 4 tbsp melted butter, 2 tbsp olive oil, 3/4 cup Parmesan, 1 tsp garlic powder, 1 tsp thyme, 1 tsp kosher salt and 1/2 tsp pepper, until every slice is coated.",
+   "Stack the slices in the cups right up over the top, and press down. They shrink as they cook.",
+   "Cover tightly with foil and bake 30 minutes, until a knife slides through with no push. If it doesn’t, give them 10 more.",
+   "Take off the foil, add the last 1/4 cup Parmesan, and bake 25 to 30 minutes, until the edges are brown and crisp.",
+   "Wait 5 minutes, run a knife around each one, and lift out with a spoon.",
+   "Serve hot with sour cream, chives and thyme."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-funfetti-cake": {
+  "when": "rainbow sprinkles",
+  "steps": [
+   "Heat the oven to 350°F. Grease three 8-inch pans and line the bottoms with parchment. Whisk 3 3/4 cups cake flour, 1 tsp baking powder, 1 tsp baking soda and 1 tsp salt.",
+   "Beat 1 1/4 cups soft butter with 2 cups sugar for 5 minutes, until pale and fluffy.",
+   "Beat in 1/3 cup oil, then the 4 eggs and 2 whites, one at a time, and 3 tsp vanilla. Cold eggs make it curdle, so take them out an hour ahead.",
+   "On low, add the flour in 3 parts, with the buttermilk in between. Stop when it’s just smooth.",
+   "Fold in 3/4 cup sprinkles with a few strokes. Use the long kind, because the little round ones bleed. Divide between the pans.",
+   "Bake about 27 minutes, until a toothpick comes out with a few damp crumbs. Start checking at 24, since a few minutes too long makes it dry. Cool 20 minutes, turn out, and cool completely.",
+   "Beat 1 1/2 cups soft butter for 2 minutes, until pale. Add 5 1/2 cups confectioners’ sugar a cup at a time, then 1/3 cup cream, 3 tsp vanilla and 1/8 tsp salt. Beat 2 minutes more, until fluffy.",
+   "Stack the cold layers with frosting between, and cover the outside. Press on more sprinkles and slice."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-strawberry-shortcake": {
+  "when": "coarse sugar",
+  "steps": [
+   "Toss 2 lb sliced strawberries with 1/2 cup sugar and 1 tbsp lemon juice. Leave for 30 minutes, until they sit in their own syrup. Start heating the oven to 425°F about 20 minutes before you bake.",
+   "Whisk 2 cups flour, 1/4 cup sugar, 1 tbsp baking powder and 1/2 tsp salt. Cut in 1/2 cup cold butter until the bits are the size of peas.",
+   "Stir in 3/4 cup cold cream with a fork, just until it holds together. Rough is good. Smooth dough makes tough biscuits.",
+   "Pat it out 1 inch thick on a floured counter. Cut out 8 rounds with a 2 1/2-inch cutter, pushing straight down. Twisting stops them rising. Press the scraps together for the last ones.",
+   "Set them close together on a lined sheet. Brush the tops with 2 tbsp cream and sprinkle with 1 tbsp coarse sugar. Bake 14 to 16 minutes, until golden.",
+   "Whip 2 cups cold cream with 1/4 cup powdered sugar and 1 tsp vanilla to soft peaks.",
+   "Let the biscuits cool until just warm, or the cream melts. Split them and spoon the berries and plenty of syrup over the bottoms.",
+   "Add the cream, more berries and the lids. Serve right away."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-bread-pudding": {
+  "when": "day-old French bread",
+  "steps": [
+   "Put 8 cups of day-old bread cubes in a buttered 9x13-inch baking dish. If the bread is fresh, dry the cubes in a 300°F oven for 10 minutes. Soft bread turns to mush.",
+   "Whisk 4 eggs, 2 cups milk, 1 cup cream, 3/4 cup sugar, 1/2 cup brown sugar, 2 tsp vanilla, 1 1/2 tsp cinnamon, 1/4 tsp nutmeg and 1/4 tsp salt until you see no streaks of egg.",
+   "Mix the raisins into the bread, so they don’t sit on top and burn. Pour over the custard and press the bread under. Soak 30 minutes. Start heating the oven to 350°F about 20 minutes before you bake.",
+   "Drizzle with 4 Tbsp melted butter and bake 45 to 50 minutes, until puffed and golden and the middle reads 160°F. A knife should come out wet but not milky.",
+   "For the sauce, melt 1/2 cup butter with 1 cup sugar, 1/2 cup cream and a pinch of salt over medium heat.",
+   "Simmer 3 minutes, stirring, until the sugar has melted. Take it off the flame before you add 1/4 cup bourbon and 1 tsp vanilla, because bourbon can catch fire.",
+   "Let the pudding stand for 10 minutes, then spoon over half the sauce.",
+   "Cut into squares and serve warm, with the rest of the sauce at the table."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-pepperoni-pizza": {
+  "when": "pepperoni slices",
+  "steps": [
+   "Mix 4 cups (500 g) bread flour, 2 1/4 tsp (7 g) yeast, 1 tsp salt and 1 tsp sugar. Stir in 1 1/3 cups (325 ml) warm water and 2 tbsp olive oil.",
+   "Knead for 8 minutes, until smooth and stretchy. Cover and leave somewhere warm for 1 hour, until doubled. Start heating the oven to 475°F at least 30 minutes before you bake, with a heavy baking sheet or pizza stone inside. That’s what makes a crisp bottom.",
+   "Stir the passata with the garlic, 1 tsp oregano, 1/2 tsp sugar and a good pinch of salt. Don’t cook it.",
+   "Cut the dough in half. Press each piece out from the middle with your fingers into a 12-inch round, and leave a thicker rim. If it keeps shrinking back, let it rest for 10 minutes. Put each on a sheet of parchment.",
+   "Spread half the sauce on each, thinly. Too much makes a wet middle. Pat the mozzarella dry and scatter it over.",
+   "Add 30 slices of pepperoni and 1 tbsp Parmesan to each.",
+   "Slide one pizza, paper and all, onto the hot baking sheet. Bake 10 to 14 minutes, until the crust is brown and the cheese has dark spots. Then do the other.",
+   "Wait 2 minutes, so the cheese stays put. Finish with olive oil, basil and chili flakes."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-german-chocolate-cake": {
+  "when": "German sweet chocolate",
+  "steps": [
+   "Heat the oven to 350°F. Grease three 9-inch round pans and line the bottoms with parchment. Pour 1/2 cup boiling water over 4 oz chopped German sweet chocolate, stir until smooth, and let it cool.",
+   "Beat 1 cup soft butter with 2 cups sugar for 4 minutes, until fluffy. Beat in 4 egg yolks, one at a time. Then mix in the cooled chocolate and 1 tsp vanilla.",
+   "Whisk 2 1/2 cups cake flour, 1 tsp baking soda and 1/2 tsp salt. Mix into the batter in 3 parts, with 1 cup buttermilk in between. In a clean bowl, beat the 4 egg whites to stiff peaks and fold them in gently, so you keep the air.",
+   "Divide between the pans and bake about 30 minutes, until a toothpick comes out clean. Start checking at 25.",
+   "Cool in the pans for 15 minutes, then turn out and cool completely. The cake is light brown, not dark. That’s how it should be.",
+   "For the frosting, whisk 1 cup evaporated milk, 1 cup sugar and 3 egg yolks in a saucepan. Add 1/2 cup butter. Stir over medium heat for about 12 minutes, until it’s thick and golden and coats a spoon. Take it off the heat and add 1 tsp vanilla.",
+   "Stir in 1 1/3 cups coconut and 1 cup pecans. Let it cool until thick enough to spread. It thickens a lot as it cools.",
+   "Stack the layers with frosting between them and on top, and leave the sides bare."
+  ],
+  "date": "2026-12-29"
+ },
+ "nashville-hot-chicken-sandwich": {
+  "when": "cayenne pepper, or",
+  "steps": [
+   "Stir the chicken with 1 cup buttermilk, 1 tbsp hot sauce and 1 tsp kosher salt. Chill at least 1 hour, or overnight.",
+   "Toss the cabbage and carrot with 1/4 cup mayonnaise, 1 tbsp vinegar, 1 tsp honey and 1/4 tsp salt. Keep it cold, so it stays crunchy.",
+   "Mix 2 cups flour, 1/4 cup cornstarch, 1 tsp paprika, 1/2 tsp garlic powder, 1 tsp salt and 1/2 tsp pepper.",
+   "Drizzle 3 tbsp of the buttermilk into the flour and rub it in with your fingers to make clumps. They fry up extra crunchy. Press the chicken in hard, then leave it on a rack for 10 minutes.",
+   "Heat 2 inches of oil to 350°F in a heavy pot. Fry 2 pieces at a time for 6 to 8 minutes, turning once, until deep golden and 165°F inside. Drain on a rack.",
+   "Mix 2 tbsp cayenne, 1 tbsp brown sugar, 1 tsp paprika and 1/2 tsp garlic powder in a heatproof bowl. Let the frying oil cool for 5 minutes, then carefully whisk in 1/3 cup of it. Oil that’s too hot burns the spices bitter. Don’t breathe in the steam.",
+   "Brush it over the hot chicken on both sides. Stir the bowl each time, because the spice sinks.",
+   "Butter the buns and toast them cut side down until golden.",
+   "Spread each bun with 1 tbsp mayonnaise. Add the chicken, slaw and 3 pickle chips, and eat right away."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-lemon-meringue-pie": {
+  "when": "cream of tartar",
+  "steps": [
+   "Mix 1 1/4 cups flour and 1/2 tsp salt. Cut in 1/2 cup cold butter until the bits are the size of peas. Add 3 tbsp ice water, just until it holds together. Flatten, wrap and chill 30 minutes. Start heating the oven to 425°F about 20 minutes before you bake.",
+   "Roll it out and fit it into a 9-inch pie dish. Line it with parchment, fill it to the rim with dried beans, and bake 15 minutes. Lift out the beans and paper, prick the bottom, and bake 8 to 10 minutes more, until golden all over. Turn the oven down to 350°F.",
+   "Now get the egg whites ready, so the meringue can go on while the filling is hot. In a clean bowl, beat 4 whites with 1/2 tsp cream of tartar to soft peaks. Leave them. In a saucepan, whisk 1 cup sugar, 1/4 cup cornstarch, 1/4 tsp salt and 1 1/3 cups water.",
+   "Stir the pan over medium heat until thick and bubbling. Whisk a big spoonful into the 4 yolks, then whisk the yolks into the pan. Cook 2 minutes more, stirring, while it bubbles gently.",
+   "Off the heat, stir in 1/2 cup lemon juice, 1 tbsp zest and 2 tbsp butter. Pour into the crust and cover it to keep it hot.",
+   "Go straight back to the whites. Beat in 1/2 cup sugar, a spoonful at a time, then 1/2 tsp vanilla, until stiff and shiny with no grains.",
+   "Spoon the meringue onto the hot filling, starting at the edge. Make it touch the crust all the way around, or it shrinks and weeps. Swirl it into peaks.",
+   "Bake at 350°F for 15 to 20 minutes, until the tips are brown and the meringue reads 160°F. Cool at least 2 hours before you cut it. It’s best the same day."
   ],
   "date": "2026-12-29"
  }
