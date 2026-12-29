@@ -835,7 +835,7 @@ Have all five up by January 31, because people start looking about two weeks ahe
    → full rolling boil
 2. Turn the heat down so it bubbles gently. Lower the eggs in with a spoon, one at a time, so they don’t crack.
    → lowering an egg on a spoon
-3. Start the timer: 6 minutes for a runny middle, 7 for jammy, 9 for creamy with a firm edge, and 11 to 12 for firm all the way through. Keep the water at a gentle boil.
+3. Start the timer: 6 minutes for a runny middle, 7 minutes for jammy, 9 minutes for creamy with a firm edge, or 11 to 12 minutes for firm all the way through. Keep the water at a gentle boil.
    → four halved eggs at 6, 7, 9 and 12 minutes
 4. While they cook, fill a big bowl with the ice and cold water.
    → bowl of ice water
@@ -1684,7 +1684,7 @@ Have all five up by January 31, because people start looking about two weeks ahe
    → scraping the pan with broth
 4. Put the potatoes and carrots in the bottom of a 6-quart slow cooker, where it’s hottest. They take longer than the meat.
    → potatoes and carrots in the slow cooker
-5. Add the beef, the skillet sauce, the Worcestershire, thyme, bay leaves and last 1/2 tsp salt. Cover and cook on low for 8 hours or high for 4 to 5. Don’t lift the lid, because each look adds about 20 minutes.
+5. Add the beef, the skillet sauce, the Worcestershire, thyme, bay leaves and last 1/2 tsp salt. Cover and cook on low for 8 hours or high for 4 to 5. Don’t lift the lid to look. It lets the heat out, and a slow cooker takes a long time to get it back.
    → full slow cooker
 6. Stir the cornstarch into 3 tbsp cold water until smooth. Stir it into the stew with the peas, cover, and cook on high for 15 minutes, until the gravy coats a spoon.
    → glossy thick gravy
