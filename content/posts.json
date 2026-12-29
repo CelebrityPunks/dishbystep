@@ -1,0 +1,12 @@
+{
+  "about": "Dishes in each social post, by the day it goes up. The /start/ page (the link in the bio) shows the latest post's dishes first, then earlier posts, then the newest recipes with pictures. It switches by itself on the day.",
+  "posts": [
+    ["2026-12-29", "classic-roast-turkey classic-honey-glazed-ham classic-potato-gratin-dauphinoise classic-pumpkin-pie"],
+    ["2026-12-30", "crispy-buffalo-chicken-wings classic-spinach-artichoke-dip spanish-gambas-al-ajillo garlic-butter-lobster-tails classic-chocolate-truffles classic-pulled-pork-sandwich classic-chocolate-fondue"],
+    ["2027-01-02", "honey-garlic-salmon classic-beef-tacos classic-chicken-tortilla-soup egg-fried-rice classic-penne-arrabbiata"],
+    ["2027-01-05", "classic-cheeseburger classic-sloppy-joes classic-american-meatloaf"],
+    ["2027-01-08", "viral-dubai-chocolate"],
+    ["2027-01-12", "beef-birria-tacos classic-beef-barbacoa-tacos spaghetti-carbonara classic-chicken-alfredo indian-butter-chicken indian-chicken-tikka-masala classic-new-orleans-gumbo classic-new-orleans-jambalaya french-creme-brulee mexican-flan"],
+    ["2027-01-16", "classic-chinese-dumplings"]
+  ]
+}
