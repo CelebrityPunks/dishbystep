@@ -2,7 +2,7 @@
   "siteUrl": "https://dishbystep.com",
   "customDomain": "dishbystep.com",
   "museImageBase": "",
-  "finishedWithoutPhotos": ["king-cake", "red-beans-and-rice"],
+  "finishedWithoutPhotos": ["king-cake", "red-beans-and-rice", "buffalo-chicken-dip", "queso-dip", "white-chicken-chili", "pan-fried-pork-chops", "mashed-potatoes", "deviled-eggs", "jalapeno-poppers", "cheeseburger-sliders", "pigs-in-a-blanket", "seven-layer-dip", "restaurant-style-salsa"],
   "indexRecipesWithoutPhotos": false,
   "emailFormAction": "",
   "emailFieldName": "email",

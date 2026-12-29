@@ -6880,5 +6880,152 @@
    }
   ],
   "keep": "Better the next day. Keeps 4 days in the fridge or 3 months frozen, without the rice."
+ },
+ "buffalo-chicken-dip": {
+  "wrong": [
+   {
+    "q": "Why is mine oily?",
+    "a": "It baked too long or the cheese came pre-shredded. Stir in a spoonful of sour cream."
+   },
+   {
+    "q": "Can I make it ahead?",
+    "a": "Yes. Fill the dish, chill it up to 2 days, and bake 10 minutes longer."
+   }
+  ],
+  "keep": "4 days in the fridge. Don’t leave it out for more than 2 hours."
+ },
+ "queso-dip": {
+  "wrong": [
+   {
+    "q": "Why did it turn grainy?",
+    "a": "It got too hot, or you used cheddar on its own. American cheese has the salts that keep it smooth."
+   },
+   {
+    "q": "How do I keep it warm?",
+    "a": "A small slow cooker on warm, with a stir now and then."
+   }
+  ],
+  "keep": "4 days in the fridge. Reheat gently with a splash of milk."
+ },
+ "white-chicken-chili": {
+  "wrong": [
+   {
+    "q": "Why is it thin?",
+    "a": "Mash more beans, or simmer longer before the sour cream goes in."
+   },
+   {
+    "q": "Can I use cooked chicken?",
+    "a": "Yes, about 4 cups. Simmer the broth 10 minutes and add the chicken at the end."
+   }
+  ],
+  "keep": "4 days in the fridge. To freeze it, leave out the sour cream and add it when you reheat."
+ },
+ "pan-fried-pork-chops": {
+  "wrong": [
+   {
+    "q": "Why are mine dry?",
+    "a": "They went past 145°F, or they were thin. Buy them 1 inch thick."
+   },
+   {
+    "q": "Is a little pink safe?",
+    "a": "Yes, at 145°F after a 3 minute rest."
+   }
+  ],
+  "keep": "3 days in the fridge. Warm slices gently in a pan with a spoonful of broth."
+ },
+ "mashed-potatoes": {
+  "wrong": [
+   {
+    "q": "Why are mine gluey?",
+    "a": "They were overworked. You can’t undo it, but you can spread them in a dish with cheese and bake them."
+   },
+   {
+    "q": "How do I make them ahead?",
+    "a": "Up to 2 days. Reheat covered over low heat with a splash of milk."
+   }
+  ],
+  "keep": "4 days in the fridge."
+ },
+ "deviled-eggs": {
+  "wrong": [
+   {
+    "q": "Why won’t they peel?",
+    "a": "Very fresh eggs stick. Use eggs that are a week old."
+   },
+   {
+    "q": "Why is the filling lumpy?",
+    "a": "The mayonnaise went in before the yolks were mashed."
+   }
+  ],
+  "keep": "2 days in the fridge. Don’t leave them out for more than 2 hours."
+ },
+ "jalapeno-poppers": {
+  "wrong": [
+   {
+    "q": "Why did the filling run out?",
+    "a": "The peppers were too full, or the cream cheese was the whipped kind. Use a block and fill them level."
+   },
+   {
+    "q": "My hands are burning. What do I do?",
+    "a": "Rub them with oil first, then wash with dish soap. Keep them away from your eyes."
+   }
+  ],
+  "keep": "Fill and wrap them a day ahead and keep them cold. Baked, they keep 3 days. Crisp them at 375°F for 8 minutes."
+ },
+ "cheeseburger-sliders": {
+  "wrong": [
+   {
+    "q": "Why are the buns soggy?",
+    "a": "The fat wasn’t drained, or the sauce went in before baking. Serve the sauce on the side."
+   },
+   {
+    "q": "Can I make them ahead?",
+    "a": "Cook the beef a day ahead. Build and bake them just before the game, with 5 more minutes under the foil."
+   }
+  ],
+  "keep": "3 days in the fridge. Warm at 325°F, covered, for 12 minutes."
+ },
+ "pigs-in-a-blanket": {
+  "wrong": [
+   {
+    "q": "Are they safe for small children?",
+    "a": "Whole cocktail sausages are a choking risk for children under 4. Cut theirs lengthwise into quarters."
+   },
+   {
+    "q": "Why are the bottoms pale?",
+    "a": "The sheet was shiny or crowded. Move it to the lowest rack for the last 3 minutes."
+   },
+   {
+    "q": "Can I make them ahead?",
+    "a": "Roll them up to a day ahead, cover and chill. Brush with egg just before baking."
+   }
+  ],
+  "keep": "3 days in the fridge. Warm at 350°F for 6 minutes. The microwave makes them soft."
+ },
+ "seven-layer-dip": {
+  "wrong": [
+   {
+    "q": "Why is it watery?",
+    "a": "The tomatoes were wet, or salsa went in. Serve salsa on the side."
+   },
+   {
+    "q": "How far ahead can I make it?",
+    "a": "Up to 8 hours. Add the tomatoes and green onions in the last hour."
+   }
+  ],
+  "keep": "2 days in the fridge. Throw it away if it has been out for more than 2 hours."
+ },
+ "restaurant-style-salsa": {
+  "wrong": [
+   {
+    "q": "Why is mine pink and foamy?",
+    "a": "It was blended too long. Leave it an hour and the foam settles."
+   },
+   {
+    "q": "How do I make it hotter?",
+    "a": "Leave the seeds in the jalapeño, or add a second one."
+   }
+  ],
+  "keep": "5 days in the fridge. Don’t can or seal this one for the cupboard. Safe canning needs a recipe made for it."
  }
 }
