@@ -116,7 +116,18 @@
   "ingredients": {
    "6 wooden skewers": "8 wooden skewers"
   },
-  "servings": "8 corn dogs"
+  "servings": "8 corn dogs",
+  "steps": [
+   "Pat the hot dogs and cheese dry. Thread half a hot dog, then half a mozzarella stick, onto each of 8 skewers. Keep them in the fridge, because cold cheese leaks less.",
+   "Whisk 1 cup flour, 2 tbsp sugar, 1 tsp baking powder and 1/2 tsp salt.",
+   "Stir in 3/4 cup cold milk and 1 egg until thick and smooth. It should cling to a spoon and fall off slowly. Chill 10 minutes, and pour it into a tall glass for easy dipping.",
+   "Heat 3 inches of oil to 350°F (175°C) in a deep pot. Leave plenty of room at the top.",
+   "Dip a skewer and turn it until everything is covered, right down to the stick. A gap is where the cheese gets out. Roll it in the panko and press gently.",
+   "Fry 2 at a time for 3 to 4 minutes, turning, until deep golden and crisp. Let the oil come back to 350°F between batches.",
+   "Drain on a rack for 1 minute, then roll in sugar while they’re hot, so it sticks.",
+   "Wait 2 minutes, because the cheese is very hot. Serve with ketchup, mustard and spicy mayo."
+  ],
+  "date": "2026-12-29"
  },
  "classic-chocolate-babka": {
   "when": "Roll half the dough into",
@@ -857,7 +868,17 @@
   "replace": {
    "melted butter and 1 tbsp sugar.": "melted butter, 1 tbsp sugar and a pinch of salt."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Mix 2 cups biscuit crumbs with 1/2 cup melted butter, 1 tbsp sugar and a pinch of salt, until it holds together when you squeeze it.",
+   "Press it firmly into a 9-inch tart pan, up the sides too. The base of a glass makes it even. Chill 30 minutes, until it feels hard.",
+   "Stir a 14 oz can of dulce de leche until it’s easy to spread. Smooth it gently over the cold crust, so you don’t lift the crumbs.",
+   "Slice 3 ripe bananas and toss them with a squeeze of lemon, which slows the browning. Lay them over the caramel right to the edge.",
+   "Whip 2 cups cold cream with 2 tbsp powdered sugar and 1 tsp vanilla to soft peaks. Stop when the tip flops over. Any further and it turns grainy.",
+   "Pile the cream over the bananas and cover them completely. Bananas that touch the air go brown.",
+   "Grate over the dark chocolate and chill for 2 hours, so the slices hold their shape.",
+   "Dip a knife in hot water, dry it, and wipe it between cuts. Serve cold."
+  ]
  },
  "classic-butternut-squash-soup": {
   "when": "butternut squash",
@@ -945,21 +966,51 @@
    "6 minced garlic cloves and 1 tsp salt.": "6 minced garlic cloves, 1 tsp salt and 1/4 tsp pepper.",
    "in 1 cup hot canola oil": "in 1 cup canola oil at 350°F"
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Cut the ends off 4 green plantains, slit the skin along its length and pry it off with your thumb. Cut them into 1 1/2-inch rounds.",
+   "Heat 1 cup canola oil to 350°F. Fry the plantains in 2 batches, 5 to 6 minutes, turning, until golden and a fork goes in easily. Don’t let them brown, or they won’t mash.",
+   "Mash them in a mortar while they’re hot, with 6 minced garlic cloves, 1 tsp salt and 1/4 tsp pepper. Cold plantain turns hard and crumbly. A bowl and a potato masher work too.",
+   "Fold in 1/2 lb crushed chicharrones and 3 tbsp olive oil. Add the 1/2 cup warm broth a little at a time, until it holds together when you press it.",
+   "Pack it firmly into a small oiled bowl and turn it out onto a plate. Make 4 domes and keep them warm.",
+   "Pat 1 lb shrimp dry and season with 1/4 tsp salt. Melt 4 tbsp butter over medium-high heat and cook the shrimp with 3 sliced garlic cloves, 2 minutes on each side, until pink and curled.",
+   "Spoon the shrimp and all the garlic butter over the domes, so it soaks in.",
+   "Scatter over 1/4 cup cilantro and serve right away with lime wedges."
+  ]
  },
  "classic-salade-nicoise": {
   "when": "1 1/2 tsp Dijon and 1 minced garlic clove.",
   "replace": {
    "1 1/2 tsp Dijon and 1 minced garlic clove.": "1 1/2 tsp Dijon, 1 minced garlic clove, 1/2 tsp salt and 1/4 tsp pepper."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Lower 4 eggs into boiling water and cook 9 minutes, for yolks that are set but still creamy. Cool them in cold water, then peel and halve.",
+   "Put 1 lb new potatoes in cold salted water and boil about 15 minutes, until a knife slides in. Cool until you can hold them, and halve them.",
+   "Boil 8 oz green beans for 3 minutes, until bright green and still crisp. Move them to ice water to stop the cooking, then pat dry so they don’t water down the dressing.",
+   "Whisk 6 Tbsp olive oil, 2 Tbsp red wine vinegar, 1 1/2 tsp Dijon, 1 minced garlic clove, 1/2 tsp salt and 1/4 tsp pepper until it turns thick and cloudy.",
+   "Toss the potatoes and beans with half the dressing while the potatoes are still warm. Warm potatoes soak it up.",
+   "Line a platter with the lettuce and arrange the potatoes, beans, tomatoes and onion in rows.",
+   "Add the tuna in big chunks, then the eggs, anchovies and olives.",
+   "Pour the rest of the dressing over just before you eat, so the lettuce stays crisp."
+  ]
  },
  "filipino-pancit-bihon": {
   "when": "and 2 tbsp oyster sauce, and bring",
   "replace": {
    "and 2 tbsp oyster sauce, and bring": "2 tbsp oyster sauce, and 1 tsp pepper, and bring"
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Soak 8 oz bihon noodles in warm water for 10 minutes, until they bend, then drain. They finish cooking in the broth, so they should still feel firm.",
+   "Heat 1 tbsp oil in a wok over medium-high heat. Cook 8 oz sliced chicken 3 to 4 minutes, until golden with no pink left. Move it to a plate.",
+   "Sear 8 oz shrimp for 1 to 2 minutes on each side, until pink. Take them out now, so they don’t turn rubbery.",
+   "Add the other 1 tbsp oil. Cook 4 minced garlic cloves, 1 sliced onion, the carrots and the green beans for 3 minutes, until the onion is soft and the carrots still have bite.",
+   "Pour in 2 cups broth, 1/4 cup soy sauce, 2 tbsp oyster sauce and 1 tsp pepper. Bring to a boil and scrape up the brown bits.",
+   "Add the noodles and toss with 2 forks for 3 to 4 minutes, lifting from the bottom, until they’ve soaked up the broth. If they’re dry before they’re tender, add a splash more.",
+   "Fold in the cabbage, chicken and shrimp for 2 minutes, until the cabbage wilts and everything is hot.",
+   "Top with the green onions and squeeze over the calamansi. It needs that sourness."
+  ]
  },
  "french-bouillabaisse": {
   "when": "until the mussels open.",
@@ -3586,6 +3637,202 @@
    "Return the beef and toss 1 to 2 minutes, until every slice is glazed. The sauce thickens fast now because of the cornstarch.",
    "Take it off the heat and stir in the green onions and 1 tsp sesame oil. They should stay bright green.",
    "Spoon over hot rice and serve right away, while the edges are still crisp."
+  ],
+  "date": "2026-12-29"
+ },
+ "filipino-halo-halo": {
+  "when": "Serve with a long spoon",
+  "steps": [
+   "Chill 4 tall glasses and all the fillings first, so the ice doesn’t melt on contact. Spoon 2 tablespoons each of munggo beans, macapuno and kaong into each glass, drained of their syrup.",
+   "Add 2 tablespoons each of nata de coco and diced saba. Keep the layers separate, so the colors show through the glass.",
+   "Spoon 2 tablespoons of ube halaya on top. If it’s stiff from the fridge, stir it first until it’s soft.",
+   "Lay a slice of leche flan on the ube.",
+   "Shave or crush the ice now, not earlier. Pack it to the top of each glass and mound it slightly. Fine, snowy ice soaks up the milk. Big chunks don’t.",
+   "Drizzle 2 tablespoons of evaporated milk and 1 tablespoon of condensed milk over the ice in each glass.",
+   "Top with a scoop of ube ice cream and sprinkle on the pinipig last, so it stays crunchy.",
+   "Serve right away with a long spoon. Everyone mixes their own from the bottom up before the first bite."
+  ],
+  "date": "2026-12-29"
+ },
+ "thai-som-tum": {
+  "when": "pound lightly to bruise",
+  "steps": [
+   "Peel the papaya, halve it and scrape out the seeds. Shred it and the carrot into long, thin strips. The papaya should be hard, with pale green flesh.",
+   "Pound 3 garlic cloves and 2 chilies in a mortar to a rough paste. Use 1 chili for mild. The pounding is what brings out the heat.",
+   "Stir in 3 tbsp lime juice, 2 tbsp fish sauce and 1 tbsp palm sugar until the sugar is gone.",
+   "Add 1 cup green beans and 1 cup cherry tomatoes. Pound lightly, only until the beans crack and the tomatoes give up some juice.",
+   "Add the papaya and carrot. Press with the pestle and turn with a spoon for about 1 minute, until the strips bend but still crunch. If the mortar is small, do this in a big bowl.",
+   "Fold in 1/2 cup peanuts. Taste it. It should be sour, salty, sweet and hot at once, so add lime, fish sauce or sugar until it is.",
+   "Lift it onto the cabbage leaves and leave most of the juice behind, so it isn’t swimming.",
+   "Top with the extra peanuts and the lime wedges, and eat it right away while it crunches."
+  ],
+  "date": "2026-12-29"
+ },
+ "tteokbokki": {
+  "when": "red sauce coats every rice cake",
+  "steps": [
+   "Soak 1 lb rice cakes in warm water for 10 minutes, or 30 if they’re stiff from the fridge. Pull apart any that are stuck, then drain.",
+   "Whisk 3 tbsp gochujang, 1 tbsp gochugaru, 2 tbsp soy sauce and 2 tbsp rice syrup until smooth. For mild, leave out the gochugaru.",
+   "Slice 1/2 onion, 2 scallions and 4 oz fish cake, and mince 2 garlic cloves. Keep the scallions apart for the end.",
+   "Bring 4 cups stock to a gentle simmer in a wide pan. Stir in the sauce and the garlic until no lumps are left.",
+   "Add the rice cakes and simmer 8 to 10 minutes, stirring often so they don’t stick to the bottom. They’re ready when they’re soft right through and still chewy.",
+   "Add the fish cake, onion and 1/2 cup cabbage. Simmer 5 minutes, until the cabbage is soft.",
+   "Let it bubble a little harder, stirring, until the sauce is glossy and coats the rice cakes. It thickens more as it cools, so stop while it’s slightly loose.",
+   "Top with the scallions, 1 tsp sesame seeds and the halved eggs.",
+   "Serve right away, straight from the pan. The rice cakes get firm as they cool."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-cherry-clafoutis": {
+  "when": "until puffed, golden, and just set",
+  "steps": [
+   "Heat the oven to 350°F (180°C). Butter a 9-inch dish well and turn 1 tbsp sugar around in it, so the edge comes away crisp.",
+   "Pit 3 1/2 cups (500 g) cherries and pat them dry. Wet cherries make the middle soggy. Spread them in one layer in the dish.",
+   "Whisk 3 eggs with 1/2 cup (100 g) sugar, 1 tsp vanilla and 1/4 tsp salt for 1 to 2 minutes, until pale.",
+   "Whisk in 3/4 cup plus 1 tbsp (100 g) flour, only until smooth. Too much whisking makes it rubbery.",
+   "Pour in 1 cup (250 ml) milk and 2 tbsp (30 g) melted butter, whisking slowly. The batter should be thinner than pancake batter.",
+   "Pour the batter slowly over the cherries, so they stay spread out.",
+   "Bake 35 to 40 minutes, until the edges are puffed and golden and the middle just wobbles. A knife should come out with no wet batter on it.",
+   "Rest 10 minutes. It sinks as it cools, and that’s normal. Dust with powdered sugar and serve warm from the dish."
+  ],
+  "date": "2026-12-29"
+ },
+ "indian-gulab-jamun": {
+  "when": "smooth, crack-free balls",
+  "steps": [
+   "Rub 2 tbsp ghee into 1 cup milk powder, 1/4 cup flour, 1/4 tsp baking soda and 1/4 tsp ground cardamom. Add the warm milk a spoonful at a time and stop when you have a soft, slightly sticky dough. Rest it 5 minutes.",
+   "Grease your palms and roll 18 small balls with no cracks. A crack opens up in the oil. If they keep cracking, knead in another teaspoon of milk.",
+   "Simmer 1 1/2 cups sugar, 1 1/2 cups water, the cardamom pods and saffron for about 8 minutes, until it feels sticky between two fingers. Keep it thin, because thick syrup can’t soak in.",
+   "Take it off the heat and stir in 1 tsp rose water and 1/2 tsp lemon juice. The lemon stops it going grainy. Keep it warm.",
+   "Heat 3 cups oil to 300°F to 320°F. Fry in batches for 8 to 10 minutes, stirring gently so they color evenly, until deep golden brown. Hotter oil browns the outside and leaves the middle raw.",
+   "Drain them for a minute, then slide them into the warm syrup. Soak 1 to 2 hours, until they swell and feel soft.",
+   "Lift them into bowls with some syrup. Top with the pistachios and rose petals.",
+   "Serve warm. A few seconds in the microwave softens them again if they’ve cooled."
+  ],
+  "date": "2026-12-29"
+ },
+ "malaysian-roti-canai": {
+  "when": "until almost see-through",
+  "steps": [
+   "Mix 3 1/4 cups flour, 1 tsp salt and 1 Tbsp sugar in a large bowl, and make a well in the middle.",
+   "Pour in the egg, 2 Tbsp condensed milk, 2 Tbsp ghee and 1 cup warm water. Stir into a rough, shaggy dough with no dry flour left.",
+   "Knead 8 to 10 minutes, until smooth and elastic. It should be soft and a little tacky. A stiff dough won’t stretch.",
+   "Divide into 8 balls and coat them in 1/2 cup oil. Cover and rest at least 2 hours at room temperature. This is what lets you stretch it thin without tearing.",
+   "Oil the counter and your hands. Flatten one ball, then lift and pull the edges out until you can almost see through it. A few small holes don’t matter.",
+   "Brush with ghee and fold the edges in to make a square, trapping some air between the layers.",
+   "Heat a little oil and ghee in a skillet over medium heat. Fry the square 2 to 3 minutes on each side, until golden with dark spots and crisp.",
+   "While it’s hot, clap it between your hands in a clean towel, or scrunch it from the sides, to open the layers. Serve warm with the dhal or curry."
+  ],
+  "date": "2026-12-29"
+ },
+ "turkish-kunefe": {
+  "when": "until every strand is coated",
+  "steps": [
+   "Heat the oven to 375°F. Simmer 1 cup sugar, 1 cup water and 1 tsp lemon juice for 5 minutes, then let the syrup cool completely. Cool syrup on hot pastry keeps it crisp.",
+   "Cut 8 oz kadayif into 1-inch lengths and pull it apart. Toss with 7 tbsp melted butter, rubbing it in with your fingers until every strand is coated.",
+   "Press half of it firmly into a greased 9-inch pan. Pat 8 oz shredded mozzarella dry and scatter it over, stopping 1/2 inch from the edge so it doesn’t burn on the pan.",
+   "Cover with the rest of the kadayif and press down hard with your palms or a flat plate. Loose pastry falls apart when you flip it.",
+   "Bake at 375°F for 25 to 30 minutes, until deep golden all over and crisp at the edges. Lift a corner to check the bottom.",
+   "Put a plate on top and flip it, holding both with oven mitts. Pour the cooled syrup over slowly and rest 5 minutes.",
+   "Scatter over 2 tbsp pistachios and cut it while it’s hot. The cheese only stretches for the first few minutes."
+  ],
+  "date": "2026-12-29"
+ },
+ "brazilian-acai-bowl": {
+  "when": "thick like soft-serve ice cream",
+  "steps": [
+   "Put 2 bowls in the freezer. Run the acai packets under warm water for 5 seconds, just until they loosen, and break the puree into pieces.",
+   "The 2 small bananas for the blender need to be frozen hard, so slice them and freeze them the night before. They’re what makes it thick.",
+   "Put the acai, frozen bananas, frozen berries and 1/4 cup coconut water in a blender, with the honey if you want it sweeter.",
+   "Blend on low, then higher, pushing the fruit down with the tamper or stopping to stir. Stop when it’s thick like soft-serve. If it won’t move, add coconut water 1 tablespoon at a time.",
+   "Spoon it into the cold bowls and smooth the top. It should hold a swirl.",
+   "Lay the granola, sliced fresh banana, strawberries, coconut and chia seeds over the top in rows.",
+   "Drizzle with a little honey. Taste the bowl first, because the fruit may be sweet enough.",
+   "Eat right away. It starts to melt within minutes."
+  ],
+  "date": "2026-12-29"
+ },
+ "french-croque-monsieur": {
+  "when": "slice each sandwich diagonally",
+  "steps": [
+   "Heat the oven to 425°F and line a baking sheet. Spread one side of all 8 slices with 4 tbsp soft butter. These sides go on the outside and turn crisp.",
+   "Melt 2 tbsp butter in a saucepan, whisk in 3 tbsp flour and cook 1 minute. Pour in 2 cups milk a little at a time, whisking so no lumps form.",
+   "Simmer 4 to 5 minutes, whisking, until it coats the back of a spoon. Stir in 2 tbsp Dijon, 1/4 tsp nutmeg, a little salt and pepper. Go easy on the salt, because the ham and cheese have plenty.",
+   "Lay 4 slices on the sheet, buttered side down. Top with the ham and 1 1/2 cups Gruyère, then the other slices, buttered side up.",
+   "Spread the sauce over the tops, right to the edges so the bread doesn’t burn. Scatter over the last 1/2 cup Gruyère.",
+   "Bake 12 to 15 minutes, until the top is bubbling with brown spots. For more color, broil for the last minute and watch it.",
+   "Rest 2 minutes, so the filling stays put, then cut each one in half.",
+   "Serve hot. A green salad with a sharp dressing cuts the richness."
+  ],
+  "date": "2026-12-29"
+ },
+ "peruvian-ceviche": {
+  "when": "straining out the seeds",
+  "steps": [
+   "Buy 1 lb very fresh fish that was frozen for eating raw. Keep it cold and cut it into even 1/2-inch cubes, so it all cures at the same speed. Use a glass bowl, because lime reacts with metal.",
+   "Slice 1 small red onion as thin as you can. Rinse it in cold water and drain well. This takes away the harsh bite.",
+   "Seed and mince 1 to 2 aji chiles and 1 garlic clove, and chop 1/4 cup cilantro. Wash your hands afterward.",
+   "Squeeze 1 cup lime juice by hand and strain out the seeds. Stop before the last drops, because the white pith is bitter.",
+   "Pour the juice over the fish, sprinkle with 1/2 tsp salt and toss gently. The juice should cover it.",
+   "Chill 15 to 20 minutes, until the outside is white and the middle still looks a little raw. Longer makes it chewy.",
+   "Fold in the onion, chiles, garlic and cilantro. Taste the juice and add salt until it tastes bright, not just sour.",
+   "Serve at once in cold bowls, with the sweet potato and corn. Their sweetness balances the lime."
+  ],
+  "date": "2026-12-29"
+ },
+ "indian-rasmalai": {
+  "when": "until cold and soft",
+  "steps": [
+   "Bring 8 cups milk to a boil in a heavy pot, stirring so the bottom doesn’t burn. Take it off the heat and stir in 3 tbsp lemon juice a spoonful at a time, until the curds split from clear, greenish liquid.",
+   "Pour it into muslin and rinse the curds under cold water, so they don’t taste of lemon. Hang for 30 minutes. They should be moist and crumbly, not dripping.",
+   "Knead the curds with 1 tsp cornstarch and the heel of your hand for 8 to 10 minutes, until smooth, with no grains. Shape 12 flat discs without cracks. They nearly double, so keep them small.",
+   "Bring 4 cups water and 1 cup sugar to a full boil in a wide pot. Add the discs, cover and boil for 12 minutes, until they’re puffed and spongy.",
+   "In another pot, simmer 4 cups milk with 6 tbsp sugar, the saffron and cardamom for 20 minutes, stirring often, until it’s slightly thick and yellow.",
+   "Let the milk cool until just warm. Press each disc gently between your palms to squeeze out the syrup, and slide it into the milk. A squeezed disc soaks up more.",
+   "Chill at least 3 hours. The discs turn soft all the way through.",
+   "Serve cold with plenty of the milk, topped with the pistachios and almonds."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-tanghulu": {
+  "when": "Tap the glass shell",
+  "steps": [
+   "Wash 12 strawberries and dry each one completely with paper towels, including around the top. Any water on the fruit makes the shell slide off.",
+   "Thread 3 strawberries onto each of 4 skewers. Line a tray with parchment and put it next to the stove, because you’ll need it fast.",
+   "Stir 1 cup sugar and 1/2 cup water in a small, deep saucepan, only until the sugar is wet. Put the spoon away.",
+   "Boil over medium-high heat for 10 to 12 minutes without stirring, until a thermometer reads 300°F. A drop in ice water should snap, not bend.",
+   "Turn off the heat and tilt the pan. Dip one skewer and twirl it once for a thin coat. The syrup is far hotter than boiling water, so keep children away and don’t touch it.",
+   "Hold the skewer over the pan for a few seconds and let the extra drip off. Thick sugar is hard to bite.",
+   "Lay it on the parchment and do the rest quickly. If the syrup gets thick, warm it over low heat. Cool 10 minutes, until the shell is hard.",
+   "Tap the shell to hear it crack, and eat them within the hour."
+  ],
+  "date": "2026-12-29"
+ },
+ "japanese-tuna-mayo-onigiri": {
+  "when": "Poke a deep pocket",
+  "steps": [
+   "Rinse 2 cups short-grain rice in 3 or 4 changes of water, until it’s almost clear. Cook with 2 cups water, covered, until tender.",
+   "Leave the lid on for 10 minutes so it finishes steaming. Fold in 1/2 tsp salt, and let the rice cool until you can hold it. It has to be warm to stick.",
+   "Drain 2 cans of tuna and squeeze out all the water, because a wet filling breaks the rice. Mix with 3 tbsp mayonnaise, 1 tsp soy sauce and the green onions.",
+   "Wet your hands with lightly salted water, so the rice doesn’t stick to you. Shape 1/2 cup rice into a loose ball.",
+   "Press a deep hollow into it with your thumb and add 2 tbsp of the tuna. Leave a border of rice all round.",
+   "Close the rice over the filling. Cup it in your hands and press 3 or 4 times, turning, into a triangle. Firm enough to hold, but not squashed.",
+   "Wrap nori around the base just before eating, shiny side out, so it stays crisp.",
+   "Serve with the pickled ginger. If they have to wait more than 2 hours, keep them in the fridge."
+  ],
+  "date": "2026-12-29"
+ },
+ "viral-dubai-chocolate": {
+  "when": "pop the bar out of the mold",
+  "steps": [
+   "Melt 2 tbsp butter in a skillet over medium heat. Add 3 1/2 oz (100 g) chopped kataifi and toast 6 to 8 minutes, stirring all the time, until deep golden all over. Pale strands go soft in the filling.",
+   "Spread it on a plate to cool completely. Then stir in 3/4 cup plus 1 tbsp (200 g) pistachio cream, 1 tbsp tahini and a pinch of salt.",
+   "Melt two thirds of the 12 oz (340 g) chocolate in 20-second bursts, stirring each time. Stop while a few lumps are left and stir until they melt. Overheated chocolate sets dull and soft.",
+   "Pour it into the mold and tilt to cover the base and sides. Tip out the extra and chill 10 minutes. Hold it to the light, and patch any thin spots, because that’s where it cracks.",
+   "Spread the filling in the set shell and press it into the corners. Stop just below the rim, so there’s room for the lid.",
+   "Melt the rest of the chocolate the same way. Spread it over the filling, scrape the top flat and seal the edges.",
+   "Chill 1 hour, until firm. Flex the mold gently and turn the bar out.",
+   "Leave it 10 minutes at room temperature, so it snaps cleanly instead of shattering. Break it up and listen for the crunch."
   ],
   "date": "2026-12-29"
  }
