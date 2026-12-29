@@ -1,6 +1,17 @@
 // One page per holiday, kept at the same address every year. Dishes that go missing are skipped with a warning, so a push from Muse can't break the build.
 // `when.until`: the last day the date line is shown. After that the line disappears and the build asks for next year's date.
 export const HOLIDAYS=[
+ {slug:'new-years',n:'New Year’s',title:'New Year’s Eve Recipes',h:'What to cook for New Year’s Eve and New Year’s Day',
+  when:{until:'2027-01-01',say:'This year New Year’s Eve is Thursday, December 31, and New Year’s Day is Friday.'},
+  p:'New Year’s Eve is a long night, so feed people twice: small things to eat standing up early on, and something hot around ten. Then keep one lucky dish for the next day. Two snacks, one main and one dessert you made ahead is plenty.',
+  know:['Pork is lucky in many countries, because pigs push forward when they look for food.','Lentils stand for coins, so in Italy people eat them right after midnight.','Cooked greens stand for paper money and cornbread for gold. In the American South both go with black-eyed peas on New Year’s Day.','Don’t leave snacks out for more than two hours in total. Put out half, and keep the rest in the fridge.'],
+  plan:['The day before: make the truffles, the mousse or the crème brûlée. Season the prime rib and leave it in the fridge. For feijoada on New Year’s Day, put the beans in water the night before.','That afternoon: mix the hot dip and make the hummus. Keep both in the fridge until people come.','As people arrive: put the dip in the oven and fry the shrimp. It takes minutes.','New Year’s Day: start the pulled pork when you get up. It takes about 8 hours on low.'],
+  sets:[
+   ['Snacks for people standing up',[['classic-spinach-artichoke-dip','Hot and bubbly, serves 8'],['spanish-gambas-al-ajillo','Garlic shrimp in 18 minutes'],['classic-tomato-bruschetta','Toast, tomato, done'],['crispy-buffalo-chicken-wings','No deep fryer'],['spanish-ham-croquetas','Chill the filling early, fry late'],['classic-crab-rangoon','Crisp outside, creamy inside'],['classic-maryland-crab-cakes','Mostly crab, very little filler'],['lebanese-hummus','15 minutes, no stove']]],
+   ['The late dinner',[['classic-prime-rib','For six people and a sharp knife'],['garlic-butter-lobster-tails','One tail each, 25 minutes'],['beef-wellington','Wrap it early, bake it late'],['classic-shrimp-scampi','Buttery, garlicky, with crusty bread'],['swiss-cheese-fondue','One pot in the middle of the table']]],
+   ['Something sweet at midnight',[['classic-chocolate-truffles','Makes 24, made the day before'],['classic-chocolate-fondue','With strawberries'],['french-creme-brulee','Only the sugar is left to do'],['classic-chocolate-mousse','Made ahead, no baking']]],
+   ['Lucky food for New Year’s Day',[['classic-pulled-pork-sandwich','Pork, 8 hours in the slow cooker'],['crispy-pork-carnitas-tacos','Pork again, with crisp edges'],['lebanese-mujadara','Lentils and rice with dark onions'],['dal-tadka','Yellow lentils, sizzling garlic'],['brazilian-feijoada-completa','Pork, black beans and greens. Soak overnight'],['classic-honey-butter-cornbread','The gold, 40 minutes']]],
+   ['Breakfast after a late night',[['classic-shakshuka','Eggs in tomato sauce, one pan'],['classic-biscuits-and-gravy','The heavy one'],['classic-french-toast','Uses up the bread']]]]},
  {slug:'lunar-new-year',n:'Lunar New Year',title:'Lunar New Year Recipes',h:'What to cook for Lunar New Year',
   when:{until:'2027-02-20',say:'In 2027 it falls on Saturday, February 6, and begins the Year of the Goat.'},
   p:'This is a meal to make with other people. Someone rolls, someone folds, someone watches the pan, and there’s far too much food at the end. Start with dumplings, add noodles and one big centerpiece, and you have a feast.',
@@ -50,5 +61,5 @@ export const HOLIDAYS=[
 export function holidays(get,day,warn){
   return HOLIDAYS.map(h=>{ const sets=h.sets.map(([t,l])=>[t,l.map(([s,note])=>({r:get(s),note,s})).filter(x=>x.r||void warn.push(`holiday ${h.slug}: no recipe called ${x.s}, left out`))]).filter(x=>x[1].length);
     const on=day<=h.when.until; if(!on) warn.push(`holiday ${h.slug}: the date has passed, add next year's in src/holidays.mjs`);
-    return {...h,sets,rs:sets.flatMap(x=>x[1].map(y=>y.r)),say:on?h.when.say:''}; }).filter(h=>h.rs.length);
+    return {...h,sets,rs:sets.flatMap(x=>x[1].map(y=>y.r)),say:on?h.when.say:''}; }).filter(h=>h.rs.length).sort((a,b)=>!a.say-!b.say); // the ones still to come go first
 }
