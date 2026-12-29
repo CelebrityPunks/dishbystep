@@ -6854,5 +6854,31 @@
    }
   ],
   "keep": "Keep the beef and sauce apart from the bread and yogurt. They hold 3 days in the fridge. Toast fresh pita when you serve it again."
+ },
+ "king-cake": {
+  "wrong": [
+   {
+    "q": "Why did the filling leak out?",
+    "a": "The seam was on top or not pinched. Keep it underneath."
+   },
+   {
+    "q": "Can I add the plastic baby?",
+    "a": "Push it in from underneath after baking, never before. Tell everyone it’s there, and leave it out for small children."
+   }
+  ],
+  "keep": "Wrap it well and keep it at room temperature for 2 days. Warm a slice for 10 seconds."
+ },
+ "red-beans-and-rice": {
+  "wrong": [
+   {
+    "q": "Why are my beans still hard?",
+    "a": "They’re old, or something sour went in early. Keep simmering and add hot water."
+   },
+   {
+    "q": "Can I use a slow cooker?",
+    "a": "Boil the soaked beans hard for 10 minutes on the stove first. A slow cooker doesn’t get hot enough to make them safe."
+   }
+  ],
+  "keep": "Better the next day. Keeps 4 days in the fridge or 3 months frozen, without the rice."
  }
 }

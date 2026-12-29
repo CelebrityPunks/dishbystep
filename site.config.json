@@ -2,6 +2,7 @@
   "siteUrl": "https://dishbystep.com",
   "customDomain": "dishbystep.com",
   "museImageBase": "",
+  "finishedWithoutPhotos": ["king-cake", "red-beans-and-rice"],
   "indexRecipesWithoutPhotos": false,
   "emailFormAction": "",
   "emailFieldName": "email",
