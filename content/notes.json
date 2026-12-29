@@ -6837,5 +6837,22 @@
    }
   ],
   "keep": "Boil and dry the pork a day ahead, then fry it just before dinner. Fried leftovers keep 3 days in the fridge. Crisp them in a 400°F oven or air fryer for 8 to 10 minutes, not the microwave."
+ },
+ "turkish-iskender-kebab": {
+  "wrong": [
+   {
+    "q": "Why is the bread soggy?",
+    "a": "Toast the pita until the edges are golden, and spoon on the sauce at the table. A little softness at the bottom is part of the dish."
+   },
+   {
+    "q": "Why is my beef tough?",
+    "a": "It was cut too thick or cooked too long. Slice it thinly across the lines in the meat, keep the pan very hot, and don’t crowd it."
+   },
+   {
+    "q": "Can I use leftover meat?",
+    "a": "Yes. Thinly sliced leftover roast beef or lamb works. Skip the marinade and warm it in the tomato sauce."
+   }
+  ],
+  "keep": "Keep the beef and sauce apart from the bread and yogurt. They hold 3 days in the fridge. Toast fresh pita when you serve it again."
  }
 }

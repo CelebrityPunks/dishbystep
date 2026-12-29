@@ -261,7 +261,18 @@
  },
  "spanish-gambas-al-ajillo": {
   "when": "peeled and deveined (about 24)",
-  "servings": "4"
+  "servings": "4",
+  "steps": [
+   "Pat 1 lb shrimp very dry with paper towels, so they sear and the oil doesn’t spit. Season with 1/2 tsp salt.",
+   "Slice 8 garlic cloves thin and even, so no piece burns before the others color. Have everything measured now, because the cooking takes 8 minutes.",
+   "Put 1/2 cup olive oil, the garlic and 1 tsp red pepper flakes in a cold skillet over medium heat. Let it sizzle gently until the garlic is pale gold at the edges. Brown garlic is bitter.",
+   "Turn the heat up to medium-high. Add the shrimp in one layer and cook 1 to 2 minutes on each side, until pink and curled into a C. A tight O means they’ve gone too far.",
+   "Sprinkle over 1/2 tsp smoked paprika and stir once. It burns quickly, so go straight to the next step.",
+   "Pour in 2 tbsp dry sherry, away from any flame, and let it bubble for 1 minute.",
+   "Take it off the heat. Scatter over 2 tbsp parsley and tuck in the lemon wedges.",
+   "Bring the pan to the table while it’s still sizzling, with plenty of bread for the garlic oil."
+  ],
+  "date": "2026-12-29"
  },
  "classic-opera-cake": {
   "when": "fold in meringue, flour and melted butter",
@@ -807,7 +818,17 @@
   "replace": {
    "eggs, and vanilla until smooth": "eggs, vanilla and 1/4 tsp salt until smooth"
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Heat the oven to 350°F and boil a kettle. Melt 3/4 cup sugar with 1/4 cup water over medium heat. Swirl the pan and don’t stir. Stop at deep amber, the color of maple syrup, because it keeps cooking.",
+   "Pour it straight into a 9-inch round mold and tilt to coat the bottom. Hold the mold with oven mitts. It hardens in about a minute, and that’s right.",
+   "Blend the condensed milk, evaporated milk, 4 eggs, 1 tbsp vanilla and 1/4 tsp salt on low until smooth. High speed whips in air, and air makes holes.",
+   "Let the bubbles rise for a few minutes, then pour the custard through a strainer over the hard caramel. Cover the mold with foil.",
+   "Set the mold in a roasting pan and pour in hot water halfway up its side. Bake at 350°F for 50 to 60 minutes, until the edge is set and the middle still jiggles like jello.",
+   "Lift it out of the water and cool to room temperature. Chill at least 4 hours, or overnight. That’s when the hard caramel turns into sauce.",
+   "Run a thin knife around the edge and stand the mold in hot water for 1 minute. Put a plate with a rim on top and flip it in one move.",
+   "Cut into wedges and spoon over the caramel left in the mold."
+  ]
  },
  "classic-stuffed-shells": {
   "when": "and 1/4 cup basil into a creamy filling",
@@ -3416,7 +3437,17 @@
   "replace": {
    "until deep golden and crisp.": "until deep golden and crisp. Check the biggest piece with a thermometer. It should read 165°F."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Cut 1 1/2 lb chicken thighs into 2-inch pieces and leave the skin on. Keep them about the same size, so they’re done together.",
+   "Mix 2 tbsp soy sauce, 2 tbsp sake, 1 tsp ginger and 1 tsp garlic. Stir in the chicken and chill for 30 minutes.",
+   "Drain the chicken well. Toss it in 3/4 cup potato starch until no wet spots show, then shake off the extra. Patchy and rough is good, because the craggy bits go crunchy.",
+   "Heat 4 cups oil to 340°F in a deep pot. Fill it no more than halfway, because the oil bubbles up.",
+   "Fry in 3 batches for 3 to 4 minutes, until light golden. They aren’t done yet. Put them on a rack.",
+   "Rest them 4 minutes and heat the oil to 360°F. Fry again for about 1 minute, until deep golden and crisp. The biggest piece should read 165°F in the middle.",
+   "Drain on a wire rack, not on paper, so the crust stays crisp all round.",
+   "Serve hot with the lemon, 1/2 cup shredded cabbage and mayonnaise for dipping."
+  ]
  },
  "japanese-chicken-yakitori": {
   "when": "until glossy and lightly charred.",
@@ -3444,6 +3475,118 @@
   "replace": {
    "then whisk in the beaten egg for 2 to 3 minutes.": "then whisk in the beaten egg. Keep whisking over the steam for 2 to 3 minutes, until it’s thick and reads 160°F, because the bars never go in the oven."
   },
+  "date": "2026-12-29"
+ },
+ "japanese-tonkatsu": {
+  "when": "to show the juicy center",
+  "steps": [
+   "Cut through the fat edge of 4 pork chops every inch, so they stay flat in the oil. Pound them to 3/4 inch thick and pat them dry.",
+   "Season both sides with 1 tsp salt and 1/2 tsp pepper. Coat each chop in 1/2 cup flour and shake off the extra. Loose flour is why crumbs fall off.",
+   "Dip in 2 beaten eggs, let the extra drip off, then press firmly into 2 cups panko on both sides. Leave them 5 minutes so the crumbs stick.",
+   "Heat 4 cups oil to 340°F (170°C) in a deep, heavy pot. Lower in 2 chops, away from you. More than 2 cools the oil and the crust turns greasy.",
+   "Fry 3 to 4 minutes on each side, until deep golden and 145°F in the middle. Bring the oil back to 340°F before the next 2.",
+   "Stand them on a wire rack for 2 to 3 minutes. The juices settle, and air underneath keeps the bottom crisp. Paper towels make it soggy.",
+   "Cut into thick strips with a sharp knife, pressing straight down so the crust stays on.",
+   "Serve on the shredded cabbage with warm tonkatsu sauce, and lemon if you like."
+  ],
+  "date": "2026-12-29"
+ },
+ "thai-tom-kha-gai": {
+  "when": "Fish out the lemongrass",
+  "steps": [
+   "Smash the lemongrass with the back of a knife to let the flavor out. Simmer it for 5 minutes with 3 1/2 cups coconut milk, 2 cups broth, the galangal and the lime leaves. Keep it below a boil, or the coconut milk splits.",
+   "Stir in 1 lb thinly sliced chicken and simmer gently for 5 to 6 minutes, until no pink is left and it reads 165°F.",
+   "Add 8 oz sliced mushrooms and cook 2 minutes, until they bend but still have some bite.",
+   "Stir in the sliced chilies, 3 tbsp fish sauce and 1 tsp sugar. Start with 1 chili if you don’t like it hot.",
+   "Take the pot off the heat, then stir in 2 tbsp lime juice. Boiled lime turns bitter.",
+   "Fish out the lemongrass, galangal and lime leaves. They’re there for flavor and too tough to eat.",
+   "Taste it. It should be sour, salty and a little sweet. Add more lime or fish sauce if it’s flat, then ladle into warm bowls.",
+   "Top with cilantro and serve with lime wedges. Rice on the side makes it dinner."
+  ],
+  "date": "2026-12-29"
+ },
+ "mexican-street-corn": {
+  "when": "so it sticks",
+  "steps": [
+   "Heat the grill to medium-high, about 400°F. Clean the grates, so the kernels don’t stick.",
+   "Pull off the husks and silks from 4 ears of corn. A damp paper towel wipes away the last threads.",
+   "Rub the corn with 2 tbsp olive oil and a pinch of salt. Go easy, because the cheese is salty.",
+   "Grill for about 10 minutes, turning every 2 minutes, until the kernels are bright yellow with charred spots all round.",
+   "Meanwhile, stir together 1/4 cup mayonnaise, 1/4 cup crema, the garlic and 1 tsp chili powder.",
+   "Brush the sauce over each ear while it’s hot, so it melts into the gaps.",
+   "Sprinkle 1/2 cup cotija over all 4 ears right away, turning them. It only sticks while the sauce is wet.",
+   "Finish with 1/4 cup cilantro, a dusting of chili powder and a squeeze of lime. Eat them hot, with napkins."
+  ],
+  "date": "2026-12-29"
+ },
+ "german-soft-pretzels": {
+  "when": "Serve warm with grainy mustard",
+  "steps": [
+   "Heat the oven to 450°F. Stir 2 1/4 tsp yeast and 1 tbsp sugar into 1 1/2 cups warm water, about 100°F. Wait 5 minutes for foam. No foam means the yeast is dead, so start again.",
+   "Whisk in 1 tbsp melted butter and 1 tsp salt. Mix in 3 3/4 cups flour, and add the last 1/4 cup only if the dough sticks to your hands.",
+   "Knead 5 minutes, until smooth and springy. Cover and rest 10 minutes. Rested dough rolls out without shrinking back.",
+   "Cut it into 8 pieces and roll each into a 20-inch rope. Make a U, cross the ends twice, and press them onto the bottom of the U.",
+   "Bring 9 cups water to a boil and add 1/2 cup baking soda slowly, because it foams up. Boil the pretzels one at a time for 20 to 30 seconds. This gives them the brown crust and the pretzel taste.",
+   "Lift them onto a lined baking sheet with a slotted spoon. Sprinkle with coarse salt while they’re wet, so it sticks. Bake 12 to 14 minutes, until deep golden brown.",
+   "Brush with 3 tbsp melted butter as soon as they come out.",
+   "Serve warm with grainy mustard. They’re at their best in the first hour."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-chocolate-mousse": {
+  "when": "to loosen it",
+  "steps": [
+   "Melt 7 oz chopped chocolate with 3 tbsp butter in a bowl over barely simmering water. Keep the bowl out of the water, and don’t let a drop in, or the chocolate goes stiff and grainy.",
+   "Take it off the heat and cool for 5 minutes, until just warm. Whisk in 3 egg yolks, one at a time, until glossy. Too hot, and the yolks scramble.",
+   "Beat 3 egg whites with a pinch of salt in a very clean bowl to soft peaks. Add 1/4 cup sugar a spoonful at a time and beat until the peaks stand up straight.",
+   "Whip 1 cup cold cream with 1 tsp vanilla to soft peaks. Stop when it just holds a shape. Stiff cream makes a heavy mousse.",
+   "Stir one third of the cream into the chocolate. This loosens it, so the rest folds in easily.",
+   "Fold in the rest of the cream, then the egg whites in 2 parts. Cut down the middle and lift from the bottom. Stop as soon as the white streaks are gone.",
+   "Spoon into 4 glasses, cover and chill for at least 2 hours, until set.",
+   "Take them out 10 minutes before serving, because very cold chocolate tastes of less. Top with whipped cream and chocolate shavings."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-shakshuka": {
+  "when": "small wells in the sauce",
+  "steps": [
+   "Heat 2 tbsp olive oil in a large, deep skillet over medium heat, until it slides easily around the pan.",
+   "Add 1 diced onion and 1 diced red pepper. Cook 5 to 7 minutes, stirring now and then, until soft and starting to turn golden.",
+   "Stir in 3 minced garlic cloves, 1 tsp cumin, 1 tsp paprika and 1/4 tsp cayenne for 1 minute, until you can smell the spices.",
+   "Pour in 28 oz crushed tomatoes with 1 tsp salt and 1/2 tsp pepper. Simmer 10 minutes, until a spoon dragged through leaves a clear path. Thin sauce lets the eggs run.",
+   "Turn the heat to low. Make 6 wells with the back of a spoon and crack an egg into each one. Use a small cup first if you’re worried about shell.",
+   "Cover and cook 5 to 7 minutes, until the whites are set and the yolks still wobble. For firm yolks, give them 3 minutes more.",
+   "Take it off the heat and scatter over 1/2 cup feta and the parsley. The eggs keep cooking in the hot sauce, so don’t wait.",
+   "Bring the skillet to the table with warm bread for scooping."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-basil-pesto-pasta": {
+  "when": "and blend until silky",
+  "steps": [
+   "Dip 4 cups basil in boiling water for 30 seconds, then straight into ice water. This keeps the pesto bright green. Squeeze it very dry, or the pesto goes thin.",
+   "Toast 1/3 cup pine nuts in a dry skillet over medium-low heat for 3 to 4 minutes, shaking the pan. Tip them out the moment they’re golden, because they burn fast.",
+   "Blend the basil, pine nuts, 3 garlic cloves, 1/2 tsp salt and 1/4 tsp pepper with 1/4 cup olive oil. Scrape down the sides once.",
+   "With the blender on low, pour in another 1/4 cup oil in a thin stream until smooth. Keep it short, because heat from the blade turns the basil dark.",
+   "Stir in 1/2 cup Parmesan by hand. Blended, it can go gummy.",
+   "Boil 12 oz spaghetti in salted water until it still has a little bite. Scoop out 1 cup of the water before you drain it.",
+   "Off the heat, toss the pasta with the pesto. Add the pasta water a splash at a time, until the sauce is loose and clings to every strand.",
+   "Serve right away with more Parmesan, a few basil leaves and 1 tbsp olive oil over the top."
+  ],
+  "date": "2026-12-29"
+ },
+ "better-than-takeout-mongolian-beef": {
+  "when": "until every slice is glazed",
+  "steps": [
+   "Freeze 1 lb flank steak for 30 minutes if you have time, because firm meat is easier to slice. Cut it across the lines in the meat, 1/8 to 1/4 inch thick.",
+   "Pat the beef dry and toss it in 1/4 cup cornstarch until every slice is coated. Shake off the extra. This makes the crisp edges and thickens the sauce later.",
+   "Heat 1/3 cup oil in a wok over high heat until it shimmers. Sear the beef in 2 batches, 2 to 3 minutes each, until crisp at the edges. Lift it out and pour away all but 1 tbsp of the oil.",
+   "Turn the heat to medium. Stir in 1 tbsp ginger and 4 minced garlic cloves for 30 seconds. Don’t let them brown.",
+   "Pour in 1/2 cup low-sodium soy sauce, 1/2 cup brown sugar and 1/2 cup water. Simmer 2 to 3 minutes, until the sugar melts and the sauce looks a little syrupy.",
+   "Return the beef and toss 1 to 2 minutes, until every slice is glazed. The sauce thickens fast now because of the cornstarch.",
+   "Take it off the heat and stir in the green onions and 1 tsp sesame oil. They should stay bright green.",
+   "Spoon over hot rice and serve right away, while the edges are still crisp."
+  ],
   "date": "2026-12-29"
  }
 }
