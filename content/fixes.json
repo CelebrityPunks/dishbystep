@@ -464,20 +464,32 @@
   "date": "2026-12-28"
  },
  "peking-duck": {
-  "when": "Rinse the duck, pat very dry",
-  "replace": {
-   "Rinse the duck, pat very dry": "Pat the duck very dry with paper towels",
-   "brush it all over with the maltose glaze.": "stir 2 tbsp maltose or honey with 2 tbsp Shaoxing wine, 1 tbsp rice vinegar, 1 tbsp light soy sauce and 1 tsp five-spice, and brush this glaze all over."
-  },
-  "date": "2026-12-28"
+  "when": "maltose or honey",
+  "steps": [
+   "Take out the giblets and pat the duck very dry. Prick the skin all over, but not the meat, so the fat can run out. Rub the inside with 1 tbsp kosher salt and 1 tsp five-spice.",
+   "Set the duck on a rack in the sink and slowly pour a kettle of boiling water over the skin. It pulls tight. Pat it dry again.",
+   "Stir the maltose, wine, vinegar, soy sauce and the other 1 tsp five-spice. Brush it all over, then chill the duck on a rack, uncovered, for 8 to 24 hours, until the skin feels like paper. This is what makes it crisp.",
+   "Heat the oven to 350°F. Roast breast side up on a rack over a deep pan for about 1 hour 30 minutes, until deep brown and the thickest part of the thigh reads at least 165°F. If the skin gets too dark, cover it loosely with foil.",
+   "Rest 15 minutes, so the juice stays in. Save the fat in the pan for potatoes.",
+   "Warm the pancakes. Cut the scallions and cucumber into thin sticks.",
+   "Carve off the skin and meat in thin slices.",
+   "Spread hoisin on a pancake, add duck, scallion and cucumber, and roll it up."
+  ],
+  "date": "2026-12-29"
  },
  "chinese-soup-dumplings": {
-  "when": "scallions, soy sauce, wine and the aspic cubes.",
-  "replace": {
-   "scallions, soy sauce, wine and the aspic cubes.": "green onions, 2 tbsp soy sauce, 1 tbsp wine, 1 tsp each sesame oil and sugar, 1/2 tsp salt, 1/4 tsp white pepper and the jellied stock cubes.",
-   "Set the dumplings on cabbage leaves in": "Set the dumplings on parchment or cabbage leaves in"
-  },
-  "date": "2026-12-28"
+  "when": "unflavored gelatin",
+  "steps": [
+   "Mix 1 1/2 cups flour with 1/4 tsp salt and 1/2 cup hot water. Knead 8 minutes, until smooth, then cover and rest 1 hour.",
+   "Sprinkle the gelatin over 1/2 cup cold stock and leave 5 minutes. Warm it until it melts, then chill about 2 hours, until firm. Chop it into tiny cubes. In the steamer, this melts into the soup.",
+   "Mix the pork, grated ginger, green onions, 2 tbsp soy sauce, wine, sesame oil, sugar, 1/2 tsp salt and white pepper, stirring one way until sticky. Fold in the jelly cubes and chill until you need it.",
+   "Cut the dough into 12 pieces. Roll each to 3 1/2 inches, thinner at the edge than in the middle.",
+   "Put 1 heaping tablespoon of filling in each. Pleat around the edge and pinch it tightly shut. Any hole lets the soup out.",
+   "Set them on parchment or cabbage leaves in a steamer, with space between.",
+   "Steam over boiling water for 8 to 10 minutes, until the skins look see-through and the pork reaches 160°F.",
+   "Serve with black vinegar and ginger. Bite a small hole, sip the soup, then eat the rest. It’s very hot."
+  ],
+  "date": "2026-12-29"
  },
  "american-bbq-ribs": {
   "when": "coat both sides generously with the dry rub, then rest",
@@ -1878,10 +1890,17 @@
   "date": "2026-12-29"
  },
  "mexican-chilaquiles-rojos": {
-  "when": "in 1 cup hot oil until",
-  "replace": {
-   "in 1 cup hot oil until": "in batches in 1 cup oil at 350°F until"
-  },
+  "when": "crema mexicana",
+  "steps": [
+   "Heat 1 cup oil to 350°F. Fry the tortilla triangles in batches for 1 to 2 minutes per side, until golden and crisp. Drain on a rack. Keep a little of the oil for the eggs.",
+   "Put the tomatoes, white onion, garlic, guajillos and serrano in a saucepan and just cover with water. Simmer 10 minutes, until soft, then drain.",
+   "Blend them with 1 cup broth, 1 tsp salt and 1/2 tsp oregano until smooth.",
+   "Simmer the salsa in a wide skillet for 5 minutes, until it’s a bit thicker and brick red.",
+   "Fry the 4 eggs in a spoonful of the oil until the whites are set and the yolks still run.",
+   "Tip the chips into the hot salsa and toss for 30 seconds, just to coat. Do this last. They go soft fast.",
+   "Divide between 4 plates. Top each with an egg, the crema, queso fresco, red onion, cilantro and avocado.",
+   "Eat right away, while some of the chips still crunch."
+  ],
   "date": "2026-12-29"
  },
  "palestinian-maqluba": {
@@ -2991,6 +3010,65 @@
    "Near the end, brown the mushrooms and pearl onions in a skillet, one after the other, about 8 minutes each. Cooked in the stew, they’d turn pale and soft.",
    "Take out the thyme and bay and spoon off the fat. Stir in the mushrooms and onions and simmer 10 minutes without the lid, until the sauce coats a spoon. Taste for salt.",
    "Scatter with parsley and serve with mashed potatoes or bread. It’s even better the next day."
+  ],
+  "date": "2026-12-29"
+ },
+ "mexican-chicken-mole-poblano": {
+  "when": "dried mulato chiles",
+  "steps": [
+   "Pull the stems and seeds out of the chiles. Toast them in a dry skillet for 30 seconds per side, then soak in hot water for 20 minutes and drain. Burnt chiles make a bitter mole.",
+   "Season the chicken with 1 tsp salt. Brown it in 2 tbsp oil in a heavy pot, 5 minutes per side, and set aside.",
+   "Toast the almonds, sesame seeds and pumpkin seeds in the dry skillet for about 2 minutes, stirring, until golden. Keep back 1 tbsp of the sesame seeds for the top.",
+   "Blend the chiles, almonds, seeds, tomatoes, onion, garlic, raisins, torn tortillas and 3 cups (700 ml) stock until very smooth, in 2 batches if you need to. The nuts and tortillas are what thicken it.",
+   "Heat 3 tbsp lard in the pot. Pour in the sauce, carefully, because it spits, and stir for 5 minutes. Add 1/2 tsp cinnamon, 1/4 tsp cloves and 1 tsp cumin.",
+   "Put the chicken back, cover and simmer on low for 35 to 40 minutes, stirring now and then so it doesn’t stick, until the meat is tender and at least 165°F.",
+   "Stir in the chocolate and simmer 10 minutes, until thick and glossy. Taste for salt. Too thick? Add a splash of stock.",
+   "Spoon the mole over the chicken, scatter with the sesame seeds you kept, and serve with rice."
+  ],
+  "date": "2026-12-29"
+ },
+ "cantonese-char-siu": {
+  "when": "Trim excess fat and cut",
+  "ingredients": {
+   "2 tbsp reserved marinade": ""
+  },
+  "steps": [
+   "Cut 2 1/2 lb pork shoulder into 4 or 5 long strips, about 2 inches thick. Leave some of the fat on.",
+   "Whisk the hoisin, soy sauce, oyster sauce, wine, 1 tbsp honey, 2 tbsp sugar, sesame oil, five-spice, white pepper and garlic. Put 1/3 cup in a clean jar in the fridge. That’s for the glaze.",
+   "Coat the pork in the rest, cover, and chill for 8 hours or overnight, turning once. Start heating the oven to 400°F about 20 minutes before you roast.",
+   "Line a sheet pan with foil and pour in a cup of water, so the drips don’t burn. Set a rack on top and lay on the pork.",
+   "Roast 20 minutes. Stir 3 tbsp honey into the sauce from the jar, and simmer it in a small pan for 1 minute.",
+   "Turn the pork, brush with the glaze, and roast 15 to 20 minutes more, until the thickest part reads 165°F.",
+   "Brush again and broil 2 to 3 minutes per side, until shiny and dark at the edges. Don’t walk away. Honey burns fast.",
+   "Rest 10 minutes, slice across the grain, and serve over rice with scallions and the last of the glaze."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-honey-walnut-shrimp": {
+  "when": "sweetened condensed milk",
+  "steps": [
+   "Boil 1/2 cup sugar, 1/2 cup water and the butter. Add the walnuts and cook 5 to 7 minutes, stirring, until the syrup is thick and golden and sticks to the nuts.",
+   "Spread them on parchment, pull them apart with two forks, and cool until crisp. Don’t touch them yet. Sugar holds its heat.",
+   "Whisk the mayonnaise, honey, condensed milk and lemon juice in a big bowl.",
+   "Pat the shrimp very dry. Season with 1/2 tsp kosher salt and 1/4 tsp white pepper.",
+   "Whisk the egg whites and club soda until foamy, then stir in 1/2 cup cornstarch to make a thin batter.",
+   "Heat 2 cups oil to 350°F. Dip the shrimp and fry in 3 batches for 2 to 3 minutes, until crisp, pale gold and curled like a C. Drain on a rack.",
+   "Toss the hot shrimp in the sauce, just to coat.",
+   "Top with the walnuts and green onions and serve right away."
+  ],
+  "date": "2026-12-29"
+ },
+ "hong-kong-egg-tarts": {
+  "when": "evaporated milk",
+  "steps": [
+   "Mix the flour, powdered sugar and 1/4 tsp salt. Rub in the cold butter until it looks like crumbs, then stir in the egg yolk and ice water until it holds together.",
+   "Divide into 12 and press each piece into a greased tart pan or muffin cup, thin and even. Chill 30 minutes. Start heating the oven to 350°F about 20 minutes before you bake.",
+   "Stir 1/2 cup sugar into 1/2 cup hot water until it dissolves. Let it cool, or it cooks the eggs. Add the evaporated milk and vanilla.",
+   "Beat 3 eggs with a pinch of salt, without making foam. Stir in the milk mix and strain it twice. That’s what makes it smooth as glass.",
+   "Pour into the cold shells, almost to the top. Pop any bubbles.",
+   "Bake on the lowest rack for about 25 minutes, until the edges are set and the middle still wobbles. If they puff up like a dome, the oven is too hot. Open the door for a few seconds.",
+   "Cool for 10 minutes, then lift them out.",
+   "Eat warm."
   ],
   "date": "2026-12-29"
  }
