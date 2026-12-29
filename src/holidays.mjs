@@ -129,7 +129,29 @@ export const HOLIDAYS=[
    ['The main event',[['corned-beef-and-cabbage','One pot, about 4 hours'],['irish-beef-stew','Guinness, chuck and potatoes'],['shepherds-pie','Under a potato crust'],['classic-bangers-and-mash','Sausages and onion gravy']]],
    ['On the side',[['irish-soda-bread','Four ingredients, no yeast'],['mashed-potatoes','No lumps, no glue'],['creamy-coleslaw','Crunchy, no puddle']]],
    ['Something sweet',[['classic-sticky-toffee-pudding','Warm, with toffee sauce']]],
-   ['The day after',[['classic-reuben-sandwich','For the leftover corned beef'],['crispy-hash-browns','With an egg on top']]]]}
+   ['The day after',[['classic-reuben-sandwich','For the leftover corned beef'],['crispy-hash-browns','With an egg on top']]]]},
+ {slug:'easter',n:'Easter',title:'Easter Dinner Recipes',h:'What to cook for Easter',
+  when:{until:'2027-03-28',say:'In 2027 Easter is Sunday, March 28.'},
+  p:'A ham does most of the work for you, because it’s already cooked. The hard part is getting everything hot at the same time out of one oven. The plan below has it worked out for dinner at 2.',
+  know:['Plan on 3/4 pound of bone-in ham per person, or 1 pound if you want sandwiches on Monday.','A spiral ham is already cooked. You’re only warming it, to 140°F. One that says “cook before eating” has to reach 145°F.','Dyed eggs are fine to eat if they were out of the fridge for less than 2 hours in total. Use a second set for the hunt outside.','Save the ham bone. It makes the best split pea soup, and it keeps 2 months in the freezer.'],
+  desc:'Ham, scalloped potatoes, deviled eggs and asparagus, with a timed plan for one oven and dinner at 2.',
+  planH:'One oven, dinner at 2',
+  plan:['Saturday: boil and fill the deviled eggs, and keep them covered in the fridge. Bake the scalloped potatoes under foil for 45 minutes, cool them and chill. Bake the carrot cake or pound cake.','10:15: take the ham out of the fridge.','11:10: ham into the oven at 325°F, covered. This is for a 10 pound ham. Start 25 minutes later for 8 pounds.','11:55: potatoes in beside the ham, still at 325°F. Leave the foil on for 45 minutes, then take it off and add the cheese.','1:10: potatoes out, once they’re bubbling and steaming hot in the middle. Cover them. Turn the oven up to 400°F and glaze the ham, twice, 10 minutes apart.','1:30: ham out to rest. Turn the oven up to 425°F and start the carrots on the stove.','1:40: asparagus in for about 10 minutes. Carve the ham while it roasts.'],
+  table:{h:'How much to make',p:'The numbers are batches of our recipes.',cols:['','For 8','For 12','For 16'],rows:[
+   ['classic-honey-glazed-ham','Ham','8 lb','10 lb','12 to 14 lb'],
+   ['scalloped-potatoes','Scalloped potatoes','1','1 1/2','2'],
+   ['roasted-asparagus','Asparagus','2','3','4'],
+   ['honey-glazed-carrots','Glazed carrots','1','2','2'],
+   ['deviled-eggs','Deviled eggs','1','1','2'],
+   ['classic-buttery-dinner-rolls','Dinner rolls','1','1','2']],
+   after:['One batch of deviled eggs is 24 halves.','Give each batch of asparagus its own sheet, so it browns. Two sheets fit in the oven, so for 12 or more, roast it in two rounds.']},
+  sets:[
+   ['The main dish',[['classic-honey-glazed-ham','Sticky glaze, never dry'],['classic-french-roast-chicken','For a small table'],['classic-prime-rib','If ham isn’t your thing']]],
+   ['Potatoes and vegetables',[['scalloped-potatoes','A sauce that doesn’t split'],['mashed-potatoes','No lumps, no glue'],['roasted-asparagus','17 minutes'],['honey-glazed-carrots','One skillet'],['green-bean-casserole','No canned soup']]],
+   ['Before dinner, and on the side',[['deviled-eggs','Shells that slip off'],['classic-buttery-dinner-rolls','Soft, from scratch']]],
+   ['Brunch instead',[['breakfast-casserole','Put it together on Saturday'],['french-quiche-lorraine','Bacon, cream and eggs'],['eggs-benedict','Hollandaise that holds'],['classic-cinnamon-rolls','Soft, with cream cheese icing']]],
+   ['Dessert',[['classic-carrot-cake','With cream cheese frosting'],['classic-lemon-meringue-pie','No weeping'],['classic-lemon-bars','Easy to carry'],['classic-pound-cake','Good with strawberries'],['classic-pavlova','For the spring fruit']]],
+   ['Monday’s ham',[['split-pea-soup','For the bone'],['french-croque-monsieur','Ham, cheese and sauce']]]]},
 ];
 export function holidays(get,day,warn){
   return HOLIDAYS.map(h=>{ const sets=h.sets.map(([t,l])=>[t,l.map(([s,note])=>({r:get(s),note,s})).filter(x=>x.r||void warn.push(`holiday ${h.slug}: no recipe called ${x.s}, left out`))]).filter(x=>x[1].length);

@@ -7,7 +7,7 @@ The line after each arrow (→) says what the picture has to show. It's for you,
 ---
 
 <!-- queue -->
-## Picture queue: 50 left
+## Picture queue: 56 left
 
 Their pages are live with the text. Work from the top. Finish one recipe and publish it before you start the next.
 
@@ -62,7 +62,13 @@ Their pages are live with the text. Work from the top. Finish one recipe and pub
 | 47 | 25. Corned Beef and Cabbage | `corned-beef-and-cabbage` | February 20 | 10 |
 | 48 | 37. Tater Tot Casserole | `tater-tot-casserole` | February 21 | 9 |
 | 49 | 35. Irish Soda Bread | `irish-soda-bread` | February 22 | 9 |
-| 50 | 31. Italian Pasta Salad | `italian-pasta-salad` | April 20 | 9 |
+| 50 | 51. Scalloped Potatoes | `scalloped-potatoes` | February 24 | 10 |
+| 51 | 52. Roasted Asparagus | `roasted-asparagus` | February 25 | 8 |
+| 52 | 53. Honey Glazed Carrots | `honey-glazed-carrots` | February 26 | 8 |
+| 53 | 54. Green Bean Casserole | `green-bean-casserole` | February 27 | 9 |
+| 54 | 55. Overnight Breakfast Casserole | `breakfast-casserole` | February 28 | 10 |
+| 55 | 56. Classic Pound Cake | `classic-pound-cake` | March 2 | 9 |
+| 56 | 31. Italian Pasta Salad | `italian-pasta-salad` | April 20 | 9 |
 <!-- /queue -->
 
 ## 1. King Cake
@@ -2076,3 +2082,241 @@ Have all five up by January 31, because people start looking about two weeks ahe
 - Can I use pork loin? Only if you take it out at 145°F, after about an hour. It dries out if it cooks as long as shoulder.
 - Why pork on New Year’s? Pigs root forward, so it means moving ahead. The long strands of cabbage stand for a long life.
 - **Leftovers:** 4 days in the fridge or 3 months frozen.
+
+---
+
+# Easter (Sunday, March 28)
+
+## 51. Scalloped Potatoes
+**Slug** `scalloped-potatoes` · **Country** United States · **Serves** 8 · **Publish by February 24**
+**prepTime** PT25M · **cookTime** PT1H25M · **totalTime** PT2H5M (includes 15 minutes of resting)
+**description** Creamy scalloped potatoes with a sauce that doesn’t split and slices that are tender all the way through.
+
+- 3 lb (1.4 kg) Yukon Gold potatoes
+- 4 tbsp (57 g) unsalted butter
+- 1 onion, thinly sliced
+- 3 garlic cloves, minced
+- 1/4 cup (30 g) all-purpose flour
+- 1 1/2 cups (360 ml) low-sodium chicken broth
+- 1 1/2 cups (360 ml) whole milk
+- 2 tsp fine salt
+- 1/2 tsp black pepper
+- 1 tsp fresh thyme leaves
+- 2 cups (225 g) sharp cheddar, freshly grated
+
+**Steps**
+1. Heat the oven to 375°F and butter a 9x13-inch dish with a little of the butter. Peel the potatoes and slice them 1/8 inch thick, all the same. Thick slices stay hard while thin ones fall apart.
+   → even thin slices, a mandoline beside them
+2. Melt the rest of the butter in a large pan over medium. Cook the onion for 6 minutes, until soft, then the garlic for 1 minute.
+   → soft onions in butter
+3. Stir in the flour for 1 minute. Pour in the broth and milk a little at a time, whisking, until smooth. Simmer 3 minutes, until it coats a spoon. The flour is what keeps it from splitting.
+   → smooth white sauce on a spoon
+4. Take it off the heat and stir in the salt, pepper, thyme and 1 cup of the cheddar, until melted.
+   → cheese melting into the sauce
+5. Lay half the potatoes in the dish, overlapping, and pour over half the sauce. Repeat. Shake the dish so the sauce runs into the gaps.
+   → overlapping layers with sauce
+6. Cover tightly with foil and bake 45 minutes.
+   → covered dish in the oven
+7. Take off the foil, sprinkle on the last 1 cup cheddar, and bake 25 to 30 minutes more, until it’s golden and a knife slides through with no crunch.
+   → golden bubbling top
+8. Rest 15 minutes. The sauce is thin when it comes out, and it thickens as it stands.
+   → neat scoop on a plate
+
+**If it goes wrong**
+- Why are they still hard? The slices were thick, or the foil was loose. Cover it again and give it 15 more minutes.
+- Can I make them ahead? Yes. Bake them covered for 45 minutes, cool, and chill up to a day. Bake uncovered at 350°F for 40 minutes before dinner.
+- Are these au gratin potatoes? Close. Traditional scalloped potatoes have no cheese. Leave it out if you like.
+- **Leftovers:** 4 days in the fridge. Reheat at 350°F, covered. They don’t freeze well.
+
+---
+
+## 52. Roasted Asparagus
+**Slug** `roasted-asparagus` · **Country** United States · **Serves** 4 · **Publish by February 25**
+**prepTime** PT5M · **cookTime** PT12M · **totalTime** PT17M
+**description** Roasted asparagus with Parmesan and lemon in 17 minutes, with times for thin, medium and thick stalks.
+
+- 1 1/2 lb (680 g) asparagus
+- 2 tbsp olive oil
+- 1/2 tsp fine salt
+- 1/4 tsp black pepper
+- 2 garlic cloves, minced
+- 1/4 cup (25 g) grated Parmesan
+- 1/2 lemon
+
+**Steps**
+1. Heat the oven to 425°F.
+   → oven at 425
+2. Bend one stalk near the bottom until it snaps. Cut the rest at the same place, because below that it’s woody.
+   → snapped stalk beside trimmed ones
+3. Dry the asparagus well and lay it on a rimmed baking sheet. Toss with the oil, salt and pepper and spread it in one layer.
+   → single layer on the sheet
+4. Roast it by thickness: 7 minutes for pencil-thin, 10 for medium, and 13 for stalks as thick as your thumb. Sprinkle on the garlic and Parmesan for the last 2 minutes.
+   → cheese going on
+5. It’s done when a fork goes in easily but the stalk still holds itself up.
+   → a stalk held level on a fork
+6. Squeeze the lemon over it and serve right away. Lemon added before roasting turns it a dull green.
+   → plated with lemon
+
+**If it goes wrong**
+- Why is mine stringy? The woody ends were left on. On thick stalks, peel the bottom 2 inches.
+- Why is it limp? A minute too long, or the pan was crowded.
+- **Leftovers:** 3 days in the fridge. Good cold in salads and omelets.
+
+---
+
+## 53. Honey Glazed Carrots
+**Slug** `honey-glazed-carrots` · **Country** United States · **Serves** 6 · **Publish by February 26**
+**prepTime** PT10M · **cookTime** PT18M · **totalTime** PT28M
+**description** Shiny honey butter carrots from one skillet. The water cooks them, then boils away and leaves the glaze.
+
+- 2 lb (900 g) carrots
+- 3/4 cup (180 ml) water
+- 3 tbsp (42 g) unsalted butter
+- 3 tbsp honey
+- 1/2 tsp fine salt
+- 1/4 tsp black pepper
+- 1 tbsp lemon juice
+- 1 tbsp chopped parsley or dill
+
+**Steps**
+1. Peel the carrots and cut them on a slant, 1/2 inch thick. Cut the fat ends in half first, so the pieces match.
+   → slanted slices of carrot
+2. Put them in a large skillet with the water, butter, honey, salt and pepper. Bring to a boil over medium-high.
+   → carrots in a buttery skillet
+3. Cover and simmer 6 to 8 minutes, until a fork just goes in. They should still be a little firm.
+   → fork in a carrot
+4. Take off the lid and turn the heat to medium-high. Boil 6 to 8 minutes, stirring often, until the water is gone and the glaze is thick. Watch the last 2 minutes, because honey burns fast.
+   → bubbling glaze
+5. Take it off the heat, stir in the lemon juice, and turn the carrots until they shine.
+   → shiny carrots
+6. Top with the parsley and serve.
+   → serving bowl
+
+**If it goes wrong**
+- Why is there no glaze? There’s still water in the pan. Keep boiling.
+- What if they’re soft before the glaze is ready? Lift them out, boil down the liquid, and put them back.
+- **Leftovers:** 4 days in the fridge. Warm them in a skillet with a spoonful of water.
+
+---
+
+## 54. Green Bean Casserole
+**Slug** `green-bean-casserole` · **Country** United States · **Serves** 8 · **Publish by February 27**
+**prepTime** PT20M · **cookTime** PT40M · **totalTime** PT1H
+**description** Green bean casserole from scratch, with real mushroom sauce in place of canned soup, and onions that stay crunchy.
+
+- 1 1/2 lb (680 g) fresh green beans, trimmed and halved
+- 1 tbsp plus 1 tsp fine salt, divided
+- 4 tbsp (57 g) unsalted butter
+- 12 oz (340 g) mushrooms, chopped
+- 1 small onion, finely diced
+- 3 garlic cloves, minced
+- 1/4 cup (30 g) all-purpose flour
+- 1 cup (240 ml) low-sodium chicken broth
+- 1 1/4 cups (300 ml) whole milk
+- 2 tsp soy sauce
+- 1/2 tsp black pepper
+- 2 cups (115 g) crispy fried onions, divided
+
+**Steps**
+1. Heat the oven to 375°F. Bring a big pot of water to a boil with 1 tbsp salt. Fill a large bowl with ice water.
+   → pot of boiling water and a bowl of ice
+2. Boil the green beans for 4 minutes, until bright and just bendy. Move them to the ice water, then dry them well. Wet beans water down the sauce.
+   → bright beans in ice water
+3. Melt the butter in a large skillet over medium-high. Cook the mushrooms and onion for 8 to 10 minutes, until their water is gone and they’re brown. That browning replaces the canned soup.
+   → deep brown mushrooms
+4. Stir in the garlic and flour for 1 minute. Pour in the broth and milk a little at a time, stirring until smooth.
+   → smooth mushroom sauce
+5. Add the soy sauce, pepper and 1 tsp salt. Simmer 4 minutes, until it’s thicker than gravy.
+   → thick sauce on a spoon
+6. Fold in the beans and 1/2 cup of the fried onions. Spread it in a 2-quart dish and bake 15 minutes, until it bubbles.
+   → beans in the baking dish
+7. Scatter the last 1 1/2 cups fried onions on top and bake 5 minutes more. Any longer and they burn.
+   → golden onion top
+
+**If it goes wrong**
+- Why is it watery? The beans were wet, or the sauce was thin going in. Leave it 10 minutes out of the oven and it thickens.
+- Can I use canned or frozen beans? Yes. Use three 14.5 oz cans, drained and dried, or 1 1/2 lb frozen, thawed and dried. Skip the boiling.
+- Can I make it ahead? Yes, up to 2 days, without the onion top. Bake it 10 minutes longer and add the onions at the end.
+- **Leftovers:** 3 days in the fridge. Reheat at 350°F.
+
+---
+
+## 55. Overnight Breakfast Casserole
+**Slug** `breakfast-casserole` · **Country** United States · **Serves** 10 · **Publish by February 28**
+**prepTime** PT25M · **cookTime** PT55M · **totalTime** PT9H50M (includes 8 hours in the fridge and 30 minutes on the counter and resting)
+**description** Sausage, egg and cheese breakfast casserole you put together the night before. Custardy in the middle, never soggy.
+
+- 1 lb (450 g) breakfast sausage
+- 1 small onion, diced
+- 1 red bell pepper, diced
+- 10 oz (285 g) day-old French bread, in 1-inch cubes, about 8 cups
+- 2 1/2 cups (285 g) sharp cheddar, grated, divided
+- 10 large eggs
+- 2 1/2 cups (600 ml) whole milk
+- 1 tbsp Dijon mustard
+- 1 tsp fine salt
+- 1/2 tsp black pepper
+- 2 green onions, sliced
+- 1 tbsp (14 g) unsalted butter, for the dish
+
+**Steps**
+1. Toast the bread cubes on a baking sheet at 325°F for 10 minutes, until dry but not brown. Dry bread soaks up the eggs. Fresh bread goes soggy.
+   → dry bread cubes
+2. Cook the sausage in a skillet over medium-high for 8 minutes, breaking it up, until no pink is left. Add the onion and pepper for the last 4 minutes. Drain off the fat and let it cool.
+   → browned sausage with peppers
+3. Butter a 9x13-inch dish. Layer half the bread, half the sausage and 1 cup of the cheddar, then do it again.
+   → layers in the dish
+4. Whisk the eggs, milk, mustard, salt and pepper until even. Pour it slowly over the whole dish and press the bread down, so every piece gets wet.
+   → pouring eggs over
+5. Cover and chill for 8 hours, or up to a day.
+   → covered dish in the fridge
+6. Take it out 20 minutes before baking, while the oven heats to 350°F. Sprinkle on the last 1/2 cup cheddar.
+   → cheese on top
+7. Bake 45 to 55 minutes without a lid, until it’s puffed and golden and the middle reads 160°F. Lay foil on top if it browns early.
+   → puffed golden casserole
+8. Rest 10 minutes, top with the green onions, and cut into squares.
+   → square on a plate
+
+**If it goes wrong**
+- Why is the middle wet? It came out early. Go by 160°F in the center, because the edges set long before.
+- Can I bake it the same day? Yes. Let it soak for at least 1 hour in the fridge.
+- Can I leave out the meat? Yes. Use 12 oz mushrooms, cooked until dry, and a few handfuls of spinach.
+- **Leftovers:** 4 days in the fridge, or 2 months frozen in squares.
+
+---
+
+## 56. Classic Pound Cake
+**Slug** `classic-pound-cake` · **Country** United States · **Makes** 12 slices · **Publish by March 2**
+**prepTime** PT20M · **cookTime** PT1H10M · **totalTime** PT2H45M (includes 1 hour 15 minutes of cooling)
+**description** Buttery pound cake with a tight, soft crumb and a crackled top. How to avoid the dense, wet streak at the bottom.
+
+- 1 cup (226 g) unsalted butter, softened to about 65°F
+- 1 1/2 cups (300 g) granulated sugar
+- 5 large eggs, room temperature
+- 2 tsp vanilla extract
+- 2 cups (240 g) cake flour
+- 1/2 tsp baking powder
+- 3/4 tsp fine salt
+- 1/3 cup (80 ml) whole milk, room temperature
+
+**Steps**
+1. Heat the oven to 325°F. Butter a 9x5-inch loaf pan and line it with parchment that hangs over the long sides.
+   → lined loaf pan
+2. Beat the butter and sugar on medium-high for 5 full minutes, scraping the bowl twice, until almost white. These air bubbles are most of what makes it rise.
+   → pale fluffy butter
+3. Beat the eggs with the vanilla in a cup. Pour them in a little at a time, beating well before you add more. Rush this and the batter curdles.
+   → smooth batter with egg going in
+4. Whisk the flour, baking powder and salt. Add it in 3 parts on low, with the milk in between, and stop as soon as you see no dry flour.
+   → flour just mixed in
+5. Scrape the batter into the pan and smooth the top. Draw a line down the middle with an oiled knife, so it cracks there.
+   → smooth batter with a line
+6. Bake 60 to 70 minutes, until a skewer in the crack comes out clean and the middle reads 205 to 210°F. Lay foil on top after 45 minutes if it’s brown.
+   → cracked golden loaf
+7. Cool 15 minutes in the pan, lift it out by the parchment, and cool about 1 hour before you slice.
+   → sliced cake with berries
+
+**If it goes wrong**
+- What’s the dense wet streak? Butter that was too warm, or a cake that came out too early. Check the temperature in the middle.
+- Why is it dry? It baked too long, or the flour was scooped. Weigh it, or spoon it into the cup and level it.
+- No cake flour? Use 1 3/4 cups all-purpose flour and 1/4 cup cornstarch, whisked together.
+- **Leftovers:** 4 days wrapped at room temperature, or 3 months frozen. It’s even better on day two.

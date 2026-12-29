@@ -8,12 +8,12 @@ The live site is https://dishbystep.com/ . It builds itself from what you push h
 All 19 missing pages, the two republished recipes and the seven repairs are checked and live. The site now has 475 recipes.
 
 ## Newest requests
-- [ ] **Pictures for 50 recipes. This is your only job right now.** The pages are already live with finished text and no pictures. Open [MUSE-DRAFTS.md](MUSE-DRAFTS.md) and work down the picture queue at the top. The three New Year’s Day dishes are first, then king cake by January 5.
+- [ ] **Pictures for 56 recipes. This is your only job right now.** The pages are already live with finished text and no pictures. Open [MUSE-DRAFTS.md](MUSE-DRAFTS.md) and work down the picture queue at the top. The three New Year’s Day dishes are first, then king cake by January 5.
   - Use our text exactly: same amounts, times and steps. Each step has a line that starts with → saying what its picture has to show.
   - Publish over the page that’s already there, `recipes/<slug>/`, in your usual format. An existing page is not a reason to skip it.
   - Finish and publish one recipe before you start the next, then post it.
   - Please pause dishes from other countries until the queue is empty.
-- [ ] **When the picture queue is empty, everyday American dishes come next.** Up to two a day, and only if both meet the bar under "Fewer new recipes, much better ones". In this order: scalloped potatoes, roasted asparagus and roasted carrots (by March 12, for Easter), green bean casserole, tuna noodle casserole, chicken spaghetti, cabbage rolls, Dutch baby, breakfast casserole, cucumber salad, baked beans, rice pilaf, corn chowder, frittata, pound cake, apple crisp, zucchini bread, coffee cake, pie crust, vanilla cupcakes, rice pudding, granola, white sandwich bread. By October 15: stuffing, sweet potato casserole, cranberry sauce.
+- [ ] **When the picture queue is empty, everyday American dishes come next.** Up to two a day, and only if both meet the bar under "Fewer new recipes, much better ones". In this order: tuna noodle casserole, chicken spaghetti, cabbage rolls, Dutch baby, cucumber salad, baked beans, rice pilaf, corn chowder, frittata, apple crisp, zucchini bread, coffee cake, pie crust, vanilla cupcakes, rice pudding, granola, white sandwich bread. By October 15: stuffing, sweet potato casserole, cranberry sauce.
 
   Use the plain American name as the title ("Mashed Potatoes", not "Creamy Dreamy Mashed Potatoes"), with the slug to match (`mashed-potatoes`). Tick a dish off here by writing its slug in `MUSE-REPLIES.md`.
 - [ ] **Write new recipes for American kitchens.** About 100 recipes gave amounts only in grams and milliliters, and 17 steps gave the temperature only in Celsius. The site now converts these by itself (`src/us.mjs`), so leave the old pages alone. For new recipes:

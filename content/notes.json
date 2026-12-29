@@ -7568,5 +7568,99 @@
    }
   ],
   "keep": "4 days in the fridge or 3 months frozen."
+ },
+ "scalloped-potatoes": {
+  "wrong": [
+   {
+    "q": "Why are they still hard?",
+    "a": "The slices were thick, or the foil was loose. Cover it again and give it 15 more minutes."
+   },
+   {
+    "q": "Can I make them ahead?",
+    "a": "Yes. Bake them covered for 45 minutes, cool, and chill up to a day. Bake uncovered at 350°F for 40 minutes before dinner."
+   },
+   {
+    "q": "Are these au gratin potatoes?",
+    "a": "Close. Traditional scalloped potatoes have no cheese. Leave it out if you like."
+   }
+  ],
+  "keep": "4 days in the fridge. Reheat at 350°F, covered. They don’t freeze well."
+ },
+ "roasted-asparagus": {
+  "wrong": [
+   {
+    "q": "Why is mine stringy?",
+    "a": "The woody ends were left on. On thick stalks, peel the bottom 2 inches."
+   },
+   {
+    "q": "Why is it limp?",
+    "a": "A minute too long, or the pan was crowded."
+   }
+  ],
+  "keep": "3 days in the fridge. Good cold in salads and omelets."
+ },
+ "honey-glazed-carrots": {
+  "wrong": [
+   {
+    "q": "Why is there no glaze?",
+    "a": "There’s still water in the pan. Keep boiling."
+   },
+   {
+    "q": "What if they’re soft before the glaze is ready?",
+    "a": "Lift them out, boil down the liquid, and put them back."
+   }
+  ],
+  "keep": "4 days in the fridge. Warm them in a skillet with a spoonful of water."
+ },
+ "green-bean-casserole": {
+  "wrong": [
+   {
+    "q": "Why is it watery?",
+    "a": "The beans were wet, or the sauce was thin going in. Leave it 10 minutes out of the oven and it thickens."
+   },
+   {
+    "q": "Can I use canned or frozen beans?",
+    "a": "Yes. Use three 14.5 oz cans, drained and dried, or 1 1/2 lb frozen, thawed and dried. Skip the boiling."
+   },
+   {
+    "q": "Can I make it ahead?",
+    "a": "Yes, up to 2 days, without the onion top. Bake it 10 minutes longer and add the onions at the end."
+   }
+  ],
+  "keep": "3 days in the fridge. Reheat at 350°F."
+ },
+ "breakfast-casserole": {
+  "wrong": [
+   {
+    "q": "Why is the middle wet?",
+    "a": "It came out early. Go by 160°F in the center, because the edges set long before."
+   },
+   {
+    "q": "Can I bake it the same day?",
+    "a": "Yes. Let it soak for at least 1 hour in the fridge."
+   },
+   {
+    "q": "Can I leave out the meat?",
+    "a": "Yes. Use 12 oz mushrooms, cooked until dry, and a few handfuls of spinach."
+   }
+  ],
+  "keep": "4 days in the fridge, or 2 months frozen in squares."
+ },
+ "classic-pound-cake": {
+  "wrong": [
+   {
+    "q": "What’s the dense wet streak?",
+    "a": "Butter that was too warm, or a cake that came out too early. Check the temperature in the middle."
+   },
+   {
+    "q": "Why is it dry?",
+    "a": "It baked too long, or the flour was scooped. Weigh it, or spoon it into the cup and level it."
+   },
+   {
+    "q": "No cake flour?",
+    "a": "Use 1 3/4 cups all-purpose flour and 1/4 cup cornstarch, whisked together."
+   }
+  ],
+  "keep": "4 days wrapped at room temperature, or 3 months frozen. It’s even better on day two."
  }
 }
