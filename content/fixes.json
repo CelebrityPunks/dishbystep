@@ -527,11 +527,21 @@
   "date": "2026-12-28"
  },
  "classic-broccoli-cheddar-soup": {
-  "when": "for 5 minutes until soft and golden.",
-  "replace": {
-   "for 5 minutes until soft and golden.": "for 5 minutes until soft and golden, adding 2 minced garlic cloves for the last 30 seconds."
+  "when": "half-and-half",
+  "ingredients": {
+   "Kosher salt and black pepper, to taste": "3/4 tsp kosher salt and 1/4 tsp black pepper, plus more to taste"
   },
-  "date": "2026-12-28"
+  "steps": [
+   "Melt 1 Tbsp butter in a large pot over medium heat. Cook the onion for 5 minutes, until soft, and add the garlic for the last 30 seconds.",
+   "Melt the other 1/4 cup butter in the pot, then stir in 1/4 cup flour. Cook 3 to 5 minutes, until it foams and smells like toast.",
+   "Whisk in 2 cups chicken stock a splash at a time until smooth, then 2 cups half-and-half.",
+   "Add the broccoli, carrots, 3/4 tsp kosher salt and 1/4 tsp pepper. Simmer gently for about 15 minutes, until the broccoli is tender. Don’t let it boil hard. For a thicker soup, mash some of the broccoli.",
+   "Stir in 1/4 tsp nutmeg and take the pot off the heat. Wait a minute.",
+   "Stir in the cheddar a handful at a time, saving a little for the top. Grate it from a block, because bagged cheese is coated and goes grainy. Taste for salt last, since cheddar is salty.",
+   "Ladle into bowls and top with the saved cheddar.",
+   "Serve with crusty bread. If you reheat it, keep the heat low."
+  ],
+  "date": "2026-12-29"
  },
  "japanese-chicken-teriyaki": {
   "when": "2 tbsp sake, and 2 tbsp sugar until",
@@ -591,11 +601,22 @@
   "date": "2026-12-28"
  },
  "classic-new-orleans-gumbo": {
-  "when": "1/2 cup vegetable oil",
+  "when": "andouille",
   "ingredients": {
-   "1/2 cup vegetable oil": "1/2 cup plus 2 tbsp vegetable oil, divided"
+   "1/2 cup vegetable oil": "1/2 cup plus 2 tbsp vegetable oil, divided",
+   "6 cups chicken stock": "6 cups low-sodium chicken stock"
   },
-  "date": "2026-12-28"
+  "steps": [
+   "Season 1 1/2 lb chicken with 1 tsp salt. Heat 2 tbsp of the oil in a heavy pot over medium-high, brown the chicken 5 minutes per side, and take it out.",
+   "Brown the andouille in the same pot for 4 minutes and take it out. Have the onion, pepper, celery and garlic chopped before you go on. You can’t leave the next step.",
+   "Turn the heat to medium. Whisk in the other 1/2 cup oil and 1/2 cup flour. Stir without stopping for 20 minutes or more, until it’s the color of chocolate. If you see black specks, it’s burnt. Throw it out and start again.",
+   "Add the onion, pepper and celery right away, which stops the roux from getting darker. Cook 5 minutes, and add the garlic for the last minute.",
+   "Whisk in 6 cups stock, a little at a time so it stays smooth. Add the tomatoes, 2 bay leaves, 1 tbsp Cajun seasoning and 1 tsp thyme.",
+   "Put back the chicken and sausage with the okra. Simmer gently, partly covered, for 45 minutes. The okra thickens it as it cooks.",
+   "Lift out the chicken, shred it and stir it back in. Take out the bay leaves and skim off any fat. Taste before you add salt, because the sausage and Cajun seasoning have plenty.",
+   "Ladle over rice and top with green onions and parsley. It’s better the next day."
+  ],
+  "date": "2026-12-29"
  },
  "nepalese-chicken-momos": {
   "when": "spices and 1/4 cup water for juiciness",
@@ -1490,6 +1511,96 @@
   "replace": {
    "add 8 cups beef stock": "add 8 cups low-sodium beef stock"
   },
+  "date": "2026-12-29"
+ },
+ "classic-blueberry-muffins": {
+  "when": "blueberries",
+  "steps": [
+   "Heat the oven to 425°F and line a 12-cup muffin tin. Whisk 1 3/4 cups flour, 1 tsp baking soda, 1 tsp baking powder and 1/2 tsp salt. Toss the blueberries with 1 tbsp of it, so they don’t sink.",
+   "Beat 1/2 cup softened butter with 1/2 cup granulated sugar and 1/4 cup brown sugar for about 3 minutes, until pale and fluffy.",
+   "Beat in 2 eggs one at a time, then 1/2 cup sour cream, 1 1/2 tsp vanilla and 1/4 cup milk.",
+   "Fold in the flour and stop while you can still see a few streaks. Then fold in the blueberries. Stirring too long makes muffins tough.",
+   "For the topping, stir 1/2 cup brown sugar, 1/2 cup walnuts and 1 tsp cinnamon.",
+   "Fill the cups right to the top. That and the hot start give you tall domes. Press on the topping.",
+   "Bake 5 minutes at 425°F. Without opening the door, turn it down to 350°F and bake 16 to 19 minutes more, until a toothpick has no wet batter on it.",
+   "Cool for 5 minutes in the tin, then move them to a rack so the bottoms don’t steam."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-chicken-and-dumplings": {
+  "when": "baking powder",
+  "steps": [
+   "Pat the chicken dry. Heat 2 tbsp olive oil in a large, wide pot over medium-high. Brown the thighs 4 minutes per side, and take them out. They finish cooking later.",
+   "Turn the heat to medium. Melt 5 tbsp butter in the pot and cook the onion, celery and carrots for 5 to 7 minutes, until soft.",
+   "Stir in the garlic and 1/3 cup flour for 1 minute, until there’s no dry flour left.",
+   "Pour in 6 cups broth slowly, scraping up the brown bits, and bring to a simmer.",
+   "Put the chicken back with 1 tsp thyme, 1 tsp kosher salt and 1/2 tsp pepper. Simmer 20 minutes, until it’s 175°F or more and pulls apart.",
+   "Whisk 2 cups flour, 1 tbsp baking powder, 3/4 tsp salt and 1/2 tsp pepper. Stir in 3/4 cup milk and 4 tbsp melted butter, only until the flour is wet. Lumpy dough makes light dumplings.",
+   "Shred the chicken and stir it back in with 1/2 cup cream and the peas. With the pot at a gentle simmer, drop 12 golf-ball spoonfuls of dough on top, with space between them.",
+   "Cover and cook 15 minutes. Don’t lift the lid, because the steam cooks the tops. Cut one open to check that it’s fluffy inside. Sprinkle with parsley."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-shrimp-and-grits": {
+  "when": "stone-ground grits",
+  "steps": [
+   "Bring 4 cups water and 1 tsp salt to a boil. Pour in 1 cup grits slowly while you whisk, and keep whisking for 2 minutes so there are no lumps. Turn to low, cover, and cook 20 to 30 minutes, stirring often, until soft and creamy. Add a splash of water if they get stiff.",
+   "Meanwhile, cook the bacon in a skillet over medium heat for about 6 minutes, until crisp. Lift it out and leave the fat.",
+   "Cook the onion and bell pepper in the bacon fat for about 5 minutes, until soft. Stir in the garlic and 1 tsp Cajun seasoning for 30 seconds.",
+   "Pat the shrimp dry, push the vegetables aside and lay the shrimp in the pan. Cook 1 minute per side, until pink outside but not quite done.",
+   "Pour in 1/2 cup chicken stock and 1 tbsp lemon juice. Simmer 1 to 2 minutes, until the shrimp are white all the way through and curled like a C. Take the pan off the heat right then.",
+   "Stir 1 cup cheddar and 2 tbsp butter into the grits off the heat.",
+   "Spoon the grits into warm bowls and top with the shrimp and all the pan sauce.",
+   "Sprinkle with the bacon and green onions, and serve right away, before the grits set."
+  ],
+  "date": "2026-12-29"
+ },
+ "pecan-pie": {
+  "when": "corn syrup",
+  "steps": [
+   "Heat the oven to 350°F and put a baking sheet on the lowest rack to get hot. Press the crust into a 9-inch pie dish, crimp the edge and keep it in the fridge until you need it.",
+   "Whisk 3 eggs in a large bowl. Whisk in 1 cup corn syrup, 3/4 cup brown sugar, 1/3 cup melted butter, 1 1/2 tsp vanilla and 1/2 tsp salt until smooth. Let the butter cool a little first, so it doesn’t cook the eggs.",
+   "Set aside a handful of the best pecans for the top. Stir the rest into the filling.",
+   "Pour the filling into the cold crust.",
+   "Lay the saved pecans on top in rings.",
+   "Set the pie on the hot baking sheet, which helps the bottom crust crisp. Bake 55 to 60 minutes. When the edge is golden, about halfway, cover it with strips of foil. It’s done when the edge is set and the middle wobbles like jelly, about 200°F inside.",
+   "Cool on a rack for at least 2 hours. It looks loose when it comes out, and sets as it cools. Cut it early and it runs.",
+   "Slice with a sharp knife and serve with vanilla ice cream."
+  ],
+  "date": "2026-12-29"
+ },
+ "key-lime-pie": {
+  "when": "key lime",
+  "ingredients": {
+   "1/2 cup fresh key lime juice (about 12 limes)": "3/4 cup fresh lime juice (about 18 key limes or 6 regular ones)"
+  },
+  "steps": [
+   "Heat the oven to 350°F. Stir 1 1/2 cups graham crumbs, 1/3 cup sugar and 6 tbsp melted butter until it feels like wet sand.",
+   "Press it firmly into a 9-inch pie dish and up the sides with the bottom of a cup. Bake for 8 minutes, so it won’t crumble or go soggy.",
+   "Whisk 4 egg yolks and 1 tbsp zest for 1 minute. Whisk in both cans of condensed milk, then 3/4 cup lime juice. It thickens by itself as the lime meets the milk. Use fresh juice, because bottled tastes flat. Regular limes are fine.",
+   "Pour it into the warm crust and bake 15 to 17 minutes, until the edge is set and the middle still wobbles a little. It shouldn’t brown.",
+   "Cool for 1 hour, then chill for at least 4 hours or overnight. It needs the cold to set.",
+   "Whip 1 cup cold cream with 2 tbsp powdered sugar until it holds soft peaks.",
+   "Spread the cream over the cold pie and add the lime slices.",
+   "Cut it with a knife dipped in hot water, and wipe the blade between slices."
+  ],
+  "date": "2026-12-29"
+ },
+ "new-england-clam-chowder": {
+  "when": "clam juice",
+  "ingredients": {
+   "1 tsp salt, 1/2 tsp black pepper": "1/2 tsp black pepper, and salt only if it needs it"
+  },
+  "steps": [
+   "Cook the bacon in a heavy pot over medium heat for 6 to 8 minutes, until crisp. Lift it out and leave about 2 tbsp of the fat.",
+   "Cook the onion and celery in the fat for 5 to 6 minutes, until soft but not brown. Chowder should stay pale.",
+   "Stir in the garlic for 30 seconds, then 3 tbsp flour for 1 to 2 minutes.",
+   "Whisk in 2 cups clam juice slowly, until smooth. Open the clams and pour their juice in too, but keep the clams aside. Add the potatoes, 2 bay leaves and 1/2 tsp thyme.",
+   "Simmer gently for 15 to 20 minutes, until a fork slides into the potatoes. Mash a few against the side of the pot to thicken it.",
+   "Turn the heat to low. Stir in 2 cups half-and-half and the clams, and warm for 3 to 5 minutes. Don’t let it boil. The cream can split, and the clams go rubbery.",
+   "Take out the bay leaves and add 1/2 tsp pepper. Taste it before you add salt. Clam juice and bacon are salty, so you may need only a pinch.",
+   "Ladle into warm bowls and top with the bacon and chives."
+  ],
   "date": "2026-12-29"
  }
 }
