@@ -1426,5 +1426,70 @@
    "until deeply browned.": "until deep brown and about 130°F inside for medium-rare. The official safe mark is 145°F."
   },
   "date": "2026-12-29"
+ },
+ "miso-ramen": {
+  "when": "Pour in 8 cups chicken stock and add 2 teaspoons kosher salt",
+  "ingredients": {
+   "8 cups chicken stock": "8 cups low-sodium chicken stock",
+   "2 teaspoons kosher salt": "Kosher salt, only if it needs it"
+  },
+  "replace": {
+   "Pour in 8 cups chicken stock and add 2 teaspoons kosher salt; simmer uncovered for 10 minutes.": "Pour in 8 cups low-sodium chicken stock and simmer uncovered for 10 minutes. Taste it now. Miso is salty, so add kosher salt a pinch at a time and only if it needs it."
+  },
+  "date": "2026-12-29"
+ },
+ "korean-kimchi-jjigae": {
+  "when": "1 Tbsp sugar, and 1 1/2 tsp salt",
+  "ingredients": {
+   "1 1/2 tsp fine sea salt": "1/2 tsp fine sea salt, only if it needs it"
+  },
+  "replace": {
+   "1 Tbsp gochugaru, 1 Tbsp sugar, and 1 1/2 tsp salt.": "1 Tbsp gochugaru and 1 Tbsp sugar. Leave the salt until the end, because kimchi and its brine are already salty.",
+   "until the tofu is heated through.": "until the tofu is heated through. Taste it, and add up to 1/2 tsp salt if it needs it."
+  },
+  "date": "2026-12-29"
+ },
+ "thai-tom-yum-goong": {
+  "when": "in 5 cups water with 1 tsp salt",
+  "ingredients": {
+   "1 tsp salt": "1/4 tsp salt"
+  },
+  "replace": {
+   "with 1 tsp salt": "with 1/4 tsp salt",
+   "Season with 3 tbsp fish sauce and 2 tsp sugar; taste and adjust.": "Stir in 2 tbsp of the fish sauce and 2 tsp sugar. Taste, then add the last 1 tbsp if you want it saltier."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-hot-and-sour-soup": {
+  "when": "Bring 6 cups chicken stock",
+  "ingredients": {
+   "6 cups chicken stock": "6 cups low-sodium chicken stock"
+  },
+  "replace": {
+   "Bring 6 cups chicken stock": "Bring 6 cups low-sodium chicken stock"
+  },
+  "date": "2026-12-29"
+ },
+ "general-tsos-chicken": {
+  "when": "Whisk 1/4 cup soy sauce",
+  "ingredients": {
+   "1/4 cup soy sauce": "1/4 cup low-sodium soy sauce",
+   "1 tsp salt": "1/2 tsp salt"
+  },
+  "replace": {
+   "2 egg whites, 1 tsp salt": "2 egg whites, 1/2 tsp salt",
+   "Whisk 1/4 cup soy sauce": "Whisk 1/4 cup low-sodium soy sauce"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-french-onion-soup": {
+  "when": "8 cups beef stock",
+  "ingredients": {
+   "8 cups beef stock": "8 cups low-sodium beef stock"
+  },
+  "replace": {
+   "add 8 cups beef stock": "add 8 cups low-sodium beef stock"
+  },
+  "date": "2026-12-29"
  }
 }
