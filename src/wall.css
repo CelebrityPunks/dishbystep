@@ -41,3 +41,5 @@
 .w-index section{grid-template-columns:76px minmax(0,1fr);gap:1rem}.w-index ul{display:none}.w-index .few{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:.5rem 0 0 -92px}.w-index .few a{color:inherit;text-decoration:none;font:400 .98rem/1.05 Rakkas}.w-index .few .w-ph{margin-bottom:.4rem}.w-index .plate{position:static}.tip{grid-template-columns:84px minmax(0,1fr);gap:1rem}.tip .big{font-size:2.5rem}.tip .big i{display:block;font-size:1.2rem;margin:.1rem 0 0}.tip .big.tf{font-size:1.7rem}.tip h3{font-size:1.35rem}.tip .say{font-size:1.3rem;padding-top:.1rem}}
 @media(prefers-reduced-motion:reduce){.w-cover,.w-foods img,.w-art .w-ph img,.w-fridge p button{transition:none!important}}
 @media print{.w-foods,.w-more,.w-saved,.w-fridge,.w-deal,.w-clock{display:none!important}}
+
+.asks{display:flex;gap:.5rem;overflow-x:auto;scrollbar-width:none;margin:1rem calc(-1*clamp(1rem,3.3vw,3rem)) 0;padding:.2rem clamp(1rem,3.3vw,3rem)}.asks::-webkit-scrollbar{display:none}.asks a{flex:none;padding:.6rem .95rem;border:2px solid currentColor;border-radius:8px;font-weight:650;text-decoration:none}.asks a:hover{background:var(--ink);color:#fff}
