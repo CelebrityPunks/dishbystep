@@ -17,7 +17,17 @@ function fit(x,p,loose){ const s=one(x);
   if(p.tw.some(w=>w===x||one(w)===s)) return 6; if(p.tw.some(w=>w.startsWith(s))) return 5; if(p.t.includes(s)) return 4; if(p.w.some(w=>w.startsWith(s))) return 3; if(p.k.includes(s)) return 2;
   if(!loose||x.length<4) return 0; const ok=slack(x.length), hit=ws=>ws.some(w=>w[0]===x[0]||x.length>5?Math.abs(w.length-x.length)<=ok&&near(x,w)<=ok:false)||(x.length>4&&ws.some(w=>w.length>x.length&&near(x,w.slice(0,x.length))<=1));
   return hit(p.tw)?3:hit(p.w)?1:0 }
-export function find(list,text){ const all=words(text), kept=all.filter(x=>!FILLER.has(x)), ask=kept.length?kept:all; if(!ask.length) return {hits:[],exact:true};
+// "high protein chicken", "under 500 calories", "30 minute dinners": the number part becomes a filter, the rest is searched as usual
+const mins=r=>{ const t=String(r.m||''); if(!/\d/.test(t)||/plus|day|night/.test(t)) return 1e4; const h=t.match(/(\d+) h/), m=t.match(/(\d+) min/); return (h?h[1]*60:0)+(m?+m[1]:0) };
+function limits(text){ let t=norm(text), f=[], sort=null; const take=(re,fn)=>{ const m=t.match(re); if(m){ t=t.replace(re,' '); fn(m) } };
+  take(/\b(?:(?:under|below|less than|max|up to) )?(\d{3,4}) ?(?:calories?|cals?|kcal)\b(?: or (?:less|under))?/,m=>{ f.push(r=>r.k&&r.k<=+m[1]); sort=(a,b)=>(b.e||0)-(a.e||0) });
+  take(/\b(?:(?:low|lower|fewer|light|lighter)[ -]*(?:in )?(?:calories?|cals?)|light(?:er)? (?=dinners?|meals?|lunch|recipes?)|healthy)\b/,()=>{ f.push(r=>r.d&&r.e>=9&&r.k<=450); sort=(a,b)=>b.e/b.k-a.e/a.k });
+  take(/\b(?:(?:high|hi|more|lots of|extra)[ -]*(?:in )?)?proteins?\b/,()=>{ f.push(r=>r.d&&r.e>=30&&r.k<=650); sort=(a,b)=>b.e/b.k-a.e/a.k });
+  take(/\b(?:(?:under|in|less than|within) )?(\d{2})[ -]*min(?:ute)?s?\b(?: or less)?/,m=>{ f.push(r=>mins(r)<=+m[1]); sort||=(a,b)=>mins(a)-mins(b) });
+  if(!f.length) return null; if(/\b(?:dinners?|suppers?|mains?)\b/.test(t)) f.push(r=>r.d); return {rest:t.replace(/\b(?:dinners?|suppers?|mains?|meals?|lunch(?:es)?|ideas?|foods?|weeknight|or|less|under|per|serving|that|are|is)\b/g,' ').trim(),ok:r=>f.every(x=>x(r)),sort} }
+export function find(list,text){ const lim=limits(text); if(lim){ const pool=list.filter(lim.ok), rest=words(lim.rest).filter(x=>!FILLER.has(x)); if(!rest.length&&pool.length) return {hits:pool.sort(lim.sort),exact:true}; const got=pool.length?seek(pool,rest.join(' ')):{hits:[]}; if(got.hits.length) return got; if(rest.length) return {hits:seek(list,rest.join(' ')).hits,exact:false}; return {hits:[],exact:false} }
+  return seek(list,text) }
+function seek(list,text){ const all=words(text), kept=all.filter(x=>!FILLER.has(x)), ask=kept.length?kept:all; if(!ask.length) return {hits:[],exact:true};
   const rank=(ws,loose,need)=>list.map(r=>{ const p=prep(r), f=ws.map(x=>fit(x,p,loose)), n=f.filter(Boolean).length; return {r,n,v:f.reduce((a,b)=>a+b,0)-p.tw.length*.05+(r.p?.1:0)} }).filter(x=>x.n>=need).sort((a,b)=>b.n-a.n||b.v-a.v);
   let l=rank(ask,false,ask.length); const said=ask.join(' '), glued=said.replace(/ /g,'');
   const also=ALSO.filter(([a])=>said===a||` ${said} `.includes(` ${a} `)&&!l.length); // other names: added after what matched as typed
