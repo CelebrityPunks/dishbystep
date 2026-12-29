@@ -1209,7 +1209,8 @@
  "tacos-al-pastor": {
   "when": "garlic + spices",
   "replace": {
-   "garlic + spices": "garlic, 1 tsp oregano, 1 tsp cumin and 1 1/2 tsp kosher salt"
+   "garlic + spices": "garlic, 1 tsp oregano, 1 tsp cumin and 1 1/2 tsp kosher salt",
+   "Chop 1 onion, 1 cup cilantro + 3 limes.": "Chop 1 onion and 1 cup cilantro, and cut 3 limes into wedges."
   },
   "date": "2026-12-29"
  },
@@ -2510,6 +2511,55 @@
    "Spoon the meringue onto the hot filling, starting at the edge. Make it touch the crust all the way around, or it shrinks and weeps. Swirl it into peaks.",
    "Bake at 350°F for 15 to 20 minutes, until the tips are brown and the meringue reads 160°F. Cool at least 2 hours before you cut it. It’s best the same day."
   ],
+  "date": "2026-12-29"
+ },
+ "spanish-gazpacho": {
+  "when": "sherry vinegar",
+  "steps": [
+   "Roughly chop 6 tomatoes, 1 cucumber, 1 red pepper and 1 small red onion. Use the ripest tomatoes you can find, because nothing gets cooked. Soak 2 slices of white bread in water for 5 minutes, then squeeze them out.",
+   "Put the vegetables in a blender with 2 garlic cloves and the bread. The bread makes it creamy.",
+   "Pour in 3 tbsp sherry vinegar, 1 tsp salt and 1/2 tsp cumin.",
+   "Blend on high for 2 minutes, until completely smooth. Do it in 2 batches if your blender is small.",
+   "With the blender running, pour in 1/3 cup olive oil slowly, until it turns shiny and a bit paler.",
+   "Push it through a sieve if you want it silky. Taste, and add salt or vinegar.",
+   "Chill for at least 2 hours, until ice cold. Then taste again, because cold food needs more salt.",
+   "Pour into cold bowls. Top with the diced vegetables, croutons and a little olive oil."
+  ],
+  "date": "2026-12-29"
+ },
+ "sichuan-mapo-tofu": {
+  "when": "silken tofu",
+  "steps": [
+   "Warm half the oil (1/4 cup) in a wok over low heat. Toast the fresh and dried chilies for about 5 minutes, until you can smell them. Tip the oil and chilies into a bowl and keep them.",
+   "Heat the other 1/4 cup oil over medium heat and fry 3 tbsp ginger and 3 tbsp garlic for 1 to 2 minutes. Turn the heat to high, add 8 oz ground pork, and break it up until browned.",
+   "Stir in the ground Sichuan peppercorns for 15 to 30 seconds, and save 1/4 tsp for the end. Don’t let them burn, or they turn bitter.",
+   "Stir in 2 tbsp doubanjiang for 1 minute, until the oil turns red. Add 2/3 cup broth and simmer for 1 minute.",
+   "Whisk 1 1/2 tsp cornstarch with 1/4 cup water. Stir it in and simmer until the sauce thickens a little.",
+   "Add the chili oil you saved, then slide in the tofu. Simmer 3 to 5 minutes, and push it gently with the back of the spoon. Stirring breaks it up.",
+   "Stir in 1/4 tsp sesame oil and 1/4 tsp sugar if you like, and add the scallion.",
+   "Serve over steamed rice with the last pinch of Sichuan pepper."
+  ],
+  "date": "2026-12-29"
+ },
+ "french-ratatouille": {
+  "when": "large eggplant",
+  "steps": [
+   "Toss 1 lb cubed eggplant with 1 tsp of the kosher salt and leave for 20 minutes. Pat it dry. This way it soaks up less oil.",
+   "Heat 3 tbsp of the olive oil in a wide pot over medium-high heat. Cook the eggplant 8 to 10 minutes, until golden and soft, then take it out.",
+   "Add the rest of the oil. Cook the onion and peppers over medium heat for 8 minutes, until soft, then stir in the garlic for 1 minute.",
+   "Add the zucchini and cook 5 minutes, until just tender.",
+   "Pour in the crushed tomatoes with 1 tsp thyme, 1 tsp dried basil, the bay leaf, the other 1/2 tsp salt and 1/2 tsp pepper.",
+   "Put the eggplant back and simmer without a lid for 15 to 20 minutes, until it’s thick and the vegetables are soft but not mush.",
+   "Take it off the heat and leave for 10 minutes. Take out the bay leaf, taste for salt, and stir in the fresh basil.",
+   "Serve warm with crusty bread. It’s even better the next day, hot or cold."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-cuban-sandwich": {
+  "when": "1 1/2 tsp oregano, 1 tsp salt and",
+  "replace": {
+   "1 1/2 tsp oregano, 1 tsp salt and": "1 1/2 tsp oregano, 1 1/2 tsp salt and"
+  },
   "date": "2026-12-29"
  }
 }
