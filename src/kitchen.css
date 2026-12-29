@@ -2,7 +2,7 @@
 :root{--plaster:#cdbea3;--clay:#1c1a14;--sunlight:linear-gradient(103deg,transparent 46%,rgba(255,246,220,.5) 46.4% 57%,transparent 57.4% 58.6%,rgba(255,246,220,.5) 59% 70%,transparent 70.4%);--wood:linear-gradient(#93623a,#744826 30%,#5a3520);--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 -.12'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 .room{background:var(--sunlight),radial-gradient(90% 80% at 62% 20%,#e6dac3,var(--plaster) 70%)}
 body.sun{background:var(--plaster);color:var(--clay)}.sun .top{background:none;color:var(--clay);position:relative;z-index:3}
-footer{background:var(--wood) top/100% 22px no-repeat,#2a190e!important;padding-top:22px}
+footer:not(.fin){background:var(--wood) top/100% 22px no-repeat,#2a190e!important;padding-top:22px}
 .room.head{margin-top:-5rem;padding:8rem clamp(1rem,4vw,3rem) 0}.room.head h1{font-size:clamp(3rem,7.4vw,6.6rem);line-height:.86;max-width:none}
 
 /* tile walls in daylight */
