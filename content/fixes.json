@@ -178,8 +178,10 @@
  "new-orleans-beignets": {
   "when": "Knead 5 minutes, roll",
   "replace": {
-   "Knead 5 minutes, roll": "Knead 5 minutes, cover and let rise about 2 hours until doubled, then roll"
-  }
+   "Knead 5 minutes, roll 1/4 inch thick, and cut": "Knead 5 minutes. The dough should be soft and a bit sticky. Cover and let rise about 2 hours, until doubled. On a floured counter, roll it 1/4 inch thick, no thinner, and cut",
+   "fry the squares 2 to 3 minutes, flipping once, until deep golden and puffed.": "fry 4 or 5 squares at a time for 2 to 3 minutes. Spoon hot oil over the tops so they puff, and flip once, until deep golden."
+  },
+  "date": "2026-12-29"
  },
  "singaporean-hainanese-chicken-rice": {
   "when": "and rest off the heat 20 minutes.",
@@ -1812,6 +1814,153 @@
    "Add meat sauce, white sauce and pasta, and repeat until you run out. Finish with white sauce right to the corners, since bare pasta goes hard. Top with 1 cup plus 2 tbsp (100 g) parmesan and 4 1/2 oz (125 g) mozzarella.",
    "Bake 35 to 40 minutes, until the top is golden and the sides bubble.",
    "Wait 15 minutes before you cut it. It sets as it cools, and slides apart if you don’t."
+  ],
+  "date": "2026-12-29"
+ },
+ "new-england-lobster-roll": {
+  "when": "lobster",
+  "steps": [
+   "Bring a very large pot of salted water to a boil. Cook the lobsters in 2 batches for 8 to 10 minutes, until bright red and the tail meat is white, not see-through. If you bought cooked meat, skip to step 3.",
+   "Cool them in ice water for 5 minutes so they stop cooking. Twist off the tails and claws, crack them and pick out the meat.",
+   "Cut the meat into big bite-size chunks and pat it dry, because wet lobster makes the dressing thin. Chill for 20 minutes.",
+   "Fold the lobster with 1/4 cup mayonnaise, 1 tbsp lemon juice, the celery, chives, 1/4 tsp kosher salt and 1/4 tsp pepper. Taste it. Lobster is salty, so you may not need the rest of the salt.",
+   "Brush the outsides of the 4 buns with 2 tbsp melted butter.",
+   "Toast them in a skillet over medium heat for 1 to 2 minutes per side, until deep gold. Warm, crisp bread against cold lobster is the whole point.",
+   "Pile the cold lobster into the warm buns.",
+   "Eat right away, with lemon wedges and a handful of potato chips."
+  ],
+  "date": "2026-12-29"
+ },
+ "creamy-cajun-chicken-pasta": {
+  "when": "fettuccine",
+  "ingredients": {
+   "Salt and black pepper, to taste": "1/2 tsp black pepper, and salt to taste"
+  },
+  "steps": [
+   "Put a big pot of salted water on to boil for the pasta. If the chicken breasts are thick, cut them in half flat. Pat dry and rub with 1 tbsp Cajun seasoning and 1/2 tsp pepper. Check the seasoning label first. If salt isn’t in it, add 1 tsp salt.",
+   "Cook the chicken in 2 tbsp olive oil over medium-high heat, 4 to 6 minutes per side, until 165°F inside. Rest it for 5 minutes, then slice. Meanwhile, boil 12 oz fettuccine for 1 minute less than the box says. Save 1 cup of the water, then drain.",
+   "In the same pan, over medium heat, melt 2 tbsp butter. Cook the onion and pepper for 5 minutes, until soft.",
+   "Stir in the garlic and 1 tbsp tomato paste for 1 minute.",
+   "Pour in 1 cup broth and scrape up the brown bits. Add 2 cups cream and simmer gently for 4 to 5 minutes, until it coats a spoon.",
+   "Take the pan off the heat and stir in 1 cup Parmesan a little at a time. In a boiling sauce it clumps.",
+   "Toss in the pasta. If it’s too thick, loosen it with a splash of the pasta water. Taste for salt now, then lay the chicken on top with its juices.",
+   "Scatter with green onions and serve right away, since the sauce thickens as it sits."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-smores-bars": {
+  "when": "mini marshmallows",
+  "ingredients": {
+   "3 milk chocolate bars, broken": "3 extra-large (4.4 oz) milk chocolate bars, broken"
+  },
+  "steps": [
+   "Heat the oven to 350°F. Line a 9x13-inch pan with foil that hangs over two sides, and grease it. Marshmallow sticks to everything.",
+   "Stir 2 cups graham crumbs, 1/2 cup powdered sugar and 2/3 cup melted butter until it feels like wet sand.",
+   "Press it into the pan very firmly with the bottom of a cup. A loose crust falls apart when you cut it.",
+   "Lay the chocolate over the crust, and break up pieces to fill the gaps.",
+   "Spread the marshmallows on top in one even layer, right to the edges.",
+   "Tuck the broken graham cracker pieces in between.",
+   "Bake 12 to 15 minutes, until the marshmallows are puffed and light brown. Watch the last few minutes, because they go from golden to melted fast.",
+   "Cool completely, at least 1 hour. Lift out by the foil and cut into 16 with an oiled knife, wiping it between cuts."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-spinach-artichoke-dip": {
+  "when": "artichoke",
+  "steps": [
+   "Heat the oven to 375°F and lightly grease a 1-quart baking dish.",
+   "Beat 8 oz soft cream cheese with 1/2 cup sour cream and 1/4 cup mayonnaise until there are no lumps. Cold cream cheese won’t go smooth, so let it warm up first.",
+   "Stir in the garlic, 1 tsp lemon juice, 1/4 tsp salt, 1/4 tsp pepper and the red pepper flakes.",
+   "Squeeze the thawed spinach in a clean towel until no more water comes out, then squeeze once more. This is what keeps the dip from going watery. Pat the artichokes dry, chop them, and fold both in.",
+   "Stir in 3/4 cup mozzarella, 1/2 cup Parmesan and 1/4 cup Monterey Jack.",
+   "Spread it in the dish and top with the other 1/4 cup mozzarella. You can stop here and chill it for up to a day.",
+   "Bake 20 to 25 minutes, or 30 to 35 straight from the fridge, until it bubbles at the edges and has brown spots.",
+   "Wait 5 minutes, because it’s very hot. Serve with toasted baguette, chips and vegetables."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-glazed-donuts": {
+  "when": "confectioners sugar",
+  "steps": [
+   "Stir 1 cup warm milk with 2 1/4 tsp yeast and 1 Tbsp of the sugar. Wait 10 minutes. If it doesn’t foam, the yeast is dead, so start again.",
+   "Beat in the rest of the sugar, 2 eggs, 6 Tbsp melted butter, 1 tsp vanilla, 1/4 tsp nutmeg and 1/2 tsp salt. Mix in 4 cups flour to make a soft, slightly sticky dough.",
+   "Knead for 8 minutes, until smooth and stretchy. Cover and leave somewhere warm for 1 to 1 1/2 hours, until doubled.",
+   "Roll the dough 1/2 inch thick on a floured counter. Cut out 12 donuts with a 3-inch cutter and a 1-inch one for the holes. Set each on its own square of parchment, so you can move it without squashing it.",
+   "Cover and let rise 30 minutes, until puffy. Press one gently. If the dent fills back slowly, they’re ready.",
+   "Heat 2 inches of oil to 375°F. Slide in 2 or 3 at a time, paper and all, and pull the paper out. Fry about 1 minute per side, until golden, and let the oil get hot again between batches. Drain on a rack.",
+   "Whisk 2 cups confectioners sugar with 1/3 cup milk and 1/2 tsp vanilla until smooth.",
+   "Dip the donuts while they’re still warm, so the glaze runs thin and shiny. Let them set on a rack for 10 minutes. They’re best the same day."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-banana-pudding": {
+  "when": "vanilla wafer",
+  "steps": [
+   "In a saucepan off the heat, whisk 3/4 cup sugar, 1/3 cup flour and 1/4 tsp salt. Whisk in a splash of the milk until smooth, then the rest of the 3 cups and 4 egg yolks.",
+   "Cook over medium heat, whisking the whole time, for 8 to 10 minutes. Once it bubbles, keep going for 1 full minute. If you stop sooner, it turns thin again in the fridge.",
+   "Take it off the heat and stir in 2 tbsp butter and 1 1/2 tsp vanilla. If you see lumps, push it through a strainer.",
+   "Line a 9x13-inch dish with a third of the wafers, and lay a third of the bananas on top. Use yellow bananas with no brown spots.",
+   "Pour over a third of the warm pudding, right to the edges. Bananas that are covered don’t go brown.",
+   "Do the same twice more, ending with pudding. Press plastic wrap onto the top and chill for 4 hours, so the wafers turn soft like cake.",
+   "Whip 2 cups cold cream with 3 tbsp powdered sugar and 1 tsp vanilla until it holds soft peaks.",
+   "Spread the cream on top and serve cold. Crush a few extra wafers over it if you like."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-philly-cheesesteak": {
+  "when": "hoagie",
+  "steps": [
+   "Freeze 1 pound ribeye for 30 to 45 minutes, until firm but not solid. Then slice it as thin as you can, across the grain, with your sharpest knife.",
+   "Spread 2 tablespoons butter on the 4 rolls. Toast them cut side down for 60 to 90 seconds, until golden, and set aside.",
+   "Cook the onion in 1 tablespoon of the olive oil with 1/2 teaspoon salt over medium heat, 7 to 10 minutes, until soft and golden. Take it out.",
+   "Turn the heat to high and add the other 1 tablespoon oil. When it shimmers, spread out half the steak in one thin layer with half the remaining salt and the pepper. Leave it alone for 1 minute to brown.",
+   "Chop and turn it with a spatula for about 1 minute more, until just browned. Take it out and cook the rest the same way. All at once, it steams and turns gray.",
+   "Turn the heat to low. Put back all the steak and the onions, toss, and push into 4 piles as long as the rolls.",
+   "Lay 2 slices of provolone on each pile, cover, and give it 1 to 2 minutes to melt.",
+   "Set an open roll upside down over each pile, slide a spatula under, and flip.",
+   "Cut in half and eat right away."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-bang-bang-shrimp": {
+  "when": "sweet chili sauce",
+  "steps": [
+   "Whisk 1/2 cup mayonnaise, 1/4 cup sweet chili sauce, 1 tbsp sriracha, 1 tbsp honey and 1 tsp lime juice.",
+   "Pat 1 lb shrimp very dry. Season with 1 tsp kosher salt, 1/2 tsp garlic powder, 1/2 tsp smoked paprika and 1/4 tsp pepper.",
+   "Stir 1/2 cup buttermilk with the egg and 1 tsp hot sauce. Add the shrimp and leave for 10 minutes.",
+   "Mix 3/4 cup cornstarch, 1/4 cup flour and 1/2 tsp baking powder. Let each shrimp drip, press it into the mix, and set it on a rack for 5 minutes so the coating sticks.",
+   "Heat 1/2 inch of oil to 350°F. Fry the shrimp in 3 or 4 batches for 2 to 3 minutes, turning once, until golden and curled like a C.",
+   "Drain on a rack, not on paper towels, which make them soft underneath.",
+   "Right before serving, toss the shrimp with about half the sauce. Serve the rest on the side, so they stay crisp.",
+   "Pile onto the lettuce with green onions, sesame seeds and lime. Eat them right away."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-stuffed-bell-peppers": {
+  "when": "Italian seasoning",
+  "steps": [
+   "Heat the oven to 375°F. Cut the tops off 6 peppers and pull out the seeds and ribs. Rub with 1 tbsp olive oil and 1/2 tsp kosher salt. Bake them upside down in a 9x13-inch dish for 10 minutes, then pour off the water. This is how you avoid hard peppers and a puddle.",
+   "Meanwhile, brown 1 lb ground beef in a large skillet over medium-high heat for 6 to 8 minutes, until no pink is left. Pour off the fat.",
+   "Add the onion and cook 3 minutes. Stir in the garlic, 1 tsp Italian seasoning, 1 tsp smoked paprika, 1/2 tsp kosher salt and 1/4 tsp pepper for 30 seconds.",
+   "Stir in 1 1/2 cups cooked rice, the drained tomatoes, 1/2 cup tomato sauce and 1 tbsp Worcestershire. Simmer 2 minutes. Taste it, because this is your last chance to season.",
+   "Turn the peppers right side up and fill them to the top without packing it hard.",
+   "Spoon over the other 1/2 cup tomato sauce, cover tightly with foil, and bake 30 minutes, until a knife slides into the peppers easily.",
+   "Uncover, add the mozzarella and Parmesan, and bake 10 to 12 minutes, until bubbling and golden.",
+   "Wait 5 minutes, then scatter with parsley."
+  ],
+  "date": "2026-12-29"
+ },
+ "garlic-butter-steak-bites": {
+  "when": "sirloin",
+  "steps": [
+   "Cut 1 1/2 lb sirloin into 1-inch cubes. Pat them very dry, then season with 1 tsp salt and 1/2 tsp pepper. Wet steak turns gray and never browns.",
+   "Heat 1 tbsp of the olive oil in a cast-iron skillet over high heat until it just starts to smoke.",
+   "Add half the steak with space between the cubes. Leave for 2 minutes until dark brown, turn, and cook 1 to 2 minutes more, to about 130°F for medium-rare. Take it out and do the rest with the other 1 tbsp oil. The official safe mark is 145°F.",
+   "Take the pan off the heat for a minute, or the garlic will burn. Turn the heat to medium-low and melt 4 tbsp butter.",
+   "Add the garlic and stir for 30 seconds, until you can smell it.",
+   "Toss the steak and its juices in the butter for about 30 seconds. It’s still cooking, so be quick.",
+   "Take it off the heat, stir in the parsley and wait 3 minutes.",
+   "Serve over mashed potatoes with every drop of the butter."
   ],
   "date": "2026-12-29"
  }
