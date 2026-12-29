@@ -7521,5 +7521,52 @@
    }
   ],
   "keep": "5 days in a closed container. A slice of bread in there keeps them soft."
+ },
+ "hoppin-john": {
+  "wrong": [
+   {
+    "q": "Can I use canned peas?",
+    "a": "Yes, two 15 oz cans, drained and rinsed. Skip step 4 and cook the rice in 2 3/4 cups of chicken broth with the bay leaves."
+   },
+   {
+    "q": "Why is it mushy?",
+    "a": "The peas were cooked too long, or the rice wasn’t rinsed. Stop when the peas still hold their shape."
+   },
+   {
+    "q": "Why is it lucky?",
+    "a": "The peas stand for coins. Eat it with greens for paper money and cornbread for gold."
+   }
+  ],
+  "keep": "Get it into the fridge within 2 hours. It keeps 4 days, and it’s called Skippin’ Jenny the next day."
+ },
+ "southern-collard-greens": {
+  "wrong": [
+   {
+    "q": "Why are they bitter?",
+    "a": "They need more time, salt and vinegar. Add the vinegar a teaspoon at a time."
+   },
+   {
+    "q": "Can I make them without meat?",
+    "a": "Yes. Use vegetable broth, 1 tsp smoked paprika and 1 tbsp soy sauce, and skip step 7."
+   }
+  ],
+  "keep": "Better the next day. 4 days in the fridge or 3 months frozen, in the broth."
+ },
+ "pork-and-sauerkraut": {
+  "wrong": [
+   {
+    "q": "Can I use a slow cooker?",
+    "a": "Yes. Brown the pork first, then cook everything on low for 8 to 9 hours with only 1/2 cup of cider."
+   },
+   {
+    "q": "Can I use pork loin?",
+    "a": "Only if you take it out at 145°F, after about an hour. It dries out if it cooks as long as shoulder."
+   },
+   {
+    "q": "Why pork on New Year’s?",
+    "a": "Pigs root forward, so it means moving ahead. The long strands of cabbage stand for a long life."
+   }
+  ],
+  "keep": "4 days in the fridge or 3 months frozen."
  }
 }

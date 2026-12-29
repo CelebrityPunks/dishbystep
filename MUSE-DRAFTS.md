@@ -6,6 +6,65 @@ The line after each arrow (→) says what the picture has to show. It's for you,
 
 ---
 
+<!-- queue -->
+## Picture queue: 50 left
+
+Their pages are live with the text. Work from the top. Finish one recipe and publish it before you start the next.
+
+| | Recipe | Slug | Pictures live by | Pictures (cover, ingredients, one per step) |
+|---|---|---|---|---|
+| 1 | 48. Hoppin’ John | `hoppin-john` | January 1 | 10 |
+| 2 | 49. Southern Collard Greens | `southern-collard-greens` | January 1 | 10 |
+| 3 | 50. Pork and Sauerkraut | `pork-and-sauerkraut` | January 1 | 10 |
+| 4 | 1. King Cake | `king-cake` | January 5 | 10 |
+| 5 | 40. Split Pea Soup With Ham | `split-pea-soup` | January 5 | 9 |
+| 6 | 45. Overnight Oats | `overnight-oats` | January 8 | 8 |
+| 7 | 46. Sheet Pan Chicken and Vegetables | `sheet-pan-chicken-and-vegetables` | January 9 | 9 |
+| 8 | 41. Slow Cooker Beef Stew | `slow-cooker-beef-stew` | January 10 | 9 |
+| 9 | 44. Egg Roll in a Bowl | `egg-roll-in-a-bowl` | January 11 | 9 |
+| 10 | 38. Vegetable Soup | `classic-vegetable-soup` | January 12 | 9 |
+| 11 | 39. Lentil Soup | `hearty-lentil-soup` | January 13 | 9 |
+| 12 | 42. Slow Cooker Salsa Chicken | `slow-cooker-salsa-chicken` | January 14 | 9 |
+| 13 | 43. Turkey Chili | `turkey-chili` | January 15 | 9 |
+| 14 | 2. Red Beans and Rice | `red-beans-and-rice` | January 20 | 10 |
+| 15 | 15. Baked Chicken Breast | `baked-chicken-breast` | January 20 | 9 |
+| 16 | 47. Chewy Oatmeal Cookies | `chewy-oatmeal-cookies` | January 22 | 9 |
+| 17 | 9. Jalapeño Poppers | `jalapeno-poppers` | January 24 | 9 |
+| 18 | 14. Shrimp Étouffée | `shrimp-etouffee` | January 24 | 10 |
+| 19 | 16. Crispy Baked Chicken Thighs | `baked-chicken-thighs` | January 24 | 9 |
+| 20 | 3. Buffalo Chicken Dip | `buffalo-chicken-dip` | January 25 | 8 |
+| 21 | 10. Cheeseburger Sliders | `cheeseburger-sliders` | January 26 | 10 |
+| 22 | 17. Crispy Roasted Potatoes | `crispy-roasted-potatoes` | January 26 | 9 |
+| 23 | 4. Queso Dip | `queso-dip` | January 28 | 8 |
+| 24 | 11. Pigs in a Blanket | `pigs-in-a-blanket` | January 28 | 9 |
+| 25 | 18. Baked Salmon | `baked-salmon` | January 28 | 9 |
+| 26 | 12. Seven Layer Dip | `seven-layer-dip` | January 30 | 9 |
+| 27 | 19. Fluffy Scrambled Eggs | `scrambled-eggs` | January 30 | 8 |
+| 28 | 5. White Chicken Chili | `white-chicken-chili` | January 31 | 9 |
+| 29 | 13. Restaurant-Style Salsa | `restaurant-style-salsa` | January 31 | 8 |
+| 30 | 20. Hard-Boiled Eggs | `hard-boiled-eggs` | February 1 | 8 |
+| 31 | 21. Crispy Chicken Tenders | `crispy-chicken-tenders` | February 3 | 9 |
+| 32 | 6. Pan-Fried Pork Chops | `pan-fried-pork-chops` | February 5 | 8 |
+| 33 | 22. Chicken Salad | `classic-chicken-salad` | February 5 | 9 |
+| 34 | 23. Creamy Coleslaw | `creamy-coleslaw` | February 7 | 8 |
+| 35 | 24. Honey Mustard Pork Tenderloin | `honey-mustard-pork-tenderloin` | February 9 | 9 |
+| 36 | 7. Mashed Potatoes | `mashed-potatoes` | February 10 | 9 |
+| 37 | 26. Crispy French Fries | `crispy-french-fries` | February 10 | 9 |
+| 38 | 27. Oven Beef Brisket | `oven-beef-brisket` | February 12 | 10 |
+| 39 | 28. Salisbury Steak | `salisbury-steak` | February 13 | 9 |
+| 40 | 29. Tuna Salad | `classic-tuna-salad` | February 14 | 8 |
+| 41 | 30. Egg Salad | `classic-egg-salad` | February 15 | 9 |
+| 42 | 33. Roasted Broccoli | `roasted-broccoli` | February 16 | 9 |
+| 43 | 34. Roasted Brussels Sprouts | `roasted-brussels-sprouts` | February 17 | 9 |
+| 44 | 32. Crispy Hash Browns | `crispy-hash-browns` | February 18 | 9 |
+| 45 | 36. Chicken and Rice Casserole | `chicken-and-rice-casserole` | February 19 | 10 |
+| 46 | 8. Deviled Eggs | `deviled-eggs` | February 20 | 9 |
+| 47 | 25. Corned Beef and Cabbage | `corned-beef-and-cabbage` | February 20 | 10 |
+| 48 | 37. Tater Tot Casserole | `tater-tot-casserole` | February 21 | 9 |
+| 49 | 35. Irish Soda Bread | `irish-soda-bread` | February 22 | 9 |
+| 50 | 31. Italian Pasta Salad | `italian-pasta-salad` | April 20 | 9 |
+<!-- /queue -->
+
 ## 1. King Cake
 **Slug** `king-cake` · **Country** United States · **Makes** 12 slices · **Publish by January 5**
 **prepTime** PT40M · **cookTime** PT28M · **totalTime** PT4H35M
@@ -1882,3 +1941,138 @@ Have all five up by January 31, because people start looking about two weeks ahe
 - Why are mine dry? They baked too long. Take them out while the middles still look wet.
 - Can I freeze the dough? Yes, in balls, for 3 months. Bake them from frozen and add 2 minutes.
 - **Leftovers:** 5 days in a closed container. A slice of bread in there keeps them soft.
+
+---
+
+# New Year’s Day
+
+## 48. Hoppin’ John
+**Slug** `hoppin-john` · **Country** United States · **Serves** 6 · **Publish by January 1**
+**prepTime** PT15M · **cookTime** PT1H30M · **totalTime** PT1H55M (includes 10 minutes of resting)
+**description** Southern black-eyed peas and rice for luck on New Year’s Day. No soaking, and the rice cooks in the smoky pea broth.
+
+- 1 1/2 cups (250 g) dried black-eyed peas
+- 6 slices thick-cut bacon, chopped
+- 1 onion, diced
+- 1 green bell pepper, diced
+- 2 celery stalks, diced
+- 3 garlic cloves, minced
+- 1/2 tsp dried thyme
+- 1/4 tsp cayenne pepper
+- 2 bay leaves
+- 6 cups (1.4 liters) water
+- 1 3/4 tsp fine salt, divided
+- 1/2 tsp black pepper
+- 1 1/2 cups (280 g) long-grain white rice, rinsed
+- 3 green onions, sliced
+- Hot sauce, to serve
+
+**Steps**
+1. Pick over the peas for small stones and rinse them. They’re small, so they don’t need soaking.
+   → rinsed black-eyed peas in a strainer
+2. Cook the bacon in a big heavy pot over medium for 8 minutes, until crisp. Lift out half of it for the top, and leave the rest with the fat.
+   → crisp bacon in the pot
+3. Add the onion, bell pepper and celery and cook 7 minutes, until soft. Stir in the garlic, thyme, cayenne and black pepper for 1 minute.
+   → soft vegetables with spices
+4. Add the peas, water and bay leaves. Bring to a boil, then simmer with the lid ajar for 40 to 50 minutes, until the peas are tender but still whole. Add 1 tsp salt for the last 10 minutes.
+   → tender whole peas on a spoon
+5. Set a strainer over a bowl and drain the peas. Measure the broth. You need 2 3/4 cups, so top it up with water or save the extra for leftovers.
+   → smoky broth in a measuring cup
+6. Put the peas, 2 3/4 cups broth, the rice and the last 3/4 tsp salt back in the pot. Bring to a boil, stir once, cover tightly, and cook on low for 18 minutes. Don’t lift the lid.
+   → covered pot on low heat
+7. Take it off the heat and leave it covered for 10 minutes. Then take out the bay leaves and fluff it with a fork.
+   → fluffy rice and peas
+8. Top with the saved bacon and green onions, and pass the hot sauce.
+   → bowl with bacon and green onions
+
+**If it goes wrong**
+- Can I use canned peas? Yes, two 15 oz cans, drained and rinsed. Skip step 4 and cook the rice in 2 3/4 cups of chicken broth with the bay leaves.
+- Why is it mushy? The peas were cooked too long, or the rice wasn’t rinsed. Stop when the peas still hold their shape.
+- Why is it lucky? The peas stand for coins. Eat it with greens for paper money and cornbread for gold.
+- **Leftovers:** Get it into the fridge within 2 hours. It keeps 4 days, and it’s called Skippin’ Jenny the next day.
+
+---
+
+## 49. Southern Collard Greens
+**Slug** `southern-collard-greens` · **Country** United States · **Serves** 6 · **Publish by January 1**
+**prepTime** PT20M · **cookTime** PT1H50M · **totalTime** PT2H10M
+**description** Silky, smoky collard greens that aren’t bitter or gritty, simmered with a ham hock and finished with vinegar.
+
+- 1 smoked ham hock or smoked turkey leg
+- 1 tbsp vegetable oil
+- 1 onion, sliced
+- 4 garlic cloves, smashed
+- 1/2 tsp red pepper flakes
+- 6 cups (1.4 liters) water
+- 2 lb (900 g) collard greens, about 2 large bunches
+- 1 tbsp brown sugar
+- 1 tsp fine salt
+- 2 tbsp apple cider vinegar
+- Hot sauce, to serve
+
+**Steps**
+1. Heat the oil in a big pot over medium. Cook the onion for 6 minutes, until soft. Add the garlic and pepper flakes for 1 minute.
+   → soft onions with pepper flakes
+2. Add the ham hock and the water. Cover and simmer 45 minutes. This makes the smoky broth, and it gives the hock a head start.
+   → ham hock simmering
+3. Meanwhile, wash the greens. Swish them in a sink of cold water, lift them out, and change the water until there’s no sand at the bottom. It usually takes 3 rounds.
+   → greens in a sink of water
+4. Hold each leaf by the stem and strip off the green part. Throw out the thick stems. Stack the leaves, roll them up, and slice them 1 inch wide.
+   → rolled leaves being sliced
+5. Add the greens a big handful at a time, letting each one wilt before the next. Stir in the brown sugar and salt.
+   → greens wilting into the broth
+6. Cover and simmer on low for 45 minutes to 1 hour, until they’re silky and tender but not falling apart.
+   → dark tender greens
+7. Lift out the hock, pull off the meat, chop it, and stir it back in.
+   → chopped smoky meat
+8. Stir in the vinegar and taste. Serve with some of the broth, called pot liquor, and cornbread to soak it up.
+   → bowl of greens with broth
+
+**If it goes wrong**
+- Why are they bitter? They need more time, salt and vinegar. Add the vinegar a teaspoon at a time.
+- Can I make them without meat? Yes. Use vegetable broth, 1 tsp smoked paprika and 1 tbsp soy sauce, and skip step 7.
+- **Leftovers:** Better the next day. 4 days in the fridge or 3 months frozen, in the broth.
+
+---
+
+## 50. Pork and Sauerkraut
+**Slug** `pork-and-sauerkraut` · **Country** United States · **Serves** 8 · **Publish by January 1**
+**prepTime** PT20M · **cookTime** PT3H25M · **totalTime** PT4H (includes 15 minutes of resting)
+**description** Pennsylvania Dutch pork and sauerkraut for New Year’s Day. Fork-tender pork shoulder with apple, and kraut that’s mellow, not sharp.
+
+- 3 1/2 lb (1.6 kg) boneless pork shoulder, in one piece
+- 1 1/2 tsp fine salt
+- 1 tsp black pepper
+- 2 tbsp vegetable oil
+- 2 onions, sliced
+- 2 lb (900 g) sauerkraut, drained
+- 2 apples, peeled and sliced
+- 2 tbsp brown sugar
+- 1 tsp caraway seeds
+- 1 1/2 cups (360 ml) apple cider or low-sodium chicken broth
+- 2 bay leaves
+- Mashed potatoes, to serve
+
+**Steps**
+1. Heat the oven to 325°F. Pat the pork dry and rub it with the salt and pepper.
+   → seasoned pork shoulder
+2. Heat the oil in a Dutch oven over medium-high. Brown the pork for 4 minutes on each side, then lift it out.
+   → browned pork
+3. Turn the heat to medium and cook the onions for 6 minutes, scraping up the brown bits.
+   → soft golden onions
+4. Taste the sauerkraut. If it’s very sharp, rinse it quickly and squeeze it dry. Stir it into the onions with the apples, brown sugar and caraway.
+   → sauerkraut, apples and onions
+5. Pour in the cider, add the bay leaves, and nestle the pork in the middle. It shouldn’t be covered with liquid.
+   → pork sitting in sauerkraut
+6. Cover and bake for 2 hours 45 minutes to 3 hours, until a fork twists easily in the pork, around 195°F.
+   → fork-tender pork
+7. Rest the pork on a board for 15 minutes under foil. Take out the bay leaves, and taste the kraut for salt and sugar.
+   → pork resting
+8. Pull the pork into big chunks, and serve it over the kraut with mashed potatoes.
+   → plate with pork, kraut and mashed potatoes
+
+**If it goes wrong**
+- Can I use a slow cooker? Yes. Brown the pork first, then cook everything on low for 8 to 9 hours with only 1/2 cup of cider.
+- Can I use pork loin? Only if you take it out at 145°F, after about an hour. It dries out if it cooks as long as shoulder.
+- Why pork on New Year’s? Pigs root forward, so it means moving ahead. The long strands of cabbage stand for a long life.
+- **Leftovers:** 4 days in the fridge or 3 months frozen.
