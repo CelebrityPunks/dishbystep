@@ -8,6 +8,7 @@ concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 20 # a stuck download once blocked every later update for half an hour
     environment: { name: github-pages, url: "${{ steps.d1.outputs.page_url || steps.d2.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
