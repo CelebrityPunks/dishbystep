@@ -238,7 +238,15 @@
    "Knead 5 minutes, roll 1/4 inch thick, and cut": "Knead 5 minutes. The dough should be soft and a bit sticky. Cover and let rise about 2 hours, until doubled. On a floured counter, roll it 1/4 inch thick, no thinner, and cut",
    "fry the squares 2 to 3 minutes, flipping once, until deep golden and puffed.": "fry 4 or 5 squares at a time for 2 to 3 minutes. Spoon hot oil over the tops so they puff, and flip once, until deep golden."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Stir 3/4 cup warm water, about 110°F, with 2 1/4 tsp yeast and 1/2 cup sugar. Rest 10 minutes, until foamy. No foam means the yeast is dead, so start again.",
+   "Whisk in 2 tbsp oil, 1/2 cup evaporated milk and the beaten egg. Stir in 3 1/2 cups flour and 1/2 tsp salt until you have a soft dough.",
+   "Knead 5 minutes. The dough should be soft and a bit sticky, so don’t add a lot of flour. Cover and let it rise about 2 hours, until doubled. On a floured counter, roll it 1/4 inch thick, no thinner, and cut into 2 1/2-inch squares.",
+   "Heat 4 cups oil to 350°F. Fry 4 or 5 squares at a time for 2 to 3 minutes. Spoon hot oil over the tops so they puff, and flip once, until deep golden. Let the oil come back to 350°F each time.",
+   "Drain on a rack for a minute, then bury them in 2 cups powdered sugar while they’re still hot, so it sticks.",
+   "Serve warm with strong coffee. They’re best in the first 10 minutes. Try not to breathe in as you bite."
+  ]
  },
  "singaporean-hainanese-chicken-rice": {
   "when": "and rest off the heat 20 minutes.",
@@ -296,7 +304,18 @@
  },
  "korean-cream-cheese-garlic-bread": {
   "when": "4 soft dinner rolls",
-  "servings": "4 rolls"
+  "servings": "4 rolls",
+  "steps": [
+   "Heat the oven to 350°F (175°C) and line a baking sheet with parchment.",
+   "Beat the soft cream cheese with 2 tbsp sugar until there are no lumps, then beat in 3 tbsp heavy cream. Put it in a piping bag, or a zip bag with a corner cut off. Chill it for a few minutes if it’s runny.",
+   "Whisk the melted butter with the garlic, condensed milk, honey, parsley and salt in a wide bowl. Make sure it’s only warm, then whisk in the egg, so it doesn’t scramble.",
+   "Cut each roll into 6 wedges, stopping about 1/2 inch from the bottom, so it opens like a flower but stays in one piece.",
+   "Pipe the filling deep into every cut. Keep a little back to dot on top.",
+   "Turn each roll quickly through the garlic butter and spoon some into the cuts. Be quick, because bread that soaks goes soggy.",
+   "Bake 10 to 12 minutes, until deep golden and crisp at the edges. If they’re pale, give them 2 minutes more.",
+   "Wait a couple of minutes, because the filling is very hot. Then pull them apart while they’re warm."
+  ],
+  "date": "2026-12-29"
  },
  "spanish-gambas-al-ajillo": {
   "when": "peeled and deveined (about 24)",
@@ -437,7 +456,17 @@
    "Serves 4–6 · Spoon": "Spoon",
    "fluffy—not paste": "fluffy. A sharp knife cuts it, a dull one bruises it to paste"
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29",
+  "steps": [
+   "Cover 1/4 cup fine #1 bulgur with cool water for 10 minutes, until it’s soft enough to eat. Drain it and squeeze it dry.",
+   "Wash 3 bunches of parsley and 1 packed cup of mint, then dry them completely, in a salad spinner and then a towel. Wet herbs make a watery salad.",
+   "Gather the herbs into tight bunches and slice them finely with a sharp knife, going over them once or twice. Don’t use a food processor. It bruises them to a paste.",
+   "Cut 3 Roma tomatoes into tiny 1/4-inch (4–5 mm) pieces. Keep the juice, because the bulgur drinks it up.",
+   "Slice the white and pale-green parts of 4 slender scallions as thinly as you can.",
+   "Whisk 1/3 cup lemon juice, 1/3 cup olive oil and 1 tsp fine salt until it looks cloudy.",
+   "Put everything in a big bowl with the drained bulgur and dressing, and toss gently. Taste it. It should be bright and lemony, so add more lemon or salt if it’s flat.",
+   "Rest 10 minutes, so the bulgur takes in the dressing. Serve cold, and scoop it up with romaine leaves."
+  ]
  },
  "classic-cinnamon-rolls": {
   "when": "brush with 1 1/2 tbsp melted butter",
@@ -1177,7 +1206,18 @@
   "when": "Fry in small batches in hot oil",
   "replace": {
    "Fry in small batches in hot oil for 2 to 3 minutes until deep golden and crisp.": "Heat 2 inches of oil to 350°F (175°C). Fry 5 or 6 at a time for 2 to 3 minutes until deep golden and crisp, and let the oil heat back up between batches."
-  }
+  },
+  "steps": [
+   "Melt 4 tbsp butter over medium heat and cook the onion for about 5 minutes, until soft but not brown.",
+   "Stir in 2/3 cup flour and cook 2 minutes, stirring, until it bubbles and smells like toast.",
+   "Whisk in 2 cups warm milk, a splash at a time. Wait until it’s smooth before you add more, and you won’t get lumps.",
+   "Stir in the jamón, nutmeg and pepper. Keep cooking and stirring for 5 minutes, until it’s very thick and pulls away from the sides of the pan. Taste before you add salt, because the ham is salty.",
+   "Spread it in a dish, press plastic wrap onto the surface so no skin forms, and chill at least 4 hours, until firm.",
+   "With oiled hands, shape it into about 24 small logs. Roll each in flour, then egg, then breadcrumbs, and cover every spot. A bare patch is where it bursts.",
+   "Heat 2 inches of oil to 350°F (175°C). Fry 5 or 6 at a time for 2 to 3 minutes, turning, until deep golden. Let the oil heat back up between batches.",
+   "Drain on a rack and wait 2 minutes, because the middle is like hot lava. Serve with lemon wedges."
+  ],
+  "date": "2026-12-29"
  },
  "classic-banana-bread": {
   "when": "walnuts",
@@ -1536,7 +1576,17 @@
   "replace": {
    "vinegar, and all the spices": "vinegar, 2 tsp paprika, 1 tsp cumin, 1 tsp oregano, 1/2 tsp turmeric and 1/2 tsp black pepper"
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Cut 2 lb chicken thighs into 1 1/2-inch cubes, all about the same size so they cook together. Pat them dry.",
+   "Whisk the yogurt, 1/4 cup lemon juice, 6 minced garlic cloves, tomato paste, 2 tbsp olive oil, vinegar, 2 tsp paprika, 1 tsp cumin, 1 tsp oregano, 1/2 tsp turmeric, 1 tsp kosher salt, 1/2 tsp black pepper and the cayenne.",
+   "Coat the chicken, cover, and chill for at least 2 hours, or overnight. If you’re using wooden skewers, soak them in water for 30 minutes.",
+   "For the toum, blend 1/2 cup garlic with 1 1/2 tsp fine salt until it’s a paste. With the machine running, add 1 1/2 cups cold oil in a thread, with a little of the lemon juice now and then, until it’s white and fluffy. Go slowly. Pour too fast, and it splits.",
+   "Wipe off the extra marinade and thread the chicken onto 8 skewers, with the pieces just touching.",
+   "Oil the grates and grill over medium-high heat for 10 to 12 minutes, turning, until charred at the edges and 165°F inside. If it sticks, wait. It lets go when it’s ready to turn.",
+   "Rest 5 minutes. Meanwhile, grill the lemon halves cut side down for 2 minutes.",
+   "Serve on warm pita with plenty of toum, the pickles, parsley and grilled lemon."
+  ]
  },
  "tacos-al-pastor": {
   "when": "garlic + spices",
@@ -4342,6 +4392,118 @@
    "Lift the near edge of the mat over the filling and tuck it in tight, then keep rolling. Wet the bare edge to seal it. Rest the roll seam side down for a minute.",
    "Cut each roll into 8 pieces with a very sharp knife. Wipe it with a wet cloth between cuts, or the rice drags.",
    "Serve right away with soy sauce, pickled ginger and wasabi, while the nori is still crisp."
+  ],
+  "date": "2026-12-29"
+ },
+ "japanese-beef-udon": {
+  "when": "until just cooked",
+  "steps": [
+   "Lower 4 eggs into boiling water and cook 6 1/2 minutes, for a jammy yolk. Chill in ice water, then peel and halve them.",
+   "Simmer 6 cups dashi with 1/4 cup soy sauce, 2 tbsp mirin, 1 tbsp sake and 1 tsp sugar for 5 minutes. Taste it. It should be a little salty on its own, because the noodles are plain.",
+   "Add the onion and simmer until it bends, about 2 minutes. Lay in 1 lb thinly sliced beef a slice at a time and cook 1 to 2 minutes, until no pink is left. Skim off the foam, so the broth stays clear.",
+   "Boil the udon in a separate pot for 2 to 3 minutes, until they loosen. Don’t cook them in the broth, because they make it cloudy. Drain and rinse quickly with hot water.",
+   "Divide the noodles between 4 deep, warm bowls.",
+   "Ladle over the hot broth, beef and onion.",
+   "Top each bowl with a halved egg, green onions and sesame seeds.",
+   "Eat right away, before the noodles soak up the broth, with a little chili oil if you like heat."
+  ],
+  "date": "2026-12-29"
+ },
+ "indian-mango-kulfi": {
+  "when": "tap gently to remove air bubbles",
+  "steps": [
+   "Blend 2 cups thick mango pulp with the condensed milk, 1/2 cup milk powder, 1/2 tsp cardamom and a pinch of salt until completely smooth. Taste it. It should be a bit too sweet, because cold dulls sweetness.",
+   "Whip 1 1/2 cups cold heavy cream in a chilled bowl to soft peaks that just flop over. This air is what replaces the churning.",
+   "Fold in the mango mix a third at a time, turning it over from the bottom, until there are no white streaks.",
+   "Stir in half the pistachios.",
+   "Pour into 6 molds and tap them on the counter to knock out air bubbles. Paper cups work too.",
+   "Cover, push in the sticks and freeze for at least 8 hours. If the sticks lean, wait an hour first.",
+   "Hold each mold in warm water for about 10 seconds, then twist and pull gently.",
+   "Leave them for 2 or 3 minutes, so they’re creamy instead of hard. Top with the rest of the pistachios and the mango."
+  ],
+  "date": "2026-12-29"
+ },
+ "churro-cheesecake-bars": {
+  "when": "in one smooth layer",
+  "steps": [
+   "Heat the oven to 350°F and grease a 9x13 pan with the butter. Mix 1/2 cup sugar with 1 tbsp cinnamon.",
+   "Beat 16 oz cream cheese with 1 cup sugar for 2 minutes, until silky. It has to be soft, because cold cream cheese leaves lumps you can’t get out later.",
+   "Add 1 egg, 2 tsp vanilla and 1/2 tsp cinnamon, and mix only until smooth. Too much beating adds air, and the filling cracks.",
+   "Sprinkle half the cinnamon sugar over the bottom of the pan. Press in the first sheet of dough, right to the corners, and pinch the seams shut.",
+   "Spread the filling over it in an even layer, all the way to the edges.",
+   "Unroll the second sheet on parchment, pinch the seams, and flip it on top. That’s easier than stretching it over the filling. Cover with the rest of the cinnamon sugar.",
+   "Bake 30 to 35 minutes, until deep golden, with a middle that barely wobbles. Pale dough means a doughy bottom.",
+   "Cool 30 minutes, then chill 2 hours, so the filling sets. Cut into 12 bars with a hot knife, wiping it between cuts. Drizzle with dulce de leche if you like."
+  ],
+  "date": "2026-12-29"
+ },
+ "taiwanese-pork-belly-bao": {
+  "when": "meltingly tender",
+  "steps": [
+   "Cut 1 1/2 lb skinless pork belly into 3-inch pieces and pat them dry.",
+   "Sear the pork in a dry pot over medium-high heat for 3 minutes per side, until browned. It gives off plenty of its own fat, so pour most of it away.",
+   "Add 1/4 cup soy sauce, 2 tbsp Shaoxing wine, 2 tbsp brown sugar, 1 tbsp rice vinegar, the garlic, star anise, cinnamon, five-spice and 2 cups water. Bring it to a boil.",
+   "Cover and simmer on low for 1 1/2 hours, turning the pork halfway. It’s ready when a chopstick goes through without pushing.",
+   "Lift out the pork and the whole spices. Boil the sauce for about 10 minutes, until it’s glossy and coats a spoon. Slice the pork and turn it in the sauce.",
+   "Steam 8 bao buns straight from frozen for 8 to 10 minutes, until puffed and soft. Wrap the lid in a towel, so water doesn’t drip on them.",
+   "Crush 1/3 cup roasted peanuts and mix with 1 tbsp sugar. Stop while it’s still crunchy.",
+   "Open each bun and fill it with pork, pickled mustard greens, peanut sugar, cilantro and green onions. Eat them right away, because the buns dry out fast."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-chiles-rellenos": {
+  "when": "peel off skins",
+  "steps": [
+   "Char 6 poblanos over an open flame or under the broiler for 8 to 10 minutes, turning, until the skin is black and blistered all over. The skin has to blister, or it won’t come off.",
+   "Cover them in a bowl for 10 minutes. The steam loosens the skin. Rub it off with your fingers, not under the tap, which washes away the flavor. Cut one slit down each, and keep the stem on.",
+   "Pull out the seeds gently, so the pepper doesn’t tear. Fill with the cheese strips, and close the slit with a toothpick.",
+   "Blend 4 Roma tomatoes, 1/4 onion, 2 garlic cloves, 1 cup broth and 1/2 tsp salt. Simmer 10 minutes, until it no longer tastes raw, and keep it warm.",
+   "Beat 4 egg whites with 1/2 tsp salt until they stand in stiff peaks. Gently fold in the yolks and 1 tbsp flour. Use it right away, because it starts to sink.",
+   "Pat the peppers dry and roll them in 1/2 cup flour until no damp spots show. That’s what the batter holds on to. Then dip each one in the batter.",
+   "Heat 1 cup oil to 350°F. Fry 2 at a time, for 2 to 3 minutes per side, spooning hot oil over the top, until golden. Drain on a rack.",
+   "Take out the toothpicks. Spoon the sauce onto plates first and set the chiles on top, so the coating stays crisp. Finish with cilantro."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-potato-gratin-dauphinoise": {
+  "when": "scoop the silky layers",
+  "steps": [
+   "Heat the oven to 350°F. Peel 2 1/2 lb Yukon Gold potatoes and slice them 1/8 inch thick, all the same, with a mandoline if you have one. Don’t rinse them, because the starch thickens the cream.",
+   "Simmer 2 cups cream, 1 cup milk, 3 minced garlic cloves, 1 tsp salt, 1/2 tsp pepper and 1/4 tsp nutmeg gently for 5 minutes. Taste it. It should be well seasoned, because the potatoes aren’t.",
+   "Rub a baking dish with the cut garlic and 1 tbsp butter. Overlap half the potatoes, pour over half the cream, and repeat.",
+   "Press down so the cream comes up between the slices. Dot with 1 tbsp butter and cover tightly with foil.",
+   "Bake 45 minutes. A knife should slide in with just a little push. If it doesn’t, put the foil back and give it 10 more minutes.",
+   "Take off the foil and sprinkle over 1 cup Gruyère and 1/4 cup Parmesan.",
+   "Bake 25 to 30 minutes more, until deep golden and bubbling in the middle, not only at the edges.",
+   "Rest 15 minutes. It looks loose when it comes out, and this is when it sets. Finish with the thyme."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-shrimp-fried-rice": {
+  "when": "until heated through",
+  "steps": [
+   "Pat 1 lb shrimp very dry, so they sear. Season with 1/2 tsp salt and 1/4 tsp white pepper.",
+   "Mix 3 tbsp soy sauce, 1 tbsp oyster sauce, 1 tsp sesame oil and 1/2 tsp sugar. Break up any clumps in the cold rice now, and put everything next to the stove, because it goes fast.",
+   "Heat 1 tbsp oil in a wok over medium-high heat. Scramble 3 eggs until just set and still soft, then take them out and chop.",
+   "Turn the heat to high with another 1 tbsp oil. Sear the shrimp 1 to 2 minutes per side, until just pink, and take them out.",
+   "Add the last 1 tbsp oil. Stir-fry the garlic, ginger and the white parts of the green onions for 30 seconds.",
+   "Add 4 cups cold day-old rice and the peas and carrots. Stir-fry 3 to 4 minutes, pressing the rice against the hot pan and leaving it a few seconds at a time, until the grains look dry and jump.",
+   "Pour the sauce around the edge of the pan, not onto the rice. Put back the shrimp and eggs and toss for 1 minute.",
+   "Serve hot with the rest of the green onions on top."
+  ],
+  "date": "2026-12-29"
+ },
+ "irish-beef-stew": {
+  "when": "scraping up the browned bits",
+  "steps": [
+   "Pat 2 1/2 lb beef chuck dry. Toss with 1/3 cup flour, 2 tsp kosher salt and 1 tsp pepper. The flour browns now and thickens the gravy later.",
+   "Heat the oil in a heavy pot over medium-high heat. Brown the beef in 2 or 3 batches, 3 to 4 minutes per side, until it has a dark crust. Don’t rush this, because it’s most of the flavor.",
+   "Turn the heat to medium. Cook the onions for 5 minutes, until soft, then stir in the garlic and tomato paste for 1 minute.",
+   "Pour in the Guinness and scrape up all the brown bits. Simmer 2 minutes, until the foam settles.",
+   "Add 3 cups beef stock, the Worcestershire, thyme, bay and the beef. Cover and simmer very gently for 1 hour 30 minutes, until the beef is nearly tender. A hard boil makes it tough.",
+   "Stir in the carrots and potatoes. Cover and simmer 45 minutes, until a fork goes through both the potatoes and the beef.",
+   "Take off the lid and simmer 10 minutes, until the gravy is glossy and coats a spoon. Take out the bay leaves. If it tastes bitter, stir in 1 tsp brown sugar.",
+   "Ladle into warm bowls with parsley and crusty bread. It’s even better tomorrow."
   ],
   "date": "2026-12-29"
  }
