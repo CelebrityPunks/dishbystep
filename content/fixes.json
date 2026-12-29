@@ -233,9 +233,10 @@
   "when": "Scoop 1/2 cup thick coconut cream into a pot",
   "replace": {
    "Scoop 1/2 cup thick coconut cream into a pot": "Scoop 1/2 cup from the thick top of the canned coconut milk into a pot, let it bubble,",
-   "shallots, a lime wedge and chilli oil": "shallots, cilantro, a lime wedge and chilli oil"
+   "shallots, a lime wedge and chilli oil": "shallots, cilantro, a lime wedge and chilli oil",
+   "Ladle about 2 cups of hot curry broth over each bowl of noodles.": "Ladle the hot curry broth over the noodles, about 1 1/4 cups for each bowl."
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29"
  },
  "french-chocolate-souffle": {
   "when": "Whisk 1/2 cup milk with 2 tbsp flour into a smooth thick paste.",
@@ -594,9 +595,15 @@
  "salvadoran-pupusas": {
   "when": "1 tsp oregano and 1/2 tsp salt. Chill 2 hours.",
   "replace": {
-   "1 tsp oregano and 1/2 tsp salt. Chill 2 hours.": "1 tsp oregano, 1/2 tsp red pepper flakes and 1/2 tsp salt. Chill 2 hours. While it chills, make the salsa roja: blend 4 tomatoes, 1/2 chopped onion, 1 garlic clove, 1 tsp cumin and 1/2 tsp salt, then simmer in 1 tbsp hot oil for 10 minutes until it thickens."
+   "1 tsp oregano and 1/2 tsp salt. Chill 2 hours.": "1 tsp oregano, 1/2 tsp red pepper flakes and 1/2 tsp salt. Chill 2 hours. While it chills, make the salsa roja: blend 4 tomatoes, 1/2 chopped onion, 1 garlic clove, 1 tsp cumin and 1/2 tsp salt, then simmer in 1 tbsp hot oil for 10 minutes until it thickens.",
+   "Stir 1 1/2 cups refried beans with 2 cups shredded cheese for the filling.": "Stir 3/4 cup refried beans with 1 cup shredded cheese for the filling.",
+   "Flatten a 1/4 cup masa ball, add 2 tbsp filling, and pinch the edges to seal it closed.": "Shape the dough into 10 balls, about 1/4 cup each. Flatten one, add 2 tbsp filling, and pinch the edges to seal it closed. Repeat with the rest."
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29",
+  "ingredients": {
+   "1 1/2 cups refried beans": "3/4 cup refried beans",
+   "2 cups shredded quesillo or mozzarella": "1 cup shredded quesillo or mozzarella"
+  }
  },
  "peking-duck": {
   "when": "maltose or honey",
@@ -628,13 +635,14 @@
    "Mix 1 1/2 cups flour with 1/4 tsp salt and 1/2 cup hot water. Knead 8 minutes, until smooth, then cover and rest 1 hour.",
    "Sprinkle the gelatin over 1/2 cup cold stock and leave 5 minutes. Warm it until it melts, then chill about 2 hours, until firm. Chop it into tiny cubes. In the steamer, this melts into the soup.",
    "Mix the pork, grated ginger, green onions, 2 tbsp soy sauce, wine, sesame oil, sugar, 1/2 tsp salt and white pepper, stirring one way until sticky. Fold in the jelly cubes and chill until you need it.",
-   "Cut the dough into 12 pieces. Roll each to 3 1/2 inches, thinner at the edge than in the middle.",
+   "Cut the dough into 20 pieces. Roll each to 3 1/2 inches, thinner at the edge than in the middle.",
    "Put 1 heaping tablespoon of filling in each. Pleat around the edge and pinch it tightly shut. Any hole lets the soup out.",
    "Set them on parchment or cabbage leaves in a steamer, with space between.",
    "Steam over boiling water for 8 to 10 minutes, until the skins look see-through and the pork reaches 160°F.",
    "Serve with black vinegar and ginger. Bite a small hole, sip the soup, then eat the rest. It’s very hot."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "servings": "20 dumplings"
  },
  "american-bbq-ribs": {
   "when": "coat both sides generously with the dry rub, then rest",
@@ -674,9 +682,10 @@
   "when": "1/2 cup cream cheese and parsley.",
   "replace": {
    "1/2 cup cream cheese and parsley.": "1/2 cup cream cheese, parsley and 1 tsp paprika. Season with salt and pepper.",
-   "then stir in 2 cups flour.": "then stir in 2 cups flour and 1/2 tsp salt."
+   "then stir in 2 cups flour.": "then stir in 2 cups flour and 1/2 tsp salt.",
+   "Flatten a palm of dough, add 1 Tbsp filling and pinch into a teardrop.": "Divide the dough into 20 pieces. Flatten one in your palm, add about 2 Tbsp filling, and pinch it shut into a teardrop. Repeat with the rest."
   },
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "ingredients": {
    "1/2 tsp salt": "1 1/2 tsp salt, divided"
   }
@@ -912,7 +921,9 @@
    "spices and 1/4 cup water for juiciness": "1 tsp each turmeric, chili powder and garam masala, 1 1/2 tsp salt, 2 tbsp melted butter and 1/4 cup water for juiciness",
    "Simmer 4 chopped tomatoes with the chilies, garlic and ginger for 5 minutes": "Heat 1 tbsp oil and fry the garlic, ginger, dried chilies, 1/2 tsp turmeric and 1 tsp chili powder for 30 seconds. Add 4 chopped tomatoes and simmer 5 minutes",
    "sesame seeds and cilantro.": "sesame seeds and cilantro. Salt to taste.",
-   "until the wrappers turn translucent.": "until the wrappers turn translucent. Cut one open to check. The filling should read 165°F."
+   "until the wrappers turn translucent.": "until the wrappers turn translucent. Cut one open to check. The filling should read 165°F.",
+   "Divide the dough into 24 balls": "Divide the dough into 36 balls",
+   "Spoon 1 tbsp filling into each wrapper,": "Spoon 1 heaped tbsp filling into each wrapper,"
   },
   "date": "2026-12-29"
  },
@@ -972,14 +983,17 @@
   "date": "2026-12-29",
   "steps": [
    "Mix 1/2 lb ground pork, 1/4 lb chopped shrimp, green onions, ginger, 1 tbsp soy sauce, the wine, 1 tsp sesame oil, 1/2 tsp salt and 1/4 tsp white pepper. Stir in one direction until it’s sticky.",
-   "Lay out a few of the 24 wrappers and keep the rest under a damp towel. Put 1 tsp filling in the center of each. It looks like too little, but any more and they burst.",
+   "Lay out a few of the 48 wrappers and keep the rest under a damp towel. Put about 1 1/2 tsp filling in the center of each. It looks like too little, but much more and they burst.",
    "Wet the edges with water and fold into a triangle. Press the air out from the filling outward. Then bring the two long corners together and pinch.",
    "Simmer 8 cups chicken stock with the sliced ginger, smashed garlic and 2 tbsp soy sauce for 10 minutes. This is what makes boxed stock taste homemade.",
-   "Drop the wontons into the simmering broth and stir once, so they don’t stick to the bottom. Cook 4 to 5 minutes, until they float, then cut one open. The pork should read 160°F. Keep the broth at a simmer, because a hard boil tears them.",
+   "Drop half the wontons into the simmering broth and stir once, so they don’t stick to the bottom. Cook 4 to 5 minutes, until they float, then cut one open. The pork should read 160°F. Keep the broth at a simmer, because a hard boil tears them. Lift them into the bowls and cook the rest.",
    "Add the halved bok choy and simmer 1 minute, until the leaves are just wilted and the stems still crunch.",
-   "Turn off the heat and stir in the remaining 1 tsp sesame oil. Ladle into 4 warm bowls, 6 wontons each.",
+   "Turn off the heat and stir in the remaining 1 tsp sesame oil. Ladle over the wontons, 12 to a bowl. Smaller appetites? Freeze half the wontons raw.",
    "Top with green onions and chili oil, and eat right away. The wrappers go soft if they sit in the broth."
-  ]
+  ],
+  "ingredients": {
+   "24 square wonton wrappers": "48 square wonton wrappers"
+  }
  },
  "classic-beef-burritos": {
   "when": "1/2 cup tomato sauce and 1/4 cup water, simmer",
@@ -1747,7 +1761,7 @@
   "when": "wonton wrappers",
   "steps": [
    "Mix 8 oz soft cream cheese with the green onions, 1 tsp soy sauce, 1 tsp Worcestershire, 1/2 tsp garlic powder and 1/4 tsp sugar until smooth. Pat the crab very dry and fold it in gently.",
-   "Lay out the wrappers a few at a time, and keep the rest under a damp towel so they don’t crack. Put 1 heaped teaspoon of filling in the middle of each.",
+   "Lay out the wrappers a few at a time, and keep the rest under a damp towel so they don’t crack. Put about 2 teaspoons of filling in the middle of each.",
    "Brush the edges with beaten egg. Bring the 4 corners up to meet, press out the air, and pinch every seam shut. Air and gaps are what make them burst.",
    "Chill on a tray for 10 minutes.",
    "Heat 2 cups oil to 350°F in a deep skillet or small pot. No thermometer? A scrap of wrapper should sizzle at once and turn gold in about 30 seconds.",
@@ -1755,7 +1769,10 @@
    "Drain on a rack for a few minutes. The filling is very hot inside.",
    "Serve with sweet chili sauce and the rest of the green onion."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "ingredients": {
+   "24 square wonton wrappers": "36 square wonton wrappers"
+  }
  },
  "classic-chicken-vindaloo": {
   "when": "ginger and the spices with",
@@ -1817,7 +1834,8 @@
  "indian-samosas": {
   "when": "peas, spices, and crumbled potatoes",
   "replace": {
-   "peas, spices, and crumbled potatoes": "peas, 1 tsp garam masala, 1 tsp coriander, 1/2 tsp cumin, 1/2 tsp amchur, 3/4 tsp fine salt, the cilantro and the crumbled potatoes"
+   "peas, spices, and crumbled potatoes": "peas, 1 tsp garam masala, 1 tsp coriander, 1/2 tsp cumin, 1/2 tsp amchur, 3/4 tsp fine salt, the cilantro and the crumbled potatoes",
+   "Roll each dough ball into a 6 inch oval, cut in half, and form a cone.": "Divide the dough into 10 balls. Roll each into a thin 6 inch oval, cut it in half, and form each half into a cone. That makes 20."
   },
   "date": "2026-12-29"
  },
@@ -4533,13 +4551,16 @@
    "Rinse 2 cups short-grain rice until the water is nearly clear. Simmer it covered with 2 1/2 cups water for 15 minutes, then rest 10 minutes with the lid on.",
    "Warm 1/4 cup rice vinegar with 2 tbsp sugar and 1 tsp salt until they dissolve. Fold it into the hot rice with cutting strokes, so you don’t crush it. Spread it out until it’s body temperature. Hot rice wilts the nori.",
    "Cut the cold tuna and salmon into strips as thick as a pencil. Julienne the cucumber, slice the avocado and stir the mayonnaise with the sriracha.",
-   "Lay a nori sheet shiny side down on a bamboo mat. With wet fingers, spread about 3/4 cup rice in a thin layer, so you can still just see the nori through it. Leave 1 inch bare at the far edge.",
-   "Lay the tuna, salmon, cucumber, avocado, spicy mayo and sesame seeds in a narrow strip across the near third. Less than you think. Too much, and it won’t close.",
+   "You’ll make 8 rolls. Lay a nori sheet shiny side down on a bamboo mat. With wet fingers, spread about 3/4 cup rice in a thin layer, so you can still just see the nori through it. Leave 1 inch bare at the far edge.",
+   "Lay an eighth of the tuna, salmon, cucumber, avocado, spicy mayo and sesame seeds in a narrow strip across the near third. Less than you think. Too much, and it won’t close.",
    "Lift the near edge of the mat over the filling and tuck it in tight, then keep rolling. Wet the bare edge to seal it. Rest the roll seam side down for a minute.",
    "Cut each roll into 8 pieces with a very sharp knife. Wipe it with a wet cloth between cuts, or the rice drags.",
    "Serve right away with soy sauce, pickled ginger and wasabi, while the nori is still crisp."
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "ingredients": {
+   "4 sheets toasted nori": "8 sheets toasted nori"
+  }
  },
  "japanese-beef-udon": {
   "when": "until just cooked",
@@ -4964,5 +4985,55 @@
    "Eat right away, before the noodles soak up the broth. If you’re saving some, keep the noodles and broth apart."
   ],
   "date": "2026-12-29"
+ },
+ "classic-georgian-khinkali": {
+  "when": "Spoon 1 tbsp filling into the center of each round.",
+  "date": "2026-12-29",
+  "replace": {
+   "Spoon 1 tbsp filling into the center of each round.": "Spoon 3 level tbsp of filling into the center of each round. That looks like a lot, but the pleats need something to gather around."
+  }
+ },
+ "jamaican-beef-patties": {
+  "when": "Spoon 2 tbsp filling on one half of each.",
+  "date": "2026-12-29",
+  "replace": {
+   "Spoon 2 tbsp filling on one half of each.": "Spoon about 1/4 cup filling on one half of each, and leave a bare edge."
+  }
+ },
+ "mexican-pork-tamales": {
+  "when": "Soak 24 dried corn husks",
+  "date": "2026-12-29",
+  "ingredients": {
+   "1 package (about 24) dried corn husks": "1 package (about 30) dried corn husks"
+  },
+  "servings": "8 (makes about 24 tamales)",
+  "replace": {
+   "Soak 24 dried corn husks": "Soak 30 dried corn husks",
+   "Spread 1/4 cup masa on each husk, add 2 tbsp pork filling, and fold into a packet.": "Spread 1/4 cup masa on a husk, add 2 heaped tbsp pork filling, and fold into a packet. You’ll make about 24, and the extra husks are for any that tear."
+  }
+ },
+ "french-madeleines": {
+  "when": "Spoon 1 tbsp batter into each shell mold, filling about three-quarters full.",
+  "date": "2026-12-29",
+  "replace": {
+   "Spoon 1 tbsp batter into each shell mold, filling about three-quarters full.": "Spoon 1 heaped tbsp batter into each shell mold, filling about three-quarters full. This makes about 24, so chill the rest of the batter while the first tray bakes."
+  }
+ },
+ "vietnamese-spring-rolls": {
+  "when": "Add the shrimp to the boiling water",
+  "date": "2026-12-29",
+  "ingredients": {
+   "12 large shrimp, peeled and deveined": "18 large shrimp, peeled and deveined"
+  },
+  "replace": {
+   "Add the shrimp to the boiling water": "Add the 18 shrimp to the boiling water"
+  }
+ },
+ "classic-chocolate-truffles": {
+  "when": "Scoop 1 tbsp portions of ganache",
+  "date": "2026-12-29",
+  "replace": {
+   "Scoop 1 tbsp portions of ganache": "Scoop heaped tablespoons of ganache"
+  }
  }
 }

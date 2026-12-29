@@ -1,7 +1,7 @@
 // "I have a pound of ground beef." How much of its main ingredient each dish needs, read from the shopping list.
 export const WEIGHED=new Set(['ground-beef','ground-pork','chicken-breast','chicken-thighs','shrimp','steak','pork-shoulder']);
 // counted in pieces, with roughly what those pieces weigh
-const PIECES={'chicken-parmesan':[1.25,'2 large breasts'],'greek-chicken-gyros':[1.5,'6 boneless thighs'],'japanese-shrimp-tempura':[.5,'12 large shrimp'],'vietnamese-spring-rolls':[.5,'12 large shrimp'],'classic-steak-frites':[1,'2 steaks, 8 oz each'],'classic-chicken-fried-steak':[1.5,'4 cube steaks, 6 oz each'],'classic-chicken-cordon-bleu':[1.5,'4 small breasts, 6 oz each'],'chicken-kyiv':[1.9,'4 breasts, 7 to 8 oz each']};
+const PIECES={'chicken-parmesan':[1.25,'2 large breasts'],'greek-chicken-gyros':[1.5,'6 boneless thighs'],'japanese-shrimp-tempura':[.5,'12 large shrimp'],'vietnamese-spring-rolls':[.75,'18 large shrimp'],'classic-steak-frites':[1,'2 steaks, 8 oz each'],'classic-chicken-fried-steak':[1.5,'4 cube steaks, 6 oz each'],'classic-chicken-cordon-bleu':[1.5,'4 small breasts, 6 oz each'],'chicken-kyiv':[1.9,'4 breasts, 7 to 8 oz each']};
 const num=s=>{ let t=0; for(const p of s.trim().split(/\s+/)) t+=p.includes('/')?p.split('/')[0]/p.split('/')[1]:+p; return t };
 export const nice=lb=>{ const w=Math.floor(lb+.02), f=lb-w, q=[[0,''],...(w?[[.125,'1/8']]:[]),[.25,'1/4'],[1/3,'1/3'],[.5,'1/2'],[2/3,'2/3'],[.75,'3/4'],[1,'']].sort((a,b)=>Math.abs(a[0]-f)-Math.abs(b[0]-f))[0]; return Math.abs(q[0]-f)>.02||lb<.24?`${Math.round(lb*16)} oz`:`${[w+(q[0]===1?1:0)||'',q[1]].filter(Boolean).join(' ')} lb` };
 export function amountOf(k,r){ if(PIECES[r.slug]) return {lb:PIECES[r.slug][0],text:PIECES[r.slug][1]};
