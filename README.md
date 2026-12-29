@@ -42,6 +42,7 @@ Sorted by how much you have, with the time each dinner takes.
 - [Slow cooker times](https://dishbystep.com/guides/how-long-to-cook/slow-cooker/) Low, high, and when to start if you want to eat at six.
 - [Air fryer times](https://dishbystep.com/guides/how-long-to-cook/air-fryer/)
 - [How much per person?](https://dishbystep.com/guides/how-much-per-person/) Type how many people are coming and see what to buy.
+- [What’s the difference?](https://dishbystep.com/guides/whats-the-difference/) Lo mein or chow mein, birria or barbacoa, and 48 more.
 - [How long does it last?](https://dishbystep.com/guides/how-long-does-it-last/) Fridge and freezer times.
 - [What to do with leftovers](https://dishbystep.com/guides/leftovers/) Ham, turkey, rice, bread, egg whites and more.
 - [What can I use instead?](https://dishbystep.com/guides/substitutes/) Swaps for buttermilk, eggs, heavy cream and 57 more, with amounts that match your recipe.
