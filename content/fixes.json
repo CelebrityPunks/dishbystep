@@ -1243,10 +1243,17 @@
   "date": "2026-12-29"
  },
  "classic-shrimp-po-boy": {
-  "when": "hot sauce, spices and pickles",
-  "replace": {
-   "hot sauce, spices and pickles": "1 tbsp hot sauce, 1 tsp Cajun seasoning, 1 tsp paprika and the pickles"
-  },
+  "when": "cornmeal",
+  "steps": [
+   "Pat the shrimp dry. Stir them into 1 cup buttermilk with 1 tbsp hot sauce and chill for 20 minutes.",
+   "For the remoulade, whisk 3/4 cup mayonnaise, 2 tbsp Dijon, 1 tbsp lemon juice, 1 tbsp hot sauce, 1 tsp Cajun seasoning, 1 tsp paprika and the pickles. It gets better as it sits.",
+   "Mix 1 cup fine cornmeal, 1/2 cup flour, 2 tsp Cajun seasoning, 1 tsp garlic powder, 1 tsp paprika, 1/2 tsp salt and 1/2 tsp pepper.",
+   "Lift out the shrimp and let them drip. Press them into the cornmeal mix and leave on a rack for 5 minutes, so the coating stays on.",
+   "Heat the oil to 350°F in a deep skillet. Fry in 3 or 4 batches for 2 to 3 minutes, turning once, until golden and curled like a C. Let the oil heat up again between batches.",
+   "Drain on a rack. Toast the split rolls until the edges are crisp, so they hold the sauce.",
+   "Spread remoulade on both sides of the rolls. Add lettuce and tomato.",
+   "Pile on the hot shrimp, add more remoulade, and eat right away with lemon."
+  ],
   "date": "2026-12-29"
  },
  "jamaican-jerk-chicken-rice-peas": {
@@ -1961,6 +1968,177 @@
    "Toss the steak and its juices in the butter for about 30 seconds. It’s still cooking, so be quick.",
    "Take it off the heat, stir in the parsley and wait 3 minutes.",
    "Serve over mashed potatoes with every drop of the butter."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-coconut-cream-pie": {
+  "when": "coconut milk (13.5 oz)",
+  "ingredients": {
+   "2 1/2 cups whole milk": "1 1/2 cups whole milk"
+  },
+  "steps": [
+   "Whisk 1 1/4 cups flour and 1/2 tsp salt. Cut in 1/2 cup cold butter until the biggest bits are like peas. Stir in 4 tbsp ice water, just until it holds together. Flatten, wrap and chill for 1 hour.",
+   "Roll out the dough, fit it into a 9-inch pie dish, and chill 30 minutes. Heat the oven to 375°F. Line the crust with parchment, fill it to the rim with dried beans, and bake 20 minutes. Lift out the beans and paper and bake 12 to 15 minutes more, until golden all over. It won’t go back in the oven, so bake it fully now. Cool.",
+   "Toast 1/2 cup shredded coconut on a tray at 350°F for 5 to 7 minutes, stirring once, until golden. Watch it, because it burns fast.",
+   "In a saucepan off the heat, whisk 3/4 cup sugar, 1/3 cup cornstarch and 1/4 tsp salt. Whisk in 1 1/2 cups milk, the can of coconut milk and 4 egg yolks until smooth.",
+   "Cook over medium heat, whisking the whole time, for 6 to 8 minutes. Once it bubbles, keep whisking for 1 full minute. If you stop sooner, it won’t set.",
+   "Off the heat, stir in 2 tbsp butter, 2 tsp vanilla and 1 cup coconut. Pour into the cooled crust, press plastic wrap onto the top, and chill at least 4 hours.",
+   "Whip 1 1/2 cups cold cream with 3 tbsp powdered sugar and 1 tsp vanilla to soft peaks.",
+   "Spread the cream over the cold pie and top with the toasted coconut. Slice and serve cold."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-honey-glazed-ham": {
+  "when": "spiral-sliced ham",
+  "steps": [
+   "Take the ham out of the fridge 1 hour ahead, so it warms evenly. Heat the oven to 325°F. A spiral ham is already cut, so there’s no need to score it. Press the cloves into the fat around the outside.",
+   "Set the ham cut side down in a roasting pan, so the slices don’t dry out. Pour in 1 cup water and cover tightly with foil.",
+   "Bake about 12 minutes per pound, 1 hour 35 minutes to 2 hours, until the middle reads about 130°F. It’s already cooked, so you’re only warming it.",
+   "Meanwhile, simmer 1 cup honey, 1/2 cup brown sugar, 1/4 cup Dijon, 1/4 cup vinegar, 1 tsp cinnamon, 1/2 tsp ground cloves and 1/4 tsp nutmeg for 5 minutes, until it’s a little thicker and sticks to the ham.",
+   "Turn the oven up to 400°F. Take off the foil, brush on half the glaze, letting some run between the slices, and bake 10 minutes.",
+   "Brush on the rest and bake 10 minutes more, until sticky and dark gold and 140°F in the middle. Sugar burns fast, so lay foil over any dark spots.",
+   "Cover loosely and rest for 15 minutes.",
+   "Cut along the bone and the slices fall away. Take out the cloves, and spoon the juices from the pan over the top. Serve with the orange and rosemary."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-sweet-potato-pie": {
+  "when": "sweet potatoes",
+  "steps": [
+   "Heat the oven to 400°F. Prick 2 large sweet potatoes, set them on a lined tray and roast 45 to 60 minutes, until a knife slides in with no push. Roasting makes them sweeter and drier than boiling.",
+   "Cool, peel and mash them. Measure 2 cups, and push it through a sieve or use a food processor if you see strings.",
+   "Beat the mash with 1/2 cup melted butter, 3/4 cup sugar and 1/4 cup brown sugar until smooth.",
+   "Beat in 2 eggs, 1/2 cup evaporated milk, 1 tsp vanilla, 1/2 tsp cinnamon, 1/4 tsp nutmeg and 1/4 tsp salt.",
+   "Turn the oven down to 350°F and put a baking sheet on the lowest rack. Fit the crust into a 9-inch dish and pour in the filling.",
+   "Bake on the hot sheet for 55 to 60 minutes, until the edge is set and the middle jiggles like jelly, about 175°F. Cover the crust with foil if it gets dark.",
+   "Cool for 2 hours, so it sets, then chill it.",
+   "Slice and serve with whipped cream and a little cinnamon."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-blueberry-pie": {
+  "when": "fresh blueberries",
+  "steps": [
+   "Mix 2 1/2 cups flour, 1 Tbsp sugar and 1 tsp salt. Cut in 1 cup cold butter until the pieces are the size of peas. Those bits make the flakes.",
+   "Sprinkle in 6 Tbsp ice water, and up to 2 more if it’s dry, just until it holds when you squeeze it. Shape into 2 discs, wrap and chill for 1 hour. Start heating the oven to 425°F about 20 minutes before you bake, with a baking sheet on the lowest rack.",
+   "On a floured counter, roll one disc into a 12-inch circle. Ease it into a 9-inch pie plate without stretching it, or it shrinks.",
+   "Toss 6 cups blueberries with 3/4 cup sugar, 1/4 cup cornstarch, 1 Tbsp lemon juice, 1 tsp zest, 1/2 tsp cinnamon and 1/4 tsp salt.",
+   "Tip the berries into the crust and dot with 2 Tbsp butter.",
+   "Roll out the second disc, cut it into strips and weave them over the top. Trim, fold and crimp the edge. If the dough has gone soft, chill the pie for 15 minutes.",
+   "Brush with beaten egg and sprinkle with 1 Tbsp coarse sugar. Bake on the hot sheet at 425°F for 20 minutes, then at 375°F for about 45 minutes, until thick bubbles come up in the middle. No bubbles, no set. Lay foil over the edge if it gets dark.",
+   "Cool for 4 hours. It’s hard to wait, but a warm blueberry pie is soup. Serve with vanilla ice cream."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-banana-cream-pie": {
+  "when": "ripe bananas",
+  "steps": [
+   "Heat the oven to 350°F. Mix 1 1/2 cups graham crumbs, 1/4 cup sugar and 6 tbsp melted butter. Press firmly into a 9-inch pie dish and up the sides with the bottom of a cup.",
+   "Bake the crust for 10 minutes, then cool completely.",
+   "In a saucepan off the heat, whisk 3/4 cup sugar, 1/4 cup cornstarch and 1/4 tsp salt. Whisk in a splash of the milk until smooth, then the rest of the 3 cups and 4 egg yolks.",
+   "Cook over medium heat, whisking the whole time, for 8 to 10 minutes. Once it bubbles, keep going for 1 full minute, or it won’t set.",
+   "Take it off the heat and stir in 2 tbsp butter and 1 1/2 tsp vanilla. Push it through a strainer if you see lumps. Let it cool for 10 minutes, stirring now and then.",
+   "Slice the bananas and lay them over the crust. Use yellow ones without brown spots. Pour the custard on top and cover every slice, so they don’t go brown.",
+   "Press plastic wrap right onto the custard and chill for at least 4 hours.",
+   "Whip 1 1/2 cups cold cream with 3 tbsp powdered sugar and 1 tsp vanilla to soft peaks. Spread it over the pie and serve cold, the same day if you can."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-chicken-fried-steak": {
+  "when": "cube steaks",
+  "steps": [
+   "Pat 4 cube steaks dry. Season both sides with 1/2 tsp salt and 1/2 tsp pepper.",
+   "Beat 2 eggs with 1/2 cup milk in one dish. In another, whisk 1 1/2 cups flour with 1 tsp each of garlic powder, onion powder and paprika, 1/2 tsp salt and 1/2 tsp pepper. Rub 2 tbsp of the egg mix into the flour with your fingers. The little clumps turn into crunchy bits.",
+   "Press each steak into the flour, dip it in the egg, and press it into the flour again, hard. Leave on a rack for 10 minutes so the crust sticks.",
+   "Heat 1/4 cup oil in a large skillet over medium-high until a pinch of flour sizzles. Fry 2 steaks at a time for 3 to 4 minutes per side, turning only once, until deep golden.",
+   "Rest them on a rack, not on paper towels, and keep them in a 200°F oven.",
+   "Pour off the oil but keep the brown bits. Melt 3 tbsp butter over medium heat, whisk in 3 tbsp flour for 1 minute, then add 2 cups milk slowly. Simmer 3 to 5 minutes until it coats a spoon. Add 1/2 tsp pepper and a good pinch of salt.",
+   "Spoon the mashed potatoes onto plates and set a steak beside them.",
+   "Pour the gravy over at the table, scatter with parsley and eat while the crust still cracks."
+  ],
+  "date": "2026-12-29"
+ },
+ "chicken-and-waffles": {
+  "when": "Warm maple syrup",
+  "steps": [
+   "Stir 2 cups buttermilk with 1 tbsp hot sauce. Add the chicken and chill for at least 1 hour, or overnight.",
+   "Whisk 2 cups flour with 2 tsp paprika, 1 tsp garlic powder, 1 tsp onion powder, 2 tsp salt and 1 tsp pepper. Rub in 3 tbsp of the buttermilk with your fingers to make small clumps. They fry up craggy and crunchy.",
+   "Take out the chicken one piece at a time, let it drip, and press it into the flour hard on both sides. Leave on a rack for 10 minutes so the crust sticks.",
+   "Heat 2 inches of oil in a heavy pot to 350°F. For the waffles, whisk 2 cups flour, 2 tbsp sugar, 1 tbsp baking powder and 1/2 tsp salt.",
+   "Fry the chicken in 2 batches for 7 to 9 minutes, turning once, until deep golden and 165°F inside. Keep the oil between 325°F and 350°F. Drain on a rack and keep it in a 200°F oven.",
+   "Whisk 2 eggs, 1 3/4 cups buttermilk, 1/2 cup melted butter and 1 tsp vanilla into the waffle flour. Stop while there are still small lumps. Rest 5 minutes.",
+   "Cook the waffles in a hot, buttered iron for 4 to 5 minutes, until the steam stops. Steam means they’re still soft. Keep them on a rack, never in a stack.",
+   "Set the chicken on the waffles. Add butter, warm maple syrup, hot honey and more hot sauce."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-christmas-fudge": {
+  "when": "marshmallow creme",
+  "steps": [
+   "Line an 8-inch square pan with parchment that hangs over the sides, and grease it. Measure everything before you start, because the last part goes fast.",
+   "Put 3 cups sugar, 3/4 cup butter, 2/3 cup evaporated milk and 1/4 tsp salt in a heavy pot. Stir over medium heat until the sugar has melted and it doesn’t feel gritty. If you see sugar on the sides, brush it down with a wet brush.",
+   "Bring it to a full boil, one that keeps bubbling while you stir. Boil for 4 to 5 minutes, stirring all the time, to 234°F. No thermometer? A drop in cold water should make a soft ball.",
+   "Take it off the heat. Add 2 cups chocolate chips and the jar of marshmallow creme right away.",
+   "Stir hard until smooth and shiny, then stir in 1 tsp vanilla and 1 cup walnuts.",
+   "Pour into the pan, smooth the top and sprinkle with flaky salt if you like.",
+   "Let it cool, then chill for 2 hours, until firm.",
+   "Lift it out by the paper and cut into 36 with a warm knife. It keeps for 2 weeks in a sealed box."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-no-bake-oreo-cheesecake": {
+  "when": "chocolate sandwich cookies",
+  "steps": [
+   "Crush 28 whole cookies, filling and all, into fine crumbs. Stir in 6 tbsp melted butter and a pinch of salt.",
+   "Press the crumbs into a 9-inch springform pan, firmly but not like concrete, and chill for 30 minutes.",
+   "Beat 24 oz soft cream cheese for 2 minutes, until there are no lumps at all. Beat in 3/4 cup powdered sugar and 1 tsp vanilla. Cold cream cheese stays lumpy, so leave it out for an hour first.",
+   "In another bowl, whip 1 1/2 cups cold cream until it stands up straight on the whisk. That’s what holds the cake up. Fold it into the cream cheese in 3 parts, then fold in 15 crushed cookies.",
+   "Spread it over the crust, smooth the top, and chill at least 6 hours. Overnight is better.",
+   "Run a warm knife around the edge and take off the ring. Whip 1 cup cream with 2 tbsp powdered sugar and 1/2 tsp vanilla, and pipe or spoon it around the edge.",
+   "Top with 8 halved cookies and the crumbs. Do this shortly before serving, so the cookies stay crisp.",
+   "Slice with a knife dipped in hot water, wiping it each time. Serve cold."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-cobb-salad": {
+  "when": "romaine",
+  "steps": [
+   "Cover 4 eggs with cold water and bring to a boil. Take the pan off the heat, cover, and leave 10 minutes. Chill in ice water, peel and quarter.",
+   "Cook the bacon over medium heat for 8 to 10 minutes, turning, until crisp. Drain and crumble it.",
+   "If the chicken breasts are thick, cut them in half flat. Season with a little salt and pepper. Cook in 1 tbsp olive oil for 4 to 7 minutes per side, until 165°F inside. Rest 5 minutes, then cut into cubes.",
+   "Whisk 3 tbsp red wine vinegar, 1 tsp Dijon, the garlic, 1/2 tsp salt and 1/4 tsp pepper. Pour in 1/3 cup olive oil slowly while you whisk.",
+   "Dry the romaine really well, because wet lettuce waters down the dressing. Toss it with 2 tbsp of the dressing and spread it on a platter.",
+   "Cut the avocado last, so it stays green. Lay the chicken, bacon, eggs, tomatoes, avocado, onion and blue cheese on top in rows.",
+   "Spoon over the rest of the dressing and scatter with chives.",
+   "Bring it to the table in its rows, then toss."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-reuben-sandwich": {
+  "when": "sauerkraut",
+  "steps": [
+   "For the Russian dressing, whisk 1/2 cup mayonnaise, 3 Tbsp ketchup, 1 Tbsp relish, 1 tsp horseradish and 1 tsp Worcestershire.",
+   "Butter one side of all 8 slices of rye with 4 Tbsp soft butter, right to the edges.",
+   "Turn them over and spread about 1 Tbsp dressing on the other side of each.",
+   "Squeeze the sauerkraut in a towel until it’s dry, or the sandwich goes soggy. On 4 slices of bread, lay 1 slice of Swiss, 1/4 lb corned beef and 1/4 cup sauerkraut.",
+   "Add another slice of Swiss. Cheese on both sides glues it together and keeps the bread dry. Close with the rest of the bread, butter side out.",
+   "Cook 2 at a time in a skillet over medium-low heat, with a lid on, for 4 to 5 minutes, until the bottom is deep golden. The lid melts the cheese before the bread burns.",
+   "Turn them over, press gently, and cook 4 to 5 minutes more without the lid, so the bread gets crisp.",
+   "Wait 2 minutes, then cut in half. Serve with pickles, chips and the rest of the dressing."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-monkey-bread": {
+  "when": "biscuit dough",
+  "steps": [
+   "Heat the oven to 350°F. Grease a 10-inch Bundt pan very well, right into every groove.",
+   "Cut the 16 biscuits into quarters with scissors.",
+   "Shake the pieces in a big bag with 1 cup sugar and 2 tsp cinnamon, a few at a time, until they’re coated and not stuck together.",
+   "Put half the pieces in the pan and sprinkle with half the pecans. Don’t press them down.",
+   "Melt 3/4 cup butter with 1 cup brown sugar and 1/4 tsp salt over medium heat, and stir until it bubbles and looks smooth. Take it off the heat, stir in 1 tsp vanilla, and pour half over the dough.",
+   "Add the rest of the dough and pecans, and pour over the rest of the sauce.",
+   "Set the pan on a baking sheet to catch drips. Bake 35 to 40 minutes, until deep golden and 190°F in the middle. If the top browns early, lay foil over it. The middle is the last part to cook.",
+   "Wait 10 minutes, no longer, or the caramel sets and it sticks. Put a plate on top, turn it over, and pull it apart warm."
   ],
   "date": "2026-12-29"
  }
