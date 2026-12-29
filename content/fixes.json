@@ -975,7 +975,17 @@
   "replace": {
    "1/2 cup tomato sauce and 1/4 cup water, simmer": "1/2 cup tomato sauce, 1/4 cup water and 1/2 tsp salt, then simmer"
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Heat 1 tbsp olive oil in a skillet over medium-high. Cook 1 lb ground beef for 6 to 8 minutes, breaking it up, until no pink is left and some of it is brown. Drain off the extra fat.",
+   "Add the onion and cook 3 minutes, until soft, with the garlic for the last minute.",
+   "Stir in 2 tbsp taco seasoning, 1/2 cup tomato sauce, 1/4 cup water and 1/2 tsp salt. Simmer 5 minutes, until thick. If a spoon leaves a puddle, keep going, because wet filling makes a soggy burrito.",
+   "Warm the black beans with 1 tsp cumin in a small pan. Stir 1 tbsp lime juice and 1/4 cup cilantro into 1 1/2 cups hot rice.",
+   "Warm 4 large tortillas one at a time in a dry skillet, about 30 seconds, until they bend without cracking. Cold ones split.",
+   "Scatter the cheese over the middle of each tortilla first, to keep the wet things off it. Add the rice, beans and beef in a line, and leave 2 inches bare at each end.",
+   "Add a little lettuce, tomato, avocado, sour cream and drained salsa. Fold in the two ends, then roll away from you, tucking tightly as you go. Save extra filling for a bowl.",
+   "Toast seam side down in the dry skillet for 1 to 2 minutes, until golden and sealed, then do the other side. Cut in half and serve hot."
+  ]
  },
  "classic-huevos-rancheros": {
   "when": "for 10 minutes until thick.",
@@ -1609,7 +1619,17 @@
   "replace": {
    "the rice, herbs, pine nuts": "the rice, 2 tbsp parsley, 2 tbsp dill, 1 tbsp mint, pine nuts"
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Unroll 30 grape leaves and rinse them twice, because the brine is salty. Simmer in boiling water for 2 minutes, until they bend without cracking. Drain, cool, and cut off the stems.",
+   "Cook the onion in 2 tbsp olive oil over medium for 5 minutes, until soft and sweet, adding the garlic for the last minute.",
+   "Stir in the raw rice, parsley, dill, mint, pine nuts, lemon zest, 1 tsp salt and 1/2 tsp pepper. The rice cooks inside the leaves.",
+   "Lay a leaf shiny side down with the stem end toward you. Put 1 tbsp of filling near the stem, fold in the sides, and roll. Keep it snug but not tight, because the rice swells.",
+   "Line a heavy pot with any torn leaves so nothing sticks. Pack in the rolls seam side down, touching each other, in one or two layers. Gaps let them open.",
+   "Pour over 2 cups stock, the lemon juice and the rest of the olive oil. It should just reach the top of the rolls. Add water if it doesn’t.",
+   "Set a plate upside down on top to hold them still. Cover and simmer on low for 45 minutes, until the rice in one from the middle is soft. A hard boil bursts them.",
+   "Let them cool in the pot, so they drink up the last of the liquid. Serve warm or at room temperature with lemon wedges and yogurt."
+  ]
  },
  "jamaican-oxtail": {
   "when": "soy sauce, and the spices",
@@ -4669,6 +4689,174 @@
    "Fry 4 eggs sunny side up in 1 tbsp oil for 2 to 3 minutes until the whites set and the edges turn crisp.",
    "Whisk 1/4 cup gochujang with 2 tbsp mirin, 2 tbsp rice vinegar, 1 1/2 tsp soy sauce, 3 tsp sugar, grated garlic and 2 1/2 tsp sesame oil.",
    "Mound 1 cup hot rice per bowl, arrange the beef and vegetables in bright rainbow sections, crown with a fried egg, sesame seeds and a spoon of sauce."
+  ],
+  "date": "2026-12-29"
+ },
+ "basque-burnt-cheesecake": {
+  "when": "until smooth and fluffy",
+  "steps": [
+   "Heat the oven to 425°F. Crumple two big sheets of parchment, open them out, and press them into a 9-inch springform pan so they stand 2 inches above the rim. The cake rises, then sinks.",
+   "Beat 2 lb room-temperature cream cheese with 1 1/2 cups sugar for about 3 minutes, until there isn’t one lump. Lumps left now stay in the cake.",
+   "Add 6 eggs one at a time on low speed, scraping the bowl after each. High speed beats in air, which makes the middle spongy.",
+   "Pour in 2 cups heavy cream, 1 tsp vanilla and 1 tsp salt. Mix on low until it’s smooth and pours like thick cream.",
+   "Sift 1/3 cup flour over the top and fold until you can’t see it. Pour into the pan and tap it on the counter twice to pop the big bubbles.",
+   "Bake 50 to 55 minutes, until the top is deep brown and the middle still wobbles like jelly when you nudge the pan. It should look underdone.",
+   "Cool to room temperature in the pan, about 2 hours, then chill at least 4 hours. This is when it sets, so don’t cut it early.",
+   "Peel back the parchment and cut with a hot, wiped knife. Let slices stand for 30 minutes, so the middle turns creamy again."
+  ],
+  "date": "2026-12-29"
+ },
+ "thai-drunken-noodles": {
+  "when": "until glossy and fully coated",
+  "steps": [
+   "Soak 12 oz dried flat rice noodles in warm water for 20 minutes, until they bend but are still firm in the middle. Drain well. They finish cooking in the wok.",
+   "Whisk 2 tbsp soy sauce, 1 tbsp dark soy sauce, 2 tbsp oyster sauce, 1 tbsp fish sauce and 1 tbsp sugar. Put everything by the stove now, because the rest takes 10 minutes.",
+   "Heat 2 tbsp oil in a wok over high heat until it shimmers. Spread out 1 lb sliced chicken, leave it alone for 1 minute, then stir until no pink is left, 3 to 4 minutes in all.",
+   "Add 4 sliced garlic cloves and 2 sliced Thai chilies and stir for 30 seconds. Stop before the garlic browns. Use 1 chili if you don’t want it very hot.",
+   "Add the onion and bell pepper and stir-fry for 2 minutes. They should soften at the edges and keep some crunch.",
+   "Add the noodles and sauce. Lift and fold for 2 to 3 minutes, until the noodles are soft and evenly brown. If they stick or stay hard, add 2 tbsp water.",
+   "Turn off the heat and fold in 1 cup Thai basil for about 30 seconds, until it wilts. Cooked longer, it turns black and loses its smell.",
+   "Serve right away with lime to squeeze over, because the noodles stick together as they cool."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-chicken-cacciatore": {
+  "when": "fall-off-the-bone tender",
+  "steps": [
+   "Pat 2 lb chicken thighs dry and season with 1 tsp salt and 1/2 tsp pepper. Coat in 1/2 cup flour and shake off the extra. The flour browns now and thickens the sauce later.",
+   "Heat 3 tbsp olive oil in a wide, heavy pan over medium-high. Brown the chicken skin side down first, about 5 minutes per side, until it lets go of the pan. Set aside. It isn’t cooked through yet.",
+   "Pour off all but 2 tbsp of the fat. Cook the onion, peppers and mushrooms for 6 minutes, until they’re soft and the mushroom water is gone, adding the garlic for the last minute.",
+   "Stir in 2 tbsp tomato paste, 1 tsp oregano, 1/2 tsp thyme and 1/4 tsp red pepper flakes. Cook 1 minute, until the paste turns brick red. That takes away the raw taste.",
+   "Pour in 3/4 cup white wine and scrape up all the brown bits. Simmer 3 minutes, until it no longer smells sharp.",
+   "Add the crushed tomatoes, 1/2 cup stock and 2 tbsp capers. Put the chicken back skin side up, with the skin above the sauce, and pour in any juices.",
+   "Cover and simmer gently on low for 35 minutes, until the meat pulls from the bone easily. It’s safe at 165°F, but thighs are more tender at 185°F.",
+   "Taste for salt, because the capers bring some. Serve over pasta or with bread, topped with 1/4 cup parsley."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-chicken-saltimbocca": {
+  "when": "until crisp and golden",
+  "steps": [
+   "Pound 4 chicken breasts between sheets of plastic wrap to an even 1/4 inch. Season only the underside with 1/2 tsp salt and 1/4 tsp pepper, because the prosciutto is salty.",
+   "Lay 2 sage leaves on the bare side of each breast. Cover with 2 slices of prosciutto and press down firmly so they stick.",
+   "Dip each one in 1/2 cup flour and shake off the extra. Too much flour turns pasty in the sauce.",
+   "Heat 2 tbsp olive oil and 2 tbsp butter in a large skillet over medium-high, until the butter stops foaming. Cook in 2 batches if they don’t fit in one layer.",
+   "Lay the cutlets in prosciutto side down. Don’t move them for 3 minutes, until the prosciutto is crisp and lets go of the pan.",
+   "Turn them over and cook 3 minutes more, until the thickest part reads 165°F. They’re thin, so check early.",
+   "Move the chicken to a plate. Pour in 3/4 cup white wine and 1/2 cup broth, and scrape up the brown bits. Boil until about half is left, about 4 minutes.",
+   "Turn the heat to low and swirl in 2 tbsp lemon juice and 2 tbsp cold butter, until glossy. Don’t boil it now, or the butter separates. Spoon over the chicken and top with parsley."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-pasta-amatriciana": {
+  "when": "then lift it out",
+  "steps": [
+   "Cut 5 1/2 oz (150 g) guanciale into strips 1/4 inch thick. Crush 14 oz (400 g) tomatoes in a bowl with your hands, and keep the juice.",
+   "Put the guanciale in a cold pan and turn the heat to medium. Starting cold melts the fat out slowly. Cook 8 to 10 minutes, until golden and crisp at the edges, then lift it out and leave the fat.",
+   "Pour in 3 1/2 tbsp (50 ml) white wine off the heat, because the fat spits. Put it back on and let it bubble for 1 minute, until the sharp smell is gone.",
+   "Add the tomatoes and 1 small dried chili. Simmer 15 minutes, until a spoon leaves a trail in the pan. Don’t add salt yet.",
+   "Meanwhile, boil 14 oz (400 g) spaghetti in lightly salted water until it’s 1 minute short of the time on the box. It finishes in the sauce.",
+   "Save 1 cup of pasta water, then drain. Toss the spaghetti in the sauce over medium heat for 1 minute with 1/4 cup of the water, until every strand is coated.",
+   "Take the pan off the heat and wait 30 seconds. Toss in the guanciale and 2/3 cup (60 g) Pecorino Romano, with a splash of pasta water if it’s tight. Over high heat, the cheese clumps.",
+   "Taste before you add salt, because the pork and cheese bring plenty. Serve in warm bowls with black pepper and more Pecorino."
+  ],
+  "date": "2026-12-29"
+ },
+ "brown-sugar-boba-milk-tea": {
+  "when": "thick and syrupy",
+  "steps": [
+   "Bring 6 cups (1.5 liters) water to a full, rolling boil. Pearls that go in too early turn to mush.",
+   "Add 3 1/2 oz (100 g) tapioca pearls and stir until they float, so they don’t stick to the bottom. Boil 25 minutes, or the time on your bag. Bite one. There should be no white dot in the middle.",
+   "Drain the pearls and rinse quickly under cold water. This washes off the starch that glues them together.",
+   "Simmer 1/3 cup plus 2 tbsp (100 g) dark brown sugar with 1/4 cup (60 ml) water for 5 minutes, until it coats a spoon like maple syrup.",
+   "Stir the pearls into the syrup and let them soak for 10 minutes, until dark and shiny. They have no taste of their own, so this is where it comes from.",
+   "Steep 2 black tea bags in 2 cups (500 ml) hot water for 5 minutes. Take them out without squeezing, which makes tea bitter, and let it cool so it doesn’t melt all the ice.",
+   "Spoon syrup around the inside of each glass and tilt it, so it runs down in stripes. The syrup has to be thick, or it slides to the bottom.",
+   "Divide the pearls and ice between the glasses. Pour in the tea, then 1 1/2 cups (360 ml) milk. Stir and drink soon, with a wide straw, because pearls harden as they sit."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-korean-corn-cheese": {
+  "when": "glossy and creamy",
+  "steps": [
+   "Drain 2 cups corn well and pat it dry with a towel. Wet corn makes the sauce watery.",
+   "Stir 1/4 cup mayonnaise, 1 tbsp sugar, 1/4 tsp salt and 1/4 tsp pepper until smooth.",
+   "Heat the broiler with a rack 6 inches below it. Melt 2 tbsp butter in an ovenproof skillet over medium. Cook the onion and red pepper for 3 minutes, until soft.",
+   "Add the corn and cook 3 to 4 minutes, stirring, until the pan is dry and a few kernels turn golden.",
+   "Turn the heat to low and stir in the mayonnaise mix for 1 minute, until every kernel is coated. High heat makes mayonnaise oily.",
+   "Spread the corn flat and cover it to the edges with the mozzarella, cheddar and Parmesan.",
+   "Broil 2 to 3 minutes and stay with it. Stop when the cheese bubbles and has a few brown spots.",
+   "Wait 2 minutes, because it’s very hot. Top with parsley and green onion, and scoop it up with chips while the cheese still stretches. The skillet handle is hot too."
+  ],
+  "date": "2026-12-29"
+ },
+ "greek-loukoumades": {
+  "when": "thick smooth batter",
+  "steps": [
+   "Whisk 2 1/4 tsp yeast and 1 tsp sugar into 1 cup warm water, about 110°F. Wait 5 minutes, until foamy. No foam means the yeast is dead, so start again.",
+   "Beat in 2 cups flour, 1/2 tsp salt and 2 tbsp olive oil for 2 minutes, until smooth and stretchy. It should be a thick, sticky batter, too wet to knead.",
+   "Cover and leave somewhere warm for 1 hour, until doubled and full of bubbles. Don’t stir it after this, because the bubbles make them light.",
+   "Heat 4 cups oil in a deep, heavy pot to 350°F. The pot should be no more than half full. Start the syrup in step 7 while it heats.",
+   "Dip a tablespoon in water, scoop up some batter, and slide it into the oil. Fry 6 to 8 at a time for 4 to 6 minutes, turning them, until deep golden all over.",
+   "Lift them out with a slotted spoon onto a wire rack. Let the oil get back to 350°F before the next batch, or they soak it up.",
+   "Simmer 1 cup honey, 1/2 cup water, 1 tsp lemon juice and 1 cinnamon stick for 5 minutes, until a little thicker. Keep it warm, so it pours and soaks in.",
+   "Pile up the puffs, pour the warm syrup over them, and sprinkle on 2 tbsp sesame seeds and 1/2 tsp cinnamon. Eat right away, while they’re still crisp."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-italian-gelato": {
+  "when": "in a thin stream",
+  "steps": [
+   "Whisk 4 egg yolks with 3/4 cup sugar for about 2 minutes, until pale and thick. Do it right away, because sugar left sitting on yolks makes hard specks.",
+   "Warm 1 1/2 cups milk and 1 cup cream over medium heat, until it steams and small bubbles show at the edge. Don’t let it boil.",
+   "Pour the hot milk into the yolks in a thin stream, whisking the whole time. Going slowly warms the eggs without scrambling them.",
+   "Pour it all back into the pan. Stir over low heat for 8 to 10 minutes, scraping the bottom, until it reaches 175°F. A finger drawn across the back of the spoon should leave a clean line.",
+   "Strain it into a bowl set over ice, and stir in 2 tsp vanilla and a pinch of salt. Once it’s cool, cover and chill for 4 hours or overnight. Cold custard makes smooth gelato.",
+   "Churn in your ice cream maker for 30 to 40 minutes, until it looks like soft serve. If your machine has a bowl you freeze, freeze it the day before.",
+   "Pack it into a cold container, press parchment onto the top to keep ice off, and freeze at least 2 hours.",
+   "Let it stand for 5 minutes, then scoop. Gelato is best a little softer than ice cream. Serve with berries."
+  ],
+  "date": "2026-12-29"
+ },
+ "indian-garlic-naan": {
+  "when": "until blistered",
+  "steps": [
+   "Whisk 3 cups flour, 2 tsp yeast, 1 tsp sugar and 1 tsp salt in a large bowl.",
+   "Stir in 3/4 cup warm milk, 1/4 cup yogurt and 2 tbsp oil. The milk should feel like a warm bath. Knead 8 minutes, until smooth and soft. If the dough is stiff, add milk 1 tbsp at a time.",
+   "Cover and leave somewhere warm for 1 hour, until doubled. A finger pressed in should leave a dent.",
+   "Divide into 8 equal pieces and roll into balls. Cover and rest 10 minutes. Without the rest, they spring back when you roll them.",
+   "Roll each ball into a teardrop about 1/4 inch thick. Do a few at a time and keep the others covered, so they don’t dry out.",
+   "Heat a dry cast iron skillet over medium-high for 5 minutes. Cook each naan 1 to 2 minutes per side. Turn it when the top is covered in bubbles and the bottom has dark spots.",
+   "Stir 4 tbsp melted butter with the garlic and brush it on while the naan is hot. The heat takes the raw edge off the garlic.",
+   "Stack them in a towel as you go, so the steam keeps them soft. Top with 2 tbsp cilantro and 1/2 tsp flaky salt."
+  ],
+  "date": "2026-12-29"
+ },
+ "korean-hotteok": {
+  "when": "soft, sticky dough",
+  "steps": [
+   "Stir 1 cup lukewarm water, 2 tbsp white sugar, 2 tsp yeast, 1/2 tsp salt and 1 tbsp oil in a large bowl, until the yeast dissolves.",
+   "Mix in 2 cups flour with a spoon until no dry flour shows. The dough should be soft and sticky, much wetter than bread dough. That keeps them chewy.",
+   "Cover and leave somewhere warm for 1 hour, until doubled. Stir it once to knock out the air.",
+   "Mix 1/2 cup brown sugar, 1 tsp cinnamon and 2 tbsp walnuts. Chop the walnuts small, because big pieces poke through the dough.",
+   "Spread 1/2 cup flour on the board and turn the dough in it a few times, just until you can handle it. Divide into 8 balls.",
+   "With oiled hands, flatten a ball to about 4 inches, thinner at the edge than in the middle. Add about 1 tbsp filling, gather the edges, and pinch hard to seal. Repeat with the rest.",
+   "Heat a thin layer of oil in a skillet over medium. Put a ball in seam side down for 30 seconds, so the seam closes. Turn it over and press it flat with an oiled spatula.",
+   "Cook 1 minute, until golden underneath, then turn once more. Cover, and cook 1 minute on very low, so the sugar melts. Wait 2 minutes before you bite, because the syrup burns."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-arroz-con-leche": {
+  "when": "tender and creamy",
+  "steps": [
+   "Rinse 1 cup short-grain rice under cold water until it runs mostly clear, then drain. This keeps the pudding from turning gluey.",
+   "Pour 4 cups milk and 1 cup water into a wide, heavy pot with 1 cinnamon stick and 1 strip of lemon peel. Use only the yellow part of the peel, because the white is bitter.",
+   "Stir in the rice and 1/4 tsp salt. Bring to a gentle simmer over medium heat, and stay close, because milk boils over fast.",
+   "Turn the heat to low and cook 35 to 40 minutes. Stir every few minutes, and more often toward the end, scraping the bottom. The rice should be soft, with some loose milk around it.",
+   "Lift out the cinnamon stick and peel. Stir in 1/2 cup sugar and 1 tsp vanilla. Sugar goes in last, because it slows the rice from softening.",
+   "Stir in 1 tbsp butter and cook 2 more minutes. Stop while it’s still a little runnier than you want.",
+   "Spoon into bowls and rest 10 minutes. It thickens as it cools.",
+   "Dust with cinnamon. Serve warm, or chill and stir in a splash of milk first."
   ],
   "date": "2026-12-29"
  }
