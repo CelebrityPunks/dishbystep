@@ -250,7 +250,8 @@
   "when": "24 square lumpia wrappers",
   "servings": "24 lumpia",
   "replace": {
-   " and the seasonings": ", 1 tsp sesame oil, 1/2 tsp salt and 1/2 tsp pepper"
+   " and the seasonings": ", 1 tsp sesame oil, 1/2 tsp salt and 1/2 tsp pepper",
+   "turning once, until deep golden.": "turning once, until deep golden. Cut one open to check. The pork should read 160°F."
   },
   "date": "2026-12-29"
  },
@@ -726,7 +727,8 @@
   "replace": {
    "spices and 1/4 cup water for juiciness": "1 tsp each turmeric, chili powder and garam masala, 1 1/2 tsp salt, 2 tbsp melted butter and 1/4 cup water for juiciness",
    "Simmer 4 chopped tomatoes with the chilies, garlic and ginger for 5 minutes": "Heat 1 tbsp oil and fry the garlic, ginger, dried chilies, 1/2 tsp turmeric and 1 tsp chili powder for 30 seconds. Add 4 chopped tomatoes and simmer 5 minutes",
-   "sesame seeds and cilantro.": "sesame seeds and cilantro. Salt to taste."
+   "sesame seeds and cilantro.": "sesame seeds and cilantro. Salt to taste.",
+   "until the wrappers turn translucent.": "until the wrappers turn translucent. Cut one open to check. The filling should read 165°F."
   },
   "date": "2026-12-29"
  },
@@ -735,7 +737,10 @@
   "ingredients": {
    "1 Tbsp fish sauce": "2 Tbsp fish sauce, divided"
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29",
+  "replace": {
+   "until charred at the edges.": "until charred at the edges. The patties should read 160°F."
+  }
  },
  "egyptian-koshari": {
   "when": "drain and toss with 1 tbsp oil",
@@ -757,7 +762,8 @@
  "chinese-wonton-soup": {
   "when": "soy sauce, wine and 1 tsp sesame oil",
   "replace": {
-   "soy sauce, wine and 1 tsp sesame oil": "1 tbsp soy sauce, the wine, 1 tsp sesame oil, 1/2 tsp salt and 1/4 tsp white pepper"
+   "soy sauce, wine and 1 tsp sesame oil": "1 tbsp soy sauce, the wine, 1 tsp sesame oil, 1/2 tsp salt and 1/4 tsp white pepper",
+   "until they float.": "until they float. Cut one open to check that the pork isn’t pink. It should read 160°F."
   },
   "date": "2026-12-29"
  },
@@ -799,7 +805,8 @@
  "taiwanese-popcorn-chicken": {
   "when": "1 egg white and 1 Tbsp cornstarch, then",
   "replace": {
-   "1 egg white and 1 Tbsp cornstarch, then": "1/2 tsp each sugar, salt and white pepper, 1 egg white and 1 Tbsp cornstarch, then"
+   "1 egg white and 1 Tbsp cornstarch, then": "1/2 tsp each sugar, salt and white pepper, 1 egg white and 1 Tbsp cornstarch, then",
+   "until deep golden and extra crisp.": "until deep golden and extra crisp. Check the biggest piece with a thermometer. It should read 165°F."
   },
   "date": "2026-12-29"
  },
@@ -1185,7 +1192,8 @@
  "baja-fish-tacos": {
   "when": "baking powder and the spices",
   "replace": {
-   "baking powder and the spices": "baking powder, 1 tsp smoked paprika, 1/2 tsp garlic powder and 1/2 tsp ground cumin"
+   "baking powder and the spices": "baking powder, 1 tsp smoked paprika, 1/2 tsp garlic powder and 1/2 tsp ground cumin",
+   "until deep golden and crisp.": "until deep golden and crisp. The fish should flake easily and read 145°F."
   },
   "date": "2026-12-29"
  },
@@ -1936,7 +1944,8 @@
  "palestinian-maqluba": {
   "when": "in hot oil until golden",
   "replace": {
-   "in hot oil until golden": "in batches in 1/2 inch of oil at 350°F until golden"
+   "in hot oil until golden": "in batches in 1/2 inch of oil at 350°F until golden",
+   "cover and simmer on low for 45 minutes.": "cover and simmer on low for 45 minutes. The chicken should read at least 175°F next to the bone."
   },
   "date": "2026-12-29"
  },
@@ -3256,6 +3265,97 @@
    "Fold the edges in. Lay on 6 more buttered sheets, tuck them down the sides and brush the top. Bake 30 to 35 minutes, until deep golden.",
    "Rest 10 minutes. Dust with 2 tbsp powdered sugar and 1 tsp cinnamon and serve warm."
   ],
+  "date": "2026-12-29"
+ },
+ "argentine-chimichurri-steak": {
+  "when": "until deeply browned.",
+  "replace": {
+   "until deeply browned.": "until deeply browned. For medium-rare, take it out at 130°F. The official safe mark is 145°F."
+  },
+  "date": "2026-12-29"
+ },
+ "creamy-tuscan-salmon": {
+  "when": "simmer 2 to 3 minutes until cooked through.",
+  "replace": {
+   "simmer 2 to 3 minutes until cooked through.": "simmer 2 to 3 minutes until cooked through. The thickest part should flake and read 145°F."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-chicken-fried-rice": {
+  "when": "toss everything for 2 minutes.",
+  "replace": {
+   "toss everything for 2 minutes.": "toss everything for 2 minutes. Check that the chicken reads 165°F."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-chinese-dumplings": {
+  "when": "until the wrappers turn translucent.",
+  "replace": {
+   "until the wrappers turn translucent.": "until the wrappers turn translucent. Cut one open to check that the pork isn’t pink. It should read 160°F."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-full-english-breakfast": {
+  "when": "until browned all over, then set aside.",
+  "replace": {
+   "until browned all over, then set aside.": "until browned all over, then set aside. The middle should read 160°F."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-new-orleans-jambalaya": {
+  "when": "rest covered off heat for 5 minutes.",
+  "replace": {
+   "rest covered off heat for 5 minutes.": "rest covered off heat for 5 minutes. Check that the chicken reads 165°F and the shrimp are white all the way through."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-sesame-chicken": {
+  "when": "for 3 to 4 minutes until golden and crisp.",
+  "replace": {
+   "for 3 to 4 minutes until golden and crisp.": "for 3 to 4 minutes until golden and crisp. Check the biggest piece with a thermometer. It should read 165°F."
+  },
+  "date": "2026-12-29"
+ },
+ "crispy-honey-garlic-chicken": {
+  "when": "for 4 to 5 minutes until golden and crisp, then drain.",
+  "replace": {
+   "for 4 to 5 minutes until golden and crisp, then drain.": "for 4 to 5 minutes until golden and crisp, then drain. Check the biggest piece with a thermometer. It should read 165°F."
+  },
+  "date": "2026-12-29"
+ },
+ "ethiopian-doro-wat": {
+  "when": "until the sauce clings.",
+  "replace": {
+   "until the sauce clings.": "until the sauce clings. The chicken should read at least 175°F next to the bone."
+  },
+  "date": "2026-12-29"
+ },
+ "japanese-chicken-karaage": {
+  "when": "until deep golden and crisp.",
+  "replace": {
+   "until deep golden and crisp.": "until deep golden and crisp. Check the biggest piece with a thermometer. It should read 165°F."
+  },
+  "date": "2026-12-29"
+ },
+ "japanese-chicken-yakitori": {
+  "when": "until glossy and lightly charred.",
+  "replace": {
+   "until glossy and lightly charred.": "until glossy and lightly charred. The chicken should read 165°F or more."
+  },
+  "date": "2026-12-29"
+ },
+ "moroccan-chicken-couscous": {
+  "when": "cover and simmer on low for 35 minutes.",
+  "replace": {
+   "cover and simmer on low for 35 minutes.": "cover and simmer on low for 35 minutes. The chicken should read at least 175°F next to the bone."
+  },
+  "date": "2026-12-29"
+ },
+ "thai-pineapple-fried-rice": {
+  "when": "sear 1 lb diced chicken for 4 to 5 minutes until golden, then remove it.",
+  "replace": {
+   "sear 1 lb diced chicken for 4 to 5 minutes until golden, then remove it.": "sear 1 lb diced chicken for 4 to 5 minutes until golden, then remove it. It should read 165°F."
+  },
   "date": "2026-12-29"
  }
 }
