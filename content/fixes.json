@@ -27,16 +27,17 @@
   ]
  },
  "chinese-scallion-pancakes": {
-  "when": "Glass mixing bowl with flour",
+  "when": "Rest on a rack for 2 minutes, then cut",
   "steps": [
-   "Stir 2 cups flour with 1/2 tsp salt, pour in 3/4 cup just-boiled water and 1 tbsp vegetable oil, and mix with chopsticks into a shaggy dough.",
-   "Once it's cool enough to touch, knead about 5 minutes until smooth. Cover and rest 30 minutes.",
-   "Cut the dough into 4 pieces. Roll one into a thin circle, brush it with toasted sesame oil, then scatter over a quarter of the scallions and 1/4 tsp of the salt.",
-   "Roll it up into a rope, coil the rope into a spiral, and flatten it with a rolling pin to about 7 inches across. Repeat with the rest.",
-   "Fry one at a time in about 1 tbsp vegetable oil over medium heat, 2 to 3 minutes per side, until deep golden and crisp.",
-   "Rest on a rack for 2 minutes, then cut into wedges.",
-   "Stir 2 tbsp soy sauce, 1 tbsp rice vinegar, 1 tsp sesame oil, 1 tsp sugar and the chili flakes into a dipping sauce, and serve."
-  ]
+   "Stir 2 1/4 cups (260 g) flour with 1/2 tsp salt. Pour in 3/4 cup (180 ml) just-boiled water and 1 tbsp vegetable oil, and mix with chopsticks into a shaggy dough. Hot water keeps the pancakes tender.",
+   "When it’s cool enough to touch, knead about 5 minutes, until smooth. Cover and rest 30 minutes. If you skip the rest, it springs back when you roll it.",
+   "Cut the dough into 4 pieces. Roll one into a thin circle and brush it with toasted sesame oil, right to the edge. Scatter over a quarter of the scallions and 1/4 tsp of the salt.",
+   "Roll it up into a tight rope, coil the rope into a spiral and tuck the end under. Those are your layers. Flatten it gently with a rolling pin to about 7 inches across. Repeat with the rest.",
+   "Fry one at a time in about 1 tbsp vegetable oil over medium heat, 2 to 3 minutes per side, until deep golden and crisp. If it browns sooner, turn the heat down, or the middle stays doughy.",
+   "Rest on a rack for 2 minutes, so steam doesn’t soften it. Then cut into wedges.",
+   "Stir 2 tbsp soy sauce, 1 tbsp rice vinegar, 1 tsp sesame oil, 1 tsp sugar and the chili flakes into a dipping sauce, and serve while they’re crisp."
+  ],
+  "date": "2026-12-29"
  },
  "thai-chicken-satay-skewers": {
   "when": "kefalograviera",
@@ -855,7 +856,17 @@
    "soy sauce, wine and 1 tsp sesame oil": "1 tbsp soy sauce, the wine, 1 tsp sesame oil, 1/2 tsp salt and 1/4 tsp white pepper",
    "until they float.": "until they float. Cut one open to check that the pork isn’t pink. It should read 160°F."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Mix 1/2 lb ground pork, 1/4 lb chopped shrimp, green onions, ginger, 1 tbsp soy sauce, the wine, 1 tsp sesame oil, 1/2 tsp salt and 1/4 tsp white pepper. Stir in one direction until it’s sticky.",
+   "Lay out a few of the 24 wrappers and keep the rest under a damp towel. Put 1 tsp filling in the center of each. It looks like too little, but any more and they burst.",
+   "Wet the edges with water and fold into a triangle. Press the air out from the filling outward. Then bring the two long corners together and pinch.",
+   "Simmer 8 cups chicken stock with the sliced ginger, smashed garlic and 2 tbsp soy sauce for 10 minutes. This is what makes boxed stock taste homemade.",
+   "Drop the wontons into the simmering broth and stir once, so they don’t stick to the bottom. Cook 4 to 5 minutes, until they float, then cut one open. The pork should read 160°F. Keep the broth at a simmer, because a hard boil tears them.",
+   "Add the halved bok choy and simmer 1 minute, until the leaves are just wilted and the stems still crunch.",
+   "Turn off the heat and stir in the remaining 1 tsp sesame oil. Ladle into 4 warm bowls, 6 wontons each.",
+   "Top with green onions and chili oil, and eat right away. The wrappers go soft if they sit in the broth."
+  ]
  },
  "classic-beef-burritos": {
   "when": "1/2 cup tomato sauce and 1/4 cup water, simmer",
@@ -3523,7 +3534,17 @@
   "replace": {
    "until the wrappers turn translucent.": "until the wrappers turn translucent. Cut one open to check that the pork isn’t pink. It should read 160°F."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Toss 2 cups chopped napa cabbage with 1/2 tsp salt and leave it for 10 minutes. Then squeeze it hard in a clean towel. Cabbage is full of water, and any you leave in makes the wrappers soggy.",
+   "Mix 1 lb ground pork with the cabbage, 3 sliced scallions, 2 minced garlic cloves and 1 Tbsp grated ginger.",
+   "Add 2 Tbsp soy sauce, 1 Tbsp Shaoxing wine, 1 tsp sesame oil and 1/4 tsp white pepper. Stir in one direction for about 2 minutes, until it’s sticky and holds together. That’s what makes the filling juicy.",
+   "Spoon 1 Tbsp filling into the center of a wrapper. Keep the rest of the 36 under a damp towel, because they dry out and crack.",
+   "Wet the edge, fold the wrapper in half and press out the air. Pleat one side against the other and pinch it shut. Don’t worry about pretty pleats. A tight seal is all that matters. Stand each one up so it gets a flat bottom.",
+   "Cook half at a time. Heat 1 Tbsp vegetable oil in a large skillet over medium-high heat. Stand the dumplings flat side down, not touching, and fry 2 to 3 minutes, until golden underneath.",
+   "Pour in 1/4 cup water and cover at once, because it spits. Steam 5 minutes, until the wrappers look see-through and the pork reads 160°F. Take off the lid and cook until the water is gone and they sizzle again. Now they’ll lift off cleanly.",
+   "Mix 3 Tbsp soy sauce, 1 Tbsp rice vinegar, 1 tsp chili oil and the sesame seeds, and scatter over the scallion. Serve the dumplings crisp side up, as soon as each pan is done."
+  ]
  },
  "classic-full-english-breakfast": {
   "when": "until browned all over, then set aside.",
@@ -4144,6 +4165,20 @@
    "Simmer the gravy for 5 minutes, until glossy and thickened.",
    "Mash the drained potatoes with 3 1/2 tbsp (50 g) butter and 1/3 cup plus 1 tbsp (100 ml) warm milk until smooth and fluffy. Season with salt and pepper.",
    "Spoon the mash onto plates, top with the sausages, pour over the gravy and serve with mustard."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-char-siu-bao": {
+  "when": "thicker center",
+  "steps": [
+   "Whisk 3/4 cup warm milk, about 105°F, with 1 1/2 tsp yeast and 3 tbsp sugar. Rest 10 minutes, until foamy. No foam means the yeast is dead, so start again.",
+   "Mix in 2 1/2 cups flour, 1 tsp baking powder, 1/4 tsp salt and 1 tbsp oil. Knead 8 minutes, until smooth and springy.",
+   "Cover and leave in a warm spot for about 1 hour, until doubled. Press it with a finger. If the dent stays, it’s ready.",
+   "Heat 1 tbsp oil over medium heat and cook 1 diced onion for 3 minutes, until soft.",
+   "Stir in 1/4 cup stock, 2 tbsp hoisin, 1 tbsp oyster sauce, 1 tbsp soy sauce, 1 tbsp sugar and 1 tsp sesame oil, and bring to a simmer.",
+   "Stir 1 1/2 tbsp cornstarch into 2 tbsp water and add it. Simmer 2 minutes, until thick and glossy. Take it off the heat, fold in the char siu and green onions, and cool completely. A cold filling is stiff, so it’s far easier to wrap.",
+   "Punch the dough down and divide it into 12 pieces. Roll each into a 4-inch round, thinner at the edge than in the middle, so the top doesn’t end up a lump of dough.",
+   "Spoon filling into each, then pleat and pinch shut. Rest 15 to 20 minutes on squares of parchment, until puffy. Steam 12 minutes with space between them and a towel around the lid. Turn off the heat, wait 2 minutes, then open and serve hot."
   ],
   "date": "2026-12-29"
  }
