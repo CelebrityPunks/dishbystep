@@ -1,8 +1,9 @@
 // Kitchen questions typed into the search box: "how long to boil eggs", "can you freeze soup", "buttermilk substitute", "soup too salty".
-// ask(help,text) → {top, asked, rest}. help is help.json: u url, t title, n name, a answer, k other words, y kind (crowd, cook, last, swap, save, more).
+// ask(help,text) → {top, asked, rest}. help is help.json: u url, t title, n name, a answer, k other words, y kind (use, crowd, cook, last, swap, save, more).
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,''), one=w=>w.length>4&&w.endsWith('oes')?w.slice(0,-2):w.length>4&&w.endsWith('ies')?w.slice(0,-3)+'y':w.length>3&&w.endsWith('s')&&!w.endsWith('ss')?w.slice(0,-1):w;
 const words=s=>norm(s).split(/[^a-z0-9]+/).filter(Boolean).map(one);
 const KIND=[
+ ['use',/\b((?<!\b(?:freez\w*|how long|keep|good|safe)\b.*)left ?overs?(?!.*\b(?:last|keep|good|days?|freez\w*)\b)|stale|use up|extra|what to (?:do|make) with|what (?:can|do|should) i (?:do|make) with)\b/g],
  ['crowd',/\b(per person|per guest|how much|how many(?! minutes)|for a crowd|for \d+ (?:people|guests|adults|kids)|people|guests|crowd|party)\b/g],
  ['swap',/\b(substitut\w*|subs?|instead|replac\w*|swaps?|alternatives?|out of|ran out|dont have)\b/g],
  ['save',/\b(too (?!long)|didnt|wont|broken?|split|burnt|burned|runny|lumpy|grainy|seized|cracked|mushy|overwhipped|fix|rescue|save)/g],
