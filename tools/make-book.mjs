@@ -1,7 +1,7 @@
 // Builds the paid books and the free sampler as PDFs, OUTSIDE this public repo.
 // SHARP_DIR=... node tools/make-book.mjs            every book whose photos are all in, plus the sampler
 //               node tools/make-book.mjs --status   what each book is still waiting for
-//               node tools/make-book.mjs --print [id...]   spiral-bound print edition (interior + cover) for Lulu, US Letter with bleed; needs macOS 26
+//               node tools/make-book.mjs --print [id...]   spiral-bound print edition (interior + cover) for Lulu, US Letter with bleed; needs macOS 26, or ENLARGE=script.py (in.png out.png) elsewhere
 //               node tools/make-book.mjs --proof [id...]   reading copies of unfinished books, with blanks where photos are missing
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import {createRequire} from 'node:module'; import {execFileSync} from 'node:child_process'; import {pathToFileURL} from 'node:url';
 import {root,esc,load,imgDir} from '../src/lib.mjs'; import {loadBooks,cover,coverCSS} from '../src/books.mjs'; import {pagesCSS,printCSS,bookPages,backPicks,backCover,backCSS} from '../src/pages.mjs';
@@ -15,10 +15,10 @@ const jpg=async(r,n,kind)=>{if(r.photo!=='local') return blank; const f=path.joi
 const box=async(r,n)=>{const m=await sharp(path.join(imgDir(r.slug),n+'.webp')).metadata(); return {left:0,top:Math.round((m.height-m.width)*.92),width:m.width,height:m.width}};
 // Full-page photos need about 2600 px across in print; the originals are about 900, so they go through tools/enlarge.swift once and are kept.
 const big=async r=>{ const dir=path.join(out,'.print-photos'), f=path.join(dir,r.slug+'.jpg'); if(!fs.existsSync(f)){ fs.mkdirSync(dir,{recursive:true}); const bin=path.join(dir,'enlarge'), a=path.join(dir,'in.png'), z=path.join(dir,'out.png');
-    if(!fs.existsSync(bin)) execFileSync('swiftc',['-O',path.join(root,'tools/enlarge.swift'),'-o',bin],{stdio:'inherit'});
+    if(!process.env.ENLARGE&&!fs.existsSync(bin)) execFileSync('swiftc',['-O',path.join(root,'tools/enlarge.swift'),'-o',bin],{stdio:'inherit'});
     const st=path.join(os.homedir(),'Desktop/SetupClawAgents/food-recipe-studio/recipes',r.slug,'images'), own=fs.existsSync(st)&&fs.readdirSync(st).find(x=>/^00.*\.png$/.test(x)); let src;
     if(own) src=path.join(st,own); else try{ src=execFileSync('git',['-C',root,'show',`origin/photos:muse-photos/${r.slug}/${r.coverFile}`],{maxBuffer:5e7,stdio:['ignore','pipe','ignore']}) }catch{ src=path.join(imgDir(r.slug),'00.webp') }
-    await sharp(src).png().toFile(a); execFileSync(bin,[a,z],{stdio:'ignore'}); await sharp(z).resize(2625,3375,{fit:'cover',position:'bottom'}).jpeg({quality:86,mozjpeg:true,chromaSubsampling:'4:4:4'}).toFile(f); fs.rmSync(a);fs.rmSync(z) } return pathToFileURL(f).href};
+    await sharp(src).png().toFile(a); process.env.ENLARGE?execFileSync('python3',[process.env.ENLARGE,a,z],{stdio:'ignore'}):execFileSync(bin,[a,z],{stdio:'ignore'}); await sharp(z).resize(2625,3375,{fit:'cover',position:'bottom'}).jpeg({quality:86,mozjpeg:true,chromaSubsampling:'4:4:4'}).toFile(f); fs.rmSync(a);fs.rmSync(z) } return pathToFileURL(f).href};
 async function make(file,b,o={}){
   const pages=await bookPages(b,{full:r=>o.print?big(r):jpg(r,'00','full'),sq:(r,n)=>jpg(r,n,'sq')},o), h=`<!doctype html><html lang="en"><meta charset="utf-8"><title>${esc(b.title)}</title><style>${fonts}@page{size:${o.print?'8.75in 11.25in':'8.5in 11in'};margin:0}body{margin:0;-webkit-print-color-adjust:exact}${pagesCSS}${o.print?printCSS:''}</style>${pages.join('')}</html>`;
   const f=path.join(work,file.replace('/','-')+'.html'), pdf=path.join(out,file+'.pdf'); fs.writeFileSync(f,h);

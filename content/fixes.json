@@ -163,8 +163,10 @@
  "french-chocolate-eclairs": {
   "when": "Whisk 2 cups hot milk into the yolks and cook until thick and bubbling.",
   "replace": {
-   "Whisk 2 cups hot milk into the yolks and cook until thick and bubbling.": "Whisk 4 yolks with 1/2 cup sugar, 1/4 cup cornstarch and 1/4 tsp salt, then slowly whisk in 2 cups hot milk. Cook, whisking, until thick and bubbling, then stir in 2 tbsp butter and 2 tsp vanilla."
-  }
+   "Whisk 2 cups hot milk into the yolks and cook until thick and bubbling.": "Whisk 4 yolks with 1/2 cup sugar, 1/4 cup cornstarch and 1/4 tsp salt, then slowly whisk in 2 cups hot milk. Cook, whisking, until thick and bubbling, then stir in 2 tbsp butter and 2 tsp vanilla.",
+   "Dip the tops in warm chocolate ganache": "Heat 1/2 cup cream until steaming, pour it over 4 oz chopped chocolate with 1 tbsp butter, wait 1 minute and stir smooth. Dip the tops in this ganache"
+  },
+  "date": "2026-12-28"
  },
  "new-orleans-beignets": {
   "when": "Knead 5 minutes, roll",
@@ -441,7 +443,10 @@
    "1/2 cup cream cheese and parsley.": "1/2 cup cream cheese, parsley and 1 tsp paprika. Season with salt and pepper.",
    "then stir in 2 cups flour.": "then stir in 2 cups flour and 1/2 tsp salt."
   },
-  "date": "2026-12-28"
+  "date": "2026-12-28",
+  "ingredients": {
+   "1/2 tsp salt": "1 1/2 tsp salt, divided"
+  }
  },
  "classic-chocolate-fondue": {
   "when": "then add butter, vanilla, honey and salt.",
@@ -547,6 +552,60 @@
   "when": "Top with basil, sprouts, lime, scallions, and chilies.",
   "replace": {
    "Top with basil, sprouts, lime, scallions, and chilies.": "Top with basil, cilantro, sprouts, lime, scallions, and chilies."
+  },
+  "date": "2026-12-28"
+ },
+ "classic-korean-jajangmyeon": {
+  "when": "2 tbsp vegetable oil",
+  "ingredients": {
+   "2 tbsp vegetable oil": "3 tbsp vegetable oil, divided"
+  },
+  "date": "2026-12-28"
+ },
+ "classic-strawberry-cheesecake": {
+  "when": "1 Tbsp lemon juice and 1 tsp vanilla.",
+  "replace": {
+   "1 Tbsp lemon juice and 1 tsp vanilla.": "2 Tbsp cornstarch, 1 Tbsp lemon juice and 1 tsp vanilla."
+  },
+  "date": "2026-12-28"
+ },
+ "classic-new-orleans-gumbo": {
+  "when": "1/2 cup vegetable oil",
+  "ingredients": {
+   "1/2 cup vegetable oil": "1/2 cup plus 2 tbsp vegetable oil, divided"
+  },
+  "date": "2026-12-28"
+ },
+ "nepalese-chicken-momos": {
+  "when": "spices and 1/4 cup water for juiciness",
+  "replace": {
+   "spices and 1/4 cup water for juiciness": "spices, 1 1/2 tsp salt, 2 tbsp melted butter and 1/4 cup water for juiciness",
+   "Simmer 4 chopped tomatoes with the chilies, garlic and ginger for 5 minutes": "Heat 1 tbsp oil and fry the garlic, ginger, dried chilies, 1/2 tsp turmeric and 1 tsp chili powder for 30 seconds. Add 4 chopped tomatoes and simmer 5 minutes",
+   "sesame seeds and cilantro.": "sesame seeds and cilantro. Salt to taste."
+  },
+  "date": "2026-12-28"
+ },
+ "vietnamese-bun-cha": {
+  "when": "1 Tbsp fish sauce",
+  "ingredients": {
+   "1 Tbsp fish sauce": "2 Tbsp fish sauce, divided"
+  },
+  "date": "2026-12-28"
+ },
+ "egyptian-koshari": {
+  "when": "drain and toss with 1 tbsp oil",
+  "ingredients": {
+   "2 tbsp vegetable oil": "3 tbsp vegetable oil, divided"
+  },
+  "date": "2026-12-28"
+ },
+ "palestinian-musakhan": {
+  "when": "1 tsp salt and 1/2 tsp black pepper",
+  "ingredients": {
+   "1 tsp salt": "2 tsp salt, divided"
+  },
+  "replace": {
+   "until golden and cooked through": "until golden and 165°F (74°C) at the bone"
   },
   "date": "2026-12-28"
  }
