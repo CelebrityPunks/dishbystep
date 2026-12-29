@@ -4,7 +4,7 @@
 //               node tools/make-book.mjs --print [id...]   spiral-bound print edition (interior + cover) for Lulu, US Letter with bleed; needs macOS 26, or ENLARGE=script.py (in.png out.png) elsewhere
 //               node tools/make-book.mjs --proof [id...]   reading copies of unfinished books, with blanks where photos are missing
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import {createRequire} from 'node:module'; import {execFileSync} from 'node:child_process'; import {pathToFileURL} from 'node:url';
-import {root,esc,load,imgDir} from '../src/lib.mjs'; import {loadBooks,cover,coverCSS} from '../src/books.mjs'; import {pagesCSS,printCSS,bookPages,backPicks,backCover,backCSS} from '../src/pages.mjs';
+import {root,esc,load,imgDir} from '../src/lib.mjs'; import {loadBooks,cover,coverCSS} from '../src/books.mjs'; import {foodBox} from '../src/crop.mjs'; import {pagesCSS,printCSS,bookPages,backPicks,backCover,backCSS} from '../src/pages.mjs';
 const fonts=`@font-face{font-family:S;src:url(${pathToFileURL(path.join(root,'src/fonts/schibsted.woff2')).href});font-weight:400 900}@font-face{font-family:R;src:url(${pathToFileURL(path.join(root,'src/fonts/rakkas.woff2')).href})}`;
 const args=process.argv.slice(2), sharp=args[0]==='--status'?null:createRequire(path.join(process.env.SHARP_DIR||root,'package.json'))('sharp'), out=path.join(os.homedir(),'dishbystep-products'), work=path.join(out,'.work');
 const chrome=process.env.CHROME||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'; fs.mkdirSync(work,{recursive:true});
@@ -12,7 +12,7 @@ const {list,held}=load(), shelf=loadBooks(list,held);
 if(args[0]==='--status'){for(const b of shelf.books) console.log(`${b.ready?'READY  ':'waiting'} ${b.title.padEnd(28)} ${String(b.slugs.length-b.need.length).padStart(2)}/${b.slugs.length} photographed${b.link?'  on sale':''}`); process.exit()}
 const blank=`data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><path fill="#dcd6c8" d="M0 0h10v10H0z"/></svg>')}`;
 const jpg=async(r,n,kind)=>{if(r.photo!=='local') return blank; const f=path.join(work,`${r.slug}-${n}-${kind}.jpg`); if(!fs.existsSync(f)){const s=sharp(path.join(imgDir(r.slug),n+'.webp')); await (kind==='full'?s.resize(1100,1424,{fit:'cover',position:'bottom'}):s.extract(await box(r,n)).resize(kind==='sqp'?460:330,kind==='sqp'?460:330)).jpeg({quality:kind==='full'?80:kind==='sqp'?84:76,mozjpeg:true}).toFile(f)} return pathToFileURL(f).href};
-const box=async(r,n)=>{const m=await sharp(path.join(imgDir(r.slug),n+'.webp')).metadata(); return {left:0,top:Math.round((m.height-m.width)*.92),width:m.width,height:m.width}};
+const box=(r,n)=>foodBox(sharp,path.join(imgDir(r.slug),n+'.webp'));
 // Full-page photos need about 2600 px across in print; the originals are about 900, so they go through tools/enlarge.swift once and are kept.
 const big=async r=>{ const dir=path.join(out,'.print-photos'), f=path.join(dir,r.slug+'.jpg'); if(!fs.existsSync(f)){ fs.mkdirSync(dir,{recursive:true}); const bin=path.join(dir,'enlarge'), a=path.join(dir,'in.png'), z=path.join(dir,'out.png');
     if(!process.env.ENLARGE&&!fs.existsSync(bin)) execFileSync('swiftc',['-O',path.join(root,'tools/enlarge.swift'),'-o',bin],{stdio:'inherit'});
