@@ -44,7 +44,7 @@ Sorted by how much you have, with the time each dinner takes.
 - [How much per person?](https://dishbystep.com/guides/how-much-per-person/) Type how many people are coming and see what to buy.
 - [How long does it last?](https://dishbystep.com/guides/how-long-does-it-last/) Fridge and freezer times.
 - [What to do with leftovers](https://dishbystep.com/guides/leftovers/) Ham, turkey, rice, bread, egg whites and more.
-- [What can I use instead?](https://dishbystep.com/guides/substitutes/) Swaps for buttermilk, eggs, heavy cream and 31 more, with amounts that match your recipe.
+- [What can I use instead?](https://dishbystep.com/guides/substitutes/) Swaps for buttermilk, eggs, heavy cream and 57 more, with amounts that match your recipe.
 - [Can I save it?](https://dishbystep.com/guides/can-i-save-it/) Quick fixes for runny cheesecake, salty soup and other disasters.
 - [What went wrong?](https://dishbystep.com/guides/what-went-wrong/) Why it happened, dish by dish.
 - [Safe cooking temperatures](https://dishbystep.com/guides/safe-cooking-temperatures/)
