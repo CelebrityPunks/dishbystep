@@ -764,5 +764,17 @@
    "flour, yeast, spices,": "flour, yeast, 1 tsp salt, spices,"
   },
   "date": "2026-12-29"
+ },
+ "indian-pani-puri": {
+  "when": "fry in hot oil until golden and puffed",
+  "replace": {
+   "fry in hot oil until golden and puffed, about 30 seconds per side": "slide a few at a time into 2 inches of oil at 350°F (175°C). Press each one lightly with a slotted spoon so it puffs, and fry until golden and crisp, about 30 seconds per side"
+  }
+ },
+ "spanish-ham-croquetas": {
+  "when": "Fry in small batches in hot oil",
+  "replace": {
+   "Fry in small batches in hot oil for 2 to 3 minutes until deep golden and crisp.": "Heat 2 inches of oil to 350°F (175°C). Fry 5 or 6 at a time for 2 to 3 minutes until deep golden and crisp, and let the oil heat back up between batches."
+  }
  }
 }
