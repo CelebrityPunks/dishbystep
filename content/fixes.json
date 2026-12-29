@@ -105,9 +105,11 @@
    "Roll half the dough into": "Divide the dough and the chocolate filling in half: you are making two loaves. Roll one piece of dough into",
    "and spread half the chocolate filling to": "and spread one half of the filling over it, leaving",
    "then cut the log in half lengthwise.": "then cut the log in half lengthwise. Do the same with the second piece.",
-   "Twist the two halves together, cut sides up, tuck into a lined loaf pan, and rise": "Twist each pair of halves together, cut sides up, tuck each into its own lined loaf pan, and let rise"
+   "Twist the two halves together, cut sides up, tuck into a lined loaf pan, and rise": "Twist each pair of halves together, cut sides up, tuck each into its own lined loaf pan, and let rise",
+   "2 tsp yeast, lemon zest": "2 tsp yeast, 3/4 tsp salt, lemon zest"
   },
-  "servings": "2 loaves (8 slices each)"
+  "servings": "2 loaves (8 slices each)",
+  "date": "2026-12-29"
  },
  "classic-roast-turkey": {
   "when": "and roast until the thigh reads 165°F.",
@@ -655,6 +657,111 @@
   "when": "1 egg white and 1 Tbsp cornstarch, then",
   "replace": {
    "1 egg white and 1 Tbsp cornstarch, then": "1/2 tsp each sugar, salt and white pepper, 1 egg white and 1 Tbsp cornstarch, then"
+  },
+  "date": "2026-12-29"
+ },
+ "british-banoffee-pie": {
+  "when": "melted butter and 1 tbsp sugar.",
+  "replace": {
+   "melted butter and 1 tbsp sugar.": "melted butter, 1 tbsp sugar and a pinch of salt."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-butternut-squash-soup": {
+  "when": "1/4 tsp nutmeg, warm gently.",
+  "replace": {
+   "1/4 tsp nutmeg, warm gently.": "1/4 tsp nutmeg, warm gently, then add 1/4 tsp pepper and salt to taste."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-chicken-noodle-soup": {
+  "when": "and cook for 7 minutes until tender.",
+  "replace": {
+   "and cook for 7 minutes until tender.": "and cook for 7 minutes until tender. Season with 1 tsp salt and 1/2 tsp pepper, a little at a time if your stock is salty."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-creme-caramel": {
+  "when": "sugar gently until just combined",
+  "replace": {
+   "sugar gently until just combined": "sugar with a pinch of salt gently until just combined"
+  },
+  "date": "2026-12-29"
+ },
+ "french-coq-au-vin": {
+  "when": "until the sauce turns glossy.",
+  "replace": {
+   "until the sauce turns glossy.": "until the sauce turns glossy. Season with salt and pepper."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-french-fruit-tart": {
+  "when": "icing sugar until sandy",
+  "replace": {
+   "icing sugar until sandy": "icing sugar with a pinch of salt until sandy"
+  },
+  "date": "2026-12-29"
+ },
+ "classic-lebanese-fattoush": {
+  "when": "1 tsp sumac, and 1 tsp salt.",
+  "replace": {
+   "1 tsp sumac, and 1 tsp salt.": "1 tsp sumac, 1 tsp salt, and 1/8 tsp pepper."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-lobster-mac-and-cheese": {
+  "when": "Dijon, paprika, and cayenne until",
+  "replace": {
+   "Dijon, paprika, and cayenne until": "Dijon, paprika, cayenne, and 1/2 tsp pepper until"
+  },
+  "date": "2026-12-29"
+ },
+ "puerto-rican-mofongo": {
+  "when": "6 minced garlic cloves and 1 tsp salt.",
+  "replace": {
+   "6 minced garlic cloves and 1 tsp salt.": "6 minced garlic cloves, 1 tsp salt and 1/4 tsp pepper."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-salade-nicoise": {
+  "when": "1 1/2 tsp Dijon and 1 minced garlic clove.",
+  "replace": {
+   "1 1/2 tsp Dijon and 1 minced garlic clove.": "1 1/2 tsp Dijon, 1 minced garlic clove, 1/2 tsp salt and 1/4 tsp pepper."
+  },
+  "date": "2026-12-29"
+ },
+ "filipino-pancit-bihon": {
+  "when": "and 2 tbsp oyster sauce, and bring",
+  "replace": {
+   "and 2 tbsp oyster sauce, and bring": "2 tbsp oyster sauce, and 1 tsp pepper, and bring"
+  },
+  "date": "2026-12-29"
+ },
+ "french-bouillabaisse": {
+  "when": "until the mussels open.",
+  "replace": {
+   "until the mussels open.": "until the mussels open. Throw out any that stay shut. Add 1 tsp pepper and salt to taste."
+  },
+  "date": "2026-12-29"
+ },
+ "greek-spanakopita": {
+  "when": "dill, parsley and nutmeg.",
+  "replace": {
+   "dill, parsley and nutmeg.": "dill, parsley, nutmeg, 1/2 tsp salt and 1/4 tsp pepper."
+  },
+  "date": "2026-12-29"
+ },
+ "japanese-jiggly-cheesecake": {
+  "when": "lemon, flour and cornstarch.",
+  "replace": {
+   "lemon, flour and cornstarch.": "lemon, flour, cornstarch and 1/4 tsp salt."
+  },
+  "date": "2026-12-29"
+ },
+ "classic-german-christmas-stollen": {
+  "when": "flour, yeast, spices,",
+  "replace": {
+   "flour, yeast, spices,": "flour, yeast, 1 tsp salt, spices,"
   },
   "date": "2026-12-29"
  }
