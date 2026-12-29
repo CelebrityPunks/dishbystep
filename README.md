@@ -37,6 +37,8 @@ Sorted by how much you have, with the time each dinner takes.
 ## Quick answers
 - [How long do I cook it?](https://dishbystep.com/guides/how-long-to-cook/) Eggs, rice, chicken, turkey, salmon, steak and vegetables, with a timer on every row.
 - [Baking pan sizes](https://dishbystep.com/guides/baking-pan-sizes/) The recipe wants a 9x13 and you have an 8x8: pick both pans and see how much to make.
+- [Kitchen conversions](https://dishbystep.com/guides/kitchen-conversions/) Type any amount and see it in cups, spoons, sticks, ounces and grams.
+- [Oven to air fryer](https://dishbystep.com/guides/oven-to-air-fryer/) Type the oven temperature and time, get the air fryer settings.
 - [Slow cooker times](https://dishbystep.com/guides/how-long-to-cook/slow-cooker/) Low, high, and when to start if you want to eat at six.
 - [Air fryer times](https://dishbystep.com/guides/how-long-to-cook/air-fryer/)
 - [How much per person?](https://dishbystep.com/guides/how-much-per-person/) Type how many people are coming and see what to buy.

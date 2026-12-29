@@ -1,3 +1,4 @@
+import {WEIGH} from './convert.mjs';
 import {cfg} from './lib.mjs';
 import {human} from './lib.mjs';
 // Each guide is written once; recipe lists fill themselves in from real recipe data.
@@ -27,8 +28,8 @@ export function guides(list){
   {slug:'cups-to-grams',title:'Cups to grams for the ingredients you use most',
    desc:'A conversion table for flour, sugar, butter, rice and more, with the reason flour goes wrong.',cover:'chocolate-chip-cookies',
    body:`<p>A cup measures space, not weight. Scoop flour straight from the bag and it packs down, so one cup can hold a quarter more flour than the recipe meant. That is the usual reason cookies come out dry. If you own a scale, use it for baking.</p>
-<table><thead><tr><th>Ingredient</th><th>1 cup</th><th>1/2 cup</th><th>1/4 cup</th></tr></thead><tbody>${[['All-purpose flour',120],['Bread flour',120],['Granulated sugar',200],['Brown sugar, packed',213],['Powdered sugar',113],['Butter',227],['Cocoa powder',84],['Rolled oats',90],['Long-grain rice, uncooked',185],['Milk',240],['Water',237],['Honey',340],['Vegetable oil',200]].map(([n,g])=>`<tr><td>${n}</td><td>${g} g</td><td>${Math.round(g/2)} g</td><td>${Math.round(g/4)} g</td></tr>`).join('')}</tbody></table>
-<p class="fine">Rounded values. Brands vary a little, so if a package gives its own weight, trust the package.</p><h2>No scale?</h2><p>Fluff the flour, spoon it into the cup, then level it with a knife. Don’t tap or press.</p><h2>Bakes where this matters</h2>`,
+<table><thead><tr><th>Ingredient</th><th>1 cup</th><th>1/2 cup</th><th>1/4 cup</th></tr></thead><tbody>${WEIGH.filter(w=>w[2]).map(([n,g])=>`<tr><td>${n}</td><td>${g} g</td><td>${Math.round(g/2)} g</td><td>${Math.round(g/4)} g</td></tr>`).join('')}</tbody></table>
+<p class="fine">Rounded values. Brands vary a little, so if a package gives its own weight, trust the package. Need another amount? <a href="{{b}}guides/kitchen-conversions/">Convert anything here</a>.</p><h2>No scale?</h2><p>Fluff the flour, spoon it into the cup, then level it with a knife. Don’t tap or press.</p><h2>Bakes where this matters</h2>`,
    items:['chocolate-chip-cookies','classic-fudgy-brownies','classic-cinnamon-rolls','classic-brussels-waffles'].map(by).filter(Boolean).map(r=>L(r,r.servings))},
   {slug:'make-ahead-dinners',title:'Slow-cooked dinners to start early',
    desc:'Braises and stews that need two hours or more, and how to fit them around a normal day.',cover:'beef-bourguignon',
