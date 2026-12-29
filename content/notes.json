@@ -6803,5 +6803,22 @@
    }
   ],
   "keep": "Best right away. Keeps 2 days."
+ },
+ "hungarian-langos": {
+  "wrong": [
+   {
+    "q": "Why is my langos greasy?",
+    "a": "The oil was too cool. Fry one at a time and let it get back to 350°F before the next one."
+   },
+   {
+    "q": "Why is the middle raw?",
+    "a": "It was too thick. Stretch the center until it’s almost see-through and leave the rim fat."
+   },
+   {
+    "q": "Why does the dough shrink back?",
+    "a": "It’s tight. Cover it, wait 10 minutes and stretch again with oiled hands."
+   }
+  ],
+  "keep": "Best within minutes of frying. The dough keeps overnight in the fridge. Let it warm up for 30 minutes before you stretch it."
  }
 }
