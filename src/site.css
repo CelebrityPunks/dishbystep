@@ -198,3 +198,5 @@ body.home{background:#0a130f;color:#fff7e6}.home .top{position:absolute;inset:0 
 main .signup .btn{background:#1c1a14;color:#fff}main .signup .btn:hover{background:#3a362b}main .offer .btn:not(.ghost){background:var(--i);color:color-mix(in srgb,var(--c) 80%,#000)}main .offer .btn:hover{opacity:.88}.place .signup{color:var(--ink)}
 #leftovers h2:focus{outline:none}
 .recipe .signup{max-width:none;background:var(--yolk);color:var(--ink)}.recipe .signup .btn:not(.ghost){background:#1c1a14;color:#fff}
+.cookbtns{display:flex;gap:1.3rem}.nav2[hidden]{display:none}.need{position:absolute;z-index:1;inset:0;overflow:auto;overscroll-behavior:contain;background:#12211a;color:#fff7e6;padding:5.6rem max(1.2rem,calc(50vw - 17rem)) 3rem;outline:none}.need[hidden]{display:none}.need h2{font-size:2rem;margin:0 0 .6rem}.need h3{font-size:1.05rem;margin:1.5rem 0 .2rem;color:var(--yolk)}.need p{margin:0;padding:.6rem 0;font-size:1.15rem;line-height:1.35;border-bottom:1px solid rgba(255,247,230,.18)}.needs .bar{max-width:none;background:#12211a;padding-bottom:.4rem}
+.cook .timer{margin:0 .5rem .6rem 0}
