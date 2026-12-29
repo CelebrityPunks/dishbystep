@@ -24,10 +24,16 @@ async function make(file,b,o={}){
   const f=path.join(work,file.replace('/','-')+'.html'), pdf=path.join(out,file+'.pdf'); fs.writeFileSync(f,h);
   execFileSync(chrome,['--headless=new','--disable-gpu','--no-pdf-header-footer','--allow-file-access-from-files',`--print-to-pdf=${pdf}`,pathToFileURL(f).href],{stdio:'ignore',timeout:300000});
   console.log(pdf,(fs.statSync(pdf).size/1e6).toFixed(1)+' MB',b.rs.length,'recipes'); return f;}
+// The cover picture with its fade into the cover color already mixed in: some PDF software draws a hairline along the edge of a see-through fade.
+async function faded(b,r){ const w=2588,h=Math.round(11.25*300*.7),f=path.join(work,b.id+'-faded.jpg'), src=path.join(out,'.print-photos',r.slug+'.jpg'); await big(r);
+  const m=await sharp(src).metadata(), sh=Math.round(m.width*h/w), top=Math.round((m.height-sh)*.92);
+  const px=await sharp(src).extract({left:0,top,width:m.width,height:sh}).resize(w,h).removeAlpha().raw().toBuffer(), c=[1,3,5].map(i=>parseInt(b.color.slice(i,i+2),16));
+  for(let y=0,n=h*.26;y<n;y++) for(let x=0,i=y*w*3;x<w*3;x++,i++) px[i]=Math.round(c[x%3]+(px[i]-c[x%3])*y/n);
+  await sharp(px,{raw:{width:w,height:h,channels:3}}).jpeg({quality:93,chromaSubsampling:'4:4:4'}).toFile(f); return pathToFileURL(f).href; }
 // Lulu's coil cover: one 17.25 x 11.25 in sheet, back then front, 1/8 in bleed, nothing important within 1/2 in of the trim, barcode corner left clear.
 async function wrap(b){ const cr=b.rs.find(r=>r.slug===b.cover), f=path.join(work,b.id+'-wrap.html'), pdf=path.join(out,'print',b.id+'-cover.pdf');
   const sq=await Promise.all(backPicks(b).map(async r=>{const g=path.join(work,r.slug+'-back.jpg'); if(!fs.existsSync(g)) await sharp(path.join(imgDir(r.slug),'00.webp')).extract(await box(r,'00')).resize(700,700).jpeg({quality:88}).toFile(g); return pathToFileURL(g).href}));
-  fs.writeFileSync(f,`<!doctype html><meta charset="utf-8"><style>${fonts}@page{size:17.25in 11.25in;margin:0}*{box-sizing:border-box}body{margin:0;width:17.25in;height:11.25in;display:flex;overflow:hidden;-webkit-print-color-adjust:exact}${coverCSS}${backCSS}.cvr{width:8.625in;height:11.25in;aspect-ratio:auto}.cvr .ct{padding:.8in .7in 0 .8in}.cvr .cf{padding:1.6in .75in .72in .8in}</style>${backCover(b,sq)}${cover(b,cr?await big(cr):'')}`.replace(' loading="lazy"',''));
+  fs.writeFileSync(f,`<!doctype html><meta charset="utf-8"><style>${fonts}@page{size:17.25in 11.25in;margin:0}*{box-sizing:border-box}body{margin:0;width:17.25in;height:11.25in;display:flex;overflow:hidden;-webkit-print-color-adjust:exact}${coverCSS}${backCSS}.cvr{width:8.625in;height:11.25in;aspect-ratio:auto}.cvr img{-webkit-mask:none;mask:none}.cvr .ct{padding:.8in .7in 0 .8in}.cvr .cf{padding:1.6in .75in .72in .8in}</style>${backCover(b,sq)}${cover(b,cr?await faded(b,cr):'')}`.replace(' loading="lazy"',''));
   execFileSync(chrome,['--headless=new','--disable-gpu','--no-pdf-header-footer','--allow-file-access-from-files',`--print-to-pdf=${pdf}`,pathToFileURL(f).href],{stdio:'ignore',timeout:180000}); console.log(pdf,(fs.statSync(pdf).size/1e6).toFixed(1)+' MB'); }
 if(args[0]==='--print'){ fs.mkdirSync(path.join(out,'print'),{recursive:true}); const ids=args.slice(1); for(const b of shelf.books) if(b.ready&&(!ids.length||ids.includes(b.id))){ await make('print/'+b.id+'-interior',b,{print:true}); await wrap(b); } }
 else if(args[0]==='--proof'){ const ids=args.slice(1); for(const b of shelf.books) if(ids.length?ids.includes(b.id):!b.ready) await make(b.id+'-PROOF',b,{proof:true}); }
