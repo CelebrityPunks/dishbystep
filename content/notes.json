@@ -6820,5 +6820,22 @@
    }
   ],
   "keep": "Best within minutes of frying. The dough keeps overnight in the fridge. Let it warm up for 30 minutes before you stretch it."
+ },
+ "filipino-lechon-kawali": {
+  "wrong": [
+   {
+    "q": "Why is the skin tough instead of crisp?",
+    "a": "It was still damp. Chill it uncovered for the full 2 hours, or overnight, and pat it dry once more before it goes in the oil."
+   },
+   {
+    "q": "How do I keep the oil from spitting?",
+    "a": "Water is what makes it spit, so dry the pork well. Use a deep pot no more than half full, lower the pork in with tongs, and keep a splatter screen or lid within reach."
+   },
+   {
+    "q": "What if the oil flares or smokes?",
+    "a": "Turn off the heat. For a flame, slide a metal lid over the pot and leave it. Never use water."
+   }
+  ],
+  "keep": "Boil and dry the pork a day ahead, then fry it just before dinner. Fried leftovers keep 3 days in the fridge. Crisp them in a 400°F oven or air fryer for 8 to 10 minutes, not the microwave."
  }
 }
