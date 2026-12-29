@@ -150,3 +150,4 @@ body.home{background:#0a130f;color:#fff7e6}.home .top{position:absolute;inset:0 
 .gift.paid{background:#f5b919;color:#1a1712;margin-top:.6rem}.gift.paid:hover{background:#ffcb3d}
 @media(max-width:760px){.bookhead .solid{width:min(200px,46vw)}.bookhead{gap:1rem;padding-top:.6rem}}
 .offer .tryfree{margin:1.4rem 0 0;font-size:.95rem}.offer .tryfree a{color:inherit}.signup .link.more{color:inherit;margin-left:1.2rem}@media(max-width:800px){.signup .link.more{display:block;margin:.9rem 0 0}}
+.saves{list-style:none;padding:0}.saves li{margin:0 0 1rem}
