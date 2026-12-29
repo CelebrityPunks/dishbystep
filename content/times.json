@@ -1,1899 +1,373 @@
 {
- "_waits": {
-  "classic-snickerdoodle-cookies": [
-   20,
-   30,
-   0
-  ],
-  "hungarian-langos": [
-   20,
-   20,
-   75
-  ],
-  "georgian-adjaruli-khachapuri": 85,
-  "apple-pie": 240,
-  "argentine-beef-empanadas": 30,
-  "beef-wellington": 95,
-  "brazilian-feijoada-completa": 480,
-  "chocolate-chip-cookies": 80,
-  "classic-brussels-waffles": 50,
-  "classic-chicken-cordon-bleu": 25,
-  "chicken-kyiv": 70,
-  "classic-cinnamon-rolls": 125,
-  "classic-cuban-sandwich": 225,
-  "classic-fudgy-brownies": 60,
-  "greek-moussaka": 30,
-  "classic-korean-beef-bulgogi": 75,
-  "margherita-pizza": 75,
-  "classic-new-york-cheesecake": 240,
-  "classic-tiramisu": 240,
-  "filipino-chicken-adobo": 30,
-  "greek-chicken-gyros": 25,
-  "indian-butter-chicken": 30,
-  "jamaican-jerk-chicken-rice-peas": 250,
-  "lebanese-chicken-shawarma-wraps": 70,
-  "nashville-hot-chicken-sandwich": 70,
-  "nigerian-party-jollof-rice": 40,
-  "portuguese-piri-piri-chicken": 255,
-  "steak-fajitas": 155,
-  "tacos-al-pastor": 245,
-  "lemongrass-chicken-banh-mi": 60,
-  "austrian-sachertorte": 60,
-  "classic-christmas-fudge": 0,
-  "classic-nanaimo-bars": 0,
-  "classic-paris-brest": 0,
-  "classic-philly-cheesesteak": 0,
-  "classic-lasagna": [
-   35,
-   80,
-   10
-  ],
-  "classic-coconut-cream-pie": [
-   40,
-   55,
-   330
-  ]
- },
+ "_waits": {"classic-coconut-cream-pie":[40,55,330],"classic-snickerdoodle-cookies":[20,30,0],"hungarian-langos":[20,20,75],"georgian-adjaruli-khachapuri":85,"apple-pie":240,"argentine-beef-empanadas":30,"beef-wellington":95,"brazilian-feijoada-completa":480,"chocolate-chip-cookies":80,"classic-brussels-waffles":50,"classic-chicken-cordon-bleu":25,"chicken-kyiv":70,"classic-cinnamon-rolls":125,"classic-cuban-sandwich":225,"classic-fudgy-brownies":60,"greek-moussaka":30,"classic-korean-beef-bulgogi":75,"margherita-pizza":75,"classic-new-york-cheesecake":240,"classic-tiramisu":240,"filipino-chicken-adobo":30,"greek-chicken-gyros":25,"indian-butter-chicken":30,"jamaican-jerk-chicken-rice-peas":250,"lebanese-chicken-shawarma-wraps":70,"nashville-hot-chicken-sandwich":70,"nigerian-party-jollof-rice":40,"portuguese-piri-piri-chicken":255,"steak-fajitas":155,"tacos-al-pastor":245,"lemongrass-chicken-banh-mi":60,"austrian-sachertorte":60,"classic-christmas-fudge":0,"classic-nanaimo-bars":0,"classic-paris-brest":0,"classic-philly-cheesesteak":0,"classic-lasagna":[35,80,10]},
  "_note": "Minutes of [prep, cooking, waiting] for recipes that arrive without times, worked out by reading each method. Waiting is chilling, rising, marinating, resting or cooling. Not timed in a kitchen. Times inside the published recipe always win.",
  "_date": "2026-12-28",
- "air-fryer-pumpkin-spice-donuts": [
-  20,
-  20,
-  0
- ],
- "american-bbq-ribs": [
-  25,
-  210,
-  40
- ],
- "argentine-alfajores": [
-  35,
-  25,
-  60
- ],
- "argentine-chimichurri-steak": [
-  15,
-  10,
-  5
- ],
- "australian-lamingtons": [
-  40,
-  20,
-  60
- ],
- "baja-fish-tacos": [
-  25,
-  15,
-  0
- ],
- "baked-feta-pasta": [
-  10,
-  35,
-  0
- ],
- "basque-burnt-cheesecake": [
-  20,
-  55,
-  360
- ],
- "better-than-takeout-beef-broccoli": [
-  15,
-  15,
-  15
- ],
- "better-than-takeout-mongolian-beef": [
-  15,
-  10,
-  0
- ],
- "better-than-takeout-orange-chicken": [
-  20,
-  20,
-  0
- ],
- "biscoff-cheesecake": [
-  30,
-  0,
-  380
- ],
- "black-forest-cake": [
-  50,
-  45,
-  210
- ],
- "brazilian-acai-bowl": [
-  15,
-  0,
-  0
- ],
- "brazilian-brigadeiros": [
-  25,
-  12,
-  30
- ],
- "brazilian-coxinha": [
-  45,
-  50,
-  0
- ],
- "brazilian-moqueca": [
-  20,
-  25,
-  15
- ],
- "brazilian-pao-de-queijo": [
-  25,
-  25,
-  10
- ],
- "british-banoffee-pie": [
-  25,
-  0,
-  150
- ],
- "brown-sugar-boba-milk-tea": [
-  5,
-  40,
-  10
- ],
- "cantonese-char-siu": [
-  15,
-  50,
-  480
- ],
- "chicken-and-waffles": [
-  30,
-  40,
-  75
- ],
- "chicken-biryani": [
-  35,
-  55,
-  60
- ],
- "chicken-enchiladas": [
-  25,
-  30,
-  5
- ],
- "chinese-dan-dan-noodles": [
-  20,
-  15,
-  15
- ],
- "chinese-soup-dumplings": [
-  60,
-  10,
-  60
- ],
- "chinese-sweet-and-sour-pork": [
-  25,
-  25,
-  0
- ],
- "chinese-wonton-soup": [
-  35,
-  20,
-  0
- ],
- "chocolate-chip-cookie-skillet": [
-  15,
-  22,
-  5
- ],
- "christmas-crack-toffee": [
-  15,
-  12,
-  62
- ],
- "churro-cheesecake-bars": [
-  20,
-  35,
-  150
- ],
- "classic-american-meatloaf": [
-  20,
-  65,
-  10
- ],
- "classic-american-pancakes": [
-  10,
-  25,
-  5
- ],
- "classic-apple-crumble": [
-  25,
-  45,
-  10
- ],
- "classic-arroz-con-leche": [
-  5,
-  45,
-  10
- ],
- "classic-baked-alaska": [
-  30,
-  5,
-  270
- ],
- "classic-banana-bread": [
-  20,
-  70,
-  15
- ],
- "classic-banana-cream-pie": [
-  35,
-  20,
-  270
- ],
- "classic-banana-pudding": [
-  25,
-  12,
-  240
- ],
- "classic-bang-bang-shrimp": [
-  25,
-  15,
-  0
- ],
- "classic-bangers-and-mash": [
-  15,
-  35,
-  0
- ],
- "classic-beef-burritos": [
-  20,
-  25,
-  0
- ],
- "classic-beef-chili": [
-  15,
-  70,
-  0
- ],
- "classic-beef-stew": [
-  25,
-  150,
-  0
- ],
- "classic-beef-tacos": [
-  15,
-  20,
-  0
- ],
- "classic-birria-ramen": [
-  25,
-  180,
-  20
- ],
- "classic-biscuits-and-gravy": [
-  20,
-  30,
-  0
- ],
- "classic-blueberry-muffins": [
-  20,
-  24,
-  5
- ],
- "classic-blueberry-pie": [
-  45,
-  65,
-  240
- ],
- "classic-braised-beef-short-ribs": [
-  20,
-  215,
-  0
- ],
- "classic-bread-pudding": [
-  20,
-  55,
-  30
- ],
- "classic-british-scones": [
-  20,
-  10,
-  5
- ],
- "classic-broccoli-cheddar-soup": [
-  15,
-  35,
-  0
- ],
- "classic-buttermilk-fried-chicken": [
-  25,
-  50,
-  245
- ],
- "classic-butternut-squash-soup": [
-  20,
-  50,
-  0
- ],
- "classic-buttery-dinner-rolls": [
-  35,
-  22,
-  115
- ],
- "classic-cacio-e-pepe": [
-  5,
-  20,
-  0
- ],
- "classic-caesar-salad": [
-  25,
-  12,
-  0
- ],
- "classic-carrot-cake": [
-  40,
-  40,
-  60
- ],
- "classic-char-kway-teow": [
-  15,
-  6,
-  0
- ],
- "classic-char-siu-bao": [
-  45,
-  20,
-  70
- ],
- "classic-cheese-ravioli": [
-  60,
-  20,
-  30
- ],
- "classic-cheeseburger": [
-  15,
-  12,
-  0
- ],
- "classic-cheesy-garlic-bread": [
-  10,
-  12,
-  0
- ],
- "classic-cherry-clafoutis": [
-  25,
-  40,
-  10
- ],
- "classic-cherry-pie": [
-  55,
-  55,
-  240
- ],
- "classic-chicken-65": [
-  15,
-  25,
-  60
- ],
- "classic-chicken-and-dumplings": [
-  20,
-  60,
-  0
- ],
- "classic-chicken-cacciatore": [
-  20,
-  60,
-  0
- ],
- "classic-chicken-curry": [
-  20,
-  50,
-  20
- ],
- "classic-chicken-fajitas": [
-  20,
-  15,
-  20
- ],
- "classic-chicken-fried-rice": [
-  15,
-  15,
-  15
- ],
- "classic-chicken-fried-steak": [
-  20,
-  20,
-  5
- ],
- "classic-chicken-karahi": [
-  20,
-  35,
-  0
- ],
- "classic-chicken-lo-mein": [
-  30,
-  15,
-  0
- ],
- "classic-chicken-noodle-soup": [
-  15,
-  40,
-  0
- ],
- "classic-chicken-paprikash": [
-  15,
-  60,
-  0
- ],
- "classic-chicken-piccata": [
-  15,
-  20,
-  0
- ],
- "classic-chicken-saltimbocca": [
-  20,
-  15,
-  0
- ],
- "classic-chicken-tortilla-soup": [
-  15,
-  30,
-  0
- ],
- "classic-chicken-vindaloo": [
-  20,
-  50,
-  75
- ],
- "classic-chiles-rellenos": [
-  35,
-  45,
-  10
- ],
- "classic-chinese-dumplings": [
-  50,
-  20,
-  0
- ],
- "classic-chinese-hot-pot": [
-  30,
-  30,
-  0
- ],
- "classic-chocolate-babka": [
-  60,
-  35,
-  740
- ],
- "classic-chocolate-cake": [
-  30,
-  35,
-  70
- ],
- "classic-chocolate-fondue": [
-  20,
-  10,
-  0
- ],
- "classic-chocolate-mousse": [
-  25,
-  5,
-  120
- ],
- "classic-chocolate-truffles": [
-  30,
-  5,
-  140
- ],
- "classic-christmas-sugar-cookies": [
-  50,
-  25,
-  150
- ],
- "classic-cobb-salad": [
-  20,
-  35,
-  0
- ],
- "classic-coconut-cream-pie": [
-  40,
-  40,
-  270
- ],
- "classic-cornish-pasty": [
-  45,
-  45,
-  30
- ],
- "classic-crab-rangoon": [
-  30,
-  15,
-  10
- ],
- "classic-creme-caramel": [
-  20,
-  60,
-  260
- ],
- "classic-dal-makhani": [
-  15,
-  75,
-  600
- ],
- "classic-eggnog": [
-  20,
-  15,
-  240
- ],
- "classic-english-trifle": [
-  30,
-  10,
-  150
- ],
- "classic-french-brioche-loaf": [
-  40,
-  35,
-  245
- ],
- "classic-french-cassoulet": [
-  25,
-  155,
-  610
- ],
- "classic-french-crepes": [
-  10,
-  25,
-  10
- ],
- "classic-french-fruit-tart": [
-  45,
-  40,
-  120
- ],
- "classic-french-hot-chocolate": [
-  10,
-  10,
-  0
- ],
- "classic-french-mille-feuille": [
-  45,
-  35,
-  120
- ],
- "classic-french-roast-chicken": [
-  15,
-  75,
-  15
- ],
- "classic-french-toast": [
-  10,
-  15,
-  0
- ],
- "classic-full-english-breakfast": [
-  10,
-  35,
-  0
- ],
- "classic-funfetti-cake": [
-  40,
-  28,
-  80
- ],
- "classic-georgian-khinkali": [
-  60,
-  25,
-  30
- ],
- "classic-german-chocolate-cake": [
-  40,
-  45,
-  75
- ],
- "classic-german-christmas-stollen": [
-  40,
-  45,
-  225
- ],
- "classic-gingerbread-cookies": [
-  45,
-  25,
-  210
- ],
- "classic-gingerbread-house": [
-  90,
-  15,
-  225
- ],
- "classic-glazed-donuts": [
-  40,
-  20,
-  140
- ],
- "classic-greek-baklava": [
-  40,
-  60,
-  240
- ],
- "classic-greek-salad": [
-  15,
-  0,
-  0
- ],
- "classic-guacamole": [
-  10,
-  0,
-  10
- ],
- "classic-gyudon": [
-  10,
-  15,
-  0
- ],
- "classic-honey-butter-cornbread": [
-  15,
-  25,
-  0
- ],
- "classic-honey-glazed-ham": [
-  20,
-  135,
-  15
- ],
- "classic-honey-walnut-shrimp": [
-  25,
-  20,
-  0
- ],
- "classic-hot-and-sour-soup": [
-  20,
-  20,
-  20
- ],
- "classic-huevos-rancheros": [
-  15,
-  25,
-  0
- ],
- "classic-italian-gelato": [
-  15,
-  50,
-  360
- ],
- "classic-italian-panettone": [
-  45,
-  50,
-  390
- ],
- "classic-italian-wedding-soup": [
-  30,
-  30,
-  0
- ],
- "classic-japanese-castella-cake": [
-  25,
-  55,
-  720
- ],
- "classic-japanese-dorayaki": [
-  15,
-  30,
-  20
- ],
- "classic-japanese-katsu-sando": [
-  20,
-  15,
-  3
- ],
- "classic-korean-corn-cheese": [
-  10,
-  15,
-  0
- ],
- "classic-korean-galbi": [
-  20,
-  15,
-  273
- ],
- "classic-korean-jajangmyeon": [
-  20,
-  35,
-  0
- ],
- "classic-lamb-rogan-josh": [
-  20,
-  110,
-  10
- ],
- "classic-lasagna-soup": [
-  15,
-  35,
-  0
- ],
- "classic-lebanese-fattoush": [
-  20,
-  5,
-  0
- ],
- "classic-lemon-bars": [
-  20,
-  45,
-  120
- ],
- "classic-lemon-drizzle-cake": [
-  20,
-  50,
-  45
- ],
- "classic-lemon-meringue-pie": [
-  40,
-  45,
-  150
- ],
- "classic-linzer-cookies": [
-  45,
-  25,
-  120
- ],
- "classic-loaded-baked-potato-soup": [
-  20,
-  40,
-  0
- ],
- "classic-loaded-nachos": [
-  15,
-  20,
-  0
- ],
- "classic-lobster-bisque": [
-  25,
-  45,
-  0
- ],
- "classic-lobster-mac-and-cheese": [
-  20,
-  45,
-  5
- ],
- "classic-maryland-crab-cakes": [
-  15,
-  20,
-  30
- ],
- "classic-minestrone-soup": [
-  20,
-  55,
-  0
- ],
- "classic-mushroom-risotto": [
-  15,
-  40,
-  2
- ],
- "classic-new-orleans-gumbo": [
-  25,
-  95,
-  0
- ],
- "classic-no-bake-oreo-cheesecake": [
-  35,
-  0,
-  420
- ],
- "classic-opera-cake": [
-  90,
-  20,
-  180
- ],
- "classic-pasta-amatriciana": [
-  10,
-  30,
-  0
- ],
- "classic-pasteis-de-nata": [
-  25,
-  25,
-  10
- ],
- "classic-pav-bhaji": [
-  20,
-  40,
-  0
- ],
- "classic-pavlova": [
-  25,
-  60,
-  120
- ],
- "classic-peach-cobbler": [
-  25,
-  45,
-  25
- ],
- "classic-peanut-butter-cookies": [
-  20,
-  24,
-  5
- ],
- "classic-penne-arrabbiata": [
-  10,
-  20,
-  0
- ],
- "classic-peppermint-bark": [
-  15,
-  10,
-  80
- ],
- "classic-pepperoni-pizza": [
-  25,
-  15,
-  60
- ],
- "classic-pineapple-upside-down-cake": [
-  25,
-  45,
-  10
- ],
- "classic-pot-roast": [
-  20,
-  235,
-  0
- ],
- "classic-potato-gnocchi": [
-  35,
-  45,
-  5
- ],
- "classic-potato-gratin-dauphinoise": [
-  25,
-  80,
-  15
- ],
- "classic-prime-rib": [
-  15,
-  195,
-  90
- ],
- "classic-pulled-pork-sandwich": [
-  25,
-  500,
-  0
- ],
- "classic-reuben-sandwich": [
-  15,
-  20,
-  0
- ],
- "classic-roast-turkey": [
-  30,
-  180,
-  30
- ],
- "classic-salade-nicoise": [
-  20,
-  25,
-  0
- ],
- "classic-salted-caramel-cheesecake": [
-  35,
-  85,
-  420
- ],
- "classic-scotch-egg": [
-  30,
-  25,
-  35
- ],
- "classic-sesame-chicken": [
-  20,
-  25,
-  0
- ],
- "classic-shakshuka": [
-  10,
-  25,
-  0
- ],
- "classic-shrimp-and-grits": [
-  15,
-  30,
-  0
- ],
- "classic-shrimp-fried-rice": [
-  15,
-  12,
-  0
- ],
- "classic-shrimp-po-boy": [
-  25,
-  15,
-  20
- ],
- "classic-shrimp-tacos": [
-  25,
-  10,
-  0
- ],
- "classic-singapore-noodles": [
-  25,
-  10,
-  15
- ],
- "classic-smores-bars": [
-  15,
-  15,
-  60
- ],
- "classic-spaghetti-bolognese": [
-  20,
-  130,
-  0
- ],
- "classic-spaghetti-puttanesca": [
-  10,
-  25,
-  0
- ],
- "classic-steak-frites": [
-  20,
-  25,
-  35
- ],
- "classic-sticky-toffee-pudding": [
-  20,
-  40,
-  30
- ],
- "classic-strawberry-cheesecake": [
-  30,
-  80,
-  300
- ],
- "classic-strawberry-shortcake": [
-  30,
-  15,
-  30
- ],
- "classic-stuffed-bell-peppers": [
-  20,
-  60,
-  5
- ],
- "classic-stuffed-shells": [
-  25,
-  45,
-  5
- ],
- "classic-sweet-potato-pie": [
-  20,
-  110,
-  150
- ],
- "classic-swiss-raclette": [
-  15,
-  30,
-  0
- ],
- "classic-tandoori-chicken": [
-  15,
-  45,
-  265
- ],
- "classic-tanghulu": [
-  10,
-  15,
-  10
- ],
- "classic-tomato-bruschetta": [
-  15,
-  6,
-  0
- ],
- "classic-ube-cake": [
-  40,
-  50,
-  60
- ],
- "classic-ukrainian-borscht": [
-  30,
-  85,
-  10
- ],
- "classic-victoria-sponge-cake": [
-  25,
-  25,
-  60
- ],
- "classic-yorkshire-puddings": [
-  10,
-  35,
-  30
- ],
- "classic-yule-log-cake": [
-  40,
-  10,
-  60
- ],
- "colombian-cheese-arepas": [
-  20,
-  30,
-  12
- ],
- "creamy-cajun-chicken-pasta": [
-  15,
-  30,
-  0
- ],
- "creamy-garlic-chicken-rice": [
-  15,
-  40,
-  5
- ],
- "creamy-tuscan-chicken": [
-  10,
-  25,
-  0
- ],
- "creamy-tuscan-salmon": [
-  10,
-  20,
-  0
- ],
- "crispy-honey-garlic-chicken": [
-  20,
-  20,
-  0
- ],
- "crispy-persian-saffron-tahdig": [
-  20,
-  65,
-  35
- ],
- "crispy-pork-carnitas-tacos": [
-  20,
-  190,
-  0
- ],
- "crispy-rice-salmon-bites": [
-  25,
-  25,
-  120
- ],
- "cuban-ropa-vieja": [
-  25,
-  150,
-  0
- ],
- "dutch-stroopwafels": [
-  45,
-  40,
-  75
- ],
- "egyptian-koshari": [
-  25,
-  50,
-  0
- ],
- "ethiopian-doro-wat": [
-  25,
-  80,
-  5
- ],
- "eton-mess": [
-  25,
-  90,
-  60
- ],
- "falafel-wraps": [
-  35,
-  25,
-  600
- ],
- "filipino-halo-halo": [
-  15,
-  0,
-  0
- ],
- "filipino-lumpia": [
-  45,
-  20,
-  0
- ],
- "filipino-pancit-bihon": [
-  20,
-  20,
-  10
- ],
- "french-bouillabaisse": [
-  30,
-  50,
-  0
- ],
- "french-chocolate-eclairs": [
-  45,
-  50,
-  75
- ],
- "french-chocolate-souffle": [
-  25,
-  20,
-  0
- ],
- "french-coq-au-vin": [
-  20,
-  80,
-  0
- ],
- "french-creme-brulee": [
-  20,
-  45,
-  285
- ],
- "french-croissants": [
-  60,
-  25,
-  360
- ],
- "french-croque-monsieur": [
-  15,
-  25,
-  0
- ],
- "french-duck-confit": [
-  15,
-  190,
-  760
- ],
- "french-lemon-tart": [
-  30,
-  45,
-  270
- ],
- "french-macarons": [
-  45,
-  35,
-  1470
- ],
- "french-madeleines": [
-  20,
-  25,
-  30
- ],
- "french-pain-au-chocolat": [
-  60,
-  25,
-  360
- ],
- "french-profiteroles": [
-  30,
-  45,
-  15
- ],
- "french-quiche-lorraine": [
-  25,
-  60,
-  60
- ],
- "french-ratatouille": [
-  25,
-  40,
-  30
- ],
- "french-tarte-tatin": [
-  25,
-  65,
-  5
- ],
- "garlic-butter-shrimp-pasta": [
-  10,
-  20,
-  0
- ],
- "garlic-butter-steak-bites": [
-  10,
-  10,
-  3
- ],
- "general-tsos-chicken": [
-  20,
-  25,
-  10
- ],
- "german-apple-strudel": [
-  45,
-  45,
-  30
- ],
- "german-soft-pretzels": [
-  35,
-  20,
-  10
- ],
- "greek-chicken-souvlaki": [
-  20,
-  15,
-  30
- ],
- "greek-dolmades": [
-  40,
-  55,
-  0
- ],
- "greek-lemon-chicken-potatoes": [
-  15,
-  55,
-  10
- ],
- "greek-loukoumades": [
-  15,
-  25,
-  65
- ],
- "greek-pastitsio": [
-  30,
-  95,
-  20
- ],
- "greek-saganaki": [
-  5,
-  10,
-  0
- ],
- "greek-spanakopita": [
-  30,
-  50,
-  10
- ],
- "hawaiian-poke-bowl": [
-  25,
-  20,
-  25
- ],
- "hokkaido-milk-bread": [
-  35,
-  30,
-  120
- ],
- "homemade-sushi-rolls": [
-  40,
-  20,
-  40
- ],
- "honey-garlic-salmon": [
-  10,
-  12,
-  0
- ],
- "hong-kong-egg-tarts": [
-  35,
-  25,
-  40
- ],
- "hungarian-chimney-cake": [
-  40,
-  25,
-  70
- ],
- "indian-chicken-korma": [
-  20,
-  45,
-  30
- ],
- "indian-chicken-tikka-masala": [
-  20,
-  45,
-  30
- ],
- "indian-chole-bhature": [
-  35,
-  130,
-  600
- ],
- "indian-falooda": [
-  10,
-  5,
-  30
- ],
- "indian-garlic-naan": [
-  30,
-  20,
-  70
- ],
- "indian-gulab-jamun": [
-  25,
-  35,
-  60
- ],
- "indian-jalebi": [
-  15,
-  25,
-  10
- ],
- "indian-mango-kulfi": [
-  15,
-  0,
-  480
- ],
- "indian-masala-dosa": [
-  45,
-  75,
-  1080
- ],
- "indian-palak-paneer": [
-  20,
-  30,
-  0
- ],
- "indian-pani-puri": [
-  50,
-  30,
-  20
- ],
- "indian-rasmalai": [
-  30,
-  55,
-  210
- ],
- "indian-samosas": [
-  45,
-  45,
-  30
- ],
- "indonesian-beef-rendang": [
-  30,
-  180,
-  0
- ],
- "italian-arancini": [
-  40,
-  50,
-  120
- ],
- "italian-eggplant-parmigiana": [
-  25,
-  80,
-  40
- ],
- "italian-focaccia": [
-  15,
-  25,
-  130
- ],
- "italian-meatballs-marinara": [
-  20,
-  45,
-  0
- ],
- "italian-osso-buco": [
-  25,
-  155,
-  0
- ],
- "italian-panna-cotta": [
-  15,
-  10,
-  240
- ],
- "jamaican-beef-patties": [
-  45,
-  45,
-  60
- ],
- "jamaican-oxtail": [
-  20,
-  190,
-  0
- ],
- "japanese-beef-sukiyaki": [
-  20,
-  15,
-  0
- ],
- "japanese-beef-udon": [
-  10,
-  25,
-  0
- ],
- "japanese-chicken-karaage": [
-  15,
-  20,
-  30
- ],
- "japanese-chicken-katsudon": [
-  20,
-  20,
-  0
- ],
- "japanese-chicken-teriyaki": [
-  10,
-  15,
-  5
- ],
- "japanese-chicken-yakitori": [
-  25,
-  35,
-  30
- ],
- "japanese-curry-rice": [
-  15,
-  40,
-  0
- ],
- "japanese-jiggly-cheesecake": [
-  30,
-  75,
-  10
- ],
- "japanese-matcha-basque-cheesecake": [
-  20,
-  45,
-  300
- ],
- "japanese-mochi-ice-cream": [
-  30,
-  2,
-  120
- ],
- "japanese-okonomiyaki": [
-  25,
-  30,
-  60
- ],
- "japanese-pork-gyoza": [
-  45,
-  25,
-  10
- ],
- "japanese-shrimp-tempura": [
-  25,
-  25,
-  0
- ],
- "japanese-strawberry-daifuku": [
-  30,
-  4,
-  0
- ],
- "japanese-takoyaki": [
-  15,
-  25,
-  10
- ],
- "japanese-tonkatsu": [
-  20,
-  20,
-  0
- ],
- "japanese-tonkotsu-ramen": [
-  20,
-  270,
-  0
- ],
- "japanese-tuna-mayo-onigiri": [
-  20,
-  20,
-  10
- ],
- "key-lime-pie": [
-  25,
-  25,
-  300
- ],
- "korean-bibimbap": [
-  35,
-  25,
-  30
- ],
- "korean-budae-jjigae": [
-  15,
-  15,
-  0
- ],
- "korean-cheese-dakgalbi": [
-  25,
-  20,
-  30
- ],
- "korean-corn-dogs": [
-  20,
-  15,
-  10
- ],
- "korean-cream-cheese-garlic-bread": [
-  20,
-  12,
-  0
- ],
- "korean-hotteok": [
-  25,
-  20,
-  60
- ],
- "korean-japchae": [
-  30,
-  25,
-  120
- ],
- "korean-kimbap": [
-  40,
-  30,
-  0
- ],
- "korean-kimchi-fried-rice": [
-  10,
-  20,
-  0
- ],
- "korean-kimchi-jjigae": [
-  10,
-  35,
-  0
- ],
- "lebanese-hummus": [
-  15,
-  0,
-  0
- ],
- "lebanese-shish-tawook": [
-  30,
-  15,
-  120
- ],
- "malaysian-laksa": [
-  30,
-  25,
-  0
- ],
- "malaysian-nasi-lemak": [
-  35,
-  55,
-  15
- ],
- "malaysian-roti-canai": [
-  45,
-  40,
-  120
- ],
- "marry-me-chicken": [
-  10,
-  30,
-  0
- ],
- "mexican-chicken-mole-poblano": [
-  30,
-  75,
-  20
- ],
- "mexican-chicken-quesadilla": [
-  20,
-  25,
-  0
- ],
- "mexican-chicken-tinga-tacos": [
-  15,
-  45,
-  0
- ],
- "mexican-chilaquiles-rojos": [
-  15,
-  35,
-  0
- ],
- "mexican-churros": [
-  20,
-  30,
-  5
- ],
- "mexican-flan": [
-  15,
-  70,
-  240
- ],
- "mexican-pork-tamales": [
-  60,
-  195,
-  30
- ],
- "mexican-pozole-rojo": [
-  30,
-  125,
-  0
- ],
- "mexican-street-corn": [
-  10,
-  10,
-  0
- ],
- "moroccan-chicken-couscous": [
-  20,
-  55,
-  0
- ],
- "nepalese-chicken-momos": [
-  55,
-  30,
-  30
- ],
- "new-england-clam-chowder": [
-  20,
-  45,
-  0
- ],
- "new-england-lobster-roll": [
-  25,
-  15,
-  30
- ],
- "new-orleans-beignets": [
-  25,
-  25,
-  130
- ],
- "palestinian-knafeh": [
-  20,
-  35,
-  0
- ],
- "palestinian-maqluba": [
-  30,
-  75,
-  15
- ],
- "palestinian-musakhan": [
-  20,
-  50,
-  30
- ],
- "pecan-pie": [
-  15,
-  60,
-  120
- ],
- "peking-duck": [
-  30,
-  90,
-  495
- ],
- "peruvian-ceviche": [
-  25,
-  0,
-  20
- ],
- "peruvian-pollo-a-la-brasa": [
-  25,
-  70,
-  250
- ],
- "puerto-rican-mofongo": [
-  25,
-  25,
-  0
- ],
- "red-velvet-cake": [
-  35,
-  32,
-  90
- ],
- "risotto-alla-milanese": [
-  10,
-  30,
-  2
- ],
- "salvadoran-pupusas": [
-  35,
-  25,
-  120
- ],
- "sichuan-mapo-tofu": [
-  15,
-  20,
-  0
- ],
- "sicilian-cannoli": [
-  60,
-  30,
-  60
- ],
- "singaporean-chilli-crab": [
-  30,
-  20,
-  0
- ],
- "singaporean-hainanese-chicken-rice": [
-  30,
-  45,
-  30
- ],
- "spaghetti-and-meatballs": [
-  25,
-  45,
-  0
- ],
- "spanish-gambas-al-ajillo": [
-  10,
-  8,
-  0
- ],
- "spanish-gazpacho": [
-  15,
-  0,
-  120
- ],
- "spanish-ham-croquetas": [
-  35,
-  30,
-  240
- ],
- "spanish-patatas-bravas": [
-  20,
-  50,
-  0
- ],
- "swedish-princess-cake": [
-  75,
-  40,
-  120
- ],
- "swiss-cheese-fondue": [
-  15,
-  20,
-  0
- ],
- "taiwanese-beef-noodle-soup": [
-  20,
-  140,
-  0
- ],
- "taiwanese-popcorn-chicken": [
-  20,
-  15,
-  35
- ],
- "taiwanese-pork-belly-bao": [
-  15,
-  115,
-  0
- ],
- "thai-drunken-noodles": [
-  15,
-  10,
-  20
- ],
- "thai-green-curry": [
-  15,
-  20,
-  0
- ],
- "thai-khao-soi": [
-  15,
-  50,
-  0
- ],
- "thai-mango-sticky-rice": [
-  15,
-  30,
-  255
- ],
- "thai-massaman-curry": [
-  25,
-  40,
-  0
- ],
- "thai-pad-see-ew": [
-  15,
-  10,
-  0
- ],
- "thai-panang-curry": [
-  10,
-  20,
-  0
- ],
- "thai-pineapple-fried-rice": [
-  20,
-  15,
-  0
- ],
- "thai-red-curry": [
-  10,
-  20,
-  0
- ],
- "thai-som-tum": [
-  20,
-  0,
-  0
- ],
- "thai-tom-kha-gai": [
-  15,
-  20,
-  0
- ],
- "thai-tom-yum-goong": [
-  15,
-  30,
-  0
- ],
- "tres-leches-cake": [
-  35,
-  30,
-  240
- ],
- "turkish-baklava": [
-  35,
-  60,
-  240
- ],
- "turkish-doner-kebab": [
-  30,
-  70,
-  130
- ],
- "turkish-kunefe": [
-  15,
-  35,
-  5
- ],
- "turkish-lahmacun": [
-  35,
-  30,
-  60
- ],
- "turkish-pide": [
-  30,
-  30,
-  60
- ],
- "ultimate-grilled-cheese-tomato-soup": [
-  15,
-  35,
-  0
- ],
- "vietnamese-banh-xeo": [
-  25,
-  45,
-  20
- ],
- "vietnamese-bun-cha": [
-  30,
-  15,
-  30
- ],
- "vietnamese-pho": [
-  25,
-  385,
-  0
- ],
- "vietnamese-shaking-beef": [
-  20,
-  10,
-  30
- ],
- "vietnamese-spring-rolls": [
-  40,
-  10,
-  0
- ],
- "viral-dubai-chocolate": [
-  25,
-  15,
-  80
- ]
+ "air-fryer-pumpkin-spice-donuts": [20, 20, 0],
+ "american-bbq-ribs": [25, 210, 40],
+ "argentine-alfajores": [35, 25, 60],
+ "argentine-chimichurri-steak": [15, 10, 5],
+ "australian-lamingtons": [40, 20, 60],
+ "baja-fish-tacos": [25, 15, 0],
+ "baked-feta-pasta": [10, 35, 0],
+ "basque-burnt-cheesecake": [20, 55, 360],
+ "better-than-takeout-beef-broccoli": [15, 15, 15],
+ "better-than-takeout-mongolian-beef": [15, 10, 0],
+ "better-than-takeout-orange-chicken": [20, 20, 0],
+ "biscoff-cheesecake": [30, 0, 380],
+ "black-forest-cake": [50, 45, 210],
+ "brazilian-acai-bowl": [15, 0, 0],
+ "brazilian-brigadeiros": [25, 12, 30],
+ "brazilian-coxinha": [45, 50, 0],
+ "brazilian-moqueca": [20, 25, 15],
+ "brazilian-pao-de-queijo": [25, 25, 10],
+ "british-banoffee-pie": [25, 0, 150],
+ "brown-sugar-boba-milk-tea": [5, 40, 10],
+ "cantonese-char-siu": [15, 50, 480],
+ "chicken-and-waffles": [30, 40, 75],
+ "chicken-biryani": [35, 55, 60],
+ "chicken-enchiladas": [25, 30, 5],
+ "chinese-dan-dan-noodles": [20, 15, 15],
+ "chinese-soup-dumplings": [60, 10, 60],
+ "chinese-sweet-and-sour-pork": [25, 25, 0],
+ "chinese-wonton-soup": [35, 20, 0],
+ "chocolate-chip-cookie-skillet": [15, 22, 5],
+ "christmas-crack-toffee": [15, 12, 62],
+ "churro-cheesecake-bars": [20, 35, 150],
+ "classic-american-meatloaf": [20, 65, 10],
+ "classic-american-pancakes": [10, 25, 5],
+ "classic-apple-crumble": [25, 45, 10],
+ "classic-arroz-con-leche": [5, 45, 10],
+ "classic-baked-alaska": [30, 5, 270],
+ "classic-banana-bread": [20, 70, 15],
+ "classic-banana-cream-pie": [35, 20, 270],
+ "classic-banana-pudding": [25, 12, 240],
+ "classic-bang-bang-shrimp": [25, 15, 0],
+ "classic-bangers-and-mash": [15, 35, 0],
+ "classic-beef-burritos": [20, 25, 0],
+ "classic-beef-chili": [15, 70, 0],
+ "classic-beef-stew": [25, 150, 0],
+ "classic-beef-tacos": [15, 20, 0],
+ "classic-birria-ramen": [25, 180, 20],
+ "classic-biscuits-and-gravy": [20, 30, 0],
+ "classic-blueberry-muffins": [20, 24, 5],
+ "classic-blueberry-pie": [45, 65, 240],
+ "classic-braised-beef-short-ribs": [20, 215, 0],
+ "classic-bread-pudding": [20, 55, 30],
+ "classic-british-scones": [20, 10, 5],
+ "classic-broccoli-cheddar-soup": [15, 35, 0],
+ "classic-buttermilk-fried-chicken": [25, 50, 245],
+ "classic-butternut-squash-soup": [20, 50, 0],
+ "classic-buttery-dinner-rolls": [35, 22, 115],
+ "classic-cacio-e-pepe": [5, 20, 0],
+ "classic-caesar-salad": [25, 12, 0],
+ "classic-carrot-cake": [40, 40, 60],
+ "classic-char-kway-teow": [15, 6, 0],
+ "classic-char-siu-bao": [45, 20, 70],
+ "classic-cheese-ravioli": [60, 20, 30],
+ "classic-cheeseburger": [15, 12, 0],
+ "classic-cheesy-garlic-bread": [10, 12, 0],
+ "classic-cherry-clafoutis": [25, 40, 10],
+ "classic-cherry-pie": [55, 55, 240],
+ "classic-chicken-65": [15, 25, 60],
+ "classic-chicken-and-dumplings": [20, 60, 0],
+ "classic-chicken-cacciatore": [20, 60, 0],
+ "classic-chicken-curry": [20, 50, 20],
+ "classic-chicken-fajitas": [20, 15, 20],
+ "classic-chicken-fried-rice": [15, 15, 15],
+ "classic-chicken-fried-steak": [20, 20, 5],
+ "classic-chicken-karahi": [20, 35, 0],
+ "classic-chicken-lo-mein": [30, 15, 0],
+ "classic-chicken-noodle-soup": [15, 40, 0],
+ "classic-chicken-paprikash": [15, 60, 0],
+ "classic-chicken-piccata": [15, 20, 0],
+ "classic-chicken-saltimbocca": [20, 15, 0],
+ "classic-chicken-tortilla-soup": [15, 30, 0],
+ "classic-chicken-vindaloo": [20, 50, 75],
+ "classic-chiles-rellenos": [35, 45, 10],
+ "classic-chinese-dumplings": [50, 20, 0],
+ "classic-chinese-hot-pot": [30, 30, 0],
+ "classic-chocolate-babka": [60, 35, 740],
+ "classic-chocolate-cake": [30, 35, 70],
+ "classic-chocolate-fondue": [20, 10, 0],
+ "classic-chocolate-mousse": [25, 5, 120],
+ "classic-chocolate-truffles": [30, 5, 140],
+ "classic-christmas-sugar-cookies": [50, 25, 150],
+ "classic-cobb-salad": [20, 35, 0],
+ "classic-coconut-cream-pie": [40, 40, 270],
+ "classic-cornish-pasty": [45, 45, 30],
+ "classic-crab-rangoon": [30, 15, 10],
+ "classic-creme-caramel": [20, 60, 260],
+ "classic-dal-makhani": [15, 75, 600],
+ "classic-eggnog": [20, 15, 240],
+ "classic-english-trifle": [30, 10, 150],
+ "classic-french-brioche-loaf": [40, 35, 245],
+ "classic-french-cassoulet": [25, 155, 610],
+ "classic-french-crepes": [10, 25, 10],
+ "classic-french-fruit-tart": [45, 40, 120],
+ "classic-french-hot-chocolate": [10, 10, 0],
+ "classic-french-mille-feuille": [45, 35, 120],
+ "classic-french-roast-chicken": [15, 75, 15],
+ "classic-french-toast": [10, 15, 0],
+ "classic-full-english-breakfast": [10, 35, 0],
+ "classic-funfetti-cake": [40, 28, 80],
+ "classic-georgian-khinkali": [60, 25, 30],
+ "classic-german-chocolate-cake": [40, 45, 75],
+ "classic-german-christmas-stollen": [40, 45, 225],
+ "classic-gingerbread-cookies": [45, 25, 210],
+ "classic-gingerbread-house": [90, 15, 225],
+ "classic-glazed-donuts": [40, 20, 140],
+ "classic-greek-baklava": [40, 60, 240],
+ "classic-greek-salad": [15, 0, 0],
+ "classic-guacamole": [10, 0, 10],
+ "classic-gyudon": [10, 15, 0],
+ "classic-honey-butter-cornbread": [15, 25, 0],
+ "classic-honey-glazed-ham": [20, 135, 15],
+ "classic-honey-walnut-shrimp": [25, 20, 0],
+ "classic-hot-and-sour-soup": [20, 20, 20],
+ "classic-huevos-rancheros": [15, 25, 0],
+ "classic-italian-gelato": [15, 50, 360],
+ "classic-italian-panettone": [45, 50, 390],
+ "classic-italian-wedding-soup": [30, 30, 0],
+ "classic-japanese-castella-cake": [25, 55, 720],
+ "classic-japanese-dorayaki": [15, 30, 20],
+ "classic-japanese-katsu-sando": [20, 15, 3],
+ "classic-korean-corn-cheese": [10, 15, 0],
+ "classic-korean-galbi": [20, 15, 273],
+ "classic-korean-jajangmyeon": [20, 35, 0],
+ "classic-lamb-rogan-josh": [20, 110, 10],
+ "classic-lasagna-soup": [15, 35, 0],
+ "classic-lebanese-fattoush": [20, 5, 0],
+ "classic-lemon-bars": [20, 45, 120],
+ "classic-lemon-drizzle-cake": [20, 50, 45],
+ "classic-lemon-meringue-pie": [40, 45, 150],
+ "classic-linzer-cookies": [45, 25, 120],
+ "classic-loaded-baked-potato-soup": [20, 40, 0],
+ "classic-loaded-nachos": [15, 20, 0],
+ "classic-lobster-bisque": [25, 45, 0],
+ "classic-lobster-mac-and-cheese": [20, 45, 5],
+ "classic-maryland-crab-cakes": [15, 20, 30],
+ "classic-minestrone-soup": [20, 55, 0],
+ "classic-mushroom-risotto": [15, 40, 2],
+ "classic-new-orleans-gumbo": [25, 95, 0],
+ "classic-no-bake-oreo-cheesecake": [35, 0, 420],
+ "classic-opera-cake": [90, 20, 180],
+ "classic-pasta-amatriciana": [10, 30, 0],
+ "classic-pasteis-de-nata": [25, 25, 10],
+ "classic-pav-bhaji": [20, 40, 0],
+ "classic-pavlova": [25, 60, 120],
+ "classic-peach-cobbler": [25, 45, 25],
+ "classic-peanut-butter-cookies": [20, 24, 5],
+ "classic-penne-arrabbiata": [10, 20, 0],
+ "classic-peppermint-bark": [15, 10, 80],
+ "classic-pepperoni-pizza": [25, 15, 60],
+ "classic-pineapple-upside-down-cake": [25, 45, 10],
+ "classic-pot-roast": [20, 235, 0],
+ "classic-potato-gnocchi": [35, 45, 5],
+ "classic-potato-gratin-dauphinoise": [25, 80, 15],
+ "classic-prime-rib": [15, 195, 90],
+ "classic-pulled-pork-sandwich": [25, 500, 0],
+ "classic-reuben-sandwich": [15, 20, 0],
+ "classic-roast-turkey": [30, 180, 30],
+ "classic-salade-nicoise": [20, 25, 0],
+ "classic-salted-caramel-cheesecake": [35, 85, 420],
+ "classic-scotch-egg": [30, 25, 35],
+ "classic-sesame-chicken": [20, 25, 0],
+ "classic-shakshuka": [10, 25, 0],
+ "classic-shrimp-and-grits": [15, 30, 0],
+ "classic-shrimp-fried-rice": [15, 12, 0],
+ "classic-shrimp-po-boy": [25, 15, 20],
+ "classic-shrimp-tacos": [25, 10, 0],
+ "classic-singapore-noodles": [25, 10, 15],
+ "classic-smores-bars": [15, 15, 60],
+ "classic-spaghetti-bolognese": [20, 130, 0],
+ "classic-spaghetti-puttanesca": [10, 25, 0],
+ "classic-steak-frites": [20, 25, 35],
+ "classic-sticky-toffee-pudding": [20, 40, 30],
+ "classic-strawberry-cheesecake": [30, 80, 300],
+ "classic-strawberry-shortcake": [30, 15, 30],
+ "classic-stuffed-bell-peppers": [20, 60, 5],
+ "classic-stuffed-shells": [25, 45, 5],
+ "classic-sweet-potato-pie": [20, 110, 150],
+ "classic-swiss-raclette": [15, 30, 0],
+ "classic-tandoori-chicken": [15, 45, 265],
+ "classic-tanghulu": [10, 15, 10],
+ "classic-tomato-bruschetta": [15, 6, 0],
+ "classic-ube-cake": [40, 50, 60],
+ "classic-ukrainian-borscht": [30, 85, 10],
+ "classic-victoria-sponge-cake": [25, 25, 60],
+ "classic-yorkshire-puddings": [10, 35, 30],
+ "classic-yule-log-cake": [40, 10, 60],
+ "colombian-cheese-arepas": [20, 30, 12],
+ "creamy-cajun-chicken-pasta": [15, 30, 0],
+ "creamy-garlic-chicken-rice": [15, 40, 5],
+ "creamy-tuscan-chicken": [10, 25, 0],
+ "creamy-tuscan-salmon": [10, 20, 0],
+ "crispy-honey-garlic-chicken": [20, 20, 0],
+ "crispy-persian-saffron-tahdig": [20, 65, 35],
+ "crispy-pork-carnitas-tacos": [20, 190, 0],
+ "crispy-rice-salmon-bites": [25, 25, 120],
+ "cuban-ropa-vieja": [25, 150, 0],
+ "dutch-stroopwafels": [45, 40, 75],
+ "egyptian-koshari": [25, 50, 0],
+ "ethiopian-doro-wat": [25, 80, 5],
+ "eton-mess": [25, 90, 60],
+ "falafel-wraps": [35, 25, 600],
+ "filipino-halo-halo": [15, 0, 0],
+ "filipino-lumpia": [45, 20, 0],
+ "filipino-pancit-bihon": [20, 20, 10],
+ "french-bouillabaisse": [30, 50, 0],
+ "french-chocolate-eclairs": [45, 50, 75],
+ "french-chocolate-souffle": [25, 20, 0],
+ "french-coq-au-vin": [20, 80, 0],
+ "french-creme-brulee": [20, 45, 285],
+ "french-croissants": [60, 25, 360],
+ "french-croque-monsieur": [15, 25, 0],
+ "french-duck-confit": [15, 190, 760],
+ "french-lemon-tart": [30, 45, 270],
+ "french-macarons": [45, 35, 1470],
+ "french-madeleines": [20, 25, 30],
+ "french-pain-au-chocolat": [60, 25, 360],
+ "french-profiteroles": [30, 45, 15],
+ "french-quiche-lorraine": [25, 60, 60],
+ "french-ratatouille": [25, 40, 30],
+ "french-tarte-tatin": [25, 65, 5],
+ "garlic-butter-shrimp-pasta": [10, 20, 0],
+ "garlic-butter-steak-bites": [10, 10, 3],
+ "general-tsos-chicken": [20, 25, 10],
+ "german-apple-strudel": [45, 45, 30],
+ "german-soft-pretzels": [35, 20, 10],
+ "greek-chicken-souvlaki": [20, 15, 30],
+ "greek-dolmades": [40, 55, 0],
+ "greek-lemon-chicken-potatoes": [15, 55, 10],
+ "greek-loukoumades": [15, 25, 65],
+ "greek-pastitsio": [30, 95, 20],
+ "greek-saganaki": [5, 10, 0],
+ "greek-spanakopita": [30, 50, 10],
+ "hawaiian-poke-bowl": [25, 20, 25],
+ "hokkaido-milk-bread": [35, 30, 120],
+ "homemade-sushi-rolls": [40, 20, 40],
+ "honey-garlic-salmon": [10, 12, 0],
+ "hong-kong-egg-tarts": [35, 25, 40],
+ "hungarian-chimney-cake": [40, 25, 70],
+ "indian-chicken-korma": [20, 45, 30],
+ "indian-chicken-tikka-masala": [20, 45, 30],
+ "indian-chole-bhature": [35, 130, 600],
+ "indian-falooda": [10, 5, 30],
+ "indian-garlic-naan": [30, 20, 70],
+ "indian-gulab-jamun": [25, 35, 60],
+ "indian-jalebi": [15, 25, 10],
+ "indian-mango-kulfi": [15, 0, 480],
+ "indian-masala-dosa": [45, 75, 1080],
+ "indian-palak-paneer": [20, 30, 0],
+ "indian-pani-puri": [50, 30, 20],
+ "indian-rasmalai": [30, 55, 210],
+ "indian-samosas": [45, 45, 30],
+ "indonesian-beef-rendang": [30, 180, 0],
+ "italian-arancini": [40, 50, 120],
+ "italian-eggplant-parmigiana": [25, 80, 40],
+ "italian-focaccia": [15, 25, 130],
+ "italian-meatballs-marinara": [20, 45, 0],
+ "italian-osso-buco": [25, 155, 0],
+ "italian-panna-cotta": [15, 10, 240],
+ "jamaican-beef-patties": [45, 45, 60],
+ "jamaican-oxtail": [20, 190, 0],
+ "japanese-beef-sukiyaki": [20, 15, 0],
+ "japanese-beef-udon": [10, 25, 0],
+ "japanese-chicken-karaage": [15, 20, 30],
+ "japanese-chicken-katsudon": [20, 20, 0],
+ "japanese-chicken-teriyaki": [10, 15, 5],
+ "japanese-chicken-yakitori": [25, 35, 30],
+ "japanese-curry-rice": [15, 40, 0],
+ "japanese-jiggly-cheesecake": [30, 75, 10],
+ "japanese-matcha-basque-cheesecake": [20, 45, 300],
+ "japanese-mochi-ice-cream": [30, 2, 120],
+ "japanese-okonomiyaki": [25, 30, 60],
+ "japanese-pork-gyoza": [45, 25, 10],
+ "japanese-shrimp-tempura": [25, 25, 0],
+ "japanese-strawberry-daifuku": [30, 4, 0],
+ "japanese-takoyaki": [15, 25, 10],
+ "japanese-tonkatsu": [20, 20, 0],
+ "japanese-tonkotsu-ramen": [20, 270, 0],
+ "japanese-tuna-mayo-onigiri": [20, 20, 10],
+ "key-lime-pie": [25, 25, 300],
+ "korean-bibimbap": [35, 25, 30],
+ "korean-budae-jjigae": [15, 15, 0],
+ "korean-cheese-dakgalbi": [25, 20, 30],
+ "korean-corn-dogs": [20, 15, 10],
+ "korean-cream-cheese-garlic-bread": [20, 12, 0],
+ "korean-hotteok": [25, 20, 60],
+ "korean-japchae": [30, 25, 120],
+ "korean-kimbap": [40, 30, 0],
+ "korean-kimchi-fried-rice": [10, 20, 0],
+ "korean-kimchi-jjigae": [10, 35, 0],
+ "lebanese-hummus": [15, 0, 0],
+ "lebanese-shish-tawook": [30, 15, 120],
+ "malaysian-laksa": [30, 25, 0],
+ "malaysian-nasi-lemak": [35, 55, 15],
+ "malaysian-roti-canai": [45, 40, 120],
+ "marry-me-chicken": [10, 30, 0],
+ "mexican-chicken-mole-poblano": [30, 75, 20],
+ "mexican-chicken-quesadilla": [20, 25, 0],
+ "mexican-chicken-tinga-tacos": [15, 45, 0],
+ "mexican-chilaquiles-rojos": [15, 35, 0],
+ "mexican-churros": [20, 30, 5],
+ "mexican-flan": [15, 70, 240],
+ "mexican-pork-tamales": [60, 195, 30],
+ "mexican-pozole-rojo": [30, 125, 0],
+ "mexican-street-corn": [10, 10, 0],
+ "moroccan-chicken-couscous": [20, 55, 0],
+ "nepalese-chicken-momos": [55, 30, 30],
+ "new-england-clam-chowder": [20, 45, 0],
+ "new-england-lobster-roll": [25, 15, 30],
+ "new-orleans-beignets": [25, 25, 130],
+ "palestinian-knafeh": [20, 35, 0],
+ "palestinian-maqluba": [30, 75, 15],
+ "palestinian-musakhan": [20, 50, 30],
+ "pecan-pie": [15, 60, 120],
+ "peking-duck": [30, 90, 495],
+ "peruvian-ceviche": [25, 0, 20],
+ "peruvian-pollo-a-la-brasa": [25, 70, 250],
+ "puerto-rican-mofongo": [25, 25, 0],
+ "red-velvet-cake": [35, 32, 90],
+ "risotto-alla-milanese": [10, 30, 2],
+ "salvadoran-pupusas": [35, 25, 120],
+ "sichuan-mapo-tofu": [15, 20, 0],
+ "sicilian-cannoli": [60, 30, 60],
+ "singaporean-chilli-crab": [30, 20, 0],
+ "singaporean-hainanese-chicken-rice": [30, 45, 30],
+ "spaghetti-and-meatballs": [25, 45, 0],
+ "spanish-gambas-al-ajillo": [10, 8, 0],
+ "spanish-gazpacho": [15, 0, 120],
+ "spanish-ham-croquetas": [35, 30, 240],
+ "spanish-patatas-bravas": [20, 50, 0],
+ "swedish-princess-cake": [75, 40, 120],
+ "swiss-cheese-fondue": [15, 20, 0],
+ "taiwanese-beef-noodle-soup": [20, 140, 0],
+ "taiwanese-popcorn-chicken": [20, 15, 35],
+ "taiwanese-pork-belly-bao": [15, 115, 0],
+ "thai-drunken-noodles": [15, 10, 20],
+ "thai-green-curry": [15, 20, 0],
+ "thai-khao-soi": [15, 50, 0],
+ "thai-mango-sticky-rice": [15, 30, 255],
+ "thai-massaman-curry": [25, 40, 0],
+ "thai-pad-see-ew": [15, 10, 0],
+ "thai-panang-curry": [10, 20, 0],
+ "thai-pineapple-fried-rice": [20, 15, 0],
+ "thai-red-curry": [10, 20, 0],
+ "thai-som-tum": [20, 0, 0],
+ "thai-tom-kha-gai": [15, 20, 0],
+ "thai-tom-yum-goong": [15, 30, 0],
+ "tres-leches-cake": [35, 30, 240],
+ "turkish-baklava": [35, 60, 240],
+ "turkish-doner-kebab": [30, 70, 130],
+ "turkish-kunefe": [15, 35, 5],
+ "turkish-lahmacun": [35, 30, 60],
+ "turkish-pide": [30, 30, 60],
+ "ultimate-grilled-cheese-tomato-soup": [15, 35, 0],
+ "vietnamese-banh-xeo": [25, 45, 20],
+ "vietnamese-bun-cha": [30, 15, 30],
+ "vietnamese-pho": [25, 385, 0],
+ "vietnamese-shaking-beef": [20, 10, 30],
+ "vietnamese-spring-rolls": [40, 10, 0],
+ "viral-dubai-chocolate": [25, 15, 80]
 }
