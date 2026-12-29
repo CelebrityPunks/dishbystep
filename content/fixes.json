@@ -1021,11 +1021,19 @@
   "date": "2026-12-29"
  },
  "classic-beef-stroganoff": {
-  "when": "and both sauces",
-  "replace": {
-   "and both sauces": ", 1 tablespoon Worcestershire and 1 tablespoon Dijon mustard"
-  },
-  "date": "2026-12-29"
+  "when": "egg noodles",
+  "date": "2026-12-29",
+  "steps": [
+   "Put the steak in the freezer for 15 minutes, so it slices easily. Cut it across the grain into strips 2 inches long and 1/2 inch wide. Pat dry and season with 1 teaspoon kosher salt and 1/2 teaspoon pepper.",
+   "Heat 2 tablespoons oil in a large skillet over medium-high until it shimmers. Sear the beef in 2 batches, about 1 minute per side, so it browns outside and stays pink inside. Take it out.",
+   "Melt 2 tablespoons butter in the same pan over medium heat. Cook the onion with 1/2 teaspoon salt for 4–5 minutes. Add the mushrooms and cook 5–6 minutes, until their water is gone and they start to brown.",
+   "Add the garlic for 30 seconds. Pour in 1/2 cup wine, scrape the pan, and boil until it’s almost gone, 3–4 minutes. Stir in 2 tablespoons flour for 1 minute, then slowly add 1 1/2 cups stock, 1 tablespoon Worcestershire and 1 tablespoon Dijon. Simmer 3–4 minutes, until it coats a spoon.",
+   "Take the pan off the heat. Stir a ladleful of the gravy into 3/4 cup sour cream, then stir that back into the pan. Warming the sour cream first keeps it from curdling. Don’t let it boil from here on.",
+   "Put the beef and its juices back over low heat for about 1 minute, just to warm through. Longer makes it chewy.",
+   "Meanwhile, boil the noodles in a pot of water with 1 tablespoon kosher salt until just tender. Drain and toss with the other 2 tablespoons butter and most of the parsley.",
+   "Share the noodles between 4 warm bowls and spoon over the beef and mushrooms.",
+   "Sprinkle with the rest of the parsley and serve right away. If the sauce has tightened, loosen it with a splash of stock."
+  ]
  },
  "classic-birria-ramen": {
   "when": "vinegar, and spices until",
@@ -1200,6 +1208,13 @@
   "when": "the spices, 1 tsp salt",
   "replace": {
    "the spices, 1 tsp salt": "1 tsp Kashmiri chili powder, 1 tsp garam masala, 1/2 tsp turmeric, 1 tsp salt"
+  },
+  "date": "2026-12-29"
+ },
+ "lebanese-chicken-shawarma-wraps": {
+  "when": "the 5 spices and 3/4 teaspoon salt",
+  "replace": {
+   "the 5 spices and 3/4 teaspoon salt": "1 teaspoon paprika, 1/2 teaspoon cardamom, 1/2 teaspoon cumin, 1/4 teaspoon cinnamon, 1/4 teaspoon red pepper flakes and 3/4 teaspoon salt"
   },
   "date": "2026-12-29"
  }
