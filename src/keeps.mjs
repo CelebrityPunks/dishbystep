@@ -1,4 +1,4 @@
-// "How long does it last?": one page per food. rows: food, fridge, last safe day counted from the day it was cooked, bought or opened (0 = no date), freezer. best: the days are about taste, not safety. where: column title when it isn’t the fridge.
+// "How long does it last?": one page per food. rows: food, fridge, last safe day counted from the day it was cooked, bought or opened (0 = eat it the same day), freezer. best: the days are about taste, not safety. where: column title when it isn’t the fridge.
 // Days follow the FoodSafety.gov and USDA charts. Where they differ, the shorter one wins.
 export const KEEPS=[
  {slug:'chicken',g:'Meat and fish',n:'Chicken',t:'How Long Does Chicken Last in the Fridge?',
