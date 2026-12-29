@@ -7,7 +7,7 @@ The line after each arrow (→) says what the picture has to show. It's for you,
 ---
 
 <!-- queue -->
-## Picture queue: 56 left
+## Picture queue: 65 left
 
 Their pages are live with the text. Work from the top. Finish one recipe and publish it before you start the next.
 
@@ -68,7 +68,16 @@ Their pages are live with the text. Work from the top. Finish one recipe and pub
 | 53 | 54. Green Bean Casserole | `green-bean-casserole` | February 27 | 9 |
 | 54 | 55. Overnight Breakfast Casserole | `breakfast-casserole` | February 28 | 10 |
 | 55 | 56. Classic Pound Cake | `classic-pound-cake` | March 2 | 9 |
-| 56 | 31. Italian Pasta Salad | `italian-pasta-salad` | April 20 | 9 |
+| 56 | 57. Homemade Pizza Dough | `homemade-pizza-dough` | March 4 | 10 |
+| 57 | 58. Garlic Green Beans | `garlic-green-beans` | March 6 | 8 |
+| 58 | 59. Roasted Cauliflower | `roasted-cauliflower` | March 8 | 9 |
+| 59 | 60. Tuna Noodle Casserole | `tuna-noodle-casserole` | March 10 | 10 |
+| 60 | 61. Sausage Stuffed Mushrooms | `sausage-stuffed-mushrooms` | March 12 | 10 |
+| 61 | 62. French Dip Sandwiches | `french-dip-sandwiches` | March 14 | 10 |
+| 62 | 63. Sausage and Peppers | `sausage-and-peppers` | March 16 | 9 |
+| 63 | 64. Creamy Rice Pudding | `creamy-rice-pudding` | March 18 | 9 |
+| 64 | 65. Spinach and Pepper Frittata | `spinach-pepper-frittata` | March 20 | 8 |
+| 65 | 31. Italian Pasta Salad | `italian-pasta-salad` | April 20 | 9 |
 <!-- /queue -->
 
 ## 1. King Cake
@@ -2320,3 +2329,365 @@ Have all five up by January 31, because people start looking about two weeks ahe
 - Why is it dry? It baked too long, or the flour was scooped. Weigh it, or spoon it into the cup and level it.
 - No cake flour? Use 1 3/4 cups all-purpose flour and 1/4 cup cornstarch, whisked together.
 - **Leftovers:** 4 days wrapped at room temperature, or 3 months frozen. It’s even better on day two.
+
+---
+
+## 57. Homemade Pizza Dough
+**Slug** `homemade-pizza-dough` · **Country** Italy · **Makes** 2 crusts (12-inch) · **Publish by March 4**
+**prepTime** PT20M · **cookTime** PT12M · **totalTime** PT1H42M (includes 1 hour 10 minutes of rising)
+**description** Pizza dough that stretches without tearing, ready in under two hours. For two 12-inch pizzas in a regular oven.
+
+- 3 1/2 cups (420 g) bread flour, plus more for dusting
+- 2 1/4 tsp (7 g) instant yeast
+- 2 tsp granulated sugar
+- 1 1/2 tsp fine salt
+- 1 cup plus 2 tbsp (270 ml) warm water, about 105°F
+- 2 tbsp olive oil, plus more for the bowl
+- 2 tbsp cornmeal or semolina, for the peel
+
+**Steps**
+1. Whisk the flour, yeast, sugar and salt in a large bowl. Pour in the warm water and olive oil, and stir until no dry flour is left.
+   → shaggy dough in the bowl
+2. Knead on a lightly floured counter for 7 to 8 minutes, until it’s smooth and springs back when you poke it. A little sticky is right. Extra flour makes a tough crust.
+   → smooth ball of dough
+3. Put it in an oiled bowl, turn it once, and cover. Leave it somewhere warm for 1 hour, until it’s twice the size.
+   → doubled dough
+4. Put an upside-down baking sheet or a pizza stone on the lowest rack and heat the oven to 475°F. Give it at least 30 minutes. A hot surface is what makes the bottom crisp.
+   → baking sheet in the oven
+5. Cut the dough in half, roll each half into a ball, and let them rest for 10 minutes under a towel. Rested dough stretches. Unrested dough shrinks back.
+   → two dough balls
+6. Press one ball flat from the middle out, leaving the edge thick. Lift it and let it hang over your knuckles, turning it until it’s 12 inches wide.
+   → stretching the dough
+7. Lay it on parchment dusted with cornmeal. Add your toppings, thin and not wet, and leave a 1/2-inch edge bare.
+   → topped pizza
+8. Slide the pizza and parchment onto the hot sheet. Bake 10 to 12 minutes, until the edge is deep golden and the cheese has brown spots. Bake the second one the same way.
+   → baked pizza
+
+**If it goes wrong**
+- Why won’t it stretch? It needs more rest. Cover it, wait 10 minutes, and try again.
+- Why is the middle soggy? Too much sauce, or the sheet wasn’t hot. Use about 1/2 cup of sauce for each pizza.
+- **Leftovers:** Raw dough keeps 3 days in the fridge or 3 months in the freezer.
+
+---
+
+## 58. Garlic Green Beans
+**Slug** `garlic-green-beans` · **Country** United States · **Serves** 4 · **Publish by March 6**
+**prepTime** PT10M · **cookTime** PT10M · **totalTime** PT20M
+**description** Bright green beans with a little snap, tossed in garlic butter. Ready in 20 minutes, with a trick for cooking them ahead.
+
+- 1 lb (450 g) fresh green beans, stem ends trimmed
+- 1 tbsp fine salt, for the water
+- 2 tbsp (28 g) unsalted butter
+- 1 tbsp olive oil
+- 4 garlic cloves, thinly sliced
+- 1/4 tsp fine salt
+- 1/4 tsp black pepper
+- 1 tbsp fresh lemon juice
+- 2 tbsp sliced almonds, toasted (optional)
+
+**Steps**
+1. Bring a large pot of water to a boil with 1 tbsp salt. The water should have room to move, so the beans stay green.
+   → pot of boiling water
+2. Add the beans and boil without a lid for 4 minutes, until they bend but still have a snap.
+   → beans in boiling water
+3. Drain them well and shake off the water. Wet beans spit in the pan and water down the butter.
+   → drained beans
+4. Melt the butter with the olive oil in a large skillet over medium. Cook the garlic for 1 minute, until it smells sweet and just starts to turn golden.
+   → garlic in butter
+5. Add the beans, 1/4 tsp salt and the pepper. Toss for 2 to 3 minutes, until they’re hot and shiny.
+   → beans tossed in garlic butter
+6. Take the pan off the heat, stir in the lemon juice, and top with the almonds. Lemon dulls the green, so it goes in last.
+   → beans on a platter
+
+**If it goes wrong**
+- Why do they squeak when I bite them? They’re undercooked. Add a splash of water, cover, and give them 2 more minutes.
+- Why is the garlic bitter? It went dark brown. Start again with new butter, because the taste won’t cook out.
+- **Leftovers:** 3 to 4 days in the fridge. Warm in a dry skillet.
+
+---
+
+## 59. Roasted Cauliflower
+**Slug** `roasted-cauliflower` · **Country** United States · **Serves** 4 · **Publish by March 8**
+**prepTime** PT10M · **cookTime** PT30M · **totalTime** PT40M
+**description** Cauliflower with dark, crisp edges and a sweet, tender middle. The hot pan is the trick.
+
+- 1 large head cauliflower, about 2 lb (900 g)
+- 3 tbsp olive oil
+- 1 tsp fine salt
+- 1/2 tsp black pepper
+- 1/2 tsp smoked paprika
+- 3 garlic cloves, minced
+- 1/4 cup (25 g) finely grated Parmesan
+- 1 tbsp fresh lemon juice
+- 1 tbsp chopped fresh parsley
+
+**Steps**
+1. Put a large rimmed baking sheet in the oven and heat it to 425°F. The cauliflower starts browning the moment it lands.
+   → empty sheet in the oven
+2. Cut the cauliflower into florets about 1 1/2 inches wide, and slice big ones in half so each has a flat side. Pat them dry.
+   → florets with flat sides
+3. Toss the florets with the olive oil, salt, pepper and paprika until every piece is coated.
+   → seasoned florets
+4. Spread them on the hot sheet, flat side down, with space between them. Use two sheets if they touch, or they steam.
+   → florets on the hot pan
+5. Roast for 20 minutes without stirring, until the bottoms are dark brown.
+   → browned undersides
+6. Turn them over, scatter on the garlic and Parmesan, and roast 5 to 10 more minutes, until a fork goes in easily.
+   → garlic and Parmesan on top
+7. Squeeze the lemon over, add the parsley, and serve right away.
+   → finished bowl
+
+**If it goes wrong**
+- Why is it soft and pale? The pan was crowded or the cauliflower was wet. Spread it out and give it 5 minutes at 450°F.
+- Why did the garlic burn? It went in too early. Add it only for the last 5 to 10 minutes.
+- **Leftovers:** 3 to 4 days in the fridge. Crisp it at 425°F for 8 minutes.
+
+---
+
+## 60. Tuna Noodle Casserole
+**Slug** `tuna-noodle-casserole` · **Country** United States · **Serves** 6 · **Publish by March 10**
+**prepTime** PT20M · **cookTime** PT45M · **totalTime** PT1H10M (includes 5 minutes of resting)
+**description** Creamy tuna noodle casserole made from pantry cans, with a real cheese sauce and no canned soup.
+
+- 10 oz (285 g) wide egg noodles
+- 5 tbsp (70 g) unsalted butter, divided
+- 8 oz (225 g) cremini mushrooms, sliced
+- 1 small onion, finely diced
+- 1/4 cup (30 g) all-purpose flour
+- 2 cups (480 ml) whole milk
+- 1 cup (240 ml) low-sodium chicken broth
+- 1 1/2 cups (170 g) sharp cheddar, grated
+- 1 tsp Dijon mustard
+- 3/4 tsp fine salt
+- 1/2 tsp black pepper
+- 3 cans (5 oz / 142 g each) tuna, drained
+- 1 cup (135 g) frozen peas
+- 1 cup (60 g) panko breadcrumbs
+
+**Steps**
+1. Heat the oven to 375°F and butter a 9x13-inch dish. Boil the noodles for 2 minutes less than the package says, then drain. They finish in the oven.
+   → drained egg noodles
+2. Melt 4 tbsp of the butter in a large pot over medium-high. Cook the mushrooms and onion for 8 minutes, until the pan is dry and the edges are brown.
+   → browned mushrooms and onion
+3. Stir in the flour and cook for 1 minute. Pour in the milk and broth a little at a time, whisking, and simmer for 3 to 4 minutes, until it coats a spoon.
+   → smooth white sauce
+4. Take it off the heat. Stir in the cheddar, mustard, salt and pepper until smooth. Off the heat, the cheese melts instead of turning grainy.
+   → cheese sauce
+5. Fold in the noodles, tuna and frozen peas. Leave the tuna in big flakes.
+   → noodles folded into the sauce
+6. Spread it in the dish. Melt the last 1 tbsp butter, mix it with the panko, and scatter it over the top.
+   → casserole with crumbs
+7. Bake 20 to 25 minutes, until the edges bubble, the crumbs are golden and the middle reads 165°F.
+   → golden casserole
+8. Rest 5 minutes, so the sauce thickens, then serve.
+   → scoop on a plate
+
+**If it goes wrong**
+- Why is it dry? The noodles were fully cooked, or it baked too long. Stir in a splash of warm milk.
+- Can I leave out the mushrooms? Yes. Use 2 diced celery stalks, cooked the same way.
+- **Leftovers:** 3 to 4 days in the fridge, or 2 months frozen.
+
+---
+
+## 61. Sausage Stuffed Mushrooms
+**Slug** `sausage-stuffed-mushrooms` · **Country** United States · **Makes** 24 mushrooms · **Publish by March 12**
+**prepTime** PT25M · **cookTime** PT40M · **totalTime** PT1H5M
+**description** Stuffed mushrooms with sausage, garlic and cream cheese. Baking the caps first keeps them from going watery.
+
+- 24 cremini mushrooms, about 2 inches wide (1 1/2 lb / 680 g)
+- 2 tbsp olive oil, divided
+- 1/4 tsp fine salt
+- 8 oz (225 g) Italian sausage, casings removed
+- 1 small shallot, finely diced
+- 3 garlic cloves, minced
+- 4 oz (115 g) cream cheese, softened
+- 1/2 cup (50 g) finely grated Parmesan, divided
+- 1/4 cup (15 g) panko breadcrumbs
+- 2 tbsp chopped fresh parsley, divided
+
+**Steps**
+1. Heat the oven to 400°F. Wipe the mushrooms clean with a damp towel. Twist out the stems and chop them finely.
+   → caps and chopped stems
+2. Toss the caps with 1 tbsp of the olive oil and the salt. Bake them upside down on a rack over a baking sheet for 10 minutes, so the water runs out.
+   → caps upside down on a rack
+3. Heat the other 1 tbsp oil in a skillet over medium-high. Cook the sausage for 5 minutes, breaking it into small crumbs, until no pink is left.
+   → browned sausage crumbs
+4. Add the shallot and chopped stems and cook for 5 minutes, until the pan is dry. Stir in the garlic for the last 30 seconds.
+   → stems and shallot in the pan
+5. Take it off the heat and stir in the cream cheese, 1/4 cup of the Parmesan, the panko and 1 tbsp of the parsley.
+   → creamy filling
+6. Turn the caps over and dab them dry. Heap about 1 tbsp of filling into each one, and top with the last 1/4 cup Parmesan.
+   → filled caps
+7. Bake 18 to 20 minutes, until the tops are golden and the filling reads 165°F.
+   → golden stuffed mushrooms
+8. Scatter on the last of the parsley and let them cool for a few minutes, because the middle is very hot.
+   → mushrooms on a platter
+
+**If it goes wrong**
+- Why are they sitting in water? The caps weren’t baked first, or they were rinsed under the tap. Move them to a dry plate before serving.
+- Can I make them without meat? Yes. Leave out the sausage and use 8 oz of chopped mushrooms and 1/4 cup of walnuts.
+- **Leftovers:** 3 to 4 days in the fridge. Reheat at 350°F for 10 minutes.
+
+---
+
+## 62. French Dip Sandwiches
+**Slug** `french-dip-sandwiches` · **Country** United States · **Serves** 6 · **Publish by March 14**
+**prepTime** PT20M · **cookTime** PT3H35M · **totalTime** PT4H10M (includes 15 minutes of resting)
+**description** Tender beef on a toasted roll with melted provolone and a cup of rich juice for dipping. No packets.
+
+- 3 lb (1.4 kg) boneless beef chuck roast
+- 1 1/2 tsp fine salt
+- 1 tsp black pepper
+- 2 tbsp vegetable oil
+- 2 large yellow onions, sliced
+- 4 garlic cloves, smashed
+- 3 cups (720 ml) low-sodium beef broth
+- 2 tbsp Worcestershire sauce
+- 1 tbsp soy sauce
+- 1 tsp dried thyme
+- 2 bay leaves
+- 6 hoagie rolls, split
+- 2 tbsp (28 g) unsalted butter, softened
+- 12 slices provolone, about 8 oz (225 g)
+
+**Steps**
+1. Heat the oven to 300°F. Pat the beef dry and rub it with the salt and pepper.
+   → seasoned chuck roast
+2. Heat the oil in a Dutch oven over medium-high. Brown the beef for 4 to 5 minutes on each side, until it has a dark crust. Move it to a plate.
+   → browned roast
+3. Cook the onions in the same pot for 8 minutes, scraping up the brown bits, until soft and golden. Stir in the garlic for 1 minute.
+   → golden onions
+4. Pour in the broth, Worcestershire and soy sauce. Add the thyme and bay leaves, put the beef back, and bring it to a simmer.
+   → beef in broth
+5. Cover and cook in the oven for 3 hours, turning the beef once, until a fork twists in it easily.
+   → fork-tender beef
+6. Rest the beef for 15 minutes on a board, then pull it into big pieces. Strain the juice into a bowl and keep the onions. Spoon off the fat.
+   → beef and strained juice
+7. Butter the rolls and broil them for 1 to 2 minutes, until golden. Pile on the beef, onions and provolone, and broil 1 more minute, until the cheese melts.
+   → melted cheese on beef
+8. Close the sandwiches and serve each one with a small cup of the hot juice.
+   → sandwich dipped in juice
+
+**If it goes wrong**
+- Why is the beef tough? It needs more time. Put the lid back on and check every 20 minutes.
+- Why is the juice too salty? The broth wasn’t low-sodium. Thin it with a little hot water.
+- **Leftovers:** Keep the beef in its juice for 3 to 4 days, or freeze for 3 months.
+
+---
+
+## 63. Sausage and Peppers
+**Slug** `sausage-and-peppers` · **Country** United States · **Serves** 6 · **Publish by March 16**
+**prepTime** PT15M · **cookTime** PT40M · **totalTime** PT55M
+**description** Italian sausage, sweet peppers and onions in one skillet. Eat it on a roll, over pasta or straight from the pan.
+
+- 6 Italian sausage links, about 1 1/2 lb (680 g)
+- 2 tbsp olive oil, divided
+- 3 bell peppers, mixed colors, in 1/2-inch strips
+- 2 medium yellow onions, sliced
+- 1/2 tsp fine salt
+- 4 garlic cloves, sliced
+- 1 tsp dried oregano
+- 1/4 tsp red pepper flakes
+- 1 can (14.5 oz / 411 g) diced tomatoes
+- 1 tbsp red wine vinegar
+- 1/4 cup fresh basil leaves, torn
+- 6 hoagie rolls, toasted (optional)
+
+**Steps**
+1. Heat 1 tbsp of the oil in a large, deep skillet over medium. Brown the sausages for 8 to 10 minutes, turning them, until dark on all sides. They won’t be cooked through yet. Move them to a plate.
+   → browned sausages
+2. Add the other 1 tbsp oil, the peppers, onions and salt. Cook for 12 minutes, stirring now and then, until they’re soft with brown edges.
+   → soft peppers and onions
+3. Stir in the garlic, oregano and red pepper flakes for 1 minute.
+   → garlic and herbs in the pan
+4. Pour in the tomatoes with their juice and scrape up the brown bits.
+   → tomatoes in the skillet
+5. Put the sausages back on top. Cover and simmer over medium-low for 12 to 15 minutes, until the middle of the sausages reads 160°F.
+   → sausages simmering
+6. Take off the lid, stir in the vinegar, and let it bubble for 1 to 2 minutes. The vinegar cuts the fat.
+   → thickened sauce
+7. Scatter on the basil. Serve on toasted rolls, or in a bowl.
+   → sausage and peppers on a roll
+
+**If it goes wrong**
+- Why did the sausages split? The pan was too hot. Medium heat browns them without bursting.
+- Why are the peppers watery? The pan was crowded. Cook them a few more minutes without the lid.
+- **Leftovers:** 3 to 4 days in the fridge, or 2 months frozen.
+
+---
+
+## 64. Creamy Rice Pudding
+**Slug** `creamy-rice-pudding` · **Country** United States · **Serves** 6 · **Publish by March 18**
+**prepTime** PT5M · **cookTime** PT50M · **totalTime** PT1H5M (includes 10 minutes of cooling)
+**description** Stovetop rice pudding that stays creamy, even the next day. Milk, rice, a little egg and cinnamon.
+
+- 3/4 cup (150 g) medium-grain or arborio rice
+- 1 1/2 cups (360 ml) water
+- 1/4 tsp fine salt
+- 4 cups (960 ml) whole milk, plus more to loosen
+- 1/2 cup (100 g) granulated sugar
+- 1 cinnamon stick
+- 1 large egg
+- 1 tbsp (14 g) unsalted butter
+- 1 1/2 tsp vanilla extract
+- 1/3 cup (50 g) raisins (optional)
+- Ground cinnamon, for the top
+
+**Steps**
+1. Bring the rice, water and salt to a boil in a heavy pot. Cover and cook on low for 15 minutes, until the water is gone. The rice softens in water first, because milk alone takes much longer.
+   → rice cooked in the pot
+2. Stir in the milk, sugar and cinnamon stick. Bring it to a gentle simmer over medium.
+   → milk poured into rice
+3. Simmer without a lid for 25 to 30 minutes, stirring every few minutes and scraping the bottom, until it’s thick but still loose. It sets more as it cools.
+   → simmering pudding
+4. Beat the egg in a bowl. Whisk in 1 cup of the hot pudding, a spoonful at a time, so the egg doesn’t scramble.
+   → egg mixed with hot pudding
+5. Stir the egg mix back into the pot. Cook on low for 2 minutes, stirring, until it reads 165°F. Don’t let it boil.
+   → pudding thickening
+6. Take it off the heat. Pull out the cinnamon stick and stir in the butter, vanilla and raisins.
+   → butter and raisins going in
+7. Cool for 10 minutes, then spoon into bowls and dust with cinnamon. Eat it warm or cold.
+   → bowl with cinnamon on top
+
+**If it goes wrong**
+- Why is it stiff the next day? The rice keeps drinking the milk. Stir in a few spoonfuls of cold milk.
+- Why did it catch on the bottom? The heat was too high. Pour it into a clean pot and don’t scrape the bottom.
+- **Leftovers:** 3 to 4 days in the fridge, covered.
+
+---
+
+## 65. Spinach and Pepper Frittata
+**Slug** `spinach-pepper-frittata` · **Country** Italy · **Serves** 6 · **Publish by March 20**
+**prepTime** PT10M · **cookTime** PT30M · **totalTime** PT45M (includes 5 minutes of resting)
+**description** A frittata that comes out tender, not rubbery, and works with almost anything in the fridge.
+
+- 10 large eggs
+- 1/3 cup (80 ml) whole milk
+- 3/4 tsp fine salt, divided
+- 1/4 tsp black pepper
+- 1 cup (115 g) grated fontina or mozzarella, divided
+- 2 tbsp olive oil
+- 1 small onion, thinly sliced
+- 1 red bell pepper, diced
+- 2 garlic cloves, minced
+- 5 oz (140 g) baby spinach
+- 1/4 cup (25 g) finely grated Parmesan
+
+**Steps**
+1. Heat the oven to 375°F. Whisk the eggs, milk, 1/2 tsp of the salt and the pepper just until the yolks and whites mix. Too much air makes it puff up and collapse. Stir in half the fontina.
+   → whisked eggs with cheese
+2. Heat the olive oil in a 10-inch oven-safe skillet over medium. Cook the onion, bell pepper and the other 1/4 tsp salt for 8 minutes, until soft.
+   → onion and pepper in the skillet
+3. Add the garlic and cook for 30 seconds. Add the spinach and stir for 2 minutes, until it has wilted and the water is gone.
+   → wilted spinach
+4. Spread the vegetables out evenly and pour in the eggs. Cook for 2 to 3 minutes without stirring, until the edges are set.
+   → eggs setting at the edges
+5. Scatter on the rest of the fontina and the Parmesan. Bake 12 to 15 minutes, until the middle no longer jiggles and reads 160°F.
+   → puffed frittata
+6. Rest for 5 minutes. Keep a towel on the handle, because it stays hot. Loosen the edge and cut into wedges.
+   → wedges on a board
+
+**If it goes wrong**
+- Why is it rubbery? It baked too long. Take it out as soon as the middle reaches 160°F.
+- Why is it watery? The vegetables were wet. Cook them until the pan is dry before the eggs go in.
+- **Leftovers:** 3 to 4 days in the fridge. Good cold.

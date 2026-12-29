@@ -7663,5 +7663,134 @@
   ],
   "keep": "4 days wrapped at room temperature, or 3 months frozen. It’s even better on day two."
  },
- "italian-gnocchi-alla-sorrentina": {"wrong": [{"q": "Why is mine watery?", "a": "Wet mozzarella or thin sauce. Pat the cheese dry, drain the gnocchi well, and simmer the sauce until a spoon leaves a trail."}, {"q": "Why are my gnocchi mushy?", "a": "They boiled too long. Take them out as soon as they float, because they keep cooking in the oven."}], "keep": "Keeps 3 to 4 days. Reheat covered at 350°F for 15 to 20 minutes, until hot in the middle."}
+ "italian-gnocchi-alla-sorrentina": {
+  "wrong": [
+   {
+    "q": "Why is mine watery?",
+    "a": "Wet mozzarella or thin sauce. Pat the cheese dry, drain the gnocchi well, and simmer the sauce until a spoon leaves a trail."
+   },
+   {
+    "q": "Why are my gnocchi mushy?",
+    "a": "They boiled too long. Take them out as soon as they float, because they keep cooking in the oven."
+   }
+  ],
+  "keep": "Keeps 3 to 4 days. Reheat covered at 350°F for 15 to 20 minutes, until hot in the middle."
+ },
+ "homemade-pizza-dough": {
+  "wrong": [
+   {
+    "q": "Why won’t it stretch?",
+    "a": "It needs more rest. Cover it, wait 10 minutes, and try again."
+   },
+   {
+    "q": "Why is the middle soggy?",
+    "a": "Too much sauce, or the sheet wasn’t hot. Use about 1/2 cup of sauce for each pizza."
+   }
+  ],
+  "keep": "Raw dough keeps 3 days in the fridge or 3 months in the freezer."
+ },
+ "garlic-green-beans": {
+  "wrong": [
+   {
+    "q": "Why do they squeak when I bite them?",
+    "a": "They’re undercooked. Add a splash of water, cover, and give them 2 more minutes."
+   },
+   {
+    "q": "Why is the garlic bitter?",
+    "a": "It went dark brown. Start again with new butter, because the taste won’t cook out."
+   }
+  ],
+  "keep": "3 to 4 days in the fridge. Warm in a dry skillet."
+ },
+ "roasted-cauliflower": {
+  "wrong": [
+   {
+    "q": "Why is it soft and pale?",
+    "a": "The pan was crowded or the cauliflower was wet. Spread it out and give it 5 minutes at 450°F."
+   },
+   {
+    "q": "Why did the garlic burn?",
+    "a": "It went in too early. Add it only for the last 5 to 10 minutes."
+   }
+  ],
+  "keep": "3 to 4 days in the fridge. Crisp it at 425°F for 8 minutes."
+ },
+ "tuna-noodle-casserole": {
+  "wrong": [
+   {
+    "q": "Why is it dry?",
+    "a": "The noodles were fully cooked, or it baked too long. Stir in a splash of warm milk."
+   },
+   {
+    "q": "Can I leave out the mushrooms?",
+    "a": "Yes. Use 2 diced celery stalks, cooked the same way."
+   }
+  ],
+  "keep": "3 to 4 days in the fridge, or 2 months frozen."
+ },
+ "sausage-stuffed-mushrooms": {
+  "wrong": [
+   {
+    "q": "Why are they sitting in water?",
+    "a": "The caps weren’t baked first, or they were rinsed under the tap. Move them to a dry plate before serving."
+   },
+   {
+    "q": "Can I make them without meat?",
+    "a": "Yes. Leave out the sausage and use 8 oz of chopped mushrooms and 1/4 cup of walnuts."
+   }
+  ],
+  "keep": "3 to 4 days in the fridge. Reheat at 350°F for 10 minutes."
+ },
+ "french-dip-sandwiches": {
+  "wrong": [
+   {
+    "q": "Why is the beef tough?",
+    "a": "It needs more time. Put the lid back on and check every 20 minutes."
+   },
+   {
+    "q": "Why is the juice too salty?",
+    "a": "The broth wasn’t low-sodium. Thin it with a little hot water."
+   }
+  ],
+  "keep": "Keep the beef in its juice for 3 to 4 days, or freeze for 3 months."
+ },
+ "sausage-and-peppers": {
+  "wrong": [
+   {
+    "q": "Why did the sausages split?",
+    "a": "The pan was too hot. Medium heat browns them without bursting."
+   },
+   {
+    "q": "Why are the peppers watery?",
+    "a": "The pan was crowded. Cook them a few more minutes without the lid."
+   }
+  ],
+  "keep": "3 to 4 days in the fridge, or 2 months frozen."
+ },
+ "creamy-rice-pudding": {
+  "wrong": [
+   {
+    "q": "Why is it stiff the next day?",
+    "a": "The rice keeps drinking the milk. Stir in a few spoonfuls of cold milk."
+   },
+   {
+    "q": "Why did it catch on the bottom?",
+    "a": "The heat was too high. Pour it into a clean pot and don’t scrape the bottom."
+   }
+  ],
+  "keep": "3 to 4 days in the fridge, covered."
+ },
+ "spinach-pepper-frittata": {
+  "wrong": [
+   {
+    "q": "Why is it rubbery?",
+    "a": "It baked too long. Take it out as soon as the middle reaches 160°F."
+   },
+   {
+    "q": "Why is it watery?",
+    "a": "The vegetables were wet. Cook them until the pan is dry before the eggs go in."
+   }
+  ],
+  "keep": "3 to 4 days in the fridge. Good cold."
+ }
 }

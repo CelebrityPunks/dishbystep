@@ -10,7 +10,7 @@ const near=(a,b)=>{ // edit distance, a swap of two letters counts once
   for(let i=1;i<=a.length;i++) for(let j=1;j<=b.length;j++){ d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]!==b[j-1])); if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1]) d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1) }
   return d[a.length][b.length] };
 const slack=n=>n<4?0:n<7?1:2;
-const ready=new WeakMap, prep=r=>{ let p=ready.get(r); if(!p){ p={t:norm(r.t),k:norm(`${r.t} ${r.c} ${r.g.join(' ')}`),tw:words(r.t),w:[...new Set(words(`${r.t} ${r.c} ${r.g.join(' ')}`))]}; p.join=p.t.replace(/[^a-z0-9]/g,''); ready.set(r,p) } return p };
+const ready=new WeakMap, prep=r=>{ let p=ready.get(r); if(!p){ p={t:norm(r.t),k:norm(`${r.t} ${r.o||''} ${r.c} ${r.g.join(' ')}`),tw:words(`${r.t} ${r.o||''}`),w:[...new Set(words(`${r.t} ${r.o||''} ${r.c} ${r.g.join(' ')}`))]}; p.join=p.t.replace(/[^a-z0-9]/g,''); ready.set(r,p) } return p };
 const one=x=>x.length>4&&x.endsWith('ies')?x.slice(0,-3):x.length>3&&x.endsWith('s')&&!x.endsWith('ss')?x.slice(0,-1):x;
 // how well one typed word fits a dish: 0 is not at all. A word in the title beats one in the ingredients.
 function fit(x,p,loose){ const s=one(x);
