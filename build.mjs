@@ -6,7 +6,7 @@ const preview=process.argv.includes('--preview'), dist=path.join(root,'dist'), S
 fs.rmSync(dist,{recursive:true,force:true}); fs.mkdirSync(dist,{recursive:true});
 const {list,warn,held,merged}=load(), ph=list.filter(r=>r.photo), get=s=>list.find(r=>r.slug===s);
 const TABLE=JSON.parse(fs.readFileSync(path.join(root,'content/table.json'))), WALLS=JSON.parse(fs.readFileSync(path.join(root,'content/walls.json'))), G=guides(list), pages=[];
-const {books,library,sampler:samplerSlugs,bookOf}=loadBooks(list,held), selling=books.filter(b=>preview||b.link||b.printLink), flagship=selling.find(b=>b.id==='30-dinners-30-countries')||selling[0], bookOn=!!selling.length, onSale=b=>!!(b.link||b.printLink), shown=preview?books:books.filter(b=>b.ready||onSale(b)), mailOn=preview||!!cfg.emailFormAction;
+const {books,library,sampler:samplerSlugs,bookOf}=loadBooks(list,held), selling=books.filter(b=>preview||b.link||b.printLink), flagship=selling.find(b=>b.id==='30-dinners-30-countries')||selling[0], bookOn=!!selling.length, onSale=b=>!!(b.link||b.printLink), shown=(preview?[...books]:books.filter(b=>b.ready||onSale(b))).sort((a,b)=>onSale(b)-onSale(a)), mailOn=preview||!!cfg.emailFormAction;
 const countries=[...new Set(list.map(r=>r.country))].sort().map(c=>({c,slug:slugify(c),rs:list.filter(r=>r.country===c),flag:flagOf(c)})); countries.filter(c=>!c.flag).forEach(c=>warn.push(`${c.c}: no flag found, its jar goes without (src/flags.mjs)`));
 // the headline count: exact until 500, then "more than 500", "more than 550"... by itself
 const countLine=(n=>n>500?`More than ${Math.floor((n-1)/50)*50} recipes, every step in pictures.`:`${n} recipes so far, 500+ soon.`)(list.length);
