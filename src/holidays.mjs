@@ -111,7 +111,25 @@ export const HOLIDAYS=[
    ['Chicken worth dressing up for',[['marry-me-chicken','It’s all in the name'],['classic-chicken-marsala','Mushrooms and sweet wine, 40 minutes']]],
    ['Pasta and other cozy things',[['spaghetti-carbonara','30 minutes, five ingredients'],['classic-cheese-ravioli','Make them together'],['classic-mushroom-risotto','No meat. Stir and talk'],['swiss-cheese-fondue','One pot, two forks']]],
    ['Dessert',[['molten-chocolate-lava-cakes','Fill them the day before'],['french-chocolate-souffle','Bake it while you clear the plates'],['french-creme-brulee','Only the sugar is left to do'],['classic-chocolate-mousse','Made ahead, no baking'],['classic-chocolate-fondue','With strawberries'],['classic-chocolate-truffles','Makes 24. Put some in a box']]],
-   ['Breakfast in bed',[['classic-french-crepes','Thin, with whatever you like'],['japanese-souffle-pancakes','Tall and wobbly'],['eggs-benedict','Poach the eggs the night before']]]]}
+   ['Breakfast in bed',[['classic-french-crepes','Thin, with whatever you like'],['japanese-souffle-pancakes','Tall and wobbly'],['eggs-benedict','Poach the eggs the night before']]]]},
+ {slug:'st-patricks-day',n:'St. Patrick’s Day',title:'St. Patrick’s Day Dinner Recipes',h:'What to cook for St. Patrick’s Day',
+  when:{until:'2027-03-17',say:'In 2027 it’s Wednesday, March 17, so there’s a plan below for a work night.'},
+  p:'One pot, one loaf of bread and good butter is all it takes. Corned beef and cabbage is the Irish American classic. A Guinness stew with soda bread is closer to dinner in Ireland. Pick one, and bake the bread either way.',
+  know:['Corned beef started with Irish families in New York. In Ireland the old dish is bacon and cabbage.','Buy the flat cut if you want neat slices, and the point cut if you want it richer and don’t mind it falling apart. Plan on 1/2 pound per person, because it shrinks by about a third.','Corned beef is ready when a fork twists easily, not when the clock says so. Tough means it needs longer.','Slice across the lines in the meat. Cut along them and it’s stringy.'],
+  desc:'Corned beef and cabbage, Guinness stew and four-ingredient soda bread, with a plan that works on a Wednesday.',
+  planH:'The plan for a Wednesday',
+  plan:['Sunday: cook the corned beef until a fork twists easily, then chill it whole in some of its broth. Save the rest of the broth. Making stew instead? Cook all of it on Sunday. It’s better on Wednesday.','1 hour 35 minutes before dinner: mix the soda bread and get it in the oven. It’s 10 minutes of work, and it comes out with time to cool.','45 minutes before: turn the oven down to 325°F. Slice the cold beef, which cuts neatly. Lay it in a dish with a ladle of broth, cover with foil, and warm it for about 30 minutes, until it’s steaming hot.','40 minutes before: bring the saved broth to a simmer and cook the potatoes and carrots for 15 minutes. Then lay the cabbage on top for 12 to 15 more.','Thursday: fry chopped beef and potatoes for hash, or make Reubens.'],
+  table:{h:'How much to make',p:'The numbers are batches of our recipes. Make the corned beef or the stew, not both.',cols:['','For 6','For 12','For 18'],rows:[
+   ['corned-beef-and-cabbage','Corned beef and cabbage','1','2','3'],
+   ['irish-beef-stew','or Guinness stew','1','2','3'],
+   ['irish-soda-bread','Soda bread','1','2','2'],
+   ['classic-sticky-toffee-pudding','Sticky toffee pudding','1','2','2']],
+   after:['For 12, use two pots for the corned beef. Two briskets squeezed into one cook unevenly.','One loaf of soda bread is 12 slices.']},
+  sets:[
+   ['The main event',[['corned-beef-and-cabbage','One pot, about 4 hours'],['irish-beef-stew','Guinness, chuck and potatoes'],['shepherds-pie','Under a potato crust'],['classic-bangers-and-mash','Sausages and onion gravy']]],
+   ['On the side',[['irish-soda-bread','Four ingredients, no yeast'],['mashed-potatoes','No lumps, no glue'],['creamy-coleslaw','Crunchy, no puddle']]],
+   ['Something sweet',[['classic-sticky-toffee-pudding','Warm, with toffee sauce']]],
+   ['The day after',[['classic-reuben-sandwich','For the leftover corned beef'],['crispy-hash-browns','With an egg on top']]]]}
 ];
 export function holidays(get,day,warn){
   return HOLIDAYS.map(h=>{ const sets=h.sets.map(([t,l])=>[t,l.map(([s,note])=>({r:get(s),note,s})).filter(x=>x.r||void warn.push(`holiday ${h.slug}: no recipe called ${x.s}, left out`))]).filter(x=>x[1].length);

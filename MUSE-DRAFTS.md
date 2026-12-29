@@ -991,3 +991,469 @@ Have all five up by January 31, because people start looking about two weeks ahe
 - Can I use a slow cooker? Yes. Cook the beef on low for 8 to 9 hours. Boil the vegetables in some of the broth on the stove at the end.
 - Is this what they eat in Ireland? Not really. It started with Irish families in New York, who bought corned beef instead of bacon.
 - **Leftovers:** 4 days in the fridge. Fry chopped beef and potatoes in butter for hash, or make Reubens.
+
+---
+
+## 26. Crispy French Fries
+**Slug** `crispy-french-fries` · **Country** United States · **Serves** 4 · **Publish by February 10**
+**prepTime** PT15M · **cookTime** PT30M · **totalTime** PT1H15M (includes 30 minutes of soaking)
+**description** Homemade French fries that stay crisp, fried twice in one pot. How to cut them, how hot the oil should be, and why they go limp.
+
+- 2 lb (900 g) russet potatoes
+- 1 tbsp white vinegar
+- 6 cups (1.4 liters) peanut or vegetable oil, for frying
+- 1 tsp fine salt
+
+**Steps**
+1. Cut the potatoes into sticks 1/4 inch thick, with or without the skin. Keep them all the same size, so they finish together.
+   → even potato sticks on a board
+2. Rinse them until the water runs clear, then soak in cold water with the vinegar for 30 minutes. This washes off the starch that makes them stick and brown too soon.
+   → sticks soaking in a bowl
+3. Drain and dry them very well in a clean towel. Wet potatoes make hot oil boil over.
+   → drying in a towel
+4. Pour the oil into a deep, heavy pot, no more than halfway up. Heat it to 325°F. Fry the potatoes in 3 batches for 4 to 5 minutes each, until soft but still pale.
+   → pale fries in the oil
+5. Lift them onto a rack and let them cool for at least 10 minutes. You can stop here for up to 2 hours.
+   → pale fries on a rack
+6. Heat the oil to 375°F. Fry them again in batches for 2 to 3 minutes, until golden and crisp.
+   → golden fries lifted from the oil
+7. Drain, toss with the salt while they’re hot, and serve right away.
+   → bowl of salted fries
+
+**If it goes wrong**
+- Why are mine limp? They were fried once, or the pot was too full and the oil cooled down. Smaller batches fix it.
+- Why are they dark but raw inside? The first oil was too hot, or the potatoes weren’t rinsed.
+- Can I bake them? Yes. Soak and dry them, toss with 3 tbsp oil, and bake at 425°F for 35 to 40 minutes, turning once.
+- **Leftovers:** 3 days in the fridge. Crisp them at 425°F for 6 to 8 minutes.
+
+---
+
+## 27. Oven Beef Brisket
+**Slug** `oven-beef-brisket` · **Country** United States · **Serves** 8 · **Publish by February 12**
+**prepTime** PT20M · **cookTime** PT4H30M · **totalTime** PT5H20M (includes 30 minutes of resting)
+**description** Fork-tender beef brisket from a regular oven, with a dark spice crust and its own onion gravy. No smoker needed.
+
+- 4 lb (1.8 kg) beef brisket, flat cut, with a 1/4-inch layer of fat
+- 1 tbsp fine salt
+- 1 tbsp brown sugar
+- 1 tbsp smoked paprika
+- 2 tsp black pepper
+- 2 tsp garlic powder
+- 1 tbsp vegetable oil
+- 3 large onions, sliced
+- 4 garlic cloves, smashed
+- 2 cups (480 ml) low-sodium beef broth
+- 2 tbsp tomato paste
+- 1 tbsp Worcestershire sauce
+
+**Steps**
+1. Heat the oven to 300°F. Pat the brisket dry. Mix the salt, brown sugar, paprika, pepper and garlic powder and rub it all over.
+   → brisket covered in dark rub
+2. Heat the oil in a Dutch oven over medium-high. Brown the brisket for 5 minutes per side, fat side first, then lift it out. Turn down the heat if the sugar starts to blacken.
+   → browned brisket
+3. Cook the onions in the same pot for 10 minutes, scraping up the brown bits. Stir in the garlic and tomato paste for 1 minute.
+   → soft brown onions
+4. Pour in the broth and Worcestershire. Put the brisket back, fat side up. The liquid should come about halfway up, not over the top.
+   → brisket half covered in broth
+5. Cover tightly and bake for 3 1/2 to 4 hours. Start checking at 3 hours 30 minutes.
+   → covered pot in the oven
+6. It’s done when a fork slides in and out like it’s butter, around 200°F. If it feels tough, it’s not finished. Give it 30 more minutes.
+   → fork in tender meat
+7. Rest the brisket for 30 minutes under foil. Skim the fat off the pot and simmer the onions and juices until they’re as thick as you like.
+   → onion gravy
+8. Slice across the lines in the meat, about 1/4 inch thick, and spoon the gravy over.
+   → sliced brisket with onion gravy
+
+**If it goes wrong**
+- Why is mine tough? It came out too early. Brisket gets tough first and tender later, so keep going.
+- Why is it dry? It was cut too soon, or the lid leaked. Use foil under the lid, and warm the slices in the gravy.
+- Can I make it ahead? Yes, and it’s better. Chill it whole in its juices, slice it cold, and reheat the slices in the gravy at 325°F.
+- **Leftovers:** 4 days in the fridge or 3 months frozen, in the gravy.
+
+---
+
+## 28. Salisbury Steak
+**Slug** `salisbury-steak` · **Country** United States · **Serves** 4 · **Publish by February 13**
+**prepTime** PT15M · **cookTime** PT30M · **totalTime** PT45M
+**description** Tender Salisbury steaks in brown mushroom and onion gravy, all in one skillet from ground beef.
+
+- 1 1/2 lb (680 g) ground beef, 85/15
+- 1/3 cup (35 g) plain breadcrumbs
+- 1 large egg
+- 2 tbsp ketchup
+- 4 tsp Worcestershire sauce, divided
+- 1 tsp Dijon mustard
+- 1 tsp fine salt
+- 1/2 tsp black pepper
+- 1 tbsp vegetable oil
+- 2 tbsp (28 g) unsalted butter
+- 8 oz (225 g) mushrooms, sliced
+- 1 onion, thinly sliced
+- 2 tbsp all-purpose flour
+- 2 cups (480 ml) low-sodium beef broth
+
+**Steps**
+1. Stir the breadcrumbs, egg, ketchup, 2 tsp Worcestershire, the mustard, salt and pepper into a paste. Mixing this first means you handle the beef less.
+   → seasoning paste in a bowl
+2. Add the beef and mix with your hands, only until it holds together. Shape 4 ovals, 3/4 inch thick, and press a shallow dent in the middle of each so they don’t puff up.
+   → four ovals with dents
+3. Heat the oil in a large skillet over medium-high. Brown the steaks for 3 to 4 minutes per side. They won’t be cooked through yet. Lift them out.
+   → browned steaks
+4. Turn the heat to medium and add the butter, onion and mushrooms. Cook 8 minutes, until the liquid is gone and they’re brown.
+   → brown mushrooms and onions
+5. Sprinkle on the flour and stir for 1 minute, so the gravy won’t taste like raw flour.
+   → floured mushrooms
+6. Pour in the broth a little at a time, stirring. Add the last 2 tsp Worcestershire and scrape up the brown bits.
+   → smooth brown gravy
+7. Put the steaks and their juice back in. Simmer gently for 8 to 10 minutes, until the middle of each reads 160°F and the gravy coats a spoon. Serve with mashed potatoes.
+   → steaks in mushroom gravy
+
+**If it goes wrong**
+- Why did they fall apart? They were moved too soon. Wait until they let go of the pan.
+- Why is the gravy thin? Let it bubble 3 more minutes with the steaks out.
+- **Leftovers:** 4 days in the fridge or 3 months frozen, in the gravy.
+
+---
+
+## 29. Tuna Salad
+**Slug** `classic-tuna-salad` · **Country** United States · **Serves** 3 · **Publish by February 14**
+**prepTime** PT10M · **cookTime** PT0M · **totalTime** PT10M
+**description** Creamy tuna salad with crunch and lemon in 10 minutes. The trick is squeezing the tuna dry, so your sandwich isn’t soggy.
+
+- 2 cans (5 oz each) tuna in water, drained
+- 1/4 cup (60 g) mayonnaise
+- 1 tbsp lemon juice
+- 1 tsp Dijon mustard
+- 1 celery stalk, finely diced
+- 2 tbsp finely diced red onion
+- 1 tbsp chopped dill pickle
+- 1/4 tsp black pepper
+- 1/8 tsp fine salt
+- 6 slices bread, toasted, to serve
+
+**Steps**
+1. Tip the tuna into a strainer and press it hard with the back of a spoon, until no more water comes out.
+   → pressing tuna in a strainer
+2. Break it up in a bowl with a fork, so there are no big lumps.
+   → flaked tuna
+3. Rinse the diced onion under cold water and pat it dry. It loses its sharp bite.
+   → rinsed onion
+4. Stir in the mayonnaise, lemon juice, mustard and pepper until creamy.
+   → creamy tuna
+5. Fold in the celery, onion and pickle. Taste before you add the salt, because canned tuna varies.
+   → tuna salad with crunchy bits
+6. Pile it onto toast. If you have 30 minutes, chill it first for more flavor.
+   → tuna sandwich
+
+**If it goes wrong**
+- Why is it watery? The tuna wasn’t pressed. Stir in another half can of dry tuna.
+- Can I make a tuna melt? Yes. Top it with cheese on buttered bread and cook it in a pan over medium-low until golden.
+- **Leftovers:** 3 days in the fridge. Don’t leave it out for more than 2 hours.
+
+---
+
+## 30. Egg Salad
+**Slug** `classic-egg-salad` · **Country** United States · **Serves** 4 · **Publish by February 15**
+**prepTime** PT10M · **cookTime** PT12M · **totalTime** PT37M (includes 15 minutes of cooling)
+**description** Creamy egg salad with two textures: yolks mashed smooth into the dressing and whites left in chunks.
+
+- 8 large eggs, cold from the fridge
+- 1/4 cup (60 g) mayonnaise
+- 2 tsp Dijon mustard
+- 1 tsp lemon juice
+- 1/2 tsp fine salt
+- 1/8 tsp black pepper
+- 1 celery stalk, finely diced
+- 2 tbsp chopped chives
+- 8 slices soft bread, to serve
+
+**Steps**
+1. Bring a pot of water to a boil. Lower in the eggs with a spoon and boil gently for 12 minutes.
+   → eggs in bubbling water
+2. Move them to a bowl of ice water for 15 minutes. Warm eggs melt the mayonnaise.
+   → eggs in ice water
+3. Peel them, dry them, and cut them in half. Drop the yolks into a bowl.
+   → yolks in one bowl, whites on a board
+4. Mash the yolks with the mayonnaise, mustard, lemon juice, salt and pepper until smooth. This is your dressing.
+   → smooth yellow dressing
+5. Chop the whites into 1/2-inch pieces.
+   → chopped whites
+6. Fold the whites, celery and chives into the dressing. Taste for salt.
+   → finished egg salad
+7. Spread it thickly on soft bread.
+   → egg salad sandwich
+
+**If it goes wrong**
+- Why is it runny? The eggs were wet or still warm. Chill it for 30 minutes and it firms up.
+- Why does it taste flat? It needs salt and lemon more than it needs mayonnaise.
+- **Leftovers:** 3 days in the fridge. Don’t leave it out for more than 2 hours.
+
+---
+
+## 31. Italian Pasta Salad
+**Slug** `italian-pasta-salad` · **Country** United States · **Serves** 10 · **Publish by April 20**
+**prepTime** PT20M · **cookTime** PT12M · **totalTime** PT1H32M (includes 1 hour of chilling)
+**description** Tangy pasta salad with salami, mozzarella and olives that doesn’t dry out in the fridge, because the dressing goes on twice.
+
+- 1 lb (450 g) rotini
+- 1 tbsp plus 1 tsp fine salt, divided
+- 2/3 cup (160 ml) extra-virgin olive oil
+- 1/3 cup (80 ml) red wine vinegar
+- 1 tbsp Dijon mustard
+- 1 garlic clove, finely grated
+- 2 tsp dried oregano
+- 1/2 tsp black pepper
+- 1 pint (300 g) cherry tomatoes, halved
+- 1 cucumber, diced
+- 1/2 small red onion, thinly sliced
+- 8 oz (225 g) mozzarella pearls, drained
+- 4 oz (115 g) salami, cut into strips
+- 1/2 cup (70 g) black olives, halved
+- 1/2 cup chopped parsley
+
+**Steps**
+1. Cook the rotini in a big pot of water with 1 tbsp salt, for 1 to 2 minutes longer than the package says. Pasta gets firmer when it’s cold.
+   → pasta boiling
+2. Shake the oil, vinegar, mustard, garlic, oregano, pepper and 1 tsp salt in a jar until creamy.
+   → dressing in a jar
+3. Drain the pasta and rinse it under cold water until it’s cool. Shake off all the water.
+   → rinsing pasta in a colander
+4. Toss the pasta with two thirds of the dressing in a big bowl. Keep the rest in the fridge.
+   → pasta glossy with dressing
+5. Add the tomatoes, cucumber, onion, mozzarella, salami and olives, and toss.
+   → colorful salad
+6. Cover and chill for at least 1 hour. The pasta soaks up the dressing as it sits.
+   → covered bowl
+7. Just before you serve, pour on the rest of the dressing, add the parsley, and toss again.
+   → glossy finished salad
+
+**If it goes wrong**
+- Why is mine dry? The pasta drank the dressing. Add a splash of oil and vinegar.
+- Can I make it the day before? Yes. Leave out the tomatoes, cucumber and last third of the dressing until serving.
+- **Leftovers:** 4 days in the fridge. At a picnic, put it away after 2 hours, or 1 hour if it’s over 90°F.
+
+---
+
+## 32. Crispy Hash Browns
+**Slug** `crispy-hash-browns` · **Country** United States · **Serves** 3 · **Publish by February 18**
+**prepTime** PT10M · **cookTime** PT15M · **totalTime** PT25M
+**description** Diner-style shredded hash browns with a crisp brown crust. Two potatoes, one skillet, and no gray, gummy middle.
+
+- 1 lb (450 g) russet potatoes, about 2 medium
+- 3 tbsp vegetable oil, divided
+- 1/2 tsp fine salt
+- 1/8 tsp black pepper
+- 1 tbsp (14 g) unsalted butter
+
+**Steps**
+1. Peel the potatoes and grate them on the big holes of a box grater.
+   → grated potato
+2. Rinse the shreds in a bowl of cold water, swishing, until the water stays clear. The starch you wash off is what makes them gummy and gray.
+   → shreds in cloudy water
+3. Pile them in a clean towel, twist it tight and squeeze hard over the sink. Then squeeze again. Dry potatoes crisp, and wet ones steam.
+   → squeezing a towel
+4. Heat 2 tbsp oil in a 10-inch nonstick or cast-iron skillet over medium-high until it shimmers. Toss the potatoes with the salt and pepper.
+   → shimmering oil
+5. Spread them in an even layer, about 1/2 inch thick, and press down lightly. Cook 6 to 8 minutes without moving them, until the bottom is deep golden.
+   → golden edge showing
+6. Cut into quarters and flip each one. Add the last 1 tbsp oil and the butter around the edge. Cook 5 to 6 minutes more.
+   → flipped crisp quarters
+7. Slide onto a plate and serve right away.
+   → plate with eggs
+
+**If it goes wrong**
+- Why are they falling apart? They were flipped too soon. Wait for a dark golden crust.
+- Can I use frozen shreds? Yes. Cook them straight from frozen and add 3 to 4 minutes per side.
+- **Leftovers:** 3 days in the fridge. Crisp them in a dry skillet.
+
+---
+
+## 33. Roasted Broccoli
+**Slug** `roasted-broccoli` · **Country** United States · **Serves** 4 · **Publish by February 16**
+**prepTime** PT10M · **cookTime** PT20M · **totalTime** PT30M
+**description** Roasted broccoli with crisp brown edges, garlic, lemon and Parmesan. Sweet and nutty, never soggy.
+
+- 1 1/2 lb (680 g) broccoli, about 2 large heads
+- 3 tbsp olive oil
+- 1/2 tsp fine salt
+- 1/4 tsp black pepper
+- 3 garlic cloves, thinly sliced
+- 1/4 cup (25 g) grated Parmesan
+- 1 tbsp lemon juice
+
+**Steps**
+1. Put a rimmed baking sheet in the oven and heat it to 425°F. A hot pan starts browning right away.
+   → empty sheet in the oven
+2. Cut the broccoli into florets with one flat side each. Peel the thick stem and slice it 1/4 inch thick, because it’s the sweetest part.
+   → flat-sided florets and sliced stem
+3. Dry it very well. Water turns to steam, and steam makes it soggy.
+   → drying in a towel
+4. Toss with the oil, salt and pepper.
+   → oiled broccoli in a bowl
+5. Tip it onto the hot sheet, flat sides down, with space between. Roast 12 minutes.
+   → florets flat side down
+6. Scatter over the garlic, stir, and roast 5 to 8 minutes more, until the edges are dark and the stems are tender.
+   → browned broccoli with garlic
+7. Toss with the lemon juice and Parmesan, and serve hot.
+   → finished broccoli
+
+**If it goes wrong**
+- Why is it soggy? It was wet, or the pan was crowded. Use two sheets.
+- Can I use frozen broccoli? Yes. Don’t thaw it. Roast it at 450°F for 25 to 30 minutes, until the edges are brown.
+- **Leftovers:** 4 days in the fridge. Good cold in salads and pasta.
+
+---
+
+## 34. Roasted Brussels Sprouts
+**Slug** `roasted-brussels-sprouts` · **Country** United States · **Serves** 4 · **Publish by February 17**
+**prepTime** PT10M · **cookTime** PT25M · **totalTime** PT35M
+**description** Crispy roasted Brussels sprouts with a sticky balsamic honey glaze. Brown outside, tender inside, and not bitter.
+
+- 1 1/2 lb (680 g) Brussels sprouts
+- 3 tbsp olive oil
+- 3/4 tsp fine salt
+- 1/4 tsp black pepper
+- 1 tbsp balsamic vinegar
+- 1 tbsp honey
+
+**Steps**
+1. Heat the oven to 425°F.
+   → oven at 425
+2. Trim the ends, pull off any yellow leaves, and cut the sprouts in half through the stem, so they hold together. Keep the loose green leaves. They turn into chips.
+   → halved sprouts and loose leaves
+3. Toss with the oil, salt and pepper right on a rimmed baking sheet.
+   → oiled sprouts on the sheet
+4. Turn every one cut side down, with space between. The flat side is where the crust forms.
+   → sprouts cut side down
+5. Roast 20 to 25 minutes without stirring, until the cut sides are deep brown and a knife goes in easily.
+   → deep brown cut sides
+6. Stir the vinegar and honey, pour it over the hot sprouts, and toss. Added earlier, the honey burns.
+   → glazed sprouts
+7. Serve right away, while the leaves are crisp.
+   → bowl of sprouts
+
+**If it goes wrong**
+- Why are mine bitter? They were old, large, or steamed. Buy small, tight ones and roast them hot.
+- How do I add bacon? Scatter 4 chopped slices over the sheet before roasting, and use 1 tbsp less oil.
+- **Leftovers:** 4 days in the fridge. Crisp them at 400°F for 8 minutes.
+
+---
+
+## 35. Irish Soda Bread
+**Slug** `irish-soda-bread` · **Country** Ireland · **Makes** 12 slices · **Publish by February 22, for St. Patrick’s Day (March 17)**
+**prepTime** PT10M · **cookTime** PT40M · **totalTime** PT1H20M (includes 30 minutes of cooling)
+**description** Plain Irish soda bread with a craggy crust and a soft middle. Four ingredients, no yeast, no kneading and no waiting.
+
+- 4 cups (500 g) all-purpose flour
+- 1 tsp baking soda
+- 1 1/4 tsp fine salt
+- 1 3/4 cups (420 ml) cold buttermilk
+
+**Steps**
+1. Heat the oven to 425°F and dust a baking sheet with flour. Do this first, because the dough can’t wait.
+   → floured baking sheet
+2. Whisk the flour, baking soda and salt in a wide bowl. Break up any lumps of baking soda, which taste bitter.
+   → whisked flour
+3. Make a well and pour in most of the buttermilk. Stir with one hand, fingers spread, in big circles, until it just comes together. Add the rest only if there’s dry flour left.
+   → shaggy dough in a bowl
+4. Tip it onto a floured counter. Pat it into a round, about 1 1/2 inches thick. Don’t knead it. Kneading makes it tough.
+   → round on the counter
+5. Move it to the sheet and cut a deep cross, almost to the bottom. The thick middle needs this to cook through.
+   → loaf with a deep cross
+6. Bake 15 minutes, then turn the oven down to 400°F and bake 20 to 25 minutes more, until it’s brown and sounds hollow when you knock on the bottom.
+   → golden loaf
+7. Cool on a rack for 30 minutes. For a softer crust, wrap it in a clean towel. Serve with plenty of butter.
+   → sliced bread with butter
+
+**If it goes wrong**
+- Why is it gummy inside? The cross was too shallow, or it was cut hot. Bake it 5 more minutes and let it cool.
+- What if I don’t have buttermilk? Stir 1 3/4 tbsp lemon juice into 1 3/4 cups milk and leave it 5 minutes.
+- Where are the raisins? That’s the American version. Add 3/4 cup raisins, 2 tbsp sugar and 1 tbsp caraway seeds if you like it.
+- **Leftovers:** Best the day it’s baked. Toast it for the next 2 days, or freeze slices for 3 months.
+
+---
+
+## 36. Chicken and Rice Casserole
+**Slug** `chicken-and-rice-casserole` · **Country** United States · **Serves** 6 · **Publish by February 19**
+**prepTime** PT15M · **cookTime** PT1H10M · **totalTime** PT1H35M (includes 10 minutes of resting)
+**description** Creamy chicken and rice casserole from scratch, with no canned soup and no crunchy rice. The rice cooks right in the sauce.
+
+- 3 tbsp (42 g) unsalted butter
+- 1 onion, finely diced
+- 8 oz (225 g) mushrooms, sliced
+- 3 garlic cloves, minced
+- 3 tbsp all-purpose flour
+- 3 cups (720 ml) low-sodium chicken broth
+- 1 cup (240 ml) whole milk
+- 1 1/2 tsp fine salt, divided
+- 1/2 tsp black pepper
+- 1/2 tsp dried thyme
+- 1 1/2 cups (280 g) long-grain white rice
+- 1 1/2 lb (680 g) boneless, skinless chicken thighs
+- 1/2 tsp paprika
+- 1 cup (115 g) cheddar, freshly grated
+- 2 tbsp chopped parsley
+
+**Steps**
+1. Heat the oven to 375°F and butter a 9x13-inch dish with a little of the butter.
+   → buttered dish
+2. Melt the rest of the butter in a large skillet over medium. Cook the onion and mushrooms for 8 minutes, until brown. Add the garlic for 1 minute.
+   → browned mushrooms and onion
+3. Stir in the flour for 1 minute. Pour in the broth and milk a little at a time, stirring, until smooth. Add 1 tsp salt, the pepper and the thyme, and bring to a boil. It has to go in hot, or the rice won’t cook.
+   → bubbling thin sauce
+4. Spread the rice in the dish and pour the hot sauce over. Stir so every grain is wet.
+   → rice covered in sauce
+5. Season the chicken with the last 1/2 tsp salt and the paprika. Lay it on top.
+   → chicken on top of the rice
+6. Cover tightly with foil and bake 45 minutes. Any gap lets out the steam that cooks the rice.
+   → tightly covered dish
+7. Take off the foil. The rice should be soft and the chicken 165°F. Scatter on the cheddar and bake 5 to 10 minutes, until melted.
+   → melted cheese
+8. Rest 10 minutes, so the rice soaks up the last of the sauce. Top with parsley.
+   → scoop of creamy rice and chicken
+
+**If it goes wrong**
+- Why is the rice still hard? The foil was loose, or the sauce went in cold. Add 1/2 cup hot broth, cover tightly, and bake 10 to 15 minutes more.
+- Can I use brown rice? Not at these times. It needs about 30 minutes longer and 3/4 cup more broth, so put the chicken on halfway.
+- **Leftovers:** Get it into the fridge within 2 hours. It keeps 4 days. Reheat with a splash of broth until it’s steaming.
+
+---
+
+## 37. Tater Tot Casserole
+**Slug** `tater-tot-casserole` · **Country** United States · **Serves** 6 · **Publish by February 21**
+**prepTime** PT15M · **cookTime** PT55M · **totalTime** PT1H10M
+**description** Midwest tater tot casserole, also called hotdish, with beef and green beans in a from-scratch sauce and tots that stay crisp.
+
+- 1 1/2 lb (680 g) ground beef, 85/15
+- 1 onion, diced
+- 1 tsp fine salt
+- 1/2 tsp black pepper
+- 2 garlic cloves, minced
+- 3 tbsp all-purpose flour
+- 1 1/2 cups (360 ml) low-sodium beef broth
+- 1/2 cup (120 ml) whole milk
+- 1 tbsp Worcestershire sauce
+- 2 cups (280 g) frozen green beans
+- 1 1/2 cups (170 g) sharp cheddar, grated
+- 28 oz (800 g) frozen tater tots
+
+**Steps**
+1. Heat the oven to 425°F.
+   → frozen tots and oven ready
+2. Brown the beef with the onion, salt and pepper in a large skillet over medium-high for 8 minutes, until no pink is left. Spoon off the extra fat, or the bottom goes greasy.
+   → browned beef and onion
+3. Stir in the garlic and flour for 1 minute.
+   → floured beef
+4. Pour in the broth and milk a little at a time. Add the Worcestershire and simmer 3 minutes, until thick.
+   → thick sauce
+5. Stir in the frozen green beans and pour it all into a 9x13-inch dish. Sprinkle with 1 cup of the cheddar.
+   → filling with cheese on top
+6. Line up the tots in rows on top, still frozen. Thawed tots go mushy.
+   → neat rows of tots
+7. Bake without foil for 35 to 40 minutes, until the tots are deep golden and the sides bubble. Sprinkle on the last 1/2 cup cheddar for the final 5 minutes.
+   → golden, bubbling casserole
+
+**If it goes wrong**
+- Why are my tots soft? The oven was too cool, or the dish was covered. Finish it under the broiler for 2 minutes, and watch it.
+- Can I make it ahead? Make the filling up to 2 days ahead and chill it. Add the frozen tots just before baking, and give it 10 more minutes.
+- **Leftovers:** 4 days in the fridge. Reheat at 375°F, uncovered, so the tots crisp up.

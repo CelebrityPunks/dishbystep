@@ -7203,5 +7203,173 @@
    }
   ],
   "keep": "4 days in the fridge. Fry chopped beef and potatoes in butter for hash, or make Reubens."
+ },
+ "crispy-french-fries": {
+  "wrong": [
+   {
+    "q": "Why are mine limp?",
+    "a": "They were fried once, or the pot was too full and the oil cooled down. Smaller batches fix it."
+   },
+   {
+    "q": "Why are they dark but raw inside?",
+    "a": "The first oil was too hot, or the potatoes weren’t rinsed."
+   },
+   {
+    "q": "Can I bake them?",
+    "a": "Yes. Soak and dry them, toss with 3 tbsp oil, and bake at 425°F for 35 to 40 minutes, turning once."
+   }
+  ],
+  "keep": "3 days in the fridge. Crisp them at 425°F for 6 to 8 minutes."
+ },
+ "oven-beef-brisket": {
+  "wrong": [
+   {
+    "q": "Why is mine tough?",
+    "a": "It came out too early. Brisket gets tough first and tender later, so keep going."
+   },
+   {
+    "q": "Why is it dry?",
+    "a": "It was cut too soon, or the lid leaked. Use foil under the lid, and warm the slices in the gravy."
+   },
+   {
+    "q": "Can I make it ahead?",
+    "a": "Yes, and it’s better. Chill it whole in its juices, slice it cold, and reheat the slices in the gravy at 325°F."
+   }
+  ],
+  "keep": "4 days in the fridge or 3 months frozen, in the gravy."
+ },
+ "salisbury-steak": {
+  "wrong": [
+   {
+    "q": "Why did they fall apart?",
+    "a": "They were moved too soon. Wait until they let go of the pan."
+   },
+   {
+    "q": "Why is the gravy thin?",
+    "a": "Let it bubble 3 more minutes with the steaks out."
+   }
+  ],
+  "keep": "4 days in the fridge or 3 months frozen, in the gravy."
+ },
+ "classic-tuna-salad": {
+  "wrong": [
+   {
+    "q": "Why is it watery?",
+    "a": "The tuna wasn’t pressed. Stir in another half can of dry tuna."
+   },
+   {
+    "q": "Can I make a tuna melt?",
+    "a": "Yes. Top it with cheese on buttered bread and cook it in a pan over medium-low until golden."
+   }
+  ],
+  "keep": "3 days in the fridge. Don’t leave it out for more than 2 hours."
+ },
+ "classic-egg-salad": {
+  "wrong": [
+   {
+    "q": "Why is it runny?",
+    "a": "The eggs were wet or still warm. Chill it for 30 minutes and it firms up."
+   },
+   {
+    "q": "Why does it taste flat?",
+    "a": "It needs salt and lemon more than it needs mayonnaise."
+   }
+  ],
+  "keep": "3 days in the fridge. Don’t leave it out for more than 2 hours."
+ },
+ "italian-pasta-salad": {
+  "wrong": [
+   {
+    "q": "Why is mine dry?",
+    "a": "The pasta drank the dressing. Add a splash of oil and vinegar."
+   },
+   {
+    "q": "Can I make it the day before?",
+    "a": "Yes. Leave out the tomatoes, cucumber and last third of the dressing until serving."
+   }
+  ],
+  "keep": "4 days in the fridge. At a picnic, put it away after 2 hours, or 1 hour if it’s over 90°F."
+ },
+ "crispy-hash-browns": {
+  "wrong": [
+   {
+    "q": "Why are they falling apart?",
+    "a": "They were flipped too soon. Wait for a dark golden crust."
+   },
+   {
+    "q": "Can I use frozen shreds?",
+    "a": "Yes. Cook them straight from frozen and add 3 to 4 minutes per side."
+   }
+  ],
+  "keep": "3 days in the fridge. Crisp them in a dry skillet."
+ },
+ "roasted-broccoli": {
+  "wrong": [
+   {
+    "q": "Why is it soggy?",
+    "a": "It was wet, or the pan was crowded. Use two sheets."
+   },
+   {
+    "q": "Can I use frozen broccoli?",
+    "a": "Yes. Don’t thaw it. Roast it at 450°F for 25 to 30 minutes, until the edges are brown."
+   }
+  ],
+  "keep": "4 days in the fridge. Good cold in salads and pasta."
+ },
+ "roasted-brussels-sprouts": {
+  "wrong": [
+   {
+    "q": "Why are mine bitter?",
+    "a": "They were old, large, or steamed. Buy small, tight ones and roast them hot."
+   },
+   {
+    "q": "How do I add bacon?",
+    "a": "Scatter 4 chopped slices over the sheet before roasting, and use 1 tbsp less oil."
+   }
+  ],
+  "keep": "4 days in the fridge. Crisp them at 400°F for 8 minutes."
+ },
+ "irish-soda-bread": {
+  "wrong": [
+   {
+    "q": "Why is it gummy inside?",
+    "a": "The cross was too shallow, or it was cut hot. Bake it 5 more minutes and let it cool."
+   },
+   {
+    "q": "What if I don’t have buttermilk?",
+    "a": "Stir 1 3/4 tbsp lemon juice into 1 3/4 cups milk and leave it 5 minutes."
+   },
+   {
+    "q": "Where are the raisins?",
+    "a": "That’s the American version. Add 3/4 cup raisins, 2 tbsp sugar and 1 tbsp caraway seeds if you like it."
+   }
+  ],
+  "keep": "Best the day it’s baked. Toast it for the next 2 days, or freeze slices for 3 months."
+ },
+ "chicken-and-rice-casserole": {
+  "wrong": [
+   {
+    "q": "Why is the rice still hard?",
+    "a": "The foil was loose, or the sauce went in cold. Add 1/2 cup hot broth, cover tightly, and bake 10 to 15 minutes more."
+   },
+   {
+    "q": "Can I use brown rice?",
+    "a": "Not at these times. It needs about 30 minutes longer and 3/4 cup more broth, so put the chicken on halfway."
+   }
+  ],
+  "keep": "Get it into the fridge within 2 hours. It keeps 4 days. Reheat with a splash of broth until it’s steaming."
+ },
+ "tater-tot-casserole": {
+  "wrong": [
+   {
+    "q": "Why are my tots soft?",
+    "a": "The oven was too cool, or the dish was covered. Finish it under the broiler for 2 minutes, and watch it."
+   },
+   {
+    "q": "Can I make it ahead?",
+    "a": "Make the filling up to 2 days ahead and chill it. Add the frozen tots just before baking, and give it 10 more minutes."
+   }
+  ],
+  "keep": "4 days in the fridge. Reheat at 375°F, uncovered, so the tots crisp up."
  }
 }
