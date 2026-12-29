@@ -16,6 +16,7 @@
 - [28 Dinners Under 500 Calories, Rice and Bread Included](https://dishbystep.com/guides/dinners-under-500-calories/): sides counted
 - [37 Vegetarian Dinners You’d Cook Anyway](https://dishbystep.com/guides/vegetarian-dinners/): checked for hidden stock, fish sauce and gelatin
 - [A Week of Dinners for Four, With One Shopping List](https://dishbystep.com/guides/weekly-dinner-plan/): five dinners, already added up
+- [What to Make With a Rotisserie Chicken: 13 Dinners](https://dishbystep.com/guides/rotisserie-chicken/): how many cups, what to skip, and when it goes in
 - [47 Freezer Meals, and Exactly When to Freeze Each One](https://dishbystep.com/guides/freezer-meals/): raw or cooked, how long it keeps, and how to cook it later
 - [50 Dairy-Free Dinners, Even the Creamy Ones](https://dishbystep.com/guides/dairy-free-dinners/): with what to check on each label
 - [50 Gluten-Free Dinners With Nothing to Replace](https://dishbystep.com/guides/gluten-free-dinners/): with what to check on each label
