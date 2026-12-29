@@ -34,7 +34,7 @@ export function doneness(ings){
   return [...out];
 }
 // raw or soft eggs: said in the recipe, or known from the dish when the wording doesn't give it away
-const RAW_EGG=new Set(['classic-tiramisu','spaghetti-carbonara','eggs-benedict','molten-chocolate-lava-cakes','japanese-omurice','miso-ramen','classic-chocolate-mousse','classic-caesar-salad','japanese-beef-sukiyaki','japanese-tonkotsu-ramen','japanese-chicken-katsudon','classic-scotch-egg','classic-baked-alaska','turkish-pide','french-chocolate-souffle','classic-opera-cake','georgian-adjaruli-khachapuri']), SOFT=/runny|sunny[- ]side|soft[- ]boiled|\bsoft eggs?\b|poached eggs?|jammy yolk/i;
+const RAW_EGG=new Set(['classic-tiramisu','spaghetti-carbonara','eggs-benedict','molten-chocolate-lava-cakes','japanese-omurice','miso-ramen','classic-chocolate-mousse','classic-caesar-salad','japanese-beef-sukiyaki','japanese-tonkotsu-ramen','japanese-chicken-katsudon','classic-scotch-egg','classic-baked-alaska','turkish-pide','french-chocolate-souffle','classic-opera-cake','georgian-adjaruli-khachapuri']), SOFT=/yolks?[^.]{0,20}runny|runny (?:yolk|egg)|sunny[- ]side|soft[- ]boiled|\bsoft eggs?\b|poached eggs?|jammy yolk/i;
 const RAW_FISH=/sushi[- ]grade|sashimi[- ]grade|ceviche/i;
 // "Ground beef, 80/20 - 2 lb" -> "2 lb ground beef, 80/20"
 const amountFirst=i=>{const m=/^([^\d].*?) - (\d[^,(]*(?:\([^)]*\))?)(.*)$/.exec(i); return m?`${m[2].trim()} ${m[1][0].toLowerCase()+m[1].slice(1)}${m[3]}`:i};
