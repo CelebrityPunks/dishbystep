@@ -210,7 +210,18 @@
   "when": "Serve hot, cut open to show the steaming beef and vegetable filling.",
   "replace": {
    "Serve hot, cut open to show the steaming beef and vegetable filling.": "Cool 10 minutes, because the filling is very hot, then serve."
-  }
+  },
+  "steps": [
+   "Rub 1/2 cup plus 1 tbsp (120 g) shortening and 2 tbsp (25 g) butter into 4 cups (500 g) bread flour and 1 tsp salt, until it looks like crumbs. Add 3/4 cup (175 ml) cold water and knead 5 minutes, until smooth. This pastry needs kneading, so it’s strong enough to hold the filling.",
+   "Wrap and chill for 30 minutes, then heat the oven to 400°F. Roll 4 circles, each 10 inches (25 cm) across. A dinner plate makes a good guide.",
+   "Cut the beef, potato and rutabaga into pieces no bigger than 1/2 inch, because they go in raw. Toss with the onion, 1 1/2 tsp salt and plenty of black pepper.",
+   "Pile a quarter of the filling on one half of each circle, and leave 1 inch bare at the edge. Dot with butter, which makes the gravy.",
+   "Wet the edge, fold the pastry over, and press to seal. Then fold the edge over itself in small pleats, all the way along. A good crimp keeps the juice in.",
+   "Move the pasties to a lined baking sheet. Brush with beaten egg and cut a small slit in the top to let out steam.",
+   "Bake 20 minutes at 400°F. Turn the oven down to 350°F and bake 25 minutes more, until deep golden. A thin knife through the slit should slide into the potato. If it doesn’t, give it 10 more minutes.",
+   "Cool 10 minutes, because the filling is very hot. Eat it from your hand, starting at one end."
+  ],
+  "date": "2026-12-29"
  },
  "indian-chole-bhature": {
   "when": "then simmer with 1 tea bag and salt 25 to 30 min until tender; discard the bag.",
@@ -1510,7 +1521,17 @@
    "baking powder and the spices": "baking powder, 1 tsp smoked paprika, 1/2 tsp garlic powder and 1/2 tsp ground cumin",
    "until deep golden and crisp.": "until deep golden and crisp. The fish should flake easily and read 145°F."
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Start heating 2 cups (500 ml) oil in a deep, heavy pan to 375°F. Whisk 1 cup (120 g) flour, 1/4 cup (30 g) cornstarch, 1 tsp baking powder, 1 tsp smoked paprika, 1/2 tsp garlic powder and 1/2 tsp cumin. Stir in 1 cup (240 ml) cold lager just until it comes together. A few lumps are fine.",
+   "Cut 1 lb (450 g) cod into 8 strips. Pat them very dry, because batter slides off wet fish, and season with 1 tsp salt.",
+   "Dip each strip in the batter and hold it up for a few seconds, so the extra drips off.",
+   "Lay in 3 or 4 strips, letting go away from you. Fry 3 to 4 minutes, turning once, until deep golden and crisp. The fish should flake and read 145°F. Get the oil back to 375°F before the next batch.",
+   "Drain on a wire rack, because paper towels steam the crust soft. Squeeze half the lime over the fish.",
+   "Whisk 1/2 cup (120 g) sour cream, 1/4 cup (60 g) mayonnaise, the minced chipotle, 1 tbsp adobo sauce and the juice of the other half lime.",
+   "Warm 8 tortillas in a dry skillet for 30 seconds per side, until soft with a few brown spots. Keep them wrapped in a towel.",
+   "Put cabbage in each tortilla first, so the fish sits on something crunchy. Add the fish, onion, radish and cilantro, then the chipotle cream. Eat right away, with lime wedges."
+  ]
  },
  "chicken-enchiladas": {
   "when": "green chiles",
@@ -2076,7 +2097,17 @@
   "replace": {
    "Bring 6 cups chicken stock": "Bring 6 cups low-sodium chicken stock"
   },
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "steps": [
+   "Cover 1/2 cup dried wood ear mushrooms with hot water for 20 minutes, until soft and floppy. Drain, cut off any hard bits, and slice thinly.",
+   "Slice 8 oz pork into thin strips. It’s easier after 15 minutes in the freezer. Cut 7 oz tofu and 1/2 cup bamboo shoots into matchsticks, all about the same size.",
+   "Bring 6 cups low-sodium chicken stock to a boil. Add the pork a little at a time, stirring so it doesn’t clump, then the mushrooms and bamboo shoots.",
+   "Simmer 5 minutes, until no pork is pink, and skim off the foam. Stir in 1 tbsp soy sauce, 1 tsp dark soy sauce, 1 tsp sugar, 1/2 tsp salt and 1 tsp white pepper, then slide in the tofu.",
+   "Stir 3 tbsp cornstarch into 3 tbsp cold water again, because it sinks. Pour it into the simmering soup while you stir, and cook 1 minute, until it coats a spoon.",
+   "Turn off the heat. Pour in the beaten eggs in a thin stream while you stir slowly in one direction. Wait 10 seconds before you stir again, so the ribbons set.",
+   "Stir in 1/4 cup rice vinegar and 1 tsp sesame oil. Vinegar goes in last, because boiling dulls it. Taste. For more sour, add vinegar. For more heat, add white pepper.",
+   "Ladle into bowls and top with scallions and a little chili oil. Serve very hot."
+  ]
  },
  "general-tsos-chicken": {
   "when": "hoisin",
@@ -4857,6 +4888,80 @@
    "Stir in 1 tbsp butter and cook 2 more minutes. Stop while it’s still a little runnier than you want.",
    "Spoon into bowls and rest 10 minutes. It thickens as it cools.",
    "Dust with cinnamon. Serve warm, or chill and stir in a splash of milk first."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-italian-struffoli": {
+  "when": "glossy and coated",
+  "steps": [
+   "Whisk 2 cups flour, 3 tbsp sugar, the orange and lemon zest, 1/2 tsp salt and 1/2 tsp baking powder in a large bowl.",
+   "Work in 2 tbsp soft butter, 3 eggs and 1 tsp vanilla. Knead 5 minutes, until smooth and only a little tacky. Cover and rest 30 minutes, so it rolls without springing back.",
+   "Roll the dough into ropes 1/2 inch thick, cut into 1/2-inch pieces, and roll into balls the size of a chickpea. They nearly double in the oil, and big ones turn hard.",
+   "Heat 3 cups oil in a deep, heavy pot to 350°F. It should come no more than halfway up. Test one ball. It should sizzle and float right away.",
+   "Fry a handful at a time for 2 to 3 minutes, stirring so they color evenly, until deep golden. Too many at once cools the oil and makes them greasy. Drain on paper towels.",
+   "Warm 3/4 cup honey with 1 tbsp orange juice in a wide pan over low heat for 1 to 2 minutes, until it’s runny. Don’t boil it, or it sets hard.",
+   "Take the pan off the heat, add the balls, and fold gently until every one shines. Wait 5 minutes and fold again, so the honey clings and doesn’t puddle.",
+   "With wet hands, shape them into a ring or a mound on a plate. Add the sprinkles and candied peel while the honey is sticky. Let it set for 30 minutes, then pull off pieces to eat."
+  ],
+  "date": "2026-12-29"
+ },
+ "japanese-okonomiyaki": {
+  "when": "into the okonomiyaki sauce",
+  "steps": [
+   "Whisk 1 cup flour and 1/4 tsp each of salt, sugar and baking powder with the grated nagaimo and 3/4 cup dashi, just until smooth. Nagaimo is a sticky yam that keeps the middle light. If you skip it, add 1 more tsp baking powder.",
+   "Cover and chill for 1 hour. The rest softens the flour, so the pancake is tender.",
+   "Whisk 1 1/2 tbsp sugar, 2 tbsp oyster sauce, 4 tbsp ketchup and 3 1/2 tbsp Worcestershire, until the sugar dissolves. That’s the sauce.",
+   "Shred the cabbage finely, until you have 8 to 9 cups. Thick pieces make the pancake fall apart. Chop the beni shoga and cut the pork belly slices in half.",
+   "Fold the eggs, tenkasu, beni shoga and cabbage into the batter, only until coated. It looks like far too much cabbage. It cooks down.",
+   "Heat a little of the oil in a skillet over medium. Spoon in a quarter of the mix and shape a round 6 inches wide and 3/4 inch thick. Don’t press it down. Lay pork on top in one layer.",
+   "Cook 5 to 6 minutes, until the bottom is brown. Turn it over with two spatulas, cover, and cook 5 to 6 minutes more, until the pork is crisp and nothing in the middle is wet. Repeat with the rest.",
+   "Put it on a plate pork side up. Brush with sauce, zigzag with mayonnaise, and top with bonito flakes, aonori and green onions. The heat makes the flakes dance."
+  ],
+  "date": "2026-12-29"
+ },
+ "korean-japchae": {
+  "when": "into a thin omelet",
+  "steps": [
+   "Soak 2 dried shiitake in warm water for 2 hours, until soft all the way through. Squeeze them dry, throw away the stems, and cut into thin strips.",
+   "Toss the beef with 1 tbsp soy sauce, 1 tsp sugar and 1 tsp sesame oil. Leave it 10 minutes while you cut the vegetables.",
+   "Boil 4 oz noodles for 6 to 7 minutes, until see-through and chewy. Drain, rinse cold, and toss with 1 tbsp sesame oil right away, so they don’t clump. Snip them a few times with scissors.",
+   "Boil the spinach for 30 seconds, then rinse it cold to keep it green. Squeeze out all the water, because wet spinach waters down the dish, and season with a pinch of salt.",
+   "Heat a little oil in a skillet over medium-high. Cook the onion, carrot, both mushrooms, bell pepper and beef one after another, with a pinch of salt for the vegetables, 2 to 3 minutes each. The vegetables should still have some bite.",
+   "Toss the noodles with 1 tbsp plus 1 tsp soy sauce, 1 tbsp sugar, the garlic and the rest of the sesame oil. Warm them in the skillet for 1 minute, until they drink it up.",
+   "Wipe the skillet and turn the heat to low. Pour in the beaten egg, tilt it thin, and cook until set but not brown. Roll it up and slice into thin strips.",
+   "Toss it all with the spinach and green onions, using your hands or tongs. Taste for soy sauce and sugar, since it should be a little sweet. Top with the egg and 1 tbsp sesame seeds. Serve warm or at room temperature."
+  ],
+  "date": "2026-12-29"
+ },
+ "korean-kimbap": {
+  "when": "leaving 1 inch bare at the top edge",
+  "steps": [
+   "Toss 3 cups warm cooked rice with 1 tbsp sesame oil, 1/2 tsp salt and 1 tbsp sesame seeds. Let it cool until just warm. Hot rice shrivels the seaweed.",
+   "Beat the eggs with a pinch of salt. Cook in a lightly oiled skillet over medium-low, in a layer about 1/4 inch thick, until set. Cut into long strips.",
+   "Boil the spinach for 30 seconds, rinse it cold, and squeeze out every drop you can. Season with 1 tsp sesame oil and a pinch of salt. Wet filling is what makes rolls soggy.",
+   "Cook the carrots in 1 tbsp neutral oil with a pinch of salt for 2 minutes, until they bend but still have some bite.",
+   "Lay a sheet of gim on the mat, shiny side down. With wet fingers, spread 3/4 cup rice in a thin, even layer, and leave 1 inch bare at the far edge.",
+   "Line up a quarter of the egg, spinach and carrots, 2 strips of danmuji and 2 crab sticks across the third of the rice nearest you.",
+   "Lift the mat over the filling and tuck it in tightly with your fingers, then roll away from you, squeezing as you go. Wet the bare edge to seal. Rest it seam side down for 5 minutes while you roll the others.",
+   "Brush the rolls with sesame oil. Cut into 1/2-inch slices with a sharp knife, wiping it with a damp cloth between cuts. Eat the same day."
+  ],
+  "date": "2026-12-29",
+  "ingredients": {
+   "2 cups cooked short-grain white rice (warm)": "3 cups cooked short-grain white rice (warm)",
+   "1 tbsp neutral oil, plus 1 tsp for spinach": "1 tbsp neutral oil, plus 1 tsp for the eggs"
+  }
+ },
+ "taiwanese-beef-noodle-soup": {
+  "when": "Serve hot with chopsticks",
+  "steps": [
+   "Cover 2 lb beef shank with cold water, bring to a boil, and boil 3 minutes. Drain and rinse off the gray foam. This is what keeps the broth clear.",
+   "Heat 2 tbsp oil in a heavy pot over medium. Cook the garlic, ginger, scallions and onion for 2 minutes. Stir in the tomatoes, tomato paste, doubanjiang and sugar for 1 minute, until the oil turns red.",
+   "Add the beef, both soy sauces and 1/4 cup Shaoxing wine. Stir for 2 minutes, so the beef takes on color.",
+   "Add 8 cups water or broth, the star anise, cinnamon, Sichuan peppercorns and bay leaves. A tea ball keeps the peppercorns out of your teeth. Cover and simmer very gently for 2 hours, until a chopstick slides through the beef.",
+   "Cook the noodles in a separate pot, because their starch clouds the soup. Add the bok choy for the last 1 to 2 minutes. Drain well.",
+   "Skim the fat off the broth and take out the spices. Taste it. It should be a little too salty on its own, because the noodles are plain. Divide the noodles, beef and bok choy between 4 bowls and ladle over the broth.",
+   "Top with scallions, a little chili oil and pickled mustard greens. The sour greens cut through the rich broth, so don’t skip them if you can find them.",
+   "Eat right away, before the noodles soak up the broth. If you’re saving some, keep the noodles and broth apart."
   ],
   "date": "2026-12-29"
  }
