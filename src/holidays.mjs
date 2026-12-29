@@ -1,5 +1,9 @@
 // One page per holiday, kept at the same address every year. Dishes that go missing are skipped with a warning, so a push from Muse can't break the build.
 // `when.until`: the last day the date line is shown. After that the line disappears and the build asks for next year's date.
+const BOTH={until:'2027-02-14',h:'Valentine’s Day and the game, for two',p:'They’re on the same night, so split dinner in half around the football.',l:[
+ ['Before kickoff','garlic-butter-steak-bites','Garlic butter steak bites','20 minutes in one pan. Make half.'],
+ ['First half','classic-guacamole','Guacamole and chips','10 minutes, and no cooking. Half is two avocados.'],
+ ['Halftime','molten-chocolate-lava-cakes','Molten lava cakes','Fill two the day before and keep them in the fridge. Heat the oven to 450°F during the second quarter, and bake them for 9 to 12 minutes when halftime starts.']]};
 export const HOLIDAYS=[
  {slug:'new-years',n:'New Year’s',title:'New Year’s Eve Recipes',h:'What to cook for New Year’s Eve and New Year’s Day',
   when:{until:'2027-01-01',say:'This year New Year’s Eve is Thursday, December 31, and New Year’s Day is Friday.'},
@@ -38,7 +42,18 @@ export const HOLIDAYS=[
   when:{until:'2027-02-14',say:'The next one is Sunday, February 14, 2027. It’s also Valentine’s Day.'},
   p:'Good game food can be eaten with one hand and doesn’t need you in the kitchen at kickoff. Pick one big pot or slow roast, one thing that’s crisp, and one dip. That’s enough. Let somebody else bring the drinks.',
   know:['Don’t leave food out for more than two hours in total.','Keep hot food at 140°F or above. A slow cooker on warm is made for this.','Keep dips with dairy at 40°F or below, in a bowl set over ice.'],
-  plan:['The day before: make the chili and bake the brownies.','That morning: start the pulled pork. It takes 8 hours on low.','Just before kickoff: bake the wings, the dip and the nachos.'],
+  desc:'Wings, chili, dips and more, with how much to make for 6, 12 or 20 people and a countdown to kickoff. A picture of every step.',
+  planH:'The countdown to kickoff',
+  plan:['The day before: make the chili and the brownies. Mix the spinach dip in its dish and stir together the blue cheese dip. Keep the chili and both dips in the fridge. Cool the chili in shallow containers, because a full pot stays warm for hours.','10 hours before: if you’re making pulled pork, get it into the slow cooker. It takes about 8 hours on low, and it can wait on warm.','1 hour 15 minutes before: start the wings. In the air fryer that’s two batches of 25 to 30 minutes. Bring the chili to a simmer, stirring, then keep it on low.','40 minutes before: put the dip in at 375°F, straight from the fridge. Slide the cornbread in when the dip comes out, and turn the oven up to 400°F.','10 minutes before: put the first batch of wings back in the air fryer for 5 minutes, then toss them all in the sauce.','Halftime: bring out the brownies. Swap old bowls for fresh ones, and don’t top them up.'],
+  table:{h:'How much to make',p:'This is for adults who’ll try a bit of everything. The numbers are batches of our recipes.',cols:['','For 6','For 12','For 20'],rows:[
+   ['crispy-buffalo-chicken-wings','Buffalo wings','1','2','None'],
+   ['classic-pulled-pork-sandwich','Pulled pork','','','2'],
+   ['classic-beef-chili','Chili','1','2','2'],
+   ['classic-honey-butter-cornbread','Cornbread','1','2','3'],
+   ['classic-spinach-artichoke-dip','Spinach dip','1','2','3'],
+   ['classic-fudgy-brownies','Brownies','1','1','2']],
+   after:['One batch of wings is 2 pounds, about 20 pieces, so everyone gets about 3. One batch of cornbread is 9 squares, and one of brownies is 24.','For 12, use the oven for the wings: two trays on racks at 425°F for 40 to 45 minutes. Swap the shelves halfway, and put the dip in when they come out.','For 20, wings would keep you cooking all afternoon. Pulled pork on small rolls feeds the same crowd and needs two slow cookers. Serve the chili in small cups.']},
+  both:BOTH,
   sets:[
    ['Wings and other crisp things',[['crispy-buffalo-chicken-wings','No deep fryer, blue cheese dip'],['korean-fried-chicken','Fried twice, sticky and spicy'],['classic-bang-bang-shrimp','Eat them right away'],['korean-corn-dogs','With the cheese pull']]],
    ['Dips and things to dip',[['classic-spinach-artichoke-dip','Hot and bubbly, serves 8'],['classic-guacamole','Make it the same day'],['classic-loaded-nachos','Layered, so no chip is bare'],['german-soft-pretzels','Chewy, with mustard'],['crispy-cheesy-potato-stacks','Baked in a muffin tin']]],
@@ -50,6 +65,7 @@ export const HOLIDAYS=[
   p:'Cook one thing that feels special and keep the rest simple. The best dinner for two is one where you’re both at the table and nobody is stuck at the stove. Pick a main that takes under an hour, and a dessert you made earlier.',
   know:['Most of these recipes serve four. Tap Half above the ingredients and the amounts change to two. The steps keep the full amounts, so go by the list.','Use a smaller pan when you halve. Cooking times stay about the same, but sauces thicken faster, so watch them.','Half of 3 eggs? Beat one and use half of it, about 2 tablespoons.'],
   plan:['The day before: make the dessert. Mousse, panna cotta, crème brûlée and lava cakes all wait in the fridge. Move frozen lobster or shrimp to the fridge to thaw overnight.','That afternoon: chop everything and set the table.','An hour before: open the wine and start the main. Take the steaks out of the fridge 30 minutes before they cook.','After you sit down: put the lava cakes in. From the fridge they take about 10 to 12 minutes.'],
+  both:BOTH,
   sets:[
    ['Steakhouse at home',[['classic-steak-frites','Already made for two'],['garlic-butter-steak-bites','20 minutes, one pan'],['beef-wellington','The showstopper. Wrap it the day before']]],
    ['From the sea',[['garlic-butter-lobster-tails','One tail each, 25 minutes'],['classic-shrimp-scampi','Half a pound of shrimp feeds two'],['creamy-tuscan-salmon','One pan, 30 minutes'],['classic-lobster-bisque','A starter, or dinner with bread']]],
@@ -61,5 +77,5 @@ export const HOLIDAYS=[
 export function holidays(get,day,warn){
   return HOLIDAYS.map(h=>{ const sets=h.sets.map(([t,l])=>[t,l.map(([s,note])=>({r:get(s),note,s})).filter(x=>x.r||void warn.push(`holiday ${h.slug}: no recipe called ${x.s}, left out`))]).filter(x=>x[1].length);
     const on=day<=h.when.until; if(!on) warn.push(`holiday ${h.slug}: the date has passed, add next year's in src/holidays.mjs`);
-    return {...h,sets,rs:sets.flatMap(x=>x[1].map(y=>y.r)),say:on?h.when.say:''}; }).filter(h=>h.rs.length).sort((a,b)=>!a.say-!b.say); // the ones still to come go first
+    return {...h,both:h.both&&day<=h.both.until&&h.both.l.every(x=>get(x[1]))?h.both:null,table:h.table&&h.table.rows.every(x=>get(x[0]))?h.table:null,sets,rs:sets.flatMap(x=>x[1].map(y=>y.r)),say:on?h.when.say:''}; }).filter(h=>h.rs.length).sort((a,b)=>!a.say-!b.say); // the ones still to come go first
 }
