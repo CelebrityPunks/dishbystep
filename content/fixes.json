@@ -115,10 +115,18 @@
   "date": "2026-12-29"
  },
  "classic-roast-turkey": {
-  "when": "and roast until the thigh reads 165°F.",
-  "replace": {
-   "and roast until the thigh reads 165°F.": "and roast until the thickest part of the thigh and the breast both read 165°F, about 3 hours in all for a 12 lb bird."
-  }
+  "when": "whole turkey",
+  "steps": [
+   "Make sure the turkey is fully thawed. A 12 lb bird needs 3 days in the fridge. Heat the oven to 325°F. Take the bag of giblets out from inside, and pat the bird very dry with paper towels. Don’t rinse it.",
+   "Mash 1/2 cup soft butter with the garlic and 1 tbsp each of thyme, rosemary and sage.",
+   "Loosen the skin over the breast with your fingers, and push half the butter underneath. Rub the rest outside. Season with 1 tbsp kosher salt and 1 tsp pepper.",
+   "Put the onion, lemon and herb sprigs inside. Don’t pack it tight.",
+   "Tuck the wing tips under, tie the legs, and set the bird breast side up on a rack in a roasting pan.",
+   "Pour 2 cups stock into the pan. Roast without opening the door for the first hour and a half. There’s no need to baste. It cools the oven and softens the skin.",
+   "Once the breast is golden, about 2 hours in, lay foil over it. Start checking at 2 1/2 hours. It’s done when the thickest part of the breast and the inside of the thigh both read 165°F, about 3 hours in all.",
+   "Rest for 30 minutes before you carve, or the juice ends up on the board. Spoon the fat off the pan juices and pour them over."
+  ],
+  "date": "2026-12-29"
  },
  "turkish-baklava": {
   "when": "Simmer 1 1/2 cups sugar, 1 1/2 cups water, and 1 tbsp lemon juice for 10 minutes.",
@@ -398,12 +406,18 @@
   "date": "2026-12-28"
  },
  "classic-cherry-pie": {
-  "when": "Toss 5 cups pitted cherries",
-  "replace": {
-   "Toss 5 cups pitted cherries": "Make the crust first: rub 1 cup cold butter into 2 1/2 cups flour, 1 tsp salt and 1 Tbsp sugar until crumbly, add 6 to 8 Tbsp ice water until it just holds together, shape 2 discs and chill 1 hour. Then toss 5 cups pitted cherries",
-   "brush with egg wash and": "brush with 1 egg beaten with 1 Tbsp milk and"
-  },
-  "date": "2026-12-28"
+  "when": "tart cherries",
+  "steps": [
+   "Rub 1 cup cold butter into 2 1/2 cups flour, 1 tsp salt and 1 Tbsp sugar until the biggest bits are like peas. Add 6 to 8 Tbsp ice water, just until it holds together. Shape into 2 discs and chill 1 hour. Then drain the cherries and toss them with 1 cup sugar, 1/4 cup cornstarch, 1 Tbsp lemon juice, 1/4 tsp almond extract and 1/4 tsp salt. Start heating the oven to 425°F about 20 minutes before you bake, with a baking sheet on the lowest rack.",
+   "On a floured counter, roll one disc into a 12-inch round. Ease it into a 9-inch pie dish without stretching it.",
+   "Spoon in the cherries. If there’s a lot of juice in the bowl, leave all but a few spoonfuls behind. Dot with 2 Tbsp butter.",
+   "Roll out the second disc, cut it into strips, and weave them over the top.",
+   "Trim and crimp the edge. Brush with the egg beaten with 1 Tbsp milk, and sprinkle with 1 Tbsp coarse sugar. If the strips have gone soft, chill the pie for 20 minutes.",
+   "Bake on the hot sheet at 425°F for 20 minutes, then at 375°F for 30 to 40 minutes, until thick bubbles come up in the middle. No bubbles, no set. Lay foil over the edge if it gets dark.",
+   "Cool for at least 3 hours. Cut it warm and the filling runs out.",
+   "Serve with vanilla ice cream."
+  ],
+  "date": "2026-12-29"
  },
  "salvadoran-pupusas": {
   "when": "1 tsp oregano and 1/2 tsp salt. Chill 2 hours.",
@@ -711,10 +725,17 @@
   "date": "2026-12-29"
  },
  "classic-butternut-squash-soup": {
-  "when": "1/4 tsp nutmeg, warm gently.",
-  "replace": {
-   "1/4 tsp nutmeg, warm gently.": "1/4 tsp nutmeg, warm gently, then add 1/4 tsp pepper and salt to taste."
-  },
+  "when": "butternut squash",
+  "steps": [
+   "Heat the oven to 400°F. Peel and seed 2 lb butternut squash and cut into 1-inch cubes. If the skin fights you, prick the squash and microwave it for 2 minutes first.",
+   "Toss with 1 tbsp olive oil and 1/2 tsp salt. Spread out in one layer and roast 25 to 35 minutes, until the edges are really brown. Pale squash makes bland soup.",
+   "In a soup pot, heat 1 tbsp olive oil over medium heat. Fry the sage leaves for 30 seconds, until crisp, and set them aside. Cook the onion in the same oil for 6 to 8 minutes, until soft and golden.",
+   "Stir in the garlic for 1 minute.",
+   "Add the squash and 3 cups broth, and simmer for 15 minutes.",
+   "Blend until smooth. In a regular blender, fill it only halfway, take the cap out of the lid and hold a towel over it, because hot soup can burst out. Add the last cup of broth if it’s too thick.",
+   "Stir in most of the 1/2 cup cream, 1/2 tsp cinnamon, 1/4 tsp nutmeg and 1/4 tsp pepper. Warm it gently, then taste. Add salt until it stops tasting flat, and a squeeze of lemon if you have one.",
+   "Ladle into bowls. Top with the rest of the cream, the pepitas and the crisp sage."
+  ],
   "date": "2026-12-29"
  },
  "classic-chicken-noodle-soup": {
@@ -760,11 +781,17 @@
   "date": "2026-12-29"
  },
  "classic-lobster-mac-and-cheese": {
-  "when": "Dijon, paprika, and cayenne until",
-  "replace": {
-   "Dijon, paprika, and cayenne until": "Dijon, paprika, cayenne, and 1/2 tsp pepper until",
-   "into a buttered baking dish": "into a buttered 9x13-inch baking dish"
-  },
+  "when": "lobster meat",
+  "steps": [
+   "Heat the oven to 375°F. Boil 12 oz macaroni in salted water for 2 minutes less than the box says, then drain. It finishes in the oven.",
+   "In a big pot, melt 4 tbsp butter over medium heat. Whisk in 1/4 cup flour and cook for 1 minute, until it smells a bit like toast.",
+   "Whisk in 2 cups milk and 1 cup cream a little at a time. Simmer for about 5 minutes, until it coats a spoon.",
+   "Take the pot off the heat. Stir in the cheddar and Gruyere a handful at a time, then 1 tsp Dijon, 1/2 tsp paprika, 1/4 tsp cayenne and 1/2 tsp pepper. Over the heat, the cheese goes grainy. Taste for salt.",
+   "Pat the lobster dry and cut it into big chunks, so you can taste it. Fold it in with the pasta.",
+   "Spoon into a buttered 9x13-inch baking dish. Mix the panko with the Parmesan and 2 tbsp melted butter, and scatter on top.",
+   "Bake 20 to 25 minutes, only until it bubbles and the top is golden. Longer makes the lobster tough.",
+   "Wait 5 minutes, then scatter with chives."
+  ],
   "date": "2026-12-29"
  },
  "puerto-rican-mofongo": {
@@ -1186,10 +1213,17 @@
   "date": "2026-12-29"
  },
  "classic-crab-rangoon": {
-  "when": "soy sauce and seasonings",
-  "replace": {
-   "soy sauce and seasonings": "soy sauce, 1/2 tsp garlic powder and 1/4 tsp sugar"
-  },
+  "when": "wonton wrappers",
+  "steps": [
+   "Mix 8 oz soft cream cheese with the green onions, 1 tsp soy sauce, 1 tsp Worcestershire, 1/2 tsp garlic powder and 1/4 tsp sugar until smooth. Pat the crab very dry and fold it in gently.",
+   "Lay out the wrappers a few at a time, and keep the rest under a damp towel so they don’t crack. Put 1 heaped teaspoon of filling in the middle of each.",
+   "Brush the edges with beaten egg. Bring the 4 corners up to meet, press out the air, and pinch every seam shut. Air and gaps are what make them burst.",
+   "Chill on a tray for 10 minutes.",
+   "Heat 2 cups oil to 350°F in a deep skillet or small pot. No thermometer? A scrap of wrapper should sizzle at once and turn gold in about 30 seconds.",
+   "Fry 6 at a time for 2 to 3 minutes, turning once, until golden. Let the oil heat up again between batches.",
+   "Drain on a rack for a few minutes. The filling is very hot inside.",
+   "Serve with sweet chili sauce and the rest of the green onion."
+  ],
   "date": "2026-12-29"
  },
  "classic-chicken-vindaloo": {
@@ -1644,11 +1678,20 @@
   "date": "2026-12-29"
  },
  "classic-peach-cobbler": {
-  "when": "into a buttered baking dish",
-  "replace": {
-   "into a buttered baking dish": "into a buttered 9x13-inch baking dish",
-   "until golden and bubbling, then cool": "until the top is golden and the juice bubbles in the middle, then cool"
+  "when": "ripe peaches",
+  "ingredients": {
+   "1 tbsp cornstarch": "2 tbsp cornstarch"
   },
+  "steps": [
+   "Heat the oven to 375°F. To peel 8 peaches fast, dip them in boiling water for 30 seconds, then in cold water, and the skins slip off. Slice them.",
+   "Toss with 3/4 cup sugar, 1/4 cup brown sugar, 2 tbsp cornstarch, 1 tbsp lemon juice, 1 tsp vanilla and 1/2 tsp cinnamon. Leave for 15 minutes.",
+   "Whisk 1 1/2 cups flour, 1/2 cup sugar, 2 tsp baking powder and 1/2 tsp salt.",
+   "Cut in 1/2 cup cold butter until the bits are the size of peas.",
+   "Stir in 2/3 cup milk, just until there’s no dry flour. A lumpy, sticky dough is right.",
+   "Spoon the peaches and their juice into a buttered 9x13-inch baking dish. Drop on the dough in small spoonfuls with gaps between them, so the steam gets out and the bottoms cook. Sprinkle with 1 tbsp coarse sugar.",
+   "Bake 40 to 45 minutes, until the top is deep golden and the juice bubbles thickly in the middle. Put a sheet under the dish to catch drips.",
+   "Cool for at least 10 minutes. The juice thickens as it stands. Serve warm with vanilla ice cream."
+  ],
   "date": "2026-12-29"
  },
  "shepherds-pie": {
@@ -2139,6 +2182,118 @@
    "Add the rest of the dough and pecans, and pour over the rest of the sauce.",
    "Set the pan on a baking sheet to catch drips. Bake 35 to 40 minutes, until deep golden and 190°F in the middle. If the top browns early, lay foil over it. The middle is the last part to cook.",
    "Wait 10 minutes, no longer, or the caramel sets and it sticks. Put a plate on top, turn it over, and pull it apart warm."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-braised-beef-short-ribs": {
+  "when": "short ribs",
+  "steps": [
+   "Heat the oven to 325°F. Pat 3 lb short ribs dry. Season with 1 tsp kosher salt and 1/2 tsp pepper, and dust lightly with the flour, shaking off the extra.",
+   "Heat 2 tbsp olive oil in a heavy ovenproof pot over medium-high heat. Brown the ribs in 2 batches, 3 to 4 minutes per side, until dark all over. This is where the flavor comes from, so don’t rush it. Take them out.",
+   "Pour off all but 1 tbsp of the fat. Cook the onion, carrots and celery over medium heat for 5 to 7 minutes, until soft.",
+   "Stir in the garlic and 2 tbsp tomato paste for 1 minute, until the paste turns brick red.",
+   "Pour in 2 cups red wine, scrape up the brown bits, and boil for 5 minutes to cook off the sharp taste. Add 2 cups stock.",
+   "Put the ribs back with the thyme, rosemary and bay. The liquid should come most of the way up. Bring to a simmer, cover, and cook in the oven for 2 1/2 to 3 hours, until a fork twists in with no effort.",
+   "Lift out the ribs. Strain the sauce, let it stand 10 minutes, and spoon off the fat. Then simmer about 10 minutes, until it coats a spoon. Taste for salt now, not before.",
+   "Spoon the sauce over the ribs and serve with mashed potatoes. They’re even better the next day."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-maryland-crab-cakes": {
+  "when": "lump crabmeat",
+  "steps": [
+   "Feel through 1 lb crabmeat for bits of shell without breaking the lumps. Pat it dry.",
+   "Whisk 1 egg, 1/4 cup mayonnaise, 1 tbsp Dijon, 1 tsp Worcestershire, 1 1/2 tsp Old Bay, 1 tbsp lemon juice, the parsley and 1/4 tsp salt.",
+   "Fold in the crab and 1/2 cup panko with your hands or a big spoon. Stop as soon as it holds together. It should be mostly crab.",
+   "Shape into 8 cakes, about 3 inches wide and 3/4 inch thick. Chill for 30 minutes. Don’t skip this, or they fall apart.",
+   "Heat half the oil and half the butter in a skillet over medium heat until the butter stops foaming.",
+   "Fry 4 cakes for 4 to 5 minutes, until the bottom is deep golden. Turn them once, gently, and cook 4 to 5 minutes more, to 160°F in the middle. Do the rest with the other half of the oil and butter.",
+   "Drain for a minute on paper towels.",
+   "Serve hot with lemon wedges and tartar sauce."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-pineapple-upside-down-cake": {
+  "when": "pineapple slices",
+  "steps": [
+   "Heat the oven to 350°F. Melt 1/2 cup butter and stir in 1 cup brown sugar. Spread it over the bottom of a 9-inch round pan that’s at least 2 inches deep. Set it on a baking sheet, because it can bubble over.",
+   "Dry the pineapple rings well on paper towels, or the top goes soggy. Lay 7 rings in the pan, one in the middle and 6 around it. Cut the others in half to fill the gaps or stand around the side. Put the cherries in the holes.",
+   "Whisk 1 1/2 cups flour, 1 1/2 tsp baking powder and 1/4 tsp salt.",
+   "Beat 1/2 cup soft butter with 3/4 cup sugar for 3 minutes, until pale and fluffy. Beat in 2 eggs, one at a time, then 1 tsp vanilla.",
+   "Mix in half the flour, then the milk, then the rest of the flour. Stop when it’s smooth.",
+   "Spoon the batter over the fruit and spread it gently to the edges.",
+   "Bake 40 to 45 minutes, until golden and a toothpick in the cake part comes out clean. If it browns early, lay foil on top.",
+   "Wait 10 minutes. Run a knife around the edge, put a plate on top, and turn it over. Leave the pan there for a minute so the caramel drips down."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-prime-rib": {
+  "when": "prime rib roast",
+  "steps": [
+   "Pat the 5 lb rib roast dry. Rub it all over with the olive oil, garlic, rosemary, thyme, 2 tsp kosher salt and 1 tsp pepper. If you can, do this the day before and leave it in the fridge without a cover. The crust comes out better.",
+   "Leave it out for 1 hour, and heat the oven to 250°F near the end of that time.",
+   "Set it on a rack in a roasting pan, fat side up. Roast until the middle reads 120°F for medium-rare, about 3 hours. Start checking after 2 1/2 hours, and go by the thermometer, not the clock.",
+   "Take it out, cover loosely with foil and rest for 30 minutes. It climbs about 5 more degrees. Meanwhile, pour the juices out of the pan and save them.",
+   "Heat the oven to 500°F. Put the roast back for 6 to 10 minutes, until the outside is dark brown. Watch it, because it goes fast.",
+   "Spoon the fat off the juices, then simmer them with 1 cup beef stock for 5 minutes.",
+   "Cut along the bones to take them off in one piece. Then slice the meat across the grain, as thick as you like. It’s already rested, so there’s no need to wait.",
+   "Serve with the warm juices, horseradish and flaky salt. The official safe mark for beef is 145°F, so cook some longer for anyone who needs it."
+  ],
+  "date": "2026-12-29"
+ },
+ "creamy-garlic-chicken-rice": {
+  "when": "long grain white rice",
+  "steps": [
+   "Pat 1 1/2 lb chicken thighs dry. Season with 1 tsp kosher salt, 1/2 tsp pepper, 1 tsp smoked paprika and 1/2 tsp garlic powder.",
+   "Heat 2 tbsp olive oil in a wide pan with a lid over medium-high heat. Brown the chicken for 4 to 5 minutes per side and take it out. It finishes in the rice.",
+   "Turn the heat to medium. Cook the onion for 3 minutes, then stir in the garlic for 30 seconds.",
+   "Stir in 1 1/2 cups rinsed, well-drained rice, 1 tsp thyme and 1/2 tsp paprika for 1 minute.",
+   "Pour in 3 cups broth and scrape up all the brown bits, or the rice sticks there. Bring to a simmer.",
+   "Lay the chicken on top, cover tightly, and cook on the lowest heat for 18 minutes. Don’t lift the lid. The steam is what cooks the rice. Check that the chicken reads 165°F.",
+   "Move the chicken to a plate. Take the pan off the heat and stir in 1/2 cup cream, 3/4 cup Parmesan, 2 tbsp butter, 1 tbsp lemon juice and the spinach, until the spinach wilts.",
+   "Put the chicken back and wait 5 minutes. Scatter with parsley and Parmesan, and serve with lemon."
+  ],
+  "date": "2026-12-29"
+ },
+ "garlic-butter-lobster-tails": {
+  "when": "lobster tails",
+  "steps": [
+   "Thaw 4 lobster tails fully, overnight in the fridge. Put the oven rack about 6 inches from the broiler and heat it on high. With scissors, cut down the middle of the top shell and stop before the fin.",
+   "Pull the shell open a little. Loosen the meat with your fingers and lift it up to sit on top of the shell, still joined at the tail. Pull out the dark vein.",
+   "Pat the meat dry. Season with 1 tsp kosher salt, 1/2 tsp pepper and 1/2 tsp smoked paprika.",
+   "Stir 8 tbsp melted butter with the garlic, 1 tsp lemon zest, 1 tbsp lemon juice and the red pepper flakes. Pour half into a small bowl for the table, so the brush never touches it.",
+   "Set the tails on a baking sheet and brush them with the other half.",
+   "Broil for about 1 minute per ounce, 6 to 8 minutes, until the meat is white all through and 145°F in the thickest part. Start checking at 5 minutes. One minute too long makes it rubbery.",
+   "Spoon over a little of the clean butter and scatter with parsley.",
+   "Serve right away with lemon and the rest of the butter for dipping."
+  ],
+  "date": "2026-12-29"
+ },
+ "chocolate-chip-cookie-skillet": {
+  "when": "vanilla ice cream",
+  "steps": [
+   "Heat the oven to 350°F and butter an 8-inch cast-iron skillet.",
+   "Whisk 1/2 cup melted butter with 1/2 cup brown sugar and 1/3 cup granulated sugar for 1 minute, until shiny. If the butter is hot, let it cool first so it doesn’t cook the egg.",
+   "Whisk in the egg, the extra yolk and 2 tsp vanilla until smooth. The yolk is what makes it chewy.",
+   "Stir in 1 1/4 cups flour, 1/2 tsp baking soda and 1/2 tsp salt. Stop as soon as the dry streaks are gone.",
+   "Stir in 1 1/4 cups of the chocolate chips and press the dough into the skillet in an even layer.",
+   "Bake 18 to 22 minutes, until the edge is golden and the middle is puffed but still soft. It shouldn’t look wet. The hot pan keeps cooking it.",
+   "Scatter over the last 1/4 cup chips and the flaky salt while it’s hot. Wait 5 minutes so it holds together.",
+   "Add the ice cream and chocolate sauce, and eat it from the pan. The handle stays hot, so wrap a towel around it."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-buttery-dinner-rolls": {
+  "when": "active dry yeast",
+  "steps": [
+   "Stir 1 cup warm milk, 1/4 cup sugar and 2 1/4 tsp yeast. Wait 5 to 10 minutes until it foams. If it doesn’t, the yeast is dead, so start again.",
+   "Whisk in 1 egg, 4 tbsp melted butter and 1 tsp salt. Stir in 3 cups of the flour, then as much of the last 1/2 cup as you need for a soft dough.",
+   "Knead for 8 minutes, until smooth and stretchy. It should be a bit tacky, but not stick to your hands. Too much flour makes heavy rolls.",
+   "Cover and leave somewhere warm for about 1 hour, until doubled. Go by the size, not the clock.",
+   "Press out the air and cut into 12 equal pieces. Pull the edges of each one underneath and roll it into a tight, smooth ball.",
+   "Set them in a greased 9x13-inch pan, cover, and let rise 30 to 45 minutes, until puffy and touching. Start heating the oven to 375°F about 20 minutes before you bake.",
+   "Bake 20 to 22 minutes, until deep golden and 190°F in the middle.",
+   "Brush with 2 tbsp melted butter while they’re hot, and sprinkle with flaky salt. Serve warm."
   ],
   "date": "2026-12-29"
  }
