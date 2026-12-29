@@ -588,11 +588,18 @@
   "date": "2026-12-28"
  },
  "classic-strawberry-cheesecake": {
-  "when": "1 Tbsp lemon juice and 1 tsp vanilla.",
-  "replace": {
-   "1 Tbsp lemon juice and 1 tsp vanilla.": "2 Tbsp cornstarch, 1 Tbsp lemon juice and 1 tsp vanilla."
-  },
-  "date": "2026-12-28"
+  "when": "graham crackers",
+  "steps": [
+   "Take the cream cheese, eggs and sour cream out of the fridge an hour ahead, because cold cheese makes lumps. Heat the oven to 325°F. Crush 7 oz (200 g) graham crackers to fine crumbs and stir in 7 tbsp (100 g) melted butter and 1/4 cup (50 g) sugar.",
+   "Press the crumbs firmly into a 9-inch springform pan. Bake 10 minutes, then let it cool.",
+   "Beat 2 lb (900 g) cream cheese with 1 cup (200 g) sugar on medium-low for about 2 minutes. Scrape the bowl and get every lump out now. You can’t later.",
+   "On low speed, beat in 3 eggs one at a time, only until each disappears. Stir in 1 cup (240 g) sour cream, 2 Tbsp cornstarch, 1 Tbsp lemon juice and 1 tsp vanilla. Too much air makes it crack.",
+   "Pour the filling over the crust. Tap the pan on the counter a few times to bring up the bubbles, and smooth the top.",
+   "Bake 55 to 60 minutes. The edge should be set and the middle should wobble like jelly. Turn off the oven, prop the door open and leave it in for 1 hour, so it cools slowly.",
+   "Simmer 3 cups (450 g) strawberries with 3 Tbsp sugar and 1 Tbsp lemon juice for 8 minutes. Stir in the cornstarch and water, boil 1 minute until shiny, and cool.",
+   "Chill the cheesecake for at least 4 hours, or overnight for the cleanest slices. Spoon the strawberries on top and cut with a warm knife."
+  ],
+  "date": "2026-12-29"
  },
  "classic-new-orleans-gumbo": {
   "when": "andouille",
@@ -1614,10 +1621,17 @@
   "date": "2026-12-29"
  },
  "classic-apple-crumble": {
-  "when": "into a buttered baking dish",
-  "replace": {
-   "into a buttered baking dish": "into a buttered 8-inch square (2-quart) baking dish"
-  },
+  "when": "rolled oats",
+  "steps": [
+   "Heat the oven to 375°F. Peel and core 6 apples and cut them into slices 1/4 inch thick. Tart, firm ones like Granny Smith hold their shape.",
+   "Toss the apples with 1/2 cup granulated sugar, 1 tbsp lemon juice, 1 tsp cinnamon, 1/4 tsp nutmeg, 1 tbsp cornstarch and a pinch of salt. The cornstarch turns the juice into sauce.",
+   "Tip them into a buttered 8-inch square (2-quart) baking dish and press them level.",
+   "Stir 1 cup flour, 1 cup oats, 3/4 cup brown sugar, 1/2 tsp cinnamon and 1/4 tsp salt. Rub in 1/2 cup cold butter with your fingers until it holds in clumps, some as big as a grape. Those are the crunchy bits.",
+   "Scatter it over the apples and don’t press it down.",
+   "Set the dish on a baking sheet to catch drips. Bake 40 to 45 minutes, until the top is deep gold and the juice bubbles thickly at the edges. If the top browns too soon, lay foil over it.",
+   "Wait 10 minutes, so the juice thickens.",
+   "Serve warm with vanilla ice cream."
+  ],
   "date": "2026-12-29"
  },
  "classic-peach-cobbler": {
@@ -1683,6 +1697,122 @@
   "replace": {
    "in hot oil until golden": "in batches in 1/2 inch of oil at 350°F until golden"
   },
+  "date": "2026-12-29"
+ },
+ "classic-chocolate-cake": {
+  "when": "boiling water",
+  "steps": [
+   "Heat the oven to 350°F. Grease two 9-inch round pans and line the bottoms with parchment, so the layers don’t stick. Whisk 1 3/4 cups flour, 3/4 cup cocoa, 2 cups sugar, 1 1/2 tsp baking powder, 1 1/2 tsp baking soda and 1 tsp salt. Break up any lumps of cocoa now.",
+   "Whisk in 2 eggs, 1 cup milk, 1/2 cup oil and 2 tsp vanilla until smooth.",
+   "Slowly stir in 1 cup boiling water. The batter turns as thin as cream. That’s right, and it’s what keeps the cake moist, so don’t add flour.",
+   "Divide between the pans and bake 30 to 35 minutes, until a toothpick in the middle comes out clean. Don’t open the door for the first 25 minutes, or the middle can sink.",
+   "Cool 10 minutes in the pans, then turn out and peel off the paper. Cool completely, about 1 hour. Frosting melts on a warm cake.",
+   "Beat 1 cup soft butter for 2 minutes, until pale. On low speed, add 3 1/2 cups powdered sugar and 1/2 cup cocoa a cup at a time. Add 1/3 cup cream, 2 tsp vanilla and a pinch of salt, and beat 2 minutes more, until silky.",
+   "Put one layer on a plate and spread it with frosting. Add the second layer upside down, so the top is flat. Frost the top and sides.",
+   "Cut with a hot, dry knife and serve at room temperature. It’s even better the next day."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-carrot-cake": {
+  "when": "cream cheese",
+  "steps": [
+   "Heat the oven to 350°F. Grease two 9-inch round pans and line the bottoms with parchment. Whisk 2 cups flour, 1 tbsp cinnamon, 1/2 tsp ginger, 1/4 tsp cloves, 1 1/2 tsp baking powder, 1/2 tsp baking soda and 1 tsp salt.",
+   "Beat 2 cups sugar, 1 1/4 cups oil and 4 eggs for about 1 minute, until smooth. Stir in the flour mix only until you can’t see any dry flour.",
+   "Fold in 3 cups finely grated carrots and 1 1/2 cups toasted walnuts. Grate the carrots yourself, because the bagged kind stays crunchy.",
+   "Divide the batter between the pans and smooth the tops.",
+   "Bake 35 to 40 minutes, until a toothpick in the middle comes out clean. Cool 10 minutes in the pans, turn out, and cool completely before you frost.",
+   "Beat 8 oz soft cream cheese with 8 tbsp soft butter until there are no lumps. Add 2 tsp vanilla, 1/4 tsp salt and 2 1/2 cups confectioners sugar, and beat only until smooth. Beaten too long, it turns runny.",
+   "Spread a third of the frosting on one layer, add the second, and frost the top and sides with the rest. If the frosting is soft, chill it for 20 minutes first.",
+   "Chill for 30 minutes for clean slices, then serve at room temperature with a few more walnuts on top."
+  ],
+  "date": "2026-12-29"
+ },
+ "red-velvet-cake": {
+  "when": "red food coloring",
+  "steps": [
+   "Heat the oven to 350°F. Grease two 9-inch pans and line the bottoms with parchment. Whisk 2 1/2 cups cake flour, 1 1/2 cups sugar, 2 tbsp cocoa, 1 1/2 tsp baking soda and 1 tsp salt.",
+   "In another bowl, whisk 1 cup buttermilk, 1 cup oil, 2 eggs, 2 tbsp red food coloring, 1 tsp vinegar and 2 tsp vanilla. Cold buttermilk or eggs make the batter lumpy, so let them warm up first.",
+   "Pour the wet mix into the dry and stir only until smooth. Get it into the oven right away, because the vinegar and baking soda start working at once.",
+   "Divide between the pans and bake 28 to 32 minutes, until a toothpick comes out clean. Any longer turns the red to brown.",
+   "Cool 10 minutes in the pans, then turn out and cool fully on a rack.",
+   "Beat 16 oz soft cream cheese with 1/2 cup soft butter until smooth. Add 4 cups powdered sugar a cup at a time on low, then 2 tsp vanilla and 1/4 tsp salt. Stop as soon as it’s fluffy.",
+   "Slice off the domed tops and crumble them. Spread frosting between the layers and over the cake, and press the crumbs onto the sides.",
+   "Chill 30 minutes so it cuts cleanly, then slice with a hot, dry knife."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-lemon-bars": {
+  "when": "lemon zest",
+  "steps": [
+   "Heat the oven to 350°F. Line a 9x13-inch pan with parchment that hangs over two sides, so you can lift the bars out.",
+   "Whisk 2 cups flour, 1/2 cup powdered sugar and 1/2 tsp salt.",
+   "Rub in 1 cup cold butter until it looks like damp crumbs. Press it into the pan firmly, with no cracks and a small lip around the edge, so the filling can’t run under.",
+   "Bake the crust 18 to 20 minutes, until it’s light gold at the edges.",
+   "While it bakes, whisk 1 1/2 cups sugar with 1/4 cup flour, then add 4 eggs, 2/3 cup lemon juice and 1 tbsp zest. Whisk only until smooth. Too much air leaves a white foam on top.",
+   "Pour the filling over the crust while the crust is still hot. That seals the two together.",
+   "Bake 20 to 25 minutes, until the middle no longer ripples when you nudge the pan.",
+   "Cool for 1 hour, then chill for at least 1 hour. Lift out, cut into 16 with a wiped knife, and dust with powdered sugar right before serving, because it melts in."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-peanut-butter-cookies": {
+  "when": "peanut butter",
+  "steps": [
+   "Heat the oven to 350°F and line two sheet pans with parchment.",
+   "Beat 1 cup peanut butter, 1/2 cup soft butter, 1/2 cup granulated sugar and 1/2 cup brown sugar for 2 minutes, until fluffy. Use regular creamy peanut butter. The natural kind makes them crumbly.",
+   "Beat in 1 egg and 1 tsp vanilla until smooth.",
+   "Mix in 1 1/4 cups flour, 3/4 tsp baking soda, 1/2 tsp baking powder and 1/4 tsp salt, only until the streaks are gone.",
+   "Roll 24 balls, about 1 1/2 tbsp each. Coat them in 1/4 cup sugar and set them 2 inches apart.",
+   "Press each one with a fork, then again across it, until about 1/2 inch thick. If the fork sticks, dip it in sugar.",
+   "Bake one pan at a time for 10 to 12 minutes, until the edges are set and the middles still look soft and a bit underdone. They firm up as they cool.",
+   "Leave them on the pan for 5 minutes, because they break if you move them hot. Then cool on a rack."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-snickerdoodle-cookies": {
+  "when": "cream of tartar",
+  "steps": [
+   "Heat the oven to 350°F and line 2 baking sheets with parchment.",
+   "Whisk 2 3/4 cups flour, 2 tsp cream of tartar, 1 tsp baking soda and 1/4 tsp salt. The cream of tartar gives them their tang and chew.",
+   "Beat 1 cup soft butter with 1 1/2 cups sugar for 2 minutes, until pale. Beat in 2 eggs and 1 tsp vanilla.",
+   "Stir in the flour mix just until you have a soft dough. If it’s sticky, chill it for 20 minutes. Cold dough also makes thicker cookies.",
+   "Mix 2 tbsp sugar with 2 tsp cinnamon. Roll the dough into 36 balls, about 1 1/2 tbsp each, and coat them well.",
+   "Set them 2 inches apart, 12 to a sheet. Don’t flatten them. Keep the rest cold.",
+   "Bake one sheet at a time for 8 to 10 minutes, until the tops crack and the edges are set but the middles look underdone. Another 2 minutes makes them hard.",
+   "Leave on the sheet for 5 minutes, then move to a rack. Let the sheet cool before the next batch."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-christmas-sugar-cookies": {
+  "when": "almond extract",
+  "steps": [
+   "Whisk 3 cups flour, 1 tsp baking powder and 1/2 tsp salt.",
+   "Beat 1 cup soft butter with 1 cup sugar for 2 minutes, until pale. Don’t go longer. Extra air makes the shapes puff and spread.",
+   "Beat in 1 egg, 2 tsp vanilla and 1/2 tsp almond extract, then the flour mix. Press the dough into 2 flat discs, wrap, and chill for 1 hour. Start heating the oven to 350°F about 20 minutes before you bake.",
+   "On a floured counter, roll one disc 1/4 inch thick and cut out shapes. Lift them onto lined trays and chill for 10 minutes, so the edges stay sharp.",
+   "Bake 8 to 10 minutes, until the edges are set but still pale. Color means they’ll be hard.",
+   "Cool on the tray for 5 minutes, then on a rack until completely cold. Icing slides off warm cookies.",
+   "Whisk 3 cups powdered sugar, 1 tsp vanilla, a pinch of salt and 3 tbsp milk. Add more milk a few drops at a time, until a ribbon off the spoon melts back in after about 10 seconds. Divide, color and decorate, adding sprinkles while it’s wet.",
+   "Leave for 1 hour until the tops are dry, or overnight before you stack or wrap them."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-lasagna": {
+  "when": "passata",
+  "ingredients": {
+   "Pinch of grated nutmeg, salt and black pepper": "Pinch of grated nutmeg, 3/4 tsp fine salt and 1/4 tsp black pepper"
+  },
+  "steps": [
+   "Finely dice 1 onion, 1 carrot and 1 celery stalk. Chop 2 garlic cloves.",
+   "Heat 2 tbsp olive oil in a wide pan over medium-high. Brown 1 2/3 lb (750 g) ground beef in 2 batches, until dark in spots and no pink is left. Stir in 3 1/4 oz (90 g) chopped prosciutto.",
+   "Add the onion, carrot, celery and garlic and cook 5 minutes. Pour in 28 oz (800 g) passata, 3/4 cup plus 1 tbsp (200 ml) hot stock, 1/2 tsp salt and 1/4 tsp pepper. Simmer about 30 minutes, until a spoon leaves a trail across the pan. Thin sauce makes watery lasagna.",
+   "Heat the oven to 350°F. Melt 3 1/2 tbsp (50 g) butter, whisk in 1/3 cup plus 1 tbsp (50 g) flour for 1 minute, then add 2 1/2 cups (600 ml) milk a splash at a time. Simmer 3 to 4 minutes, until it coats a spoon. Add the nutmeg and 1/4 tsp salt.",
+   "Soften 11 oz (300 g) lasagna sheets the way the box says. Drain well and lay them flat, not touching.",
+   "Spread a little meat sauce in a 12 × 8-inch dish, so the pasta doesn’t stick. Cover with pasta sheets.",
+   "Add meat sauce, white sauce and pasta, and repeat until you run out. Finish with white sauce right to the corners, since bare pasta goes hard. Top with 1 cup plus 2 tbsp (100 g) parmesan and 4 1/2 oz (125 g) mozzarella.",
+   "Bake 35 to 40 minutes, until the top is golden and the sides bubble.",
+   "Wait 15 minutes before you cut it. It sets as it cools, and slides apart if you don’t."
+  ],
   "date": "2026-12-29"
  }
 }
