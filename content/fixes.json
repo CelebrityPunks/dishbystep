@@ -95,10 +95,18 @@
   "date": "2026-12-29"
  },
  "classic-victoria-sponge-cake": {
-  "when": "Fold in 200g flour,",
-  "replace": {
-   "Fold in 200g flour,": "Fold in 200g self-raising flour,"
-  }
+  "when": "seedless strawberry jam",
+  "steps": [
+   "Heat the oven to 375°F (190°C). Grease and line two 8-inch pans. Beat 3/4 cup plus 2 tbsp (200 g) soft butter with 1 cup (200 g) superfine sugar for 3 to 5 minutes, until very pale and fluffy. Beat in the 4 eggs, one at a time.",
+   "Fold in 1 2/3 cups (200 g) self-rising flour, 1 tsp baking powder, 2 tbsp milk and 1 tsp vanilla, just until smooth.",
+   "Divide between the pans and level the tops.",
+   "Bake on the middle rack for 20 to 25 minutes, until golden and springy. Don’t open the door for the first 15 minutes, or they sink.",
+   "Cool 10 minutes in the pans, then turn out and cool completely. Warm cake melts the cream.",
+   "Whip 3/4 cup plus 1 tbsp (200 ml) cold cream to soft peaks.",
+   "Spread the jam on one cake, spoon on the cream, and set the other on top.",
+   "Dust with powdered sugar. With fresh cream inside, keep it in the fridge and eat it within a day."
+  ],
+  "date": "2026-12-29"
  },
  "korean-corn-dogs": {
   "when": "onto each of 6 wooden skewers",
@@ -340,20 +348,25 @@
   "date": "2026-12-28"
  },
  "haitian-griot-pikliz": {
-  "when": "thyme, 8 cloves and 1/4 cup lime juice",
+  "when": "Scotch bonnet or habanero",
   "ingredients": {
    "2 teaspoons kosher salt": "3 teaspoons kosher salt, divided",
    "White vinegar, to cover": "White vinegar, to cover the pikliz",
    "8 sprigs fresh thyme, leaves only": "8 sprigs fresh thyme, leaves only, divided",
    "1/4 cup fresh lime juice": "1/4 cup fresh lime juice, for the pikliz"
   },
-  "replace": {
-   "thyme, 8 cloves and 1/4 cup lime juice; cover with vinegar.": "a quarter of the thyme and 1/4 cup lime juice; cover with vinegar. Wear gloves for the peppers.",
-   "Pulse parsley, peppers, garlic": "Make the epis: pulse the parsley, bell peppers, 8 garlic cloves",
-   "lime, vinegar and 2 tsp salt": "2 tbsp lime juice, 2 tbsp vinegar and 2 tsp salt",
-   "Pack the pikliz into a jar, keep it covered with vinegar and refrigerate at least 3 days.": "The pikliz comes first: at least 3 days before you cook the pork, pack it into a jar, cover it with vinegar and refrigerate."
-  },
-  "date": "2026-12-28"
+  "steps": [
+   "Make the pikliz at least 3 days before. Wear gloves, slice the Scotch bonnets, and mix them with the cabbage, carrot, shallots and 1 tsp salt.",
+   "Pack it into a clean jar with a quarter of the thyme and 1/4 cup lime juice. Cover with vinegar, close it, and keep it in the fridge.",
+   "The day before, make the epis. Blend the parsley, bell peppers, garlic, the rest of the thyme, scallions, celery, 1/4 cup oil, 2 tbsp lime juice, 2 tbsp vinegar and 2 tsp salt to a rough paste.",
+   "Rub it all over the pork, cover, and chill overnight, or up to 24 hours.",
+   "Tip the pork and its marinade into a pot and add water until it’s just covered. Simmer 45 to 60 minutes, until a fork goes in easily.",
+   "Lift out the pork and pat it very dry, because wet pork spits in the oil. Boil the liquid down to a cup or so for a sauce.",
+   "Heat 2 inches of oil to 350°F. Fry the pork in batches for 3 to 5 minutes, until dark golden and crisp.",
+   "Taste for salt while it’s hot.",
+   "Pile it on a platter with the pikliz and the sauce. Start with a little pikliz. It’s very hot."
+  ],
+  "date": "2026-12-29"
  },
  "tabbouli": {
   "when": "1/3 cup lemon juice · 1/3 cup olive oil",
@@ -833,10 +846,20 @@
   "date": "2026-12-29"
  },
  "french-coq-au-vin": {
-  "when": "until the sauce turns glossy.",
-  "replace": {
-   "until the sauce turns glossy.": "until the sauce turns glossy. Season with salt and pepper."
+  "when": "Burgundy",
+  "ingredients": {
+   "Salt and freshly ground black pepper": "1 tsp kosher salt and 1/2 tsp black pepper, plus more to taste"
   },
+  "steps": [
+   "Cook the bacon in a heavy pot over medium heat for 6 to 8 minutes, until crisp. Lift it out and leave the fat.",
+   "Pat the chicken dry and season with 1 tsp salt and 1/2 tsp pepper. Brown it in the fat in 2 batches, 5 to 6 minutes per side. Set aside.",
+   "Cook the pearl onions and mushrooms in the same pot for 6 to 8 minutes, until golden, and take them out too, so they don’t go mushy.",
+   "Stir in the garlic, 2 tbsp tomato paste and 3 tbsp flour for 1 minute. Turn off the burner, pour in the Cognac, then turn it back on and add the wine a little at a time, scraping up the brown bits. Adding it slowly stops lumps.",
+   "Boil for 5 minutes, so the wine loses its sharp taste. Add 1 cup stock, the thyme, bay and parsley stems, and the chicken.",
+   "Cover and simmer gently for 35 to 40 minutes, until the chicken is tender and at least 175°F. Add the onions and mushrooms for the last 10 minutes.",
+   "Take out the herbs. Stir in the butter and bacon and simmer 5 minutes with the lid off, until glossy. Taste for salt.",
+   "Scatter with parsley and serve with mashed potatoes. It’s even better the next day."
+  ],
   "date": "2026-12-29"
  },
  "classic-french-fruit-tart": {
@@ -2868,8 +2891,8 @@
   "when": "lardons",
   "steps": [
    "Rub 6 tbsp (85 g) cold butter into 1 1/2 cups (175 g) flour and 1/2 tsp salt until it looks like crumbs.",
-   "Stir in 2 tbsp cold water, and a third if it needs it, just until it holds together. Flatten, wrap and chill for 30 minutes. Start heating the oven to 400°F about 20 minutes before you bake.",
-   "Roll it out and ease it into a 9-inch tart pan. Don’t stretch it, or it shrinks. Prick the bottom and chill for 20 minutes.",
+   "Stir in 2 tbsp cold water, and a third if it needs it, just until it holds together. Flatten, wrap and chill for 30 minutes.",
+   "Roll it out and ease it into a 9-inch tart pan. Don’t stretch it, or it shrinks. Prick the bottom and chill for 20 minutes while you heat the oven to 400°F.",
    "Line with parchment, fill with dried beans to the rim, and bake 15 minutes. Take out the beans and paper and bake 5 to 8 minutes more, until dry and pale gold. This stops a soggy bottom.",
    "Meanwhile, fry the bacon over medium heat for 8 to 10 minutes, until crisp. Drain it well.",
    "Turn the oven down to 350°F. Scatter the bacon and Gruyere over the crust.",
@@ -3069,6 +3092,134 @@
    "Bake on the lowest rack for about 25 minutes, until the edges are set and the middle still wobbles. If they puff up like a dome, the oven is too hot. Open the door for a few seconds.",
    "Cool for 10 minutes, then lift them out.",
    "Eat warm."
+  ],
+  "date": "2026-12-29"
+ },
+ "japanese-beef-sukiyaki": {
+  "when": "shirataki noodles, drained",
+  "steps": [
+   "Simmer 1/2 cup sake, 1/2 cup mirin, 1/2 cup soy sauce, 3 tbsp sugar and 1/2 cup water for 2 minutes, until the sugar dissolves. This sauce is called warishita.",
+   "Heat 1 tbsp oil in a wide, shallow pot. Sear half the beef for 30 seconds per side and take it out. Keep the other half raw, in the fridge.",
+   "Lay the cabbage, shiitake, enoki, tofu and green onions in the pot, each in its own section.",
+   "Rinse the shirataki, because it smells a bit fishy from the pack. Tuck it in, away from the beef, which it can toughen.",
+   "Pour in the sauce, cover, and simmer 5 to 7 minutes, until the cabbage is soft.",
+   "Crack 1 egg per person into a small bowl and beat it. The egg is eaten raw, so buy pasteurized ones, or skip it.",
+   "Lay in the raw beef and simmer 1 to 2 minutes, until it’s no longer pink. Put back the seared beef to warm up.",
+   "Eat from the pot, with rice. Dip each bite in the egg."
+  ],
+  "date": "2026-12-29"
+ },
+ "hokkaido-milk-bread": {
+  "when": "0 minutes",
+  "steps": [
+   "Whisk 3 tbsp (23 g) flour with 1/2 cup water and 1/2 cup milk in a small pan. Stir over medium-low heat for 3 to 5 minutes, until it’s as thick as pudding and the whisk leaves lines. Cool until just warm. This paste keeps the bread soft for days.",
+   "Mix 2 1/2 cups (298 g) bread flour, the sugar, salt and yeast. Add the paste, the other 1/2 cup milk, the egg and the melted butter.",
+   "Knead 8 to 10 minutes, by mixer if you have one, until smooth and stretchy. It starts out sticky. Don’t add much flour.",
+   "Cover and let rise for about 1 hour, until doubled.",
+   "Divide into 4 pieces. Roll each into an oval, fold in the sides, and roll it up from the short end.",
+   "Set them side by side, seam down, in a greased 9x5-inch pan. Let rise 40 to 50 minutes, until they reach the rim, and brush with egg wash. Start heating the oven to 350°F about 20 minutes before you bake.",
+   "Bake 25 to 30 minutes, until deep golden and 190°F in the middle. If the top gets dark, cover it with foil.",
+   "Cool 10 minutes in the pan, then turn out. Tear it while it’s warm, or let it cool before you slice."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-ukrainian-borscht": {
+  "when": "sunflower oil",
+  "steps": [
+   "Cut the beef into 1-inch pieces. Cover with 10 cups cold water, bring to a boil and skim off the foam. Add the bay leaves and 1 tsp salt and simmer for 1 1/2 hours, until tender.",
+   "Meanwhile, grate the beets and carrots, dice the potatoes and shred the cabbage. Wear gloves for the beets, or your hands turn pink.",
+   "Cook the beets in 1 tbsp oil for 10 minutes. Stir in 2 tbsp vinegar, 1 tbsp sugar and 3 tbsp tomato paste. The vinegar is what keeps the soup bright red.",
+   "In another pan, cook the onion and carrots in 1 tbsp oil for 5 minutes, until soft and golden.",
+   "Add the potatoes, onion and carrots to the broth and simmer 10 minutes, until the potatoes are just tender.",
+   "Stir in the cabbage, beets and beans. Simmer gently for 10 more minutes. Don’t boil it hard, or the color turns brown.",
+   "Turn off the heat. Stir in the garlic and 1/2 tsp pepper, cover, and rest 10 minutes. Take out the bay and taste for salt.",
+   "Serve with sour cream and dill. It’s even better the next day."
+  ],
+  "date": "2026-12-29"
+ },
+ "japanese-strawberry-daifuku": {
+  "when": "shiratamako",
+  "steps": [
+   "Pat the strawberries very dry. Flatten 1 oz (30 g) red bean paste for each one, wrap it around, and leave the tip showing. Chill them.",
+   "Whisk the shiratamako, sugar and 3/4 cup (180 ml) water in a microwave-safe bowl until smooth.",
+   "Cover loosely and microwave 2 minutes. Stir with a wet spatula, then microwave 1 to 2 minutes more, until it’s see-through and very stretchy.",
+   "Dust the counter with 2 tbsp of the potato starch and turn the mochi out onto it. Careful, it’s hot and it sticks. Dust the top.",
+   "Cut it into 8 pieces with a scraper dipped in starch. Work while it’s warm, because cold mochi won’t seal.",
+   "Stretch one piece into a 3-inch round. Set a strawberry on it, tip down.",
+   "Pull the mochi up around it and pinch it shut. Turn it over, so the seam is at the bottom.",
+   "Dust with the rest of the starch, cut one open, and eat them the same day. In the fridge they go hard."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-italian-panettone": {
+  "when": "candied orange peel",
+  "steps": [
+   "Soak 2/3 cup golden raisins in 1/4 cup amaretto or orange juice for 30 minutes, then drain and pat dry.",
+   "Mix 4 1/4 cups flour, 1 tbsp yeast, 1/2 cup sugar and 1 1/2 tsp salt in the bowl of a stand mixer.",
+   "Add 2 eggs, 3 yolks, the orange zest and juice, 1 tbsp vanilla and 1 tsp almond extract. Knead 8 minutes. If it’s too dry to come together, add milk, a tablespoon at a time.",
+   "Knead in 10 tbsp soft butter, one piece at a time, for about 10 minutes, until the dough is silky and stretches without tearing.",
+   "Put it in an oiled bowl, cover, and let rise somewhere warm for 2 to 3 hours, until doubled. It’s slow because it’s so rich.",
+   "Knead in the raisins and candied peel. Shape into a tight ball and drop it into a 6-inch paper panettone mold.",
+   "Let rise 1 1/2 to 2 hours, until it reaches the rim. Start heating the oven to 350°F about 20 minutes before you bake. Brush with egg white, sprinkle with pearl sugar, and bake on a low rack for 45 to 50 minutes, until 190°F in the middle. Cover with foil if the top gets dark.",
+   "Push 2 skewers through the bottom and hang it upside down until it’s cold, so it doesn’t sink. Slice into wedges."
+  ],
+  "date": "2026-12-29"
+ },
+ "french-pain-au-chocolat": {
+  "when": "chocolate batons",
+  "steps": [
+   "Mix 3 1/2 cups flour, 1/4 cup sugar, 2 tsp salt and the yeast. Add 1 1/4 cups cold milk.",
+   "Knead 5 minutes, until smooth. Shape into a flat rectangle, wrap, and chill 1 hour.",
+   "Pound 1 1/2 cups cold butter between parchment into an 8-inch square. Roll the dough to twice that size, lay on the butter, fold the dough over and pinch it shut.",
+   "Roll into a long rectangle, fold in thirds like a letter, and chill 1 hour. Do that 3 times in all. If the butter starts to melt, stop and chill it. Butter that melts now won’t make layers.",
+   "Roll the dough 1/4 inch thick and cut it into 8 rectangles.",
+   "Put 1 chocolate baton at one end, roll it over, add a second, and roll up. Set them seam down on a lined sheet.",
+   "Let rise about 2 hours, no warmer than 78°F, until they’re puffy and wobble. Start heating the oven to 400°F about 20 minutes before you bake. Brush with egg wash and bake 18 to 22 minutes, until deep golden.",
+   "Cool 10 minutes and eat them while the chocolate is soft."
+  ],
+  "date": "2026-12-29"
+ },
+ "beef-wellington": {
+  "when": "14 ounces all-butter puff pastry",
+  "steps": [
+   "Pat the beef very dry. Season with 1 tsp kosher salt and 1/2 tsp pepper and chill for 30 minutes, uncovered.",
+   "Heat 1 tbsp oil in a skillet over high heat until it smokes. Sear the beef for about 2 minutes per side, ends too. Brush with 2 tbsp Dijon while it’s hot, then let it cool completely.",
+   "Chop the mushrooms very finely, like crumbs. Chop the shallots and garlic, and pick 2 tsp thyme leaves.",
+   "Melt 2 tbsp butter. Cook the shallots and garlic for 2 minutes, then add the mushrooms, thyme, 1/4 cup wine and 1/2 tsp salt. Cook 12 to 15 minutes, until the pan is dry. Any water left makes the pastry soggy. Cool.",
+   "Overlap the 8 prosciutto slices on plastic wrap. Spread on the mushrooms, set the beef on top, and use the wrap to roll it up tight. Chill 20 minutes.",
+   "Roll the pastry on 1 tbsp flour until it’s big enough to go around the beef. Unwrap the beef, set it in the middle, fold the pastry over and trim off the extra.",
+   "Beat the egg with 1 tsp water. Seal the edges with it and set the beef seam down on a lined sheet. Brush all over, score lightly without cutting through, and chill 15 minutes while you heat the oven to 425°F.",
+   "Bake 15 minutes at 425°F, then 15 to 20 minutes at 400°F, until deep golden and 120 to 125°F in the middle. It climbs to medium-rare as it rests. The official safe mark is 145°F.",
+   "Rest for 10 minutes, so the juice stays in the meat and not on the board.",
+   "Cut into 4 thick slices with a serrated knife and finish with 1/2 tsp flaky salt."
+  ],
+  "date": "2026-12-29"
+ },
+ "greek-saganaki": {
+  "when": "ouzo or brandy",
+  "steps": [
+   "Cut the cheese into slabs 3/4 inch thick. Thinner ones melt away.",
+   "Rinse them, pat almost dry, and coat in the flour. Shake off the extra.",
+   "Heat 2 tbsp olive oil in a small cast-iron skillet over medium-high heat until it shimmers.",
+   "Sear the cheese for 2 to 3 minutes per side, until deep golden.",
+   "Turn off the burner and move the pan away from anything that burns. Pour in the ouzo from a cup, never the bottle, and light it with a long match. Keep a lid nearby. You can also skip the flame and just let it bubble.",
+   "When the flames die, squeeze over 2 tbsp lemon juice. Add the oregano and pepper.",
+   "Wait 1 minute, so nobody burns their mouth.",
+   "Eat right away with bread and lemon. It turns rubbery as it cools."
+  ],
+  "date": "2026-12-29"
+ },
+ "classic-french-mille-feuille": {
+  "when": "all-butter puff pastry",
+  "steps": [
+   "Roll the pastry to 12 x 16 inches (30 x 40 cm), prick it all over with a fork, and chill 30 minutes. Start heating the oven to 400°F (200°C) about 20 minutes before you bake.",
+   "Set it between 2 sheets of parchment and 2 baking sheets, so it stays flat. Bake 20 to 25 minutes, until deep golden all over. Pale pastry goes soft. Cool completely.",
+   "Heat 2 cups (500 ml) milk and 1 tsp vanilla until steaming.",
+   "Whisk 4 egg yolks with 1/2 cup (100 g) sugar and 1/3 cup (40 g) cornstarch until pale.",
+   "Whisk in the hot milk slowly, then pour it back into the pan. Stir over medium heat until it bubbles, and keep going 1 full minute. Stir in 2 tbsp (25 g) butter, press plastic wrap on top, and chill about 2 hours, until cold.",
+   "Whip the cream with 1 tbsp powdered sugar to firm peaks. Beat the cold custard smooth and fold in the cream.",
+   "Cut the pastry into 3 equal rectangles with a serrated knife. Spread half the cream on one, add the second, spread the rest, and keep the best piece for the top.",
+   "Mix 1 1/3 cups (150 g) powdered sugar with 2 to 3 tbsp water and spread it on top. Pipe on lines of melted chocolate and drag a toothpick across. Chill 30 minutes, then cut with a serrated knife. Serve with the berries the same day."
   ],
   "date": "2026-12-29"
  }
