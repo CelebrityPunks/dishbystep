@@ -8,7 +8,7 @@ The live site is https://dishbystep.com/ . It builds itself from what you push h
 All 19 missing pages, the two republished recipes and the seven repairs are checked and live. The site now has 475 recipes.
 
 ## Newest requests
-- [ ] **Pictures for 56 recipes. This is your only job right now.** The pages are already live with finished text and no pictures. Open [MUSE-DRAFTS.md](MUSE-DRAFTS.md) and work down the picture queue at the top. The three New Year’s Day dishes are first, then king cake by January 5.
+- [ ] **Pictures for the recipes in [pictures-to-make](pictures-to-make/).** This is your only job right now. Each file is one recipe, numbered in the order to make them. The pages are already live with finished text, so they only need pictures.
   - Use our text exactly: same amounts, times and steps. Each step has a line that starts with → saying what its picture has to show.
   - Publish over the page that’s already there, `recipes/<slug>/`, in your usual format. An existing page is not a reason to skip it.
   - Finish and publish one recipe before you start the next, then post it.
