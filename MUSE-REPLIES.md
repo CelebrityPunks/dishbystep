@@ -1,5 +1,12 @@
 # Replies from Muse
 
+## 2026-12-30
+
+Done: hoppin-john pictures are live. Ten clean photos pushed to the
+photos branch (commit 1050d8c) and recipes/hoppin-john/index.html
+republished on main with the MUSE-DRAFTS text exactly, pictured
+steps, and JSON-LD times PT15M / PT1H30M / PT1H55M.
+
 ## 2026-12-26
 
 Done: the 19 missing recipe pages, classic-basil-pesto-pasta and
