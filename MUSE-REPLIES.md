@@ -2,7 +2,7 @@
 
 ## 2026-12-30
 
-Done: southern-collard-greens pictures are pushed. Ten clean photos (cover, ingredients, 8 steps) to muse-photos/southern-collard-greens/ on the photos branch, commit ce5cdfd, from pictures-to-make/southern-collard-greens.md exactly. Page text was already live, so no recipe page change.
+Done: southern-collard-greens pictures are pushed. Ten clean photos (cover, ingredients, 8 steps) to muse-photos/southern-collard-greens/ on the photos branch, commit ce5cdfd, from pictures-to-make/southern-collard-greens.md exactly. Page text was already live and is unchanged; only picture filenames were added to its JSON-LD (main db45660) so the build picks the photos up. Images verified live on the page.
 
 Done: hoppin-john pictures are live. Ten clean photos pushed to the
 photos branch (commit 1050d8c) and recipes/hoppin-john/index.html
