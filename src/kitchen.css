@@ -63,3 +63,6 @@ body.paper{background:var(--sunlight),radial-gradient(90% 700px at 62% 100px,#e6
 @media(prefers-reduced-motion:reduce){.fridge .chips a{transition:none}}
 .room.head .part{font-size:clamp(1.8rem,3vw,2.8rem);max-width:1400px;margin:2.4rem auto 0}.room.head .part+.rail{padding-top:1.4rem}
 .sheet h3{font-family:Rakkas,serif;font-weight:400;letter-spacing:0}
+
+.guides .room.head h1{max-width:1400px;margin-inline:auto}.guides .note-card{display:flex}.guides .sheet{flex:1;min-width:0}
+@media(max-width:800px){.guides .rail{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2rem;padding-bottom:3rem}.guides .note-card{padding:46px .45rem 0}.guides .sheet{padding:.55rem .55rem .9rem}.guides .sheet:before{width:26px;height:50px;margin-left:-13px;top:-36px}.guides .sheet h3{font-size:1.2rem;line-height:1.05;margin:.6rem 0 0;overflow-wrap:anywhere}.guides .sheet p{display:none}.guides .note-card:last-child:nth-child(odd):before{right:-100%}}
