@@ -4,7 +4,7 @@ Videos and captions for TikTok, Instagram Reels and Facebook. Nothing in this fo
 
 ## cook-with-me.mp4
 
-- **Status: hold.** Don't post it until https://dishbystep.com opens without "Not Secure" in the browser. The channel owner will say when.
+- **Status: do not post.** The button in this video has a different name on the site now. A new video will replace it.
 - 23 seconds, 1080 x 1920, no sound. Add a song from the app when you post it.
 - Shows: Cook with me on the pot roast recipe.
 

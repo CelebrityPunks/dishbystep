@@ -77,8 +77,6 @@ const build=()=>{dlg=document.createElement('dialog');dlg.className='cook';dlg.s
   dlg.addEventListener('cancel',e=>{if(!$('#need',dlg).hidden){e.preventDefault();need(false)}});
   dlg.addEventListener('keydown',e=>{if(!$('#need',dlg).hidden)return;if(['ArrowDown','ArrowRight'].includes(e.key)){e.preventDefault();go(at()+1)}if(['ArrowUp','ArrowLeft'].includes(e.key)){e.preventDefault();go(at()-1)}});dlg.addEventListener('close',()=>{need(false);lock?.release();lock=null;document.body.style.overflow='';const l=$('#leftovers h2');if(fin&&l){l.focus({preventScroll:true});scrollTo({top:l.getBoundingClientRect().top+scrollY-24,behavior:'auto'})}fin=0});dlg.upd=upd};
 const startCook=()=>{if(!dlg)build();dlg.showModal();document.body.style.overflow='hidden';dlg.upd();wake()};$('[data-cook]').onclick=startCook;document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dlg?.open)wake()});
-// the same button, floating, whenever the real one is off the screen and the reader hasn't passed the steps
-{const f=document.createElement('button');f.className='cookfab';f.textContent='Cook with me';f.onclick=startCook;document.body.append(f);const real=$('[data-cook]'),end=$('.after');let on;const upd=()=>{const r=real.getBoundingClientRect(),show=(r.bottom<0||r.top>innerHeight-20)&&end.getBoundingClientRect().top>innerHeight;if(show!==on){on=show;f.classList.toggle('on',show);f.tabIndex=show?0:-1;f.setAttribute('aria-hidden',!show)}};addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
 if(location.hash==='#cook'){history.replaceState(null,'',location.pathname+location.search);startCook()}
 
 })();
