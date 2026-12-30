@@ -7,6 +7,7 @@ Post slides as one photo post, in order from 1.jpg. Turn on the AI label. The bi
 | Day | Post |
 |---|---|
 | Wednesday, December 30 | `2026-12-30-new-years-eve` |
+| Thursday, December 31 | `2026-12-31-new-years-day-luck` |
 | Saturday, January 2 | `2027-01-02-five-dinners` |
 | Sunday, January 3 | `full-screen-steps.mp4` |
 | Tuesday, January 5 | `2027-01-05-five-pounds-of-beef` |
@@ -33,6 +34,24 @@ Post slides as one photo post, in order from 1.jpg. Turn on the AI label. The bi
 > Every recipe is free, with a picture for every step, at the link in bio. Which one are you making?
 >
 > #newyearseve #nyefood #partyfood #easyrecipes #newyearsevedinner
+
+## 2026-12-31-new-years-day-luck
+
+- **Post on:** Thursday, December 31, in the morning, so people can still shop
+- 6 slides, in order
+
+**Caption**
+
+> What to eat on New Year's Day for luck 🍀 and when to start each one for dinner at 5.
+>
+> 1:00 pork and sauerkraut
+> 2:45 collard greens
+> 3:00 Hoppin' John
+> 4:15 honey butter cornbread
+>
+> Save it and shop today. All the recipes are free at the link in bio. What does your family always eat on January 1?
+>
+> #newyearsday #hoppinjohn #collardgreens #blackeyedpeas #southernfood
 
 ## 2027-01-02-five-dinners
 
