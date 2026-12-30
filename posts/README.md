@@ -1,6 +1,102 @@
 # Posts ready to go out
 
-Videos and captions for TikTok, Instagram Reels and Facebook. Nothing in this folder appears on the website.
+Slides, videos and captions for TikTok, Instagram and Facebook. Nothing in this folder appears on the website.
+
+Post slides as one photo post, in order from 1.jpg. Turn on the AI label. The bio link is https://dishbystep.com
+
+| Day | Post |
+|---|---|
+| Wednesday, December 30 | `2026-12-30-new-years-eve` |
+| Saturday, January 2 | `2027-01-02-five-dinners` |
+| Sunday, January 3 | `full-screen-steps.mp4` |
+| Tuesday, January 5 | `2027-01-05-five-pounds-of-beef` |
+| Friday, January 8 | `2027-01-08-dubai-chocolate` |
+| Tuesday, January 12 | `2027-01-12-dish-mix-ups` |
+| Saturday, January 16 | `2027-01-16-freezer-dumplings` |
+
+## 2026-12-30-new-years-eve
+
+- **Post on:** Wednesday, December 30 (today, not the 31st: the slides say "Save this for Thursday")
+- 7 slides, in order
+- If someone asks for a recipe, send it from `replies.txt` in the same folder.
+
+**Caption**
+
+> New Year's Eve dinner, hour by hour 🎉 Save this for Thursday.
+>
+> 8 PM: hot spinach artichoke dip
+> 9 PM: garlic shrimp
+> 10 PM: garlic butter lobster tails
+> Midnight: chocolate truffles
+> New Year's Day: pulled pork, for luck
+>
+> Every recipe is free, with a picture for every step, at the link in bio. Which one are you making?
+>
+> #newyearseve #nyefood #partyfood #easyrecipes #newyearsevedinner
+
+## 2027-01-02-five-dinners
+
+- **Post on:** Saturday, January 2
+- 8 slides, in order
+- Pinned comment: "Which night should we change next week? I'll plan around the most popular answer."
+
+**Caption**
+
+> 5 dinners for four people, 1 shopping list, about 2 1/2 hours of cooking for the whole week. Save it for Sunday. 🛒
+>
+> Mon: honey garlic salmon
+> Tue: beef tacos
+> Wed: chicken tortilla soup
+> Thu: egg fried rice
+> Fri: penne arrabbiata
+>
+> The full plan is free at the link in bio, under Tips & guides.
+>
+> #mealplan #easydinners #groceryhaul #weeknightdinner #dinnerideas
+
+## 2027-01-05-five-pounds-of-beef
+
+- **Post on:** Tuesday, January 5
+- 6 slides, in order
+
+**Caption**
+
+> One 5 lb pack of ground beef, three dinners, 16 servings. Split it the day you buy it: 1½ lb for burgers, 1½ lb for sloppy joes, 2 lb for meatloaf. Save this for your next shop. What should I split next: chicken thighs or chicken breast?
+>
+> #groundbeef #familydinner #budgetmeals #mealprep #easydinner
+
+## 2027-01-08-dubai-chocolate
+
+- **Post on:** Friday, January 8
+- 7 slides, in order
+
+**Caption**
+
+> Dubai chocolate at home, and how to keep it crunchy: toast the kataifi until it's deep golden, let it cool completely, and patch the thin spots in the shell. Save this for the weekend. Milk or dark chocolate?
+>
+> #dubaichocolate #pistachio #kataifi #homemadechocolate #dessert
+
+## 2027-01-12-dish-mix-ups
+
+- **Post on:** Tuesday, January 12
+- 6 slides, in order
+
+**Caption**
+
+> Be honest, how many of these did you have mixed up? Which one would you order? 👇
+>
+> #foodtok #birria #carbonara #butterchicken #gumbo
+
+## 2027-01-16-freezer-dumplings
+
+- **Post on:** Saturday, January 16
+- 7 slides, in order
+
+**Caption**
+
+> Fold these in January, eat them on February 6. Pork and cabbage dumplings keep 3 months in the freezer, and you cook them without thawing. Save this for a slow weekend. Who's folding with you?
+>
+> #dumplings #lunarnewyear #potstickers #mealprep #freezermeals
 
 ## full-screen-steps.mp4
 
