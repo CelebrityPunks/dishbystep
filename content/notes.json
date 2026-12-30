@@ -330,6 +330,7 @@
   ],
   "keep": "Freeze fried corn dogs for up to a month. Reheat from frozen at 375°F for 12 to 15 minutes, until hot in the middle."
  },
+ "korean-sundubu-jjigae": {"wrong": [{"q": "Why did my soft tofu fall apart?", "a": "It was stirred too much. Spoon it in as big chunks after the vegetables are tender, then leave it alone while it heats through."}, {"q": "My sundubu jjigae is too spicy. How do I fix it?", "a": "Pour in more stock and eat it with plenty of rice. Next time use half the gochugaru. You can always add more at the end."}, {"q": "Why does the broth taste bitter?", "a": "The chili flakes or garlic burned in the oil. Give them about a minute, keep stirring, and have the stock ready to pour."}], "keep": "Best right away, before the shrimp toughens and the egg sets. Keeps 3 days in the fridge. Reheat it gently until steaming. Don’t freeze it: the tofu turns spongy."},
  "korean-kimchi-jjigae": {
   "wrong": [
    {
