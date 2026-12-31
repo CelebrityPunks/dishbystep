@@ -1,5 +1,6 @@
 {
  "_waits": {
+ "british-millionaires-shortbread": [20, 30, 105],
   "argentine-milanesa-napolitana": [30, 25, 20],
   "spanish-arroz-con-pollo": [30, 50, 10],
   "japanese-chicken-nanban": [30, 25, 0],
@@ -210,7 +211,6 @@
  "crispy-persian-saffron-tahdig": [20, 65, 35],
  "crispy-pork-carnitas-tacos": [20, 190, 0],
  "crispy-rice-salmon-bites": [25, 25, 120],
- "british-millionaires-shortbread": [20, 30, 105],
  "cuban-ropa-vieja": [25, 150, 0],
  "dutch-stroopwafels": [45, 40, 75],
  "egyptian-koshari": [25, 50, 0],
