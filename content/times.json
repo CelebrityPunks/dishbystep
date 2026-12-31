@@ -1,5 +1,7 @@
 {
  "_waits": {
+    "chinese-hong-shao-rou": [15, 95, 0],
+    "japanese-miso-black-cod": [15, 18, 1460],
  "british-millionaires-shortbread": [20, 30, 105],
   "argentine-milanesa-napolitana": [30, 25, 20],
   "spanish-arroz-con-pollo": [30, 50, 10],
