@@ -1,11 +1,17 @@
 import {WEIGH} from './convert.mjs';
 import {cfg} from './lib.mjs';
 import {human} from './lib.mjs';
+// Five things or fewer to buy; salt, pepper, cooking oil and water don't count. Check the recipe's list before adding one.
+const FIVE=[
+['Dinners',[['garlic-butter-steak-bites','sirloin, butter, garlic, parsley, and potatoes to mash'],['spaghetti-aglio-e-olio','spaghetti, garlic, a red chili, parsley'],['classic-cacio-e-pepe','spaghetti, pecorino, whole peppercorns, butter'],['spaghetti-carbonara','spaghetti, guanciale or pancetta, eggs, pecorino'],['baked-salmon','salmon, butter, garlic, a lemon, dill or parsley'],['baked-chicken-breast','chicken breasts, paprika, garlic powder, oregano, brown sugar'],['classic-philly-cheesesteak','ribeye, butter, an onion, hoagie rolls, provolone'],['lebanese-mujadara','brown lentils, basmati rice, onions, cumin']]],
+['Sides',[['mashed-potatoes','Yukon Gold potatoes, butter, milk'],['crispy-roasted-potatoes','Yukon Gold potatoes, baking soda, garlic, rosemary'],['crispy-french-fries','russet potatoes, white vinegar'],['garlic-green-beans','green beans, butter, garlic, a lemon, sliced almonds'],['roasted-broccoli','broccoli, garlic, Parmesan, a lemon'],['roasted-asparagus','asparagus, garlic, Parmesan, a lemon'],['roasted-brussels-sprouts','Brussels sprouts, balsamic vinegar, honey'],['honey-glazed-carrots','carrots, butter, honey, a lemon, parsley or dill']]],
+['Breakfast and bread',[['scrambled-eggs','eggs, milk, butter, chives'],['hard-boiled-eggs','eggs'],['crispy-hash-browns','russet potatoes, butter'],['irish-soda-bread','flour, baking soda, buttermilk'],['homemade-pizza-dough','bread flour, instant yeast, sugar, cornmeal or semolina'],['colombian-cheese-arepas','pre-cooked white cornmeal, mozzarella, butter'],['brazilian-pao-de-queijo','tapioca flour, Parmesan, mozzarella, eggs, milk'],['classic-yorkshire-puddings','flour, eggs, milk']]],
+['Desserts',[['french-creme-brulee','heavy cream, eggs, sugar, a vanilla bean'],['mexican-flan','condensed milk, evaporated milk, eggs, sugar, vanilla'],['brazilian-brigadeiros','condensed milk, cocoa, butter, chocolate sprinkles'],['classic-tanghulu','strawberries, sugar, bamboo skewers'],['turkish-baklava','phyllo, pistachios, butter, sugar, a lemon'],['japanese-strawberry-daifuku','shiratamako (sweet rice flour), sugar, potato starch, red bean paste, strawberries']]]];
 // Each guide is written once; recipe lists fill themselves in from real recipe data.
 export function guides(list){
   const ph=list.filter(r=>r.photo||(cfg.finishedWithoutPhotos||[]).includes(r.slug)), by=s=>list.find(r=>r.slug===s);
   const fast=ph.filter(r=>r.total&&r.total<=35&&!r.open).sort((a,b)=>a.total-b.total);
-  const few=ph.filter(r=>r.ingredients.length<=9).sort((a,b)=>a.ingredients.length-b.ingredients.length);
+  const few=FIVE.flatMap(([,l])=>l).filter(([s])=>ph.some(r=>r.slug===s));
   const L=(r,note)=>({r,note});
   return [
   {slug:'dinners-in-35-minutes',title:`${fast.length} dishes you can finish in 35 minutes or less`,
@@ -21,10 +27,10 @@ export function guides(list){
 <h2>Where the thermometer goes</h2><p>Push the tip into the thickest part, away from bone, which heats faster and gives a false high reading. For thin pieces like cutlets, go in from the side. Check more than one piece, starting with the biggest.</p>
 <h2>What about rare steak and Beef Wellington?</h2><p>Medium-rare beef comes off the heat well below 145°F, so it sits under the official minimum. Many people choose that for whole cuts. It isn’t a good choice for ground meat, or for anyone pregnant, very young, older or immunocompromised.</p><h2>Practice on these</h2>`,
    items:['portuguese-piri-piri-chicken','chicken-kyiv','swedish-meatballs','steak-fajitas'].map(by).filter(Boolean).map(r=>L(r,r.done[0]||''))},
-  {slug:'short-ingredient-lists',title:`${few.length} recipes with nine ingredients or fewer`,
-   desc:'Short shopping lists from Italy, Lebanon, Japan and beyond, with every step pictured.',cover:'spaghetti-aglio-e-olio',
-   body:`<p>A short list isn’t the same as an easy recipe. With seven ingredients there’s nowhere to hide, so technique does the work. The upside is that each of these teaches you one thing properly.</p><p>Aglio e olio teaches you to use pasta water. Mujadara teaches you to brown onions far past the point where you’d normally stop. Carbonara teaches you to cook eggs with leftover heat.</p>`,
-   items:few.map(r=>L(r,`${r.ingredients.length} ingredients`))},
+  {slug:'short-ingredient-lists',title:`5-Ingredient Recipes: ${few.length} Dinners, Sides and Desserts`,
+   desc:`${few.length} recipes with five ingredients or fewer, plus salt, pepper, oil and water. See what to buy for each one, with a picture for every step.`,cover:'spaghetti-carbonara',
+   body:`<p>Each of these needs five things or fewer from the store. Salt, pepper, cooking oil and water don’t count, because you already have them. Everything else does, even the butter and the parsley.</p><p>In a hurry? Make the garlic butter steak bites. Nothing in the house? Aglio e olio is spaghetti, garlic and a chili.</p>${FIVE.map(([h,l])=>`<h2>${h}</h2><ul>${l.filter(([s])=>ph.some(r=>r.slug===s)).map(([s,x])=>`<li><a href="{{b}}recipes/${s}/">${by(s).title}</a>${by(s).total?`, ${human(by(s).total)}`:''}. <b>Buy:</b> ${x}.</li>`).join('')}</ul>`).join('')}<h2>Why short lists go wrong</h2><p>With five ingredients there’s nothing to hide behind, so two things matter more. Salt the pasta water and the meat properly, and buy the better version of the main thing, like cheese in a block instead of a tub.</p><h2>All of them, in pictures</h2>`,
+   items:few.map(([s])=>L(by(s),by(s).total?human(by(s).total):''))},
   {slug:'cups-to-grams',title:'Cups to grams for the ingredients you use most',
    desc:'A conversion table for flour, sugar, butter, rice and more, with the reason flour goes wrong.',cover:'chocolate-chip-cookies',
    body:`<p>A cup measures space, not weight. Scoop flour straight from the bag and it packs down, so one cup can hold a quarter more flour than the recipe meant. That is the usual reason cookies come out dry. If you own a scale, use it for baking.</p>
