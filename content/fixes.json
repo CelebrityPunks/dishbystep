@@ -4730,6 +4730,7 @@
  },
  "spanish-arroz-con-pollo": {"when": "Season 3 lb bone-in", "replace": {"Season 3 lb bone-in skin-on chicken thighs and drumsticks all over": "Pat 3 lb bone-in skin-on chicken thighs and drumsticks dry so the skin browns instead of steaming, then season all over", " Pat the skin dry first so it browns instead of steaming.": "", "Brown the chicken skin-side down": "Brown the chicken in batches, skin-side down", "stir once, and nestle": "bring to a boil, stir once, and nestle"}, "date": "2026-12-30"},
  "japanese-chicken-nanban": {"when": "Season 1 1/2 lb chicken thighs", "replace": {"Season 1 1/2 lb chicken thighs with 1/2 tsp salt and 1/4 tsp black pepper, then cut into large bite-size pieces. Pat the chicken dry first so the coating sticks.": "Pat 1 1/2 lb chicken thighs dry so the coating sticks, cut them into large bite-size pieces, then season with 1/2 tsp salt and 1/4 tsp black pepper.", "Fry in oil at": "Fry in batches in oil at"}, "date": "2026-12-30"},
+ "belgian-moules-frites": {"when": "Pour in 1 cup (240 ml) dry white wine", "replace": {"smells fragrant.": "smells fragrant. Start heating the frying oil to 375°F now, so the fries finish with the mussels.", "do not pry them open.": "do not pry them open. Keep the lid on while you finish the fries.", "Heat the oil to 375°F (190°C) and fry the potatoes again": "Fry the potatoes again at 375°F (190°C)"}, "date": "2027-01-01"},
  "cuban-ropa-vieja": {
   "when": "Lift out the beef, reserve 1 cup of the cooking broth, and s",
   "steps": [

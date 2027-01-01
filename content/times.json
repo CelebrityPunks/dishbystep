@@ -1,5 +1,8 @@
 {
  "_waits": {
+    "mexican-conchas": [45, 20, 145],
+    "belgian-moules-frites": [30, 35, 15],
+    "german-currywurst": [20, 45, 20],
     "chinese-hong-shao-rou": [15, 95, 0],
     "japanese-miso-black-cod": [15, 18, 1460],
  "british-millionaires-shortbread": [20, 30, 105],
