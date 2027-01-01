@@ -7,74 +7,73 @@ The line after each arrow (→) says what the picture has to show. It's for you,
 ---
 
 <!-- queue -->
-## Picture queue: 62 left
+## Picture queue: 61 left
 
 Their pages are live with the text. Work from the top. Finish one recipe and publish it before you start the next.
 
 | | Recipe | Slug | Pictures live by | Pictures (cover, ingredients, one per step) |
 |---|---|---|---|---|
-| 1 | 1. King Cake | `king-cake` | January 5 | 10 |
-| 2 | 40. Split Pea Soup With Ham | `split-pea-soup` | January 5 | 9 |
-| 3 | 45. Overnight Oats | `overnight-oats` | January 8 | 8 |
-| 4 | 46. Sheet Pan Chicken and Vegetables | `sheet-pan-chicken-and-vegetables` | January 9 | 9 |
-| 5 | 41. Slow Cooker Beef Stew | `slow-cooker-beef-stew` | January 10 | 9 |
-| 6 | 44. Egg Roll in a Bowl | `egg-roll-in-a-bowl` | January 11 | 9 |
-| 7 | 38. Vegetable Soup | `classic-vegetable-soup` | January 12 | 9 |
-| 8 | 39. Lentil Soup | `hearty-lentil-soup` | January 13 | 9 |
-| 9 | 42. Slow Cooker Salsa Chicken | `slow-cooker-salsa-chicken` | January 14 | 9 |
-| 10 | 43. Turkey Chili | `turkey-chili` | January 15 | 9 |
-| 11 | 2. Red Beans and Rice | `red-beans-and-rice` | January 20 | 10 |
-| 12 | 15. Baked Chicken Breast | `baked-chicken-breast` | January 20 | 9 |
-| 13 | 47. Chewy Oatmeal Cookies | `chewy-oatmeal-cookies` | January 22 | 9 |
-| 14 | 9. Jalapeño Poppers | `jalapeno-poppers` | January 24 | 9 |
-| 15 | 14. Shrimp Étouffée | `shrimp-etouffee` | January 24 | 10 |
-| 16 | 16. Crispy Baked Chicken Thighs | `baked-chicken-thighs` | January 24 | 9 |
-| 17 | 3. Buffalo Chicken Dip | `buffalo-chicken-dip` | January 25 | 8 |
-| 18 | 10. Cheeseburger Sliders | `cheeseburger-sliders` | January 26 | 10 |
-| 19 | 17. Crispy Roasted Potatoes | `crispy-roasted-potatoes` | January 26 | 9 |
-| 20 | 4. Queso Dip | `queso-dip` | January 28 | 8 |
-| 21 | 11. Pigs in a Blanket | `pigs-in-a-blanket` | January 28 | 9 |
-| 22 | 18. Baked Salmon | `baked-salmon` | January 28 | 9 |
-| 23 | 12. Seven Layer Dip | `seven-layer-dip` | January 30 | 9 |
-| 24 | 19. Fluffy Scrambled Eggs | `scrambled-eggs` | January 30 | 8 |
-| 25 | 5. White Chicken Chili | `white-chicken-chili` | January 31 | 9 |
-| 26 | 13. Restaurant-Style Salsa | `restaurant-style-salsa` | January 31 | 8 |
-| 27 | 20. Hard-Boiled Eggs | `hard-boiled-eggs` | February 1 | 8 |
-| 28 | 21. Crispy Chicken Tenders | `crispy-chicken-tenders` | February 3 | 9 |
-| 29 | 6. Pan-Fried Pork Chops | `pan-fried-pork-chops` | February 5 | 8 |
-| 30 | 22. Chicken Salad | `classic-chicken-salad` | February 5 | 9 |
-| 31 | 23. Creamy Coleslaw | `creamy-coleslaw` | February 7 | 8 |
-| 32 | 24. Honey Mustard Pork Tenderloin | `honey-mustard-pork-tenderloin` | February 9 | 9 |
-| 33 | 7. Mashed Potatoes | `mashed-potatoes` | February 10 | 9 |
-| 34 | 26. Crispy French Fries | `crispy-french-fries` | February 10 | 9 |
-| 35 | 27. Oven Beef Brisket | `oven-beef-brisket` | February 12 | 10 |
-| 36 | 28. Salisbury Steak | `salisbury-steak` | February 13 | 9 |
-| 37 | 29. Tuna Salad | `classic-tuna-salad` | February 14 | 8 |
-| 38 | 30. Egg Salad | `classic-egg-salad` | February 15 | 9 |
-| 39 | 33. Roasted Broccoli | `roasted-broccoli` | February 16 | 9 |
-| 40 | 34. Roasted Brussels Sprouts | `roasted-brussels-sprouts` | February 17 | 9 |
-| 41 | 32. Crispy Hash Browns | `crispy-hash-browns` | February 18 | 9 |
-| 42 | 36. Chicken and Rice Casserole | `chicken-and-rice-casserole` | February 19 | 10 |
-| 43 | 8. Deviled Eggs | `deviled-eggs` | February 20 | 9 |
-| 44 | 25. Corned Beef and Cabbage | `corned-beef-and-cabbage` | February 20 | 10 |
-| 45 | 37. Tater Tot Casserole | `tater-tot-casserole` | February 21 | 9 |
-| 46 | 35. Irish Soda Bread | `irish-soda-bread` | February 22 | 9 |
-| 47 | 51. Scalloped Potatoes | `scalloped-potatoes` | February 24 | 10 |
-| 48 | 52. Roasted Asparagus | `roasted-asparagus` | February 25 | 8 |
-| 49 | 53. Honey Glazed Carrots | `honey-glazed-carrots` | February 26 | 8 |
-| 50 | 54. Green Bean Casserole | `green-bean-casserole` | February 27 | 9 |
-| 51 | 55. Overnight Breakfast Casserole | `breakfast-casserole` | February 28 | 10 |
-| 52 | 56. Classic Pound Cake | `classic-pound-cake` | March 2 | 9 |
-| 53 | 57. Homemade Pizza Dough | `homemade-pizza-dough` | March 4 | 10 |
-| 54 | 58. Garlic Green Beans | `garlic-green-beans` | March 6 | 8 |
-| 55 | 59. Roasted Cauliflower | `roasted-cauliflower` | March 8 | 9 |
-| 56 | 60. Tuna Noodle Casserole | `tuna-noodle-casserole` | March 10 | 10 |
-| 57 | 61. Sausage Stuffed Mushrooms | `sausage-stuffed-mushrooms` | March 12 | 10 |
-| 58 | 62. French Dip Sandwiches | `french-dip-sandwiches` | March 14 | 10 |
-| 59 | 63. Sausage and Peppers | `sausage-and-peppers` | March 16 | 9 |
-| 60 | 64. Creamy Rice Pudding | `creamy-rice-pudding` | March 18 | 9 |
-| 61 | 65. Spinach and Pepper Frittata | `spinach-pepper-frittata` | March 20 | 8 |
-| 62 | 31. Italian Pasta Salad | `italian-pasta-salad` | April 20 | 9 |
+| 1 | 40. Split Pea Soup With Ham | `split-pea-soup` | January 5 | 9 |
+| 2 | 45. Overnight Oats | `overnight-oats` | January 8 | 8 |
+| 3 | 46. Sheet Pan Chicken and Vegetables | `sheet-pan-chicken-and-vegetables` | January 9 | 9 |
+| 4 | 41. Slow Cooker Beef Stew | `slow-cooker-beef-stew` | January 10 | 9 |
+| 5 | 44. Egg Roll in a Bowl | `egg-roll-in-a-bowl` | January 11 | 9 |
+| 6 | 38. Vegetable Soup | `classic-vegetable-soup` | January 12 | 9 |
+| 7 | 39. Lentil Soup | `hearty-lentil-soup` | January 13 | 9 |
+| 8 | 42. Slow Cooker Salsa Chicken | `slow-cooker-salsa-chicken` | January 14 | 9 |
+| 9 | 43. Turkey Chili | `turkey-chili` | January 15 | 9 |
+| 10 | 2. Red Beans and Rice | `red-beans-and-rice` | January 20 | 10 |
+| 11 | 15. Baked Chicken Breast | `baked-chicken-breast` | January 20 | 9 |
+| 12 | 47. Chewy Oatmeal Cookies | `chewy-oatmeal-cookies` | January 22 | 9 |
+| 13 | 9. Jalapeño Poppers | `jalapeno-poppers` | January 24 | 9 |
+| 14 | 14. Shrimp Étouffée | `shrimp-etouffee` | January 24 | 10 |
+| 15 | 16. Crispy Baked Chicken Thighs | `baked-chicken-thighs` | January 24 | 9 |
+| 16 | 3. Buffalo Chicken Dip | `buffalo-chicken-dip` | January 25 | 8 |
+| 17 | 10. Cheeseburger Sliders | `cheeseburger-sliders` | January 26 | 10 |
+| 18 | 17. Crispy Roasted Potatoes | `crispy-roasted-potatoes` | January 26 | 9 |
+| 19 | 4. Queso Dip | `queso-dip` | January 28 | 8 |
+| 20 | 11. Pigs in a Blanket | `pigs-in-a-blanket` | January 28 | 9 |
+| 21 | 18. Baked Salmon | `baked-salmon` | January 28 | 9 |
+| 22 | 12. Seven Layer Dip | `seven-layer-dip` | January 30 | 9 |
+| 23 | 19. Fluffy Scrambled Eggs | `scrambled-eggs` | January 30 | 8 |
+| 24 | 5. White Chicken Chili | `white-chicken-chili` | January 31 | 9 |
+| 25 | 13. Restaurant-Style Salsa | `restaurant-style-salsa` | January 31 | 8 |
+| 26 | 20. Hard-Boiled Eggs | `hard-boiled-eggs` | February 1 | 8 |
+| 27 | 21. Crispy Chicken Tenders | `crispy-chicken-tenders` | February 3 | 9 |
+| 28 | 6. Pan-Fried Pork Chops | `pan-fried-pork-chops` | February 5 | 8 |
+| 29 | 22. Chicken Salad | `classic-chicken-salad` | February 5 | 9 |
+| 30 | 23. Creamy Coleslaw | `creamy-coleslaw` | February 7 | 8 |
+| 31 | 24. Honey Mustard Pork Tenderloin | `honey-mustard-pork-tenderloin` | February 9 | 9 |
+| 32 | 7. Mashed Potatoes | `mashed-potatoes` | February 10 | 9 |
+| 33 | 26. Crispy French Fries | `crispy-french-fries` | February 10 | 9 |
+| 34 | 27. Oven Beef Brisket | `oven-beef-brisket` | February 12 | 10 |
+| 35 | 28. Salisbury Steak | `salisbury-steak` | February 13 | 9 |
+| 36 | 29. Tuna Salad | `classic-tuna-salad` | February 14 | 8 |
+| 37 | 30. Egg Salad | `classic-egg-salad` | February 15 | 9 |
+| 38 | 33. Roasted Broccoli | `roasted-broccoli` | February 16 | 9 |
+| 39 | 34. Roasted Brussels Sprouts | `roasted-brussels-sprouts` | February 17 | 9 |
+| 40 | 32. Crispy Hash Browns | `crispy-hash-browns` | February 18 | 9 |
+| 41 | 36. Chicken and Rice Casserole | `chicken-and-rice-casserole` | February 19 | 10 |
+| 42 | 8. Deviled Eggs | `deviled-eggs` | February 20 | 9 |
+| 43 | 25. Corned Beef and Cabbage | `corned-beef-and-cabbage` | February 20 | 10 |
+| 44 | 37. Tater Tot Casserole | `tater-tot-casserole` | February 21 | 9 |
+| 45 | 35. Irish Soda Bread | `irish-soda-bread` | February 22 | 9 |
+| 46 | 51. Scalloped Potatoes | `scalloped-potatoes` | February 24 | 10 |
+| 47 | 52. Roasted Asparagus | `roasted-asparagus` | February 25 | 8 |
+| 48 | 53. Honey Glazed Carrots | `honey-glazed-carrots` | February 26 | 8 |
+| 49 | 54. Green Bean Casserole | `green-bean-casserole` | February 27 | 9 |
+| 50 | 55. Overnight Breakfast Casserole | `breakfast-casserole` | February 28 | 10 |
+| 51 | 56. Classic Pound Cake | `classic-pound-cake` | March 2 | 9 |
+| 52 | 57. Homemade Pizza Dough | `homemade-pizza-dough` | March 4 | 10 |
+| 53 | 58. Garlic Green Beans | `garlic-green-beans` | March 6 | 8 |
+| 54 | 59. Roasted Cauliflower | `roasted-cauliflower` | March 8 | 9 |
+| 55 | 60. Tuna Noodle Casserole | `tuna-noodle-casserole` | March 10 | 10 |
+| 56 | 61. Sausage Stuffed Mushrooms | `sausage-stuffed-mushrooms` | March 12 | 10 |
+| 57 | 62. French Dip Sandwiches | `french-dip-sandwiches` | March 14 | 10 |
+| 58 | 63. Sausage and Peppers | `sausage-and-peppers` | March 16 | 9 |
+| 59 | 64. Creamy Rice Pudding | `creamy-rice-pudding` | March 18 | 9 |
+| 60 | 65. Spinach and Pepper Frittata | `spinach-pepper-frittata` | March 20 | 8 |
+| 61 | 31. Italian Pasta Salad | `italian-pasta-salad` | April 20 | 9 |
 <!-- /queue -->
 
 ## 1. King Cake

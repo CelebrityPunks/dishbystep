@@ -9,7 +9,8 @@ const q=left.length?`<!-- queue -->\n## Picture queue: ${left.length} left\n\nTh
 fs.writeFileSync(f,s.replace(/^(?=## 1\. )/m,()=>q)); console.log(left.length,'recipes waiting for pictures');
 // one short, plain file per recipe that still needs pictures, numbered in the order to make them
 const dir=new URL('../pictures-to-make/',import.meta.url), want=new Set(['README.md']); fs.mkdirSync(dir,{recursive:true});
-left.forEach((x,i)=>{ const b=s.slice(s.indexOf(`\n## ${x.n}. `)+1).split(/\n## (?=\d+\. )/)[0], cut=b.indexOf('**Steps**'), end=b.indexOf('**If it goes wrong**'), name=`${String(i+1).padStart(2,'0')}-${x.s}.md`; want.add(name);
+const had=new Map(fs.readdirSync(dir).map(n=>n.match(/^(\d+)-(.+)\.md$/)).filter(Boolean).map(m=>[m[2],m[1]])); let top=Math.max(0,...[...had.values()].map(Number)); // a file keeps its number, so nobody loses their place
+left.forEach((x,i)=>{ const b=s.slice(s.indexOf(`\n## ${x.n}. `)+1).split(/\n## (?=\d+\. )/)[0], cut=b.indexOf('**Steps**'), end=b.indexOf('**If it goes wrong**'), name=`${had.get(x.s)||String(++top).padStart(2,'0')}-${x.s}.md`; want.add(name);
   const ing=[...b.slice(0,cut).matchAll(/^(- .*|\*\*[^*]+\*\*)$/gm)].map(m=>m[1].replace(/^\*\*(.*)\*\*$/,'\n### $1\n')), steps=[...b.slice(cut,end<0?undefined:end).matchAll(/^(\d+)\. (.*)\n\s+→ (.*)$/gm)];
   if(cut<0||!ing.length||steps.length+2!==x.p) console.log('CHECK',x.s,ing.length,steps.length,x.p);
   fs.writeFileSync(new URL(name,dir),`# ${x.t}\n\nThe recipe is already live: https://dishbystep.com/recipes/${x.s}/\n\nPictures needed: ${x.p}, in \`muse-photos/${x.s}/\` on the photos branch. The cover, the ingredients, and one for each step.\n\nDate: ${x.d}\n\n## Ingredients\n\n${ing.join('\n')}\n\n## Steps\n\n${steps.map(m=>`${m[1]}. ${m[2]}\n   Picture: ${m[3]}\n`).join('\n')}`); });
