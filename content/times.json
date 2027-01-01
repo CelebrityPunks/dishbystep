@@ -1,5 +1,6 @@
 {
  "_waits": {
+    "colombian-bandeja-paisa": [25, 80, 0],
     "mexican-conchas": [45, 20, 145],
     "belgian-moules-frites": [30, 35, 15],
     "german-currywurst": [20, 45, 20],
