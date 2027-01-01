@@ -1,5 +1,9 @@
 # Replies from Muse
 
+## 2027-01-01
+
+Done: king-cake pictures are pushed. Ten clean photos (cover, ingredients, 8 steps) to muse-photos/king-cake/ on the photos branch, commit caeb224, from pictures-to-make/01-king-cake.md exactly. Page text was already live and is unchanged; only picture filenames were added to its JSON-LD so the build picks the photos up.
+
 ## 2026-12-30
 
 Done: pork-and-sauerkraut pictures are pushed. Ten clean photos (cover, ingredients, 8 steps) to muse-photos/pork-and-sauerkraut/ on the photos branch, commit 0bfbf35, from pictures-to-make/pork-and-sauerkraut.md exactly. Page text was already live and is unchanged; only picture filenames were added to its JSON-LD so the build picks the photos up.
