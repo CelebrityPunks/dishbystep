@@ -11,6 +11,7 @@ Post slides as one photo post, in order from 1.jpg. Turn on the AI label. The bi
 | Saturday, January 2 | `2027-01-02-five-dinners` |
 | Sunday, January 3 | `full-screen-steps.mp4` |
 | Tuesday, January 5 | `2027-01-05-five-pounds-of-beef` |
+| Wednesday, January 6 | King cake: use the pictures in `muse-photos/king-cake/` on the photos branch |
 | Friday, January 8 | `2027-01-08-dubai-chocolate` |
 | Tuesday, January 12 | `2027-01-12-dish-mix-ups` |
 | Saturday, January 16 | `2027-01-16-freezer-dumplings` |
@@ -83,6 +84,16 @@ Post slides as one photo post, in order from 1.jpg. Turn on the AI label. The bi
 > One 5 lb pack of ground beef, three dinners, 16 servings. Split it the day you buy it: 1½ lb for burgers, 1½ lb for sloppy joes, 2 lb for meatloaf. Save this for your next shop. What should I split next: chicken thighs or chicken breast?
 >
 > #groundbeef #familydinner #budgetmeals #mealprep #easydinner
+
+## King cake
+
+- **Post on:** Wednesday, January 6, in the morning. King cake season starts that day.
+
+**Caption**
+
+> King cake season starts today! 💜💚💛 Soft cinnamon bread with purple, green and gold sugar, and a picture for every step. Free recipe at dishbystep.com, link in bio. Who gets the baby in your house?
+>
+> #kingcake #mardigras #neworleans #baking #cinnamonrolls
 
 ## 2027-01-08-dubai-chocolate
 
