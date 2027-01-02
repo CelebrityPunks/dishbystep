@@ -1,5 +1,8 @@
 {
  "_waits": {
+    "flaky-cheese-danish-pastries": [25, 20, 25],
+    "vietnamese-bun-bo-hue": [25, 105, 0],
+    "egyptian-basbousa": [20, 45, 90],
     "colombian-bandeja-paisa": [25, 80, 0],
     "mexican-conchas": [45, 20, 145],
     "belgian-moules-frites": [30, 35, 15],
