@@ -1,5 +1,6 @@
 {
  "_waits": {
+    "greek-galaktoboureko": [35, 65, 120],
     "flaky-cheese-danish-pastries": [25, 20, 25],
     "vietnamese-bun-bo-hue": [25, 105, 0],
     "egyptian-basbousa": [20, 45, 90],
